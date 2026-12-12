@@ -358,6 +358,9 @@ img[src*="coupangcdn"]{object-fit:contain!important;background:#fff!important}
 .cpimg.bg-wood{background:url(img/bg/wood.jpg) center/cover}.cpimg.bg-stone{background:url(img/bg/stone.jpg) center/cover}.cpimg.bg-linen{background:url(img/bg/linen.jpg) center/cover}.cpimg.bg-concrete{background:url(img/bg/concrete.jpg) center/cover}
 .cpimg[class*=" bg-"] img{mix-blend-mode:multiply!important;background:transparent!important;width:calc(max(100cqw,100cqh) * .86)!important;clip-path:inset(13% 2% 38% 2%);transform:translate(-50%,-37.5%)!important}
 .cpimg[class*=" bg-"]::before{content:'';position:absolute;left:18%;right:18%;bottom:9%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(40,28,15,.28),rgba(40,28,15,0));filter:blur(2px)}
+/* 사파리: 필터와 겹치기 효과를 같은 사진에 쓰면 사진이 사라지는 문제 피하기 */
+.cpimg[class*=" bg-"]{isolation:isolate;filter:contrast(1.08) saturate(1.15) brightness(1.02)}
+.cpimg[class*=" bg-"] img{filter:none!important;-webkit-clip-path:inset(13% 2% 38% 2%);will-change:auto}
 </style>
 </head>
 <body>
