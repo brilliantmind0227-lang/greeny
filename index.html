@@ -448,17 +448,13 @@ const alertBox=()=>{const h=hits();return h.length?'<a class="alert" href="#/p/'
 
 const POSTS=[
  {id:'bath',photo:'img/bamboo.jpg',t:'욕실 플라스틱 통 0개 도전기',d:'칫솔부터 대나무로 바꿨어요. 샴푸·린스·바디워시 통도 고체 비누로 바꾸니 욕실 선반이 텅 비었어요. 다 쓰면 버릴 통이 없어서 좋아요.',pins:[['bamboo',42,72],['bamboo',71,22]],date:'12.08'},
- {id:'kitchen',photo:'img/beeswrap.jpg',t:'주방에서 비닐랩 졸업했어요',d:'밀랍랩은 손 온기로 모양이 잡혀서 그릇을 덮기 좋아요. 레몬 반쪽도 감싸 두면 끝! 찬물에 살살 씻어 다시 써요.',pins:[['beeswrap',47,40],['beeswrap',78,82]],date:'12.05'},
  {id:'dish',photo:'img/dishbar.jpg',t:'설거지바 한 달 써 본 후기',d:'고체 설거지바를 수세미에 문지르면 거품이 충분히 나요. 세제 통이 없어지니 싱크대 주변이 깔끔해졌어요.',pins:[['dishbar',38,58],['dishbar',64,40]],date:'12.02'},
- {id:'market',photo:'img/bag.jpg',t:'장바구니 들고 동문시장 가기',d:'접이식 장바구니를 가방에 늘 넣고 다녀요. 시장에서 「봉투 괜찮아요」 한마디면 비닐이 하나 줄어요.',pins:[['bag',45,72]],date:'11.30'},
- {id:'refill',photo:'img/refill.jpg',t:'세제는 이제 리필로만 사요',d:'유리병 하나를 정해 두고 리필 파우치로 채워요. 통을 새로 사지 않으니 분리수거 양이 확 줄었어요.',pins:[['refill',52,72],['refill',25,30]],date:'11.27'},
- {id:'lunch',photo:'img/ziplock.jpg',t:'실리콘 지퍼백으로 간식 소분',d:'과일·견과류를 실리콘 지퍼백에 나눠 담아요. 씻어서 말리면 몇 년은 거뜬해요.',pins:[['ziplock',30,55],['ziplock',78,70]],date:'11.24'},
+ {id:'market',photo:'img/bag.jpg',t:'장바구니 들고 동문시장 가기',d:'접이식 장바구니를 가방에 늘 넣고 다녀요. 시장에서 「봉투 괜찮아요」 한마디면 비닐이 하나 줄어요.',pins:[['ecobag',45,72]],date:'11.30'},
  {id:'tumbler',photo:'img/tumbler.jpg',t:'텀블러 한 달 기록 — 컵 30개 아꼈어요',d:'외출할 때 텀블러를 챙겼더니 한 달 동안 일회용 컵을 30개 안 썼어요. 스테인리스 빨대도 같이 넣고 다녀요.',pins:[['tumbler',50,50]],date:'11.20'}];
 const ICO=it=>it.photo?'<img class="pimg" src="'+it.photo+'" alt="" loading="lazy">':(it.ico||EMO[it.cat]||'🌱');
 const QNA=[
  {id:'q1',wk:'12월 2주',tag:'이주의 질문',bg:'linear-gradient(150deg,#8E6CF0,#6C4FD8)',q:'플라스틱 없이 크리스마스 선물을 하고 싶어요. 뭐가 좋을까요?',a:'받는 사람 이름을 붙인 텀블러가 제일 반응이 좋았어요. 매일 쓰니까 일회용 컵이 바로 줄어요.',p:'tumbler'},
- {id:'q2',wk:'12월 1주',tag:'인기',bg:'linear-gradient(150deg,#C35BD9,#8D3BB5)',q:'고체 샴푸, 머리가 뻣뻣해지지 않아요?',a:'처음 1~2주는 적응 기간이 있어요. 거품을 손에서 먼저 낸 뒤 바르면 훨씬 부드러워요.',p:'shampoo'},
- {id:'q3',wk:'11월 4주',tag:'꿀팁',bg:'linear-gradient(150deg,#2F9E78,#17704F)',q:'밀랍랩은 어떻게 씻어요?',a:'찬물에 순한 세제로 살살 씻어 말리면 돼요. 뜨거운 물은 밀랍이 녹아서 피해 주세요.',p:'beeswrap'}];
+ {id:'q2',wk:'12월 1주',tag:'인기',bg:'linear-gradient(150deg,#C35BD9,#8D3BB5)',q:'고체 샴푸, 머리가 뻣뻣해지지 않아요?',a:'처음 1~2주는 적응 기간이 있어요. 거품을 손에서 먼저 낸 뒤 바르면 훨씬 부드러워요.',p:'shampoo'}];
 const TABS=r=>'<nav class="tabs">'+[['#/','추천','home'],['#/low','최저가','low'],['#/feed','집들이','feed'],['#/qna','<span class="sp">✦</span>질문','qna']].map(t=>'<a href="'+t[0]+'"'+(t[2]===r?' class="on"':'')+'>'+t[1]+'</a>').join('')+'</nav>';
 const sh2=(t,p,h)=>'<div class="sh2"><div><h3>'+t+'</h3>'+(p?'<p>'+p+'</p>':'')+'</div>'+(h?'<a class="cv" href="'+h+'">전체보기 ›</a>':'')+'</div>';
 const XMAS=()=>{const d=new Date(),m=d.getMonth()+1,dd=d.getDate();return (m===12&&dd<=26)||(m===11&&dd>=20)?'<a class="xm" href="#/xmas" aria-label="크리스마스 친환경 선물 보기"><img src="xm/strip.png" alt="Happy Holidays · Merry Christmas"><span class="xgo">🎁 선물 고르기 ›</span></a>':''};
@@ -483,7 +479,7 @@ const MINI=(it,low)=>'<a class="mn" href="#/p/'+it.id+'"><span class="mph" style
 V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
   const on=D.items.filter(it=>S.alarm[it.id]&&S.alarm[it.id].on),h=hits(),low=on.filter(isLow),down=on.filter(it=>dPct(it)>=1);
   let body='';
-  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·밀랍랩·장바구니처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지·밀랍랩처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료 일부는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액)의 일부를 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
+  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·텀블러·고체 비누처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지·화장지처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료 일부는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액)의 일부를 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
   else{const chips=['요약','전체','60일 최저가','가격 하락','원하는 가격'];
     body='<div class="chs">'+chips.map(c=>'<button class="'+(c===ch?'on':'')+'" data-ac="'+c+'">'+c+'</button>').join('')+'</div>';
     if(!on.length)body+='<div class="abox emp"><b>아직 알림을 켠 상품이 없어요</b><p>상품 화면에서 「🔔 최저가 알림 받기」를 누르면<br>가격이 내려갈 때 여기 모여요.</p><a class="pbtn" href="#/low">알림 켤 상품 고르기</a></div>';
@@ -504,12 +500,12 @@ V.give=()=>{const g=D.give||{raised:0,goal:0};
   '<div class="abox"><b>월별 기부 내역 공개</b>'+((g.log&&g.log.length)?'<table class="ledg">'+g.log.map(l=>'<tr><td>'+esc(l.m)+' · '+esc(l.to||'')+'</td><td><b>'+won(l.v)+'</b></td></tr>').join('')+'</table>':'<p class="gnote" style="margin-top:6px">첫 정산이 끝나면 매달 받은 수수료, 뺀 세금, 기부한 곳과 금액을 여기에 올려요.</p>')+'</div>'+
   '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>마음에 드는 상품의 「담기」나 「쿠팡 최저가 확인하기」를 눌러요</li><li>쿠팡에서 평소처럼 사요 (값은 똑같아요)</li><li>쿠팡이 주는 수수료 일부가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
 
-const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','이름 새긴 텀블러'],['#/p/beeswrap','🐝','밀랍랩 선물 포장']]],
+const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','이름 새긴 텀블러']]],
  ['🏷️ 최저가',[['#/sale','📉','평소보다 싼 상품'],['#/low','🔔','이 가격이면 살 만해요'],['#/?c=최저가','🏷️','60일 최저가']]],
- ['🍽️ 주방',[['#/?c=주방','🍽️','주방 전체'],['#/p/dishbar','🧼','고체 설거지바'],['#/p/tone28','🧼','톤28 고체 주방세제'],['#/p/beeswrap','🐝','밀랍랩'],['#/p/sugarwrap','🎋','사탕수수랩'],['#/p/refill','🧴','세제 리필']]],
+ ['🍽️ 주방',[['#/?c=주방','🍽️','주방 전체'],['#/p/dishbar','🧼','고체 설거지바'],['#/p/tone28','🧼','톤28 고체 주방세제'],['#/p/sugarwrap','🎋','사탕수수랩']]],
  ['🫧 욕실',[['#/?c=욕실','🫧','욕실 전체'],['#/p/bamboo','🪥','대나무 칫솔'],['#/p/shampoo','🫧','고체 샴푸바']]],
- ['🧻 생활',[['#/?c=생활','🧻','생활 전체'],['#/p/tissue','🧻','재생지 화장지'],['#/p/tissue2','🧻','대나무 롤화장지'],['#/p/tissue3','🧻','롤화장지 24롤'],['#/p/tissue4','🧻','대나무 화장지 12롤'],['#/p/ziplock','🥪','실리콘 지퍼백']]],
- ['🎒 외출',[['#/?c=외출','🎒','외출 전체'],['#/p/tumbler','☕','텀블러'],['#/p/straw','🥤','스테인리스 빨대'],['#/p/bag','👜','장바구니'],['#/p/cart','🛒','롤링카트']]],
+ ['🧻 생활',[['#/?c=생활','🧻','생활 전체'],['#/p/tissue','🧻','재생지 화장지'],['#/p/tissue2','🧻','대나무 롤화장지'],['#/p/tissue3','🧻','롤화장지 24롤'],['#/p/tissue4','🧻','대나무 화장지 12롤']]],
+ ['🎒 외출',[['#/?c=외출','🎒','외출 전체'],['#/p/tumbler','☕','텀블러'],['#/p/cart','🛒','롤링카트']]],
  ['🍌 먹거리',[['#/?c=먹거리','🍌','먹거리 전체'],['#/p/banana','🍌','유기농 바나나']]],
  ['🏡 초록 집들이',[['#/feed','🏡','집들이 구경'],['#/write','📸','우리집 자랑하기'],['#/qna','❓','이주의 질문']]],
  ['🐢 초록바구니',[['#/about','🐢','초록바구니 소개'],['#/fav','💚','관심 바구니'],['#/add','➕','상품 등록 신청']]]];
@@ -565,12 +561,12 @@ V.home=()=>{
   const down=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));
   const favs=D.items.filter(it=>S.fav[it.id]);
   const pi=(it,rk)=>{const p=pct(it);return '<a class="pi" href="#/p/'+it.id+'"><span class="ph" style="background:'+(it.bg||'#F3EEF8')+'">'+(rk?'<span class="rk">'+rk+'</span>':'')+ICO(it)+'</span><span style="flex:1;min-width:0"><span class="nm">'+esc(it.name)+'</span>'+(p>=1?'<div class="was">30일 평균 '+won(avgN(it,30))+'</div>':'')+'<div class="now">'+(p>=1?'<em>'+p+'%</em>':'')+won(now(it))+'</div><div class="meta">'+(isLow(it)?'<span class="bdg" style="margin:0 4px 0 0">60일 최저가</span>':'')+esc(it.cat)+' · 💚 '+(S.fav[it.id]?'관심 상품':'담기')+'</div></span></a>'};
-  const P=id=>(D.items.find(x=>x.id===id)||{}).photo;const mx=down.length?Math.max(...down.map(pct)):0;
+  const LP={tumbler:'img/tumbler.jpg',bag:'img/bag.jpg',dishbar:'img/dishbar.jpg',bamboo:'img/bamboo.jpg',shampoo:'img/shampoo.jpg',tissue:'img/tissue.jpg',refill:'img/refill.jpg'};const P=id=>LP[id]||(D.items.find(x=>x.id===id)||{}).photo;const mx=down.length?Math.max(...down.map(pct)):0;
   
   const ticket=(href,ic,a,b)=>'<div class="tkw"><a class="tk" href="'+href+'"><span class="tka">'+ic+' <b>'+a+'</b><i></i>'+b+'</span><span class="tkb"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C4FD8" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></span></a></div>';
-  const slides=[['#F6E3DA','#B4472C','크리스마스에 찾아온','<b>플라스틱 없는 선물</b>','받는 사람 이름 새긴 텀블러,\n밀랍랩으로 싼 선물 꾸러미',['tumbler','beeswrap','bag'],'#/xmas',''],
-   ['#E3F8EC','#0E9A58','지금 평소보다','<b>싸게 살 수 있어요</b>',down.length+'개 상품이\n30일 평균보다 내려갔어요',['dishbar','bamboo','refill'],'#/sale',mx?'최대<br><b>'+mx+'%</b>':''],
-   ['#E1ECF6','#2F6FB0','욕실부터 바꾸는','<b>바다 지키는 장보기</b>','샴푸바·화장지부터\n일회용 플라스틱 줄이기',['shampoo','tissue','ziplock'],'#/about','']];
+  const slides=[['#F6E3DA','#B4472C','크리스마스에 찾아온','<b>플라스틱 없는 선물</b>','받는 사람 이름 새긴 텀블러,\n친환경 세제 선물박스',['bag','tumbler','dishbar'],'#/xmas',''],
+   ['#E3F8EC','#0E9A58','지금 평소보다','<b>싸게 살 수 있어요</b>',down.length+'개 상품이\n30일 평균보다 내려갔어요',['dishbar','bamboo','shampoo'],'#/sale',mx?'최대<br><b>'+mx+'%</b>':''],
+   ['#E1ECF6','#2F6FB0','욕실부터 바꾸는','<b>바다 지키는 장보기</b>','샴푸바·화장지부터\n일회용 플라스틱 줄이기',['shampoo','tissue','bamboo'],'#/about','']];
   return KHEAD(favs)+'<div class="gh"><div class="brand"><a href="#/" class="bl"><img class="lgm" src="img/logo-tree.png" alt=""><b>초록바구니</b></a><span class="seg"><a class="on" href="#/">장보기</a><a href="#/feed">집들이</a></span><span class="bi"><a href="#/alerts" aria-label="알림 내역"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6zM10 20a2 2 0 0 0 4 0"/></svg>'+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 상품 바구니"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a><a href="#/cats" id="menuBtn" aria-label="카테고리"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a></span></div><label class="sbox"><input id="qq" placeholder="초록바구니에서 친환경 살림템을 찾아보세요!" value="'+esc(q)+'" aria-label="상품 검색"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C4FD8" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></label></div>'+(q||cat!=='전체'?'':KHERO(slides,P)+INSTALLBAR())+
   SAMPLE()+alertBox()+
   (q?'':'<div class="hero" id="hero">'+slides.map((x,n)=>'<a class="slide" href="'+x[6]+'" style="background:'+x[0]+'"><span class="t1">'+x[2]+'<br>'+x[3]+'</span><span class="t2" style="color:'+x[1]+'">'+x[4].replace('\n','<br>')+'</span>'+(x[7]?'<span class="off" style="background:'+x[1]+'">'+x[7]+'</span>':'')+'<span class="col">'+x[5].map((id,k)=>P(id)?'<img class="c'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="cnt">'+(n+1)+'/'+slides.length+'</span></a>').join('')+'</div>')+
@@ -582,7 +578,7 @@ V.home=()=>{
    return row('✨ <em>새로 들어온</em> 상품','방금 Greeny에 올라온 순서예요 · 총 '+C.length+'개','#/?c=쿠팡',C.slice(0,12))+
    [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=C.filter(it=>it.cat===c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
-  sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','beeswrap','shampoo','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
+  sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','shampoo','lushbar','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
   (favs.length?sh2('<em>관심 상품</em>의 오늘 가격','💚 누른 상품만 모았어요','#/fav')+'<div class="pl'+(favs.length>3?' h':'')+'">'+favs.map(it=>pi(it)).join('')+'</div>':'')+
   sh2('이 가격이면 살 만해요','원하는 가격이 되면 바로 알려 드려요','#/low')+'<div class="hs">'+D.items.slice().sort((a,b)=>now(a)/lowN(a,60)-now(b)/lowN(b,60)).slice(0,6).map(bigCard).join('')+'</div>'+
   sh2('이럴 땐 이런 물건','친환경 살림, 묻고 답해요','#/qna')+'<div class="hs">'+QNA.map(qcard).join('')+'</div>'+
@@ -613,7 +609,7 @@ V.low=()=>head('최저가')+TABS('low')+SAMPLE()+sh2('지금이 <em>60일 최저
   sh2('최저가 알림 걸기','원하는 가격이 되면 알려 드려요')+'<div class="hs">'+D.items.map(bigCard).join('')+'</div>'+FOOT();
 V.qna=()=>head('질문')+TABS('qna')+sh2('이럴 땐 이런 물건','친환경 살림, 묻고 답해요')+QNA.map(q=>{const it=D.items.find(x=>x.id===q.p);return '<div class="qa"><span class="ql" style="font-size:12px;font-weight:800;background:#EFEAFD;color:#6C4FD8;padding:3px 9px;border-radius:999px">'+q.tag+' · '+q.wk+'</span><p style="font-size:17px;font-weight:800;margin-top:10px;line-height:1.45">Q. '+esc(q.q)+'</p><div class="who"><span class="av" style="width:32px;height:32px">🐢</span><span style="flex:1"><b>초록바구니</b><p style="font-size:14.5px;margin-top:2px;line-height:1.55">'+esc(q.a)+'</p></span></div>'+(it?'<a class="pi" href="#/p/'+it.id+'" style="margin-top:12px"><span class="ph" style="flex-basis:64px;height:64px;font-size:30px;background:'+it.bg+'">'+ICO(it)+'</span><span><span class="nm">'+esc(it.name)+'</span><div class="now" style="font-size:15px">'+won(now(it))+'</div></span></a>':'')+'</div>'}).join('')+
   '<div class="card" style="text-align:center"><b>궁금한 친환경 살림이 있나요?</b><p class="note" style="margin:4px 0 12px">질문을 보내 주면 골라서 답해요</p><button class="btn ghost" id="askq" type="button">✉️ 질문 보내기</button></div>'+FOOT();
-V.xmas=()=>head('크리스마스 친환경 선물',1)+SAMPLE()+'<p class="note" style="margin:4px 20px 0">포장 쓰레기가 적고, 받은 뒤에도 오래 쓰는 선물만 골랐어요.</p>'+sh2('🎄 초록바구니 <em>선물 추천</em>','매일 쓰는 물건이라 일회용품이 바로 줄어요')+'<div class="hs">'+['tumbler','beeswrap','bamboo','bag','shampoo','straw'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(bigCard).join('')+'</div>'+'<div class="card"><b>🎁 포장도 초록으로</b><p class="note" style="margin-top:4px">비닐 포장지 대신 신문지·천(보자기)으로 싸면 포장 쓰레기가 확 줄어요.</p></div>'+FOOT();
+V.xmas=()=>head('크리스마스 친환경 선물',1)+SAMPLE()+'<p class="note" style="margin:4px 20px 0">포장 쓰레기가 적고, 받은 뒤에도 오래 쓰는 선물만 골랐어요.</p>'+sh2('🎄 초록바구니 <em>선물 추천</em>','매일 쓰는 물건이라 일회용품이 바로 줄어요')+'<div class="hs">'+['tumbler','ecovergift','bamboo','ecobag','shampoo','sugarstraw'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(bigCard).join('')+'</div>'+'<div class="card"><b>🎁 포장도 초록으로</b><p class="note" style="margin-top:4px">비닐 포장지 대신 신문지·천(보자기)으로 싸면 포장 쓰레기가 확 줄어요.</p></div>'+FOOT();
 V.sale=()=>{const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);const L=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));return head('평소보다 싼 상품',1)+SAMPLE()+'<div class="list">'+(L.map(row).join('')||'<div class="empty">지금은 없어요</div>')+'</div>'+FOOT()};
 V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.home();const a=S.alarm[id]||{on:false,p:Math.round(lowN(it,60)/100)*100};
   return head(esc(it.name),1)+SAMPLE()+
