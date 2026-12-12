@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Greeny">
 <meta property="og:title" content="Greeny · 친환경 최저가">
-<meta property="og:description" content="친환경 살림템의 가격을 매일 기록해 쌀 때 알려 줘요. 수수료는 환경단체에 기부돼요 🌿">
+<meta property="og:description" content="친환경 살림템의 가격을 매일 기록해 쌀 때 알려 줘요. 수수료 일부는 환경단체에 기부돼요 🌿">
 <meta property="og:image" content="https://greeny.yenvan201478.workers.dev/og-image.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://greeny.yenvan201478.workers.dev/">
@@ -397,6 +397,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .sck{display:flex;gap:18px;padding:12px 20px 4px;font-size:15px;color:#333}.sck input{width:20px;height:20px;vertical-align:-4px;margin-right:6px;accent-color:#1F6B6B}
 .sempty{text-align:center;padding:26px 0 10px;color:#9AA09C}.sempty p{margin-top:8px}
 .csum{margin-top:12px;border:1px solid #ECE9E3;border-radius:16px;padding:6px 16px}.csum p{display:flex;align-items:center;gap:10px;padding:10px 0;font-size:15px;color:#444}.csum p+p{border-top:1px solid #F1EFEA}.csum i{font-style:normal;width:14px;color:#999;font-size:12px}.csum b{margin-left:auto;font-size:16px}.csum .up{color:#2E8A5C}.csum .dn{color:#E9584C}
+.ain{width:100%;border:1px solid #DAD7D0;border-radius:10px;padding:10px 12px;font-size:16px;background:#fff}.arow{display:flex;gap:10px;align-items:center;padding:10px 0;border-top:1px solid #F1EFEA}.arow span{flex:1;min-width:0}.arow b{display:block;font-size:14px;font-weight:700}.arow small{color:#8A918C;font-size:12px}.arow .ain{width:110px;text-align:right}.abtn{width:100%;margin-top:12px;background:#1F6B6B;color:#fff;border:0;border-radius:12px;padding:14px;font-size:16px;font-weight:800}
 </style>
 </head>
 <body>
@@ -428,17 +429,17 @@ try{S=Object.assign(S,JSON.parse(localStorage.getItem(SK)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(SK,JSON.stringify(S))}catch(e){}};
 let D={items:[],sample:true},cat='전체';
 const now=it=>it.hist[it.hist.length-1][1];
-const prev=it=>it.hist[it.hist.length-2][1];
+const prev=it=>(it.hist[it.hist.length-2]||it.hist[it.hist.length-1])[1];
 const lowN=(it,n)=>Math.min(...it.hist.slice(-n).map(x=>x[1]));
 const avgN=(it,n)=>{const a=it.hist.slice(-n);return Math.round(a.reduce((s,x)=>s+x[1],0)/a.length)};
-const chg=it=>{const d=now(it)-prev(it);return d<0?'<span class="chg d">▼ '+won(-d)+'</span>':d>0?'<span class="chg u">▲ '+won(d)+'</span>':'<span class="chg s">어제와 같아요</span>'};
+const chg=it=>{if(it.hist.length<2)return '<span class="chg s">오늘부터 기록 시작</span>';const d=now(it)-prev(it);return d<0?'<span class="chg d">▼ '+won(-d)+'</span>':d>0?'<span class="chg u">▲ '+won(d)+'</span>':'<span class="chg s">어제와 같아요</span>'};
 const isLow=it=>now(it)<=lowN(it,60);
 function spark(it,w=74,h=22){const a=it.hist.slice(-30).map(x=>x[1]),mn=Math.min(...a),mx=Math.max(...a),r=mx-mn||1;
   const pts=a.map((v,i)=>(i/(a.length-1)*w).toFixed(1)+','+(h-2-(v-mn)/r*(h-4)).toFixed(1)).join(' ');
   return '<svg class="spark" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><polyline points="'+pts+'" fill="none" stroke="#6C4FD8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'}
 const UNIT=it=>{const m=it.name.match(/(\d+)\s*(개입|개|장|롤)/);if(!m||+m[1]<2)return null;const n=+m[1],u=m[2]==='개입'?'개':m[2];return {n,u,p:Math.round(now(it)/n)}};
 const row=it=>'<a class="it" href="#/p/'+it.id+'"><span class="th" style="background:'+(it.bg||'')+'">'+ICO(it)+'</span><span class="tx"><b>'+esc(it.name)+'</b><span>'+esc(it.cat)+(isLow(it)?'<span class="bdg">60일 최저가</span>':'')+'</span>'+spark(it)+'</span><span class="pr"><b>'+won(now(it))+'</b>'+chg(it)+'</span></a>';
-const SAMPLE=()=>D.sample?'<p class="sample">⚠️ 지금 가격은 <b>화면 확인용 예시</b>예요 · 실제 쿠팡 가격 아님</p>':'';
+const SAMPLE=()=>D.sample&&D.realN?'<p class="sample">✅ 실제 가격 기록 <b>'+D.realN+'개</b> 상품 · 나머지는 아직 화면 확인용 예시예요</p>':D.sample?'<p class="sample">⚠️ 지금 가격은 <b>화면 확인용 예시</b>예요 · 실제 쿠팡 가격 아님</p>':'';
 const head=(t,back)=>'<header>'+(back?'<a class="back" href="#/" aria-label="뒤로">‹</a>':'<img class="lgm" src="img/logo-tree.png" alt="" style="width:32px;height:32px;box-shadow:0 1px 4px rgba(0,0,0,.12)">')+'<b>'+t+'</b>'+(back?'':'<small>'+(D.updated?D.updated.slice(5).replace('-','/')+' 기준':'')+'</small>')+'</header>';
 const hits=()=>D.items.filter(it=>S.alarm[it.id]&&S.alarm[it.id].on&&now(it)<=S.alarm[it.id].p);
 const alertBox=()=>{const h=hits();return h.length?'<a class="alert" href="#/p/'+h[0].id+'"><b>🔔 원하는 가격이 됐어요!</b>'+esc(h[0].name)+' '+won(now(h[0]))+(h.length>1?' 외 '+(h.length-1)+'개':'')+' ›</a>':''};
@@ -473,7 +474,7 @@ const MINI=(it,low)=>'<a class="mn" href="#/p/'+it.id+'"><span class="mph" style
 V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
   const on=D.items.filter(it=>S.alarm[it.id]&&S.alarm[it.id].on),h=hits(),low=on.filter(isLow),down=on.filter(it=>dPct(it)>=1);
   let body='';
-  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·밀랍랩·장바구니처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지·밀랍랩처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액) 전액을 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
+  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·밀랍랩·장바구니처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지·밀랍랩처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료 일부는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액)의 일부를 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
   else{const chips=['요약','전체','60일 최저가','가격 하락','원하는 가격'];
     body='<div class="chs">'+chips.map(c=>'<button class="'+(c===ch?'on':'')+'" data-ac="'+c+'">'+c+'</button>').join('')+'</div>';
     if(!on.length)body+='<div class="abox emp"><b>아직 알림을 켠 상품이 없어요</b><p>상품 화면에서 「🔔 최저가 알림 받기」를 누르면<br>가격이 내려갈 때 여기 모여요.</p><a class="pbtn" href="#/low">알림 켤 상품 고르기</a></div>';
@@ -486,13 +487,13 @@ V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
   return '<div class="ph2"><b>알림 내역</b></div><div class="ctab"><a class="'+(tb==='price'?'on':'')+'" data-at="price">가격 알림</a><a class="'+(tb==='notice'?'on':'')+'" data-at="notice">공지사항</a></div>'+SAMPLE()+body+FOOT()};
 V.give=()=>{const g=D.give||{raised:0,goal:0};
   return '<div class="ph2"><b>기부</b></div>'+
-  '<div class="gv"><div class="gvh"><span>🛒</span><span>🪙</span><span>🐢</span><span>🌊</span></div><p class="gt">초록바구니 통해 <em>쇼핑</em>하면<br>수수료가 <b>환경단체</b>로 가요.</p><a class="pbtn" href="#/about">어떻게 기부되나요?</a><div class="gvart">🌏</div></div>'+
+  '<div class="gv"><div class="gvh"><span>🛒</span><span>🪙</span><span>🐢</span><span>🌊</span></div><p class="gt">초록바구니 통해 <em>쇼핑</em>하면<br>수수료 일부가 <b>환경단체</b>로 가요.</p><a class="pbtn" href="#/about">어떻게 기부되나요?</a><div class="gvart">🌏</div></div>'+
   '<h3 class="gh3">기부 현황</h3><p class="gsub">숫자는 실제로 모인 금액만 적어요</p>'+
   '<div class="abox"><div class="gr"><b>올해 모인 수수료</b><em>'+won(g.raised)+'</em></div><div class="bar"><i style="width:'+(g.goal?Math.min(100,g.raised/g.goal*100):0)+'%"></i></div><small class="gnote">쿠팡 파트너스 승인 뒤부터 쌓여요. 아직 시작 전이에요.</small></div>'+
   '<div class="abox"><div class="gr"><b>기부처</b><em style="color:#999">정하는 중</em></div><p class="gnote" style="margin-top:6px">하천·바다 쓰레기를 줄이는 환경단체에 보낼 계획이에요. 정해지면 공지사항에 올릴게요.</p></div>'+
   '<div class="abox"><b>나의 초록 기록</b><table class="ledg"><tr><td>관심 바구니에 담은 상품</td><td><b>'+Object.keys(S.fav).length+'개</b></td></tr><tr><td>가격 알림 켠 상품</td><td><b>'+Object.values(S.alarm).filter(a=>a&&a.on).length+'개</b></td></tr></table><small class="gnote" style="margin-top:6px">이 휴대폰에만 저장돼요. 플라스틱을 얼마나 줄였는지 보여 주는 리포트는 실제 구매 기록을 받을 수 있게 되면 만들게요.</small></div>'+
   '<div class="abox"><b>월별 기부 내역 공개</b>'+((g.log&&g.log.length)?'<table class="ledg">'+g.log.map(l=>'<tr><td>'+esc(l.m)+' · '+esc(l.to||'')+'</td><td><b>'+won(l.v)+'</b></td></tr>').join('')+'</table>':'<p class="gnote" style="margin-top:6px">첫 정산이 끝나면 매달 받은 수수료, 뺀 세금, 기부한 곳과 금액을 여기에 올려요.</p>')+'</div>'+
-  '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>마음에 드는 상품의 「담기」나 「쿠팡 최저가 확인하기」를 눌러요</li><li>쿠팡에서 평소처럼 사요 (값은 똑같아요)</li><li>쿠팡이 주는 수수료가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
+  '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>마음에 드는 상품의 「담기」나 「쿠팡 최저가 확인하기」를 눌러요</li><li>쿠팡에서 평소처럼 사요 (값은 똑같아요)</li><li>쿠팡이 주는 수수료 일부가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
 
 const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','이름 새긴 텀블러'],['#/p/beeswrap','🐝','밀랍랩 선물 포장']]],
  ['🏷️ 최저가',[['#/sale','📉','평소보다 싼 상품'],['#/low','🔔','이 가격이면 살 만해요'],['#/?c=최저가','🏷️','60일 최저가']]],
@@ -571,7 +572,7 @@ V.home=()=>{
   (favs.length?sh2('<em>관심 상품</em>의 오늘 가격','💚 누른 상품만 모았어요','#/fav')+'<div class="pl'+(favs.length>3?' h':'')+'">'+favs.map(it=>pi(it)).join('')+'</div>':'')+
   sh2('이 가격이면 살 만해요','원하는 가격이 되면 바로 알려 드려요','#/low')+'<div class="hs">'+D.items.slice().sort((a,b)=>now(a)/lowN(a,60)-now(b)/lowN(b,60)).slice(0,6).map(bigCard).join('')+'</div>'+
   sh2('이럴 땐 이런 물건','친환경 살림, 묻고 답해요','#/qna')+'<div class="hs">'+QNA.map(qcard).join('')+'</div>'+
-  ticket('#/about','🪙','기부','수수료는 환경단체에 보내요')+sh2('카테고리별 <em>최저가</em> 순위','오늘 가격이 가장 낮은 순서예요')+'<div class="chips">'+['전체','주방','욕실','외출','생활'].map(c=>'<button class="chip'+(c===(window.RK||'전체')?' on':'')+'" data-rk="'+c+'">'+c+'</button>').join('')+'</div>'+(()=>{const R=D.items.filter(it=>(window.RK||'전체')==='전체'||it.cat===window.RK).sort((a,b)=>now(a)-now(b));return '<div class="pl'+(R.length>3?' h':'')+'" style="margin-top:12px">'+R.map((it,n)=>pi(it,n+1)).join('')+'</div>'})()+
+  ticket('#/about','🪙','기부','수수료 일부는 환경단체에 보내요')+sh2('카테고리별 <em>최저가</em> 순위','오늘 가격이 가장 낮은 순서예요')+'<div class="chips">'+['전체','주방','욕실','외출','생활'].map(c=>'<button class="chip'+(c===(window.RK||'전체')?' on':'')+'" data-rk="'+c+'">'+c+'</button>').join('')+'</div>'+(()=>{const R=D.items.filter(it=>(window.RK||'전체')==='전체'||it.cat===window.RK).sort((a,b)=>now(a)-now(b));return '<div class="pl'+(R.length>3?' h':'')+'" style="margin-top:12px">'+R.map((it,n)=>pi(it,n+1)).join('')+'</div>'})()+
   sh2('이번 주 추천 <em>'+(window.REC_CAT||'주방')+'</em> 살림템','일회용품을 줄이는 물건만 골랐어요')+'<div class="hs">'+recPick().map(it=>'<a class="rc" href="#/p/'+it.id+'"><span class="cov" style="background:'+it.bg+'">'+ICO(it)+'</span><b>'+esc(it.name)+'</b><small>'+won(now(it))+' · '+esc(it.eco.split(' ').slice(0,4).join(' '))+'…</small></a>').join('')+'</div><button class="refresh" id="rfr" type="button">↻ 새로운 추천 보기</button>'+
   sh2('요즘 <em>초록 집들이</em>','이웃의 친환경 살림을 구경해요','#/feed')+'<div class="grid2">'+allPosts().slice(0,4).map(pcard).join('')+'</div>')+FOOT()};
 const scene=p=>'<div class="scene" style="background:'+p.bg+'">'+p.scene.map(e=>'<span style="left:'+e[1]+'%;top:'+e[2]+'%;font-size:'+(e[3]*0.3).toFixed(1)+'cqw">'+e[0]+'</span>').join('')+'</div>';
@@ -609,7 +610,7 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.home();const a=S.al
   '<div class="card"><div class="tog"><span><b>원하는 가격이 되면 알려 줘요</b><br><span class="note">앱을 열 때 맨 위에 알려 줘요</span></span><button class="sw'+(a.on?' on':'')+'" id="sw" role="switch" aria-checked="'+a.on+'" aria-label="가격 알림"></button></div><div class="row" style="margin-top:10px"><input type="number" id="tp" inputmode="numeric" value="'+a.p+'" aria-label="원하는 가격"><span style="flex:none">원 이하</span></div></div>'+
   '<div class="card"><b>🌱 왜 친환경일까요?</b><p style="margin-top:6px;font-size:14.5px">'+esc(it.eco)+'</p></div>'+
   '<div class="card"><b>🏅 공인 인증</b>'+(it.cert&&it.cert.length?'<div class="certs">'+it.cert.map(c=>'<span>'+esc(c)+'</span>').join('')+'</div>':'<p class="note" style="margin-top:6px">확인 중이에요. 실제 상품을 연결하면 판매 페이지에 적힌 공인 인증(환경표지·FSC·비건 인증 등)만 옮겨 적어요.</p>')+'<p class="note" style="margin-top:6px;font-size:11.5px">초록바구니가 직접 친환경 점수를 매기지는 않아요.</p></div>'+
-  '<div class="fbar"><button class="fadd" data-put="'+id+'" type="button">'+(S.fav[id]?'✓':'＋')+'<small>'+(S.fav[id]?'담았어요':'관심 추가')+'</small></button>'+(it.url?'<a class="fgo" href="'+esc(it.url)+'" target="_blank" rel="noopener sponsored">쿠팡에서 구매하러 가기</a>':'<span class="fgo off">쿠팡 링크 준비 중</span>')+'</div>'+'<div class="card"><p class="ad"><b>[광고]</b> 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료는 환경단체에 전달해요.</p>'+(it.url?'<a class="btn" href="'+esc(it.url)+'" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>':(it.widget?'<p class="note" style="text-align:center">위쪽 쿠팡 상품 창을 누르면 쿠팡으로 이동해요</p>':'<span class="btn" aria-disabled="true">쿠팡 링크 준비 중이에요</span>'))+'</div>'+FOOT()};
+  '<div class="fbar"><button class="fadd" data-put="'+id+'" type="button">'+(S.fav[id]?'✓':'＋')+'<small>'+(S.fav[id]?'담았어요':'관심 추가')+'</small></button>'+(it.url?'<a class="fgo" href="'+esc(it.url)+'" target="_blank" rel="noopener sponsored">쿠팡에서 구매하러 가기</a>':'<span class="fgo off">쿠팡 링크 준비 중</span>')+'</div>'+'<div class="card"><p class="ad"><b>[광고]</b> 이 버튼은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료 일부는 환경단체에 전달해요.</p>'+(it.url?'<a class="btn" href="'+esc(it.url)+'" target="_blank" rel="noopener sponsored">쿠팡에서 보기</a>':(it.widget?'<p class="note" style="text-align:center">위쪽 쿠팡 상품 창을 누르면 쿠팡으로 이동해요</p>':'<span class="btn" aria-disabled="true">쿠팡 링크 준비 중이에요</span>'))+'</div>'+FOOT()};
 V.fav=()=>{const L=D.items.filter(it=>S.fav[it.id]);const low=L.filter(isLow).length;
   return '<div class="ch"><a href="#/" class="cx" aria-label="닫기">×</a><b>관심 바구니</b></div>'+SAMPLE()+alertBox()+
   '<div class="ctab"><span class="on">담은 상품 '+L.length+'</span><a href="#/alerts">알림 내역</a>'+(low?'<em class="tip">지금 '+low+'개가 60일 최저가예요</em>':'')+'</div>'+
@@ -628,15 +629,20 @@ V.search=()=>{const q=(window.QQ||'').trim(),fo=window.SF||{},so=window.SSO||0;
  '<div class="ssec"><div class="sflt"><label class="ssel"><select id="sso" aria-label="정렬">'+SO2.map((x,n)=>'<option value="'+n+'"'+(n===so?' selected':'')+'>'+x[0]+'</option>').join('')+'</select></label></div><div class="sck"><label><input type="checkbox" data-sf="cp"'+(fo.cp?' checked':'')+'> 쿠팡 연결</label><label><input type="checkbox" data-sf="low"'+(fo.low?' checked':'')+'> 60일 최저가</label></div></div>'+
  '<div class="ssec"><div class="ssh"><b>관심상품 <em>'+F.length+'</em></b></div>'+(F.length?'<div class="kr s3">'+F.map(it=>KC(it,'')).join('')+'</div>':'<div class="sempty"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#C9CDCA" stroke-width="1.6" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg><p>내 관심상품에는 없어요.</p></div>')+'</div>'+
  '<div class="ssec"><div class="ssh"><b>Greeny에 등록된 상품 <em>'+L.length+'</em></b></div>'+(L.length?'<div class="kg">'+L.map(it=>KC(it,'')).join('')+'</div>':'<div class="empty">찾는 상품이 없어요</div>')+'</div>'+FOOT()};
+V.admin=()=>{let k='';try{k=localStorage.getItem('greeny_ak')||''}catch(e){}const t=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+ return head('오늘 가격 입력')+'<div class="card"><b>관리자 비밀번호</b><p class="note">GitHub에 GREENY_ADMIN_KEY로 넣은 비밀번호예요. 이 기기에만 기억돼요.</p><input id="ak" type="password" value="'+esc(k)+'" class="ain" autocomplete="current-password" aria-label="관리자 비밀번호"><p class="note" style="margin-top:10px">날짜 <input id="adt" type="date" value="'+t+'" class="ain" style="width:auto"></p></div>'+
+ '<div class="card"><b>쿠팡에서 본 가격을 넣어 주세요</b><p class="note">빈 칸은 건너뛰어요. 0을 넣으면 그날 기록을 지워요.</p>'+D.items.filter(it=>it.url).map(it=>'<label class="arow"><span><b>'+esc(it.name)+'</b><small>'+(it.real?'마지막 기록 '+it.hist[it.hist.length-1][0].slice(5)+' · '+won(now(it)):'아직 실제 기록 없음')+'</small></span><input inputmode="numeric" data-ap="'+it.id+'" placeholder="원" class="ain"></label>').join('')+
+ '<button id="asv" class="abtn" type="button">모두 저장</button><p id="amsg" class="note" style="margin-top:8px"></p></div>'+FOOT()};
 V.about=()=>head('소개')+'<div class="card" style="text-align:center;padding:14px"><img src="img/logo-greeny.png" alt="GREENY 그리니 로고" style="width:64%;max-width:280px"></div><div class="card about"><b style="font-size:18px">초록바구니</b><p>개인 취미로 만드는 친환경 최저가 앱이에요. 친환경 생활용품의 가격을 매일 기록해서, 쌀 때 사도록 도와줘요. 일회용품을 줄이는 물건이 더 많은 집에 들어가면, 바다와 하천으로 가는 쓰레기도 줄어들어요.</p></div>'+
-  '<div class="card about"><b>수수료는 이렇게 쓰여요</b><p>「쿠팡에서 보기」를 눌러 상품을 사면 쿠팡 파트너스 수수료가 생겨요. 사는 분이 내는 가격은 똑같아요. 받은 수수료(세금 뺀 금액)는 전액 환경단체에 전달하고, 전달 내역을 공개할 예정이에요.</p></div>'+
+  '<div class="card about"><b>수수료는 이렇게 쓰여요</b><p>「쿠팡에서 보기」를 눌러 상품을 사면 쿠팡 파트너스 수수료가 생겨요. 사는 분이 내는 가격은 똑같아요. 받은 수수료(세금 뺀 금액)의 일부를 환경단체에 전달하고, 전달 내역을 공개할 예정이에요.</p></div>'+
   '<div class="card about"><b>운영 정보</b><dl><dt>만든 사람</dt><dd>개인 취미 프로젝트 (제주)</dd><dt>수수료 정산</dt><dd>운영자 본인 명의</dd><dt>가격 정보</dt><dd>쿠팡 파트너스 API 승인 뒤 매일 자동 기록 (지금은 예시)</dd><dt>개인정보</dt><dd>로그인 없이 쓰고, 관심 상품·알림은 이 휴대폰에만 저장돼요</dd></dl></div>'+
   '<div class="card about"><b>초록바구니의 약속</b><ol class="prom"><li>공인 인증 정보만 배지로 보여 줘요. 앱이 직접 「친환경 점수」를 매기지 않아요.</li><li>가격은 쿠팡 파트너스가 허락한 방식(API)으로만 가져와요. 쿠팡 화면을 몰래 긁어 오지 않아요.</li><li>받은 수수료와 기부 내역은 매달 「기부」 화면에 공개해요.</li></ol></div>'+
   '<div class="card about"><b>🧪 작게 시작해요</b><p>처음에는 주방·욕실·생활·외출 4개 분야, 30~50개 상품으로 시작해요. 가족·지인과 먼저 써 보고 불편한 점을 고쳐서 넓혀 갈 계획이에요.</p></div>'+
-  '<div class="card"><a class="btn ghost" href="#/add">➕ 쿠팡 상품 추천 신청하기</a></div>'+FOOT();
+  '<div class="card"><a class="btn ghost" href="#/add">➕ 쿠팡 상품 추천 신청하기</a></div>'+'<p style="text-align:center;margin:6px 0 14px"><a href="#/admin" class="note" style="text-decoration:underline">가격 입력 (관리자)</a></p>'+FOOT();
 const FOOT=()=>'<footer>초록바구니 · 친환경 최저가 취미 프로젝트<br>이 앱은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</footer>';
 
-function chart(it,n){const box=$('#cw');if(!box)return;{const v=it.hist.slice(-n).map(x=>x[1]),sm=$('#csum');if(sm)sm.innerHTML='<p><i class="up">▲</i>최고가<b class="up">'+won(Math.max(...v))+'</b></p><p><i>–</i>평균가<b>'+won(Math.round(v.reduce((a,b)=>a+b,0)/v.length))+'</b></p><p><i class="dn">▼</i>최저가<b class="dn">'+won(Math.min(...v))+'</b></p>'}const a=it.hist.slice(-n),W=box.clientWidth||320,H=170,pl=4,pr=4,pt=22,pb=22;
+function loadReal(){return fetch('/api/prices',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>{let k=0;D.items.forEach(it=>{const h=p[it.id];if(h&&h.length){if(!it.sh)it.sh=it.hist;it.hist=h;it.real=1;k++}});D.realN=k;if(k){const y=scrollY;render();scrollTo(0,y)}}).catch(()=>{})}
+function chart(it,n){const box=$('#cw');if(!box)return;if(it.hist.length<2){box.innerHTML='<p class="note" style="padding:28px 0;text-align:center">실제 가격 기록을 모으는 중이에요 ('+it.hist.length+'일째). 이틀 이상 쌓이면 그래프가 그려져요.</p>';const sm=$('#csum');if(sm)sm.innerHTML='';return}{const v=it.hist.slice(-n).map(x=>x[1]),sm=$('#csum');if(sm)sm.innerHTML='<p><i class="up">▲</i>최고가<b class="up">'+won(Math.max(...v))+'</b></p><p><i>–</i>평균가<b>'+won(Math.round(v.reduce((a,b)=>a+b,0)/v.length))+'</b></p><p><i class="dn">▼</i>최저가<b class="dn">'+won(Math.min(...v))+'</b></p>'}const a=it.hist.slice(-n),W=box.clientWidth||320,H=170,pl=4,pr=4,pt=22,pb=22;
   const vs=a.map(x=>x[1]),mn=Math.min(...vs),mx=Math.max(...vs),pad=(mx-mn)*.15||mn*.05,lo=mn-pad,hi=mx+pad;
   const X=i=>pl+i/(a.length-1)*(W-pl-pr),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
   let d='';a.forEach((x,i)=>{d+=(i?'L':'M')+X(i).toFixed(1)+' '+Y(x[1]).toFixed(1)});
@@ -681,6 +687,9 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
   const so=$('#so');if(so)so.onchange=()=>{window.SO=+so.value;const y=window.scrollY;render();window.scrollTo(0,y)};
   document.querySelectorAll('[data-rk]').forEach(b=>b.onclick=()=>{window.RK=b.dataset.rk;const y=window.scrollY;render();window.scrollTo(0,y)});
   document.querySelectorAll('[data-inst]').forEach(b=>b.onclick=async()=>{if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null}else installSheet()});document.querySelectorAll('[data-inst-x]').forEach(b=>b.onclick=()=>{try{sessionStorage.setItem('greeny_inst_x','1')}catch(e){}const y=scrollY;render();scrollTo(0,y)});
+  const asv=$('#asv');if(asv)asv.onclick=async()=>{const k=$('#ak').value.trim(),dt=$('#adt').value,m=$('#amsg');try{localStorage.setItem('greeny_ak',k)}catch(e){}
+   const L=[...document.querySelectorAll('[data-ap]')].map(i=>({id:i.dataset.ap,price:+i.value.replace(/[^0-9]/g,''),raw:i.value.trim(),date:dt})).filter(x=>x.raw!=='');if(!L.length){m.textContent='입력한 가격이 없어요.';return}
+   m.textContent='저장 중…';try{const r=await fetch('/api/price',{method:'POST',headers:{'content-type':'application/json','x-admin-key':k},body:JSON.stringify(L)}),j=await r.json();if(!r.ok){m.textContent=j.error||'저장하지 못했어요';return}await loadReal();(document.getElementById('amsg')||m).textContent=L.length+'개 저장했어요.'}catch(e){m.textContent='저장하지 못했어요 (사이트 주소에서만 저장돼요)'}};
   document.querySelectorAll('[data-sf]').forEach(b=>b.onchange=()=>{window.SF=Object.assign({},window.SF,{[b.dataset.sf]:b.checked});const y=scrollY;render();scrollTo(0,y)});const sso=$('#sso');if(sso)sso.onchange=()=>{window.SSO=+sso.value;const y=scrollY;render();scrollTo(0,y)};
   document.querySelectorAll('[data-kw]').forEach(b=>b.onclick=()=>{window.QQ=b.dataset.kw;render()});if(r==='search'&&!window.QQ){setTimeout(()=>{const i=$('#qq');i&&i.focus()},50)}
   const qq=$('#qq');if(qq){qq.oninput=()=>{window.QQ=qq.value;if(r!=='home'&&r!=='search'){location.hash='#/search';return}clearTimeout(window.QT);window.QT=setTimeout(()=>{render();const n=$('#qq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
@@ -723,7 +732,7 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
     S.req.unshift({u,t:Date.now()});save();render();setTimeout(()=>{const m=$('#msg');if(m)m.textContent='✓ 신청했어요! 확인 뒤 추천 목록에 올라가요.'},0)}}
 }
 window.addEventListener('hashchange',render);
-fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
+fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();return loadReal()}).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
 </body>
 </html>

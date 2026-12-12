@@ -1,5 +1,8 @@
 {
   "name": "greeny",
+  "main": "worker.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." }
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "durable_objects": { "bindings": [{ "name": "PRICES", "class_name": "PriceStore" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PriceStore"] }]
 }
