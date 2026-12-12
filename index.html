@@ -365,7 +365,7 @@ const PAL={'#6C4FD8':'#1F6B6B','#5F0F8E':'#1F6B6B','#8E6CF0':'#2E8A86','#4F36B8'
  '#C8F560':'#E8DCC6','#B9F27C':'#E8DCC6','#FFF07A':'#E8DCC6','#3A3300':'#4A3B22','#C35BD9':'#B08A6A','#8D3BB5':'#7A5E45','RGBA(108,79,216':'rgba(31,107,107'};
 const TAGI='<svg class="tgi" viewBox="0 0 24 24" width="1.05em" height="1.05em" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 9.5v5M8 12.5l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const LEAF='<svg class="lf" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15zM5 19l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
+const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/image(\d+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://image$1.coupangcdn').replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
 document.querySelectorAll('style').forEach(st=>st.textContent=RC(st.textContent));
 const $=s=>document.querySelector(s),won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -493,7 +493,7 @@ const ICT=k=>{const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<
 V.home=()=>{
   const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['최저가','🏷️']];
   const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);
-  let L=D.items.filter(it=>(cat==='전체'||(cat==='최저가'?isLow(it):it.cat===cat))&&(!q||it.name.includes(q)));
+  let L=D.items.filter(it=>(cat==='전체'||(cat==='최저가'?isLow(it):cat==='쿠팡'?!!it.url:it.cat===cat))&&(!q||it.name.includes(q)));
   const down=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));
   const favs=D.items.filter(it=>S.fav[it.id]);
   const pi=(it,rk)=>{const p=pct(it);return '<a class="pi" href="#/p/'+it.id+'"><span class="ph" style="background:'+(it.bg||'#F3EEF8')+'">'+(rk?'<span class="rk">'+rk+'</span>':'')+ICO(it)+'</span><span style="flex:1;min-width:0"><span class="nm">'+esc(it.name)+'</span>'+(p>=1?'<div class="was">30일 평균 '+won(avgN(it,30))+'</div>':'')+'<div class="now">'+(p>=1?'<em>'+p+'%</em>':'')+won(now(it))+'</div><div class="meta">'+(isLow(it)?'<span class="bdg" style="margin:0 4px 0 0">60일 최저가</span>':'')+esc(it.cat)+' · 💚 '+(S.fav[it.id]?'관심 상품':'담기')+'</div></span></a>'};
@@ -509,7 +509,7 @@ V.home=()=>{
   '<div class="ig" id="ig">'+cats.map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+c[0]+'</button>'}).join('')+
   [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/qna','❓','이주의 질문'],['#/low','🔔','가격 알림'],['#/fav','💚','관심 상품'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>{const t=ICT(x[2]);return '<a href="'+x[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:x[1])+'</span>'+x[2]+'</a>'}).join('')+'</div><div class="igbar"><i id="igb"></i></div>'+(q||cat!=='전체'?'':XMAS())+
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
-  sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
+  (()=>{const C=D.items.filter(it=>it.url);return C.length?sh2('🛒 쿠팡에서 <em>바로 사는</em> 친환경템','Greeny가 고른 상품 · 쿠팡 실제 사진','#/?c=쿠팡')+'<div class="kr">'+C.map(it=>KC(it,'쿠팡 연결')).join('')+'</div>':''})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
   sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['tumbler','beeswrap','bag','shampoo','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
   (favs.length?sh2('<em>관심 상품</em>의 오늘 가격','💚 누른 상품만 모았어요','#/fav')+'<div class="pl'+(favs.length>3?' h':'')+'">'+favs.map(it=>pi(it)).join('')+'</div>':'')+
@@ -603,7 +603,7 @@ function openMenu(){if($('#dr'))return;const g=(t,a)=>'<p class="lb">'+t+'</p><d
   d.onclick=e=>{const a=e.target.closest('a');if(e.target===d||e.target.closest('.x'))return close();if(a){if(a.dataset.cat){cat=a.dataset.cat;window.QQ='';if(location.hash==='#/'||location.hash===''){render()}}close()}};
   document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('show'))}
 document.addEventListener('click',e=>{if(e.target.closest('#menuBtn'))openMenu();const h=e.target.closest('a[href="#/"]');if(h&&!h.dataset.cat&&(cat!=='전체'||window.QQ)){cat='전체';window.QQ='';if(location.hash==='#/'||location.hash===''){e.preventDefault();render()}}});
-function render(){const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
+function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeURIComponent(cm[1]);history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
   const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):(V[r]||V.home)();const keep=window.__keepScroll;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');if(!keep)window.scrollTo(0,0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
   document.querySelectorAll('[data-put]').forEach(b=>b.onclick=()=>{const id=b.dataset.put;S.fav[id]=!S.fav[id];if(!S.fav[id])delete S.fav[id];save();navigator.vibrate&&navigator.vibrate(15);const y=window.scrollY;render();window.scrollTo(0,y)});
