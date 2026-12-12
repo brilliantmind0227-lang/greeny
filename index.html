@@ -189,7 +189,7 @@ nav.tab a{padding:8px 0 7px;margin:5px;border-radius:999px}nav.tab a.on{backgrou
 .gh .sbox{margin:0 16px;background:#fff;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:8px;border:0;box-shadow:none}.gh .sbox input{flex:1;font-size:15px;border:0;outline:0;background:none}
 .ig{display:grid;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:76px;gap:14px 4px;overflow-x:auto;padding:20px 14px 8px;scrollbar-width:none}.ig::-webkit-scrollbar{display:none}
 .ig a,.ig button{text-align:center;font-size:12.5px;font-weight:600;color:#333;white-space:nowrap}
-.ig .ci{width:58px;height:58px;margin:0 auto 6px;border-radius:20px;background:#F4F0F8;display:grid;place-items:center;font-size:27px}.ig .ci.dk{background:#6C4FD8}.ig .on .ci{outline:2px solid #6C4FD8}
+.ig .ci{width:58px;height:58px;margin:0 auto 6px;border-radius:20px;background:#F4F0F8;display:grid;place-items:center;font-size:27px}.ig .ci.dk{background:#6C4FD8}.ig .on .ci{outline:2px solid #6C4FD8;outline-offset:2px}.ig .ci{border-radius:22px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.03)}.ig a,.ig button{color:#3A3F3D;font-weight:500}
 .igbar{width:60px;height:4px;border-radius:4px;background:#E6DEEE;margin:6px auto 4px;overflow:hidden}.igbar i{display:block;width:40%;height:100%;background:#1F2420;border-radius:4px;transition:transform .1s}
 .kr{display:flex;gap:10px;overflow-x:auto;padding:12px 18px 4px;scroll-snap-type:x mandatory;scrollbar-width:none}.kr::-webkit-scrollbar{display:none}
 
@@ -405,6 +405,22 @@ const KHEAD=(favs,r)=>'<div class="kwrap"><a class="kst" href="#/give">초록상
  '<nav class="kt2"><a href="#/cats" class="km"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>카테고리</a>'+[['#/','추천','home'],['#/low','최저가','low'],['#/sale','세일','sale'],['#/xmas','선물','xmas'],['#/feed','집들이','feed'],['#/qna','질문','qna']].map(x=>'<a href="'+x[0]+'"'+(x[2]===(r||'home')?' class="on"':'')+'>'+x[1]+'</a>').join('')+'<a class="kpill" href="#/give"><b>수수료 기부</b> 안내</a></nav></div>';
 const KHERO=(S0,P)=>{const bgs=['linear-gradient(100deg,#2A1A12 0%,#5A3424 55%,#8E3B2E 100%)','linear-gradient(100deg,#0D2726 0%,#134A4C 55%,#2E8A86 100%)','linear-gradient(100deg,#1C2A33 0%,#2F4A5A 60%,#6E8C96 100%)'];
  return '<div class="kh" id="kh">'+S0.map((x,n)=>'<a class="khs" href="'+x[6]+'" style="background:'+bgs[n%3]+'"><span class="kht"><span class="k1">'+x[2]+'</span><span class="k2">'+x[3].replace(/<\/?b>/g,'')+'</span><span class="k3">'+x[4].split('\n').join(' ')+'</span>'+(x[7]?'<span class="k4">'+x[7].replace('<br>',' ').replace(/<\/?b>/g,'')+' 낮아졌어요</span>':'')+'</span><span class="khi">'+x[5].map((id,k)=>P(id)?'<img class="i'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="khc"><b>'+String(n+1).padStart(2,'0')+'</b> | '+String(S0.length).padStart(2,'0')+' 전체보기 ›</span></a>').join('')+'</div>'};
+const IC=(d,c)=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="'+(c||'#1F6B6B')+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
+const ICN={
+ '전체':['<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>','#E4EDEA'],
+ '주방':['<path d="M4 10h16v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M2 10h2M20 10h2M9.5 6.5c0-1 1-1.2 1-2.5M13.5 6.5c0-1 1-1.2 1-2.5"/>','#F2E8DA'],
+ '욕실':['<path d="M12 3.5s-6 6.4-6 10.3a6 6 0 0 0 12 0c0-3.9-6-10.3-6-10.3z"/><path d="M9.3 14.2a2.7 2.7 0 0 0 2.7 2.6"/>','#E1ECF0'],
+ '생활':['<path d="M8 9.5h7l1 10.5H7z"/><path d="M10 9.5V6.5h4.5l3 2M11 6.5V4h3"/>','#ECE8DF'],
+ '외출':['<path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>','#E6ECDF'],
+ '최저가':['<path d="M4 6.5l6 6 4-4 6 6"/><path d="M20 10.5v4h-4"/>','#F4E3DD','#8E3B2E'],
+ '크리스마스':['<path d="M12 3.5l4.2 6H13.6l4 5.8H6.4l4-5.8H7.8z"/><path d="M12 15.3V20"/>','#1F6B6B','#F3E6C8'],
+ '초록 집들이':['<path d="M3.5 11L12 4.5l8.5 6.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5h4v5"/>','#EDE6DC'],
+ '이주의 질문':['<path d="M4 5h16v11H9.5L5 19.5V16H4z"/><path d="M10 9.2a2 2 0 1 1 2.6 1.9c-.5.2-.6.5-.6 1.1M12 13.6v.1"/>','#E7E9EF'],
+ '가격 알림':['<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><path d="M10 9.5v5M8 12.5l2 2 2-2"/>','#E4EDEA'],
+ '관심 상품':['<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>','#F4E3DD','#8E3B2E'],
+ '우리집 자랑':['<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>','#EEE8DE'],
+ '소개':['IMG','#F0EEE9']};
+const ICT=k=>{const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<img src="img/logo-tree.png" alt="" style="width:40px;height:40px;object-fit:contain">':IC(v[0],v[2])}};
 V.home=()=>{
   const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['최저가','🏷️']];
   const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);
@@ -421,8 +437,8 @@ V.home=()=>{
   return KHEAD(favs)+'<div class="gh"><div class="brand"><a href="#/" class="bl"><img class="lgm" src="img/logo-tree.png" alt=""><b>초록바구니</b></a><span class="seg"><a class="on" href="#/">장보기</a><a href="#/feed">집들이</a></span><span class="bi"><a href="#/alerts" aria-label="알림 내역"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6zM10 20a2 2 0 0 0 4 0"/></svg>'+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 상품 바구니"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a><a href="#/cats" id="menuBtn" aria-label="카테고리"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a></span></div><label class="sbox"><input id="qq" placeholder="초록바구니에서 친환경 살림템을 찾아보세요!" value="'+esc(q)+'" aria-label="상품 검색"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C4FD8" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></label></div>'+(q?'':KHERO(slides,P))+
   SAMPLE()+alertBox()+
   (q?'':'<div class="hero" id="hero">'+slides.map((x,n)=>'<a class="slide" href="'+x[6]+'" style="background:'+x[0]+'"><span class="t1">'+x[2]+'<br>'+x[3]+'</span><span class="t2" style="color:'+x[1]+'">'+x[4].replace('\n','<br>')+'</span>'+(x[7]?'<span class="off" style="background:'+x[1]+'">'+x[7]+'</span>':'')+'<span class="col">'+x[5].map((id,k)=>P(id)?'<img class="c'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="cnt">'+(n+1)+'/'+slides.length+'</span></a>').join('')+'</div>')+
-  '<div class="ig" id="ig">'+cats.map(c=>'<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span class="ci">'+c[1]+'</span>'+c[0]+'</button>').join('')+
-  [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/qna','❓','이주의 질문'],['#/low','🔔','가격 알림'],['#/fav','💚','관심 상품'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>'<a href="'+x[0]+'"><span class="ci'+(x[3]?' dk':'')+'">'+x[1]+'</span>'+x[2]+'</a>').join('')+'</div><div class="igbar"><i id="igb"></i></div>'+(q||cat!=='전체'?'':XMAS())+
+  '<div class="ig" id="ig">'+cats.map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+c[0]+'</button>'}).join('')+
+  [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/qna','❓','이주의 질문'],['#/low','🔔','가격 알림'],['#/fav','💚','관심 상품'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>{const t=ICT(x[2]);return '<a href="'+x[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:x[1])+'</span>'+x[2]+'</a>'}).join('')+'</div><div class="igbar"><i id="igb"></i></div>'+(q||cat!=='전체'?'':XMAS())+
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
