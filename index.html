@@ -295,16 +295,42 @@ header{position:static!important}
 .prom{margin:8px 0 0;padding-left:18px;font-size:14px;line-height:1.7}
 .ledg{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:8px}.ledg td{padding:8px 0;border-top:1px solid var(--line)}.ledg td+td{text-align:right}
 footer{padding:26px 18px 10px;font-size:11.5px;color:#9AA29D;text-align:center}
+
+/* 컬리식 모바일 배치 */
+.kst,.kt0,.ksub,.ksr,.kpill{display:none!important}
+.kwrap{display:block!important;position:sticky;top:0;z-index:9}
+.kt1{background:#1F6B6B!important;padding:12px 16px!important;flex-wrap:nowrap!important}
+.kb b{color:#fff!important;font-size:26px!important}.kb img{width:36px!important;height:36px!important;background:#F0EEE9;border-radius:50%;padding:3px}
+.kic{gap:14px!important}.kic a{color:#fff!important}.kic .dot{background:#fff!important;color:#1F6B6B!important}
+.kt2{position:static!important;box-shadow:none!important;background:#fff!important;border-bottom:1px solid #E2DFD8!important;padding:16px 16px 0!important;gap:22px!important;font-size:16.5px!important;font-weight:500!important;color:#555!important}
+.kt2 a{position:relative;padding-bottom:11px;flex:none}.kt2 a.on{color:#1F6B6B!important;font-weight:800!important;box-shadow:inset 0 -3px 0 #1F6B6B!important}
+.kt2 sup{position:absolute;left:50%;top:-12px;transform:translateX(-50%);font-size:10.5px;font-weight:800;color:#8E3B2E;line-height:1}
+.kh{margin:0!important;border-radius:0!important}
+.khs{height:330px!important;color:#1E2422!important}
+.kht{left:22px!important;top:32px!important;transform:none!important;max-width:82%!important}
+.k1{font-size:26px!important;font-weight:300!important;letter-spacing:-.9px!important}.k2{font-size:28px!important;font-weight:800!important;letter-spacing:-1px!important}
+.k3{font-size:15.5px!important;margin-top:12px!important;opacity:1!important;color:#333}
+.khd{position:absolute;left:22px;bottom:24px;font-size:15px;color:#333;z-index:1}
+.khi img{border-radius:14px!important;box-shadow:0 12px 28px rgba(0,0,0,.16)!important}
+.khi .i0{display:block!important;right:22px!important;left:auto!important;top:auto!important;bottom:64px!important;width:148px!important;height:148px!important}
+.khi .i1{display:block!important;right:152px!important;left:auto!important;top:auto!important;bottom:44px!important;width:104px!important;height:104px!important;border-radius:50%!important;border:4px solid #fff}
+.khb{position:absolute;right:16px;top:16px;width:68px;height:68px;border-radius:50%;background:#1F6B6B;color:#fff;display:grid;place-content:center;text-align:center;font-size:12px;line-height:1.25;font-weight:700;z-index:1}
+.khc{right:14px!important;bottom:16px!important;background:none!important;padding:0!important;display:flex;gap:6px;align-items:center}
+.khc i{width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.42);color:#fff;font-style:normal;font-size:9px;display:grid;place-items:center}
+.khc>span{background:rgba(0,0,0,.42);color:#fff;border-radius:999px;padding:7px 13px;font-size:12.5px}
+.sh2 .cv{font-size:14.5px!important;color:#1F6B6B!important;padding:4px 0 0 10px!important;white-space:nowrap;font-weight:500}
+.kr .kc{flex:0 0 37%!important;width:37%!important}.kr{scroll-padding-left:18px;padding-left:18px!important}.k3{max-width:62%;line-height:1.45}
+.ksr2{display:flex;align-items:center;height:50px;border:1.5px solid #1F6B6B;border-radius:12px;padding:0 14px;background:#fff}.ksr2 input{flex:1;min-width:0;border:0;outline:0;font-size:16px;background:none}
 </style>
 </head>
 <body>
 <div class="app" id="app"></div>
 <nav class="tab"><div>
- <a href="#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</a>
- <a href="#/cats" data-t="cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>카테고리</a>
- <a href="#/alerts" data-t="alerts"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6zM10 20a2 2 0 0 0 4 0"/></svg>알림</a>
- <a href="#/fav" data-t="fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>관심 바구니</a>
- <a href="#/give" data-t="give"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>기부</a>
+ <a href="#/" data-t="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</a>
+ <a href="#/feed" data-t="feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3"/><path d="M3 11h18v6H3z"/><path d="M5 17v2.5M19 17v2.5"/></svg>집들이</a>
+ <a href="#/cats" data-t="cats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>카테고리</a>
+ <a href="#/search" data-t="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>검색</a>
+ <a href="#/fav" data-t="fav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>관심</a>
 </div></nav>
 <script>
 /* 2026 팔레트: 배경 Cloud Dancer(팬톤 11-4201 근사) · 메인 Transformative Teal(WGSN 근사) · 포인트 샌드. 색을 바꿀 땐 여기만 고치면 돼요 */
@@ -350,7 +376,7 @@ const QNA=[
  {id:'q2',wk:'12월 1주',tag:'인기',bg:'linear-gradient(150deg,#C35BD9,#8D3BB5)',q:'고체 샴푸, 머리가 뻣뻣해지지 않아요?',a:'처음 1~2주는 적응 기간이 있어요. 거품을 손에서 먼저 낸 뒤 바르면 훨씬 부드러워요.',p:'shampoo'},
  {id:'q3',wk:'11월 4주',tag:'꿀팁',bg:'linear-gradient(150deg,#2F9E78,#17704F)',q:'밀랍랩은 어떻게 씻어요?',a:'찬물에 순한 세제로 살살 씻어 말리면 돼요. 뜨거운 물은 밀랍이 녹아서 피해 주세요.',p:'beeswrap'}];
 const TABS=r=>'<nav class="tabs">'+[['#/','추천','home'],['#/low','최저가','low'],['#/feed','집들이','feed'],['#/qna','<span class="sp">✦</span>질문','qna']].map(t=>'<a href="'+t[0]+'"'+(t[2]===r?' class="on"':'')+'>'+t[1]+'</a>').join('')+'</nav>';
-const sh2=(t,p,h)=>'<div class="sh2"><div><h3>'+t+'</h3>'+(p?'<p>'+p+'</p>':'')+'</div>'+(h?'<a class="cv" href="'+h+'" aria-label="더 보기">›</a>':'')+'</div>';
+const sh2=(t,p,h)=>'<div class="sh2"><div><h3>'+t+'</h3>'+(p?'<p>'+p+'</p>':'')+'</div>'+(h?'<a class="cv" href="'+h+'">전체보기 ›</a>':'')+'</div>';
 const XMAS=()=>{const d=new Date(),m=d.getMonth()+1,dd=d.getDate();return (m===12&&dd<=26)||(m===11&&dd>=20)?'<a class="xm" href="#/xmas" aria-label="크리스마스 친환경 선물 보기"><img src="xm/strip.png" alt="Happy Holidays · Merry Christmas"><span class="xgo">🎁 선물 고르기 ›</span></a>':''};
 const KC=(it,tag)=>{const p=Math.round((1-now(it)/avgN(it,30))*100);return '<div class="kc"><a href="#/p/'+it.id+'" class="kph" style="background:'+(it.bg||'#F3EEF8')+'">'+(it.photo?'<img src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+(tag?'<span class="ktag">'+tag+'</span>':'')+(isLow(it)?'<span class="kdot">60일<br>최저가</span>':'')+'</a><button class="kput'+(S.fav[it.id]?' on':'')+'" data-put="'+it.id+'"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(S.fav[it.id]?'담았어요':'담기')+'</button><a href="#/p/'+it.id+'" class="kt"><span class="kn">'+esc(it.name)+'</span>'+(p>=1?'<s>'+won(avgN(it,30))+'</s>':'')+'<span class="kp">'+(p>=1?'<em>'+p+'%</em>':'')+won(now(it))+'</span>'+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'<span class="keco">'+esc(it.eco||it.cat)+'</span></a></div>'};
 const SORTS=[['추천순',null],['낮은 가격순',(a,b)=>now(a)-now(b)],['할인 큰 순',(a,b)=>now(a)/avgN(a,30)-now(b)/avgN(b,30)],['60일 최저가 먼저',(a,b)=>isLow(b)-isLow(a)]];
@@ -398,13 +424,11 @@ V.cats=()=>{const k=window.CK||0;return '<div class="ch"><b>카테고리</b><spa
  '<div class="ctk"><span>🔔 원하는 가격이 되면 알려 드려요</span><a href="#/low">알림 켜기 ›</a></div><div class="cpane"><div class="cl">'+CATG.map((g,n)=>'<button class="'+(n===k?'on':'')+'" data-ck="'+n+'">'+g[0].slice(g[0].indexOf(' ')+1)+'</button>').join('')+'</div><div class="cr">'+
  CATG.map((g,n)=>'<section id="cg'+n+'"><h4><span>'+g[0].split(' ')[0]+'</span>'+g[0].slice(g[0].indexOf(' ')+1)+'<i>›</i></h4>'+g[1].map(x=>'<a href="'+x[0]+'"><span>'+x[1]+'</span>'+x[2]+'</a>').join('')+'</section>').join('')+'</div></div>'};
 
-const KHEAD=(favs,r)=>'<div class="kwrap"><a class="kst" href="#/give">초록상회를 거쳐 사면, 수수료는 환경단체에 기부돼요 ›</a><div class="kt0"><a href="#/add">상품 추천 신청</a><i></i><a href="#/alerts">공지사항</a><i></i><a href="#/about">소개</a></div>'+
- '<div class="kt1"><a href="#/" class="kb"><img src="img/logo-tree.png" alt=""><b>초록상회</b></a><span class="ksub"><a'+(r==='feed'||r==='post'||r==='write'?'':' class="on"')+' href="#/">장보기</a><i></i><a'+(r==='feed'||r==='post'||r==='write'?' class="on"':'')+' href="#/feed">집들이</a></span>'+
- '<label class="ksr"><input id="qq" placeholder="검색어를 입력해 주세요" value="'+esc(window.QQ||'')+'" aria-label="상품 검색"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></label>'+
- '<span class="kic"><a href="#/alerts" aria-label="가격 알림">'+TAGI+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 상품"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></a><a href="#/fav" aria-label="관심 바구니"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a></span></div>'+
- '<nav class="kt2"><a href="#/cats" class="km"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>카테고리</a>'+[['#/','추천','home'],['#/low','최저가','low'],['#/sale','세일','sale'],['#/xmas','선물','xmas'],['#/feed','집들이','feed'],['#/qna','질문','qna']].map(x=>'<a href="'+x[0]+'"'+(x[2]===(r||'home')?' class="on"':'')+'>'+x[1]+'</a>').join('')+'<a class="kpill" href="#/give"><b>수수료 기부</b> 안내</a></nav></div>';
-const KHERO=(S0,P)=>{const bgs=['linear-gradient(100deg,#2A1A12 0%,#5A3424 55%,#8E3B2E 100%)','linear-gradient(100deg,#0D2726 0%,#134A4C 55%,#2E8A86 100%)','linear-gradient(100deg,#1C2A33 0%,#2F4A5A 60%,#6E8C96 100%)'];
- return '<div class="kh" id="kh">'+S0.map((x,n)=>'<a class="khs" href="'+x[6]+'" style="background:'+bgs[n%3]+'"><span class="kht"><span class="k1">'+x[2]+'</span><span class="k2">'+x[3].replace(/<\/?b>/g,'')+'</span><span class="k3">'+x[4].split('\n').join(' ')+'</span>'+(x[7]?'<span class="k4">'+x[7].replace('<br>',' ').replace(/<\/?b>/g,'')+' 낮아졌어요</span>':'')+'</span><span class="khi">'+x[5].map((id,k)=>P(id)?'<img class="i'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="khc"><b>'+String(n+1).padStart(2,'0')+'</b> | '+String(S0.length).padStart(2,'0')+' 전체보기 ›</span></a>').join('')+'</div>'};
+const DDAY=()=>{const n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);return d>=0&&d<=30?(d?'D-'+d:'D-DAY'):''};
+const KHEAD=(favs,r)=>'<div class="kwrap"><div class="kt1"><a href="#/" class="kb"><img src="img/logo-tree.png" alt=""><b>Greeny</b></a><span class="kic"><a href="#/alerts" aria-label="가격 알림">'+TAGI+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 바구니"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a></span></div>'+
+ '<nav class="kt2">'+[['#/','추천','home'],['#/low','최저가','low'],['#/sale','세일','sale'],['#/xmas','선물','xmas',DDAY()],['#/feed','집들이','feed'],['#/qna','질문','qna'],['#/give','기부','give']].map(x=>'<a href="'+x[0]+'"'+(x[2]===(r||'home')?' class="on"':'')+'>'+(x[3]?'<sup>'+x[3]+'</sup>':'')+x[1]+'</a>').join('')+'</nav></div>';
+const KHERO=(S0,P)=>{const bgs=['#EFE3D8','#E1EBE7','#E3E8EE'],dates=['12.12 - 12.25','매일 오전 업데이트','상시 진행'];
+ return '<div class="kh" id="kh">'+S0.map((x,n)=>'<a class="khs" href="'+x[6]+'" style="background:'+bgs[n%3]+'"><span class="kht"><span class="k1">'+x[2]+'</span><span class="k2">'+x[3].replace(/<\/?b>/g,'')+'</span><span class="k3">'+x[4].split('\n').join(' ')+'</span></span><span class="khd">'+dates[n%3]+'</span><span class="khi">'+x[5].slice(0,2).map((id,k)=>P(id)?'<img class="i'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span>'+(x[7]?'<span class="khb">'+x[7].replace(/<\/?b>/g,'')+'</span>':'')+'<span class="khc"><i>❚❚</i><span><b>'+(n+1)+'</b> | '+S0.length+'&nbsp; 전체보기 ›</span></span></a>').join('')+'</div>'};
 const IC=(d,c)=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="'+(c||'#1F6B6B')+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
 const ICN={
  '전체':['<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>','#E4EDEA'],
@@ -492,6 +516,8 @@ V.fav=()=>{const L=D.items.filter(it=>S.fav[it.id]);const low=L.filter(isLow).le
   '':'')+(L.length?'<div class="cbar"><p>담은 상품 '+L.length+'개 · 오늘 가격 합계 <b>'+won(L.reduce((t,it)=>t+now(it),0))+'</b> <small>(예시)</small></p><a class="cgo" href="#/p/'+L[0].id+'">쿠팡 최저가 확인하기</a></div>':'')+FOOT()};
 V.add=()=>'<div>'+head('상품 등록')+'<div class="card"><b>쿠팡 상품 링크로 등록하기</b><p class="note" style="margin:4px 0 10px">쿠팡 앱에서 상품의 「공유하기 → 링크 복사」를 누른 뒤 붙여 넣어 주세요.</p><input type="url" id="u" placeholder="https://www.coupang.com/vp/products/…" aria-label="쿠팡 상품 링크"><button class="btn" id="go" style="margin-top:10px">등록 신청</button><p class="note" id="msg" style="margin-top:8px"></p></div>'+
   '<div class="card"><b>내가 신청한 상품</b><p class="note" style="margin:2px 0 8px">가격 자동 추적은 쿠팡 파트너스 API 승인 뒤 시작돼요. 친환경 상품인지 확인한 뒤 목록에 올려요.</p><div id="reqs">'+(S.req.length?S.req.map(r=>'<div class="req"><span>'+esc(r.u)+'</span><span class="pill">확인 대기</span></div>').join(''):'<div class="empty" style="padding:10px">아직 신청한 상품이 없어요</div>')+'</div></div>'+FOOT()+'</div>';
+V.search=()=>{const q=(window.QQ||'').trim(),L=D.items.filter(it=>q&&(it.name.includes(q)||(it.eco||'').includes(q)));return head('검색')+'<div class="card"><label class="ksr2"><input id="qq" placeholder="친환경 살림템을 검색해 보세요" value="'+esc(q)+'" aria-label="상품 검색"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></label></div>'+
+ (q?'<div class="sh"><h3>「'+esc(q)+'」 검색 결과 '+L.length+'개</h3></div>'+(L.length?'<div class="kg">'+L.map(it=>KC(it,'')).join('')+'</div>':'<div class="empty">찾는 상품이 없어요</div>'):'<div class="sh"><h3>추천 검색어</h3></div><div class="chips" style="flex-wrap:wrap">'+['텀블러','고체','밀랍랩','대나무','리필','장바구니','빨대'].map(k=>'<button class="chip" data-kw="'+k+'">'+k+'</button>').join('')+'</div>')+FOOT()};
 V.about=()=>head('소개')+'<div class="card" style="text-align:center;padding:14px"><img src="img/logo-greeny.png" alt="GREENY 그리니 로고" style="width:64%;max-width:280px"></div><div class="card about"><b style="font-size:18px">초록바구니</b><p>개인 취미로 만드는 친환경 최저가 앱이에요. 친환경 생활용품의 가격을 매일 기록해서, 쌀 때 사도록 도와줘요. 일회용품을 줄이는 물건이 더 많은 집에 들어가면, 바다와 하천으로 가는 쓰레기도 줄어들어요.</p></div>'+
   '<div class="card about"><b>수수료는 이렇게 쓰여요</b><p>「쿠팡에서 보기」를 눌러 상품을 사면 쿠팡 파트너스 수수료가 생겨요. 사는 분이 내는 가격은 똑같아요. 받은 수수료(세금 뺀 금액)는 전액 환경단체에 전달하고, 전달 내역을 공개할 예정이에요.</p></div>'+
   '<div class="card about"><b>운영 정보</b><dl><dt>만든 사람</dt><dd>개인 취미 프로젝트 (제주)</dd><dt>수수료 정산</dt><dd>운영자 본인 명의</dd><dt>가격 정보</dt><dd>쿠팡 파트너스 API 승인 뒤 매일 자동 기록 (지금은 예시)</dd><dt>개인정보</dt><dd>로그인 없이 쓰고, 관심 상품·알림은 이 휴대폰에만 저장돼요</dd></dl></div>'+
@@ -544,7 +570,8 @@ function render(){const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').
   document.querySelectorAll('[data-ac]').forEach(b=>b.onclick=()=>{window.AC=b.dataset.ac;render()});document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{window.AT=b.dataset.at;render()});document.querySelectorAll('[data-fb]').forEach(b=>b.onclick=()=>{$('#fb').innerHTML='<span>고마워요! 더 좋은 알림을 만들게요</span>'});document.querySelectorAll('[data-vw]').forEach(b=>b.onclick=()=>{window.VW=b.dataset.vw;render()});
   const so=$('#so');if(so)so.onchange=()=>{window.SO=+so.value;const y=window.scrollY;render();window.scrollTo(0,y)};
   document.querySelectorAll('[data-rk]').forEach(b=>b.onclick=()=>{window.RK=b.dataset.rk;const y=window.scrollY;render();window.scrollTo(0,y)});
-  const qq=$('#qq');if(qq){qq.oninput=()=>{window.QQ=qq.value;if(r!=='home'){cat='전체';location.hash='#/';return}clearTimeout(window.QT);window.QT=setTimeout(()=>{render();const n=$('#qq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
+  document.querySelectorAll('[data-kw]').forEach(b=>b.onclick=()=>{window.QQ=b.dataset.kw;render()});if(r==='search'&&!window.QQ){setTimeout(()=>{const i=$('#qq');i&&i.focus()},50)}
+  const qq=$('#qq');if(qq){qq.oninput=()=>{window.QQ=qq.value;if(r!=='home'&&r!=='search'){location.hash='#/search';return}clearTimeout(window.QT);window.QT=setTimeout(()=>{render();const n=$('#qq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
   if(r==='p'){const it=D.items.find(x=>x.id===h[1]);if(!it)return;let n=90;chart(it,n);
     document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-r]').forEach(x=>x.classList.remove('on'));b.classList.add('on');n=+b.dataset.r;chart(it,n)});
     window.onresize=()=>chart(it,n);
