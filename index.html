@@ -778,5 +778,6 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
 window.window.NAVN=1;addEventListener('hashchange',()=>{window.NAVN=(window.NAVN||1)+1});addEventListener('hashchange',render);
 fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
