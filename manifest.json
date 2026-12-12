@@ -1,7 +1,7 @@
 {
  "name": "Greeny · 친환경 최저가",
  "short_name": "Greeny",
- "description": "친환경 살림템 최저가 알림 앱",
+ "description": "지구도 지갑도 가볍게 — 친환경 살림템 최저가 알림",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
