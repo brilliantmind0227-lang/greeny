@@ -401,6 +401,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .cbar{display:flex;gap:6px;overflow-x:auto;padding:12px 14px 4px;scrollbar-width:none;background:#fff;border-bottom:1px solid #ECE9E3}.cbar::-webkit-scrollbar,.sbar::-webkit-scrollbar{display:none}.cbar button{flex:0 0 auto;border:0;background:none;font-size:16px;color:#6B756F;padding:8px 10px 10px;border-bottom:2.5px solid transparent;font-weight:600}.cbar button.on{color:#1F6B6B;border-color:#1F6B6B;font-weight:800}
 .sbar{display:flex;gap:8px;overflow-x:auto;padding:12px 14px 6px;scrollbar-width:none}.sbar button{flex:0 0 auto;border:1px solid #DAD7D0;background:#fff;border-radius:999px;padding:8px 14px;font-size:14.5px;color:#444}.sbar button.on{background:#1F6B6B;border-color:#1F6B6B;color:#fff;font-weight:700}
 .fbk{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;background:none;border:0;color:#222;font-size:12px;font-weight:700;padding:0 4px}
+.fpr .rl{font-style:normal;font-size:11px;font-weight:700;color:#1F6B6B;background:#E4EFEC;border-radius:6px;padding:2px 6px;margin-left:4px;vertical-align:2px}
 </style>
 </head>
 <body>
@@ -460,7 +461,7 @@ const TABS=r=>'<nav class="tabs">'+[['#/','추천','home'],['#/low','최저가',
 const sh2=(t,p,h)=>'<div class="sh2"><div><h3>'+t+'</h3>'+(p?'<p>'+p+'</p>':'')+'</div>'+(h?'<a class="cv" href="'+h+'">전체보기 ›</a>':'')+'</div>';
 const XMAS=()=>{const d=new Date(),m=d.getMonth()+1,dd=d.getDate();return (m===12&&dd<=26)||(m===11&&dd>=20)?'<a class="xm" href="#/xmas" aria-label="크리스마스 친환경 선물 보기"><img src="xm/strip.png" alt="Happy Holidays · Merry Christmas"><span class="xgo">🎁 선물 고르기 ›</span></a>':''};
 const KC=(it,tag)=>{const p=Math.round((1-now(it)/avgN(it,30))*100),low=isLow(it),tim=low||p>=3,f=S.fav[it.id];
- return '<div class="kc fc"><div class="fpw"><a href="#/p/'+it.id+'" class="fph">'+(it.photo?'<img src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+'<span class="fbs">'+(low?'<b class="fb1">60일 최저가</b>':'')+(tim?'<b class="fb2">구매 타이밍</b>':'')+'</span>'+(it.srcPhoto?'<span class="aib">AI 연출</span>':'')+'</a><button class="fplus'+(f?' on':'')+'" data-put="'+it.id+'" aria-label="관심 바구니에 담기">'+(f?'✓':'+')+'</button></div><a href="#/p/'+it.id+'" class="kt">'+(it.url?'<span class="fdl">쿠팡 바로구매</span>':'<span class="fdl g">가격 기록 중</span>')+'<span class="kn">'+esc(it.name)+'</span><span class="fpr"><b>'+won(now(it))+'</b>'+(p>=1?'<i>▼ '+p+'%</i>':'')+'</span>'+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'</a></div>'};
+ return '<div class="kc fc"><div class="fpw"><a href="#/p/'+it.id+'" class="fph">'+(it.photo?'<img src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+'<span class="fbs">'+(low?'<b class="fb1">60일 최저가</b>':'')+(tim?'<b class="fb2">구매 타이밍</b>':'')+'</span>'+(it.srcPhoto?'<span class="aib">AI 연출</span>':'')+'</a><button class="fplus'+(f?' on':'')+'" data-put="'+it.id+'" aria-label="관심 바구니에 담기">'+(f?'✓':'+')+'</button></div><a href="#/p/'+it.id+'" class="kt">'+(it.url?'<span class="fdl">쿠팡 바로구매</span>':'<span class="fdl g">가격 기록 중</span>')+'<span class="kn">'+esc(it.name)+'</span><span class="fpr"><b>'+won(now(it))+'</b>'+(p>=1?'<i>▼ '+p+'%</i>':'')+(it.real?'<em class="rl">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</em>':'')+'</span>'+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'</a></div>'};
 const SORTS=[['추천순',null],['낮은 가격순',(a,b)=>now(a)-now(b)],['할인 큰 순',(a,b)=>now(a)/avgN(a,30)-now(b)/avgN(b,30)],['60일 최저가 먼저',(a,b)=>isLow(b)-isLow(a)]];
 const SUBR={'세탁':[['유아용',/유아|베이비|아기/],['캡슐',/캡슐/],['표백제',/표백/],['울·섬세',/울세탁/],['가루',/분말|가루/],['건조볼·용품',/드라이어볼|건조/],['액체',/세제/],['기타',/./]],
  '주방':[['식기세척기',/식기세척기/],['주방세제',/주방세제|젖병세제|설거지|워싱바/],['랩·지퍼백',/랩|지퍼백/],['행주·수세미',/행주|수세미/],['클리너·세정제',/클리너|세정제/],['빨대',/빨대/],['기타',/./]],
@@ -652,7 +653,7 @@ V.about=()=>head('소개')+'<div class="card" style="text-align:center;padding:1
   '<div class="card"><a class="btn ghost" href="#/add">➕ 쿠팡 상품 추천 신청하기</a></div>'+'<p style="text-align:center;margin:6px 0 14px"><a href="#/admin" class="note" style="text-decoration:underline">가격 입력 (관리자)</a></p>'+FOOT();
 const FOOT=()=>'<footer>초록바구니 · 친환경 최저가 취미 프로젝트<br>이 앱은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</footer>';
 
-function loadReal(){return fetch('/api/prices',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>{let k=0;D.items.forEach(it=>{const h=p[it.id];if(h&&h.length){if(!it.sh)it.sh=it.hist;it.hist=h;it.real=1;k++}});D.realN=k;if(k){const y=scrollY;render();scrollTo(0,y)}}).catch(()=>{})}
+function loadReal(){return fetch('/api/prices',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>{let k=0;D.items.forEach(it=>{const h=p[it.id];if(h&&h.length){if(!it.sh)it.sh=it.hist;it.hist=h;it.real=1;k++}});D.realN=D.items.filter(it=>it.real).length;if(k){const y=scrollY;render();scrollTo(0,y)}}).catch(()=>{})}
 function chart(it,n){const box=$('#cw');if(!box)return;if(it.hist.length<2){box.innerHTML='<p class="note" style="padding:28px 0;text-align:center">실제 가격 기록을 모으는 중이에요 ('+it.hist.length+'일째). 이틀 이상 쌓이면 그래프가 그려져요.</p>';const sm=$('#csum');if(sm)sm.innerHTML='';return}{const v=it.hist.slice(-n).map(x=>x[1]),sm=$('#csum');if(sm)sm.innerHTML='<p><i class="up">▲</i>최고가<b class="up">'+won(Math.max(...v))+'</b></p><p><i>–</i>평균가<b>'+won(Math.round(v.reduce((a,b)=>a+b,0)/v.length))+'</b></p><p><i class="dn">▼</i>최저가<b class="dn">'+won(Math.min(...v))+'</b></p>'}const a=it.hist.slice(-n),W=box.clientWidth||320,H=170,pl=4,pr=4,pt=22,pb=22;
   const vs=a.map(x=>x[1]),mn=Math.min(...vs),mx=Math.max(...vs),pad=(mx-mn)*.15||mn*.05,lo=mn-pad,hi=mx+pad;
   const X=i=>pl+i/(a.length-1)*(W-pl-pr),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
@@ -744,7 +745,7 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
     S.req.unshift({u,t:Date.now()});save();render();setTimeout(()=>{const m=$('#msg');if(m)m.textContent='✓ 신청했어요! 확인 뒤 추천 목록에 올라가요.'},0)}}
 }
 window.window.NAVN=1;addEventListener('hashchange',()=>{window.NAVN=(window.NAVN||1)+1});addEventListener('hashchange',render);
-fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();return loadReal()}).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
+fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
 </body>
 </html>
