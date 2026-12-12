@@ -458,7 +458,8 @@ function spark(it,w=74,h=22){const a=it.hist.slice(-30).map(x=>x[1]),mn=Math.min
   return '<svg class="spark" width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><polyline points="'+pts+'" fill="none" stroke="#6C4FD8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>'}
 const UNIT=it=>{const m=it.name.match(/(\d+)\s*(개입|개|장|롤)/);if(!m||+m[1]<2)return null;const n=+m[1],u=m[2]==='개입'?'개':m[2];return {n,u,p:Math.round(now(it)/n)}};
 const row=it=>'<a class="it" href="#/p/'+it.id+'"><span class="th" style="background:'+(it.bg||'')+'">'+ICO(it)+'</span><span class="tx"><b>'+esc(it.name)+'</b><span>'+esc(it.cat)+(isLow(it)?'<span class="bdg">60일 최저가</span>':'')+'</span>'+spark(it)+'</span><span class="pr"><b>'+won(now(it))+'</b>'+chg(it)+'</span></a>';
-const SAMPLE=()=>D.sample&&D.realN?'<p class="sample">✅ 실제 가격 기록 <b>'+D.realN+'개</b> 상품 · 나머지는 아직 화면 확인용 예시예요</p>':D.sample?'<p class="sample">⚠️ 지금 가격은 <b>화면 확인용 예시</b>예요 · 실제 쿠팡 가격 아님</p>':'';
+const TEST=()=>{try{return !!sessionStorage.getItem('gtest')}catch(e){return /[?&]test=1/.test(location.search)}};
+const SAMPLE=()=>TEST()?'<p class="sample" style="background:#FDE8E4;color:#8E3B2E">🧪 테스트 모드 · 톤28 샴푸바 4개·린스바 그래프는 폴센트 화면을 보고 손으로 옮긴 근사치예요 <a href="#" onclick="sessionStorage.removeItem(\'gtest\');location.href=location.pathname;return false" style="text-decoration:underline">끄기</a></p>':D.sample&&D.realN?'<p class="sample">✅ 실제 가격 기록 <b>'+D.realN+'개</b> 상품 · 나머지는 아직 화면 확인용 예시예요</p>':D.sample?'<p class="sample">⚠️ 지금 가격은 <b>화면 확인용 예시</b>예요 · 실제 쿠팡 가격 아님</p>':'';
 const head=(t,back)=>'<header>'+(back?'<a class="back" href="#/" data-back aria-label="뒤로">‹</a>':'<img class="lgm" src="img/logo-tree.png" alt="" style="width:32px;height:32px;box-shadow:0 1px 4px rgba(0,0,0,.12)">')+'<b>'+t+'</b>'+(back?'':'<small>'+(D.updated?D.updated.slice(5).replace('-','/')+' 기준':'')+'</small>')+'</header>';
 const hits=()=>D.items.filter(it=>S.alarm[it.id]&&S.alarm[it.id].on&&now(it)<=S.alarm[it.id].p);
 const alertBox=()=>{const h=hits();return h.length?'<a class="alert" href="#/p/'+h[0].id+'"><b>🔔 원하는 가격이 됐어요!</b>'+esc(h[0].name)+' '+won(now(h[0]))+(h.length>1?' 외 '+(h.length-1)+'개':'')+' ›</a>':''};
@@ -782,7 +783,7 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
     S.req.unshift({u,t:Date.now()});save();render();setTimeout(()=>{const m=$('#msg');if(m)m.textContent='✓ 신청했어요! 확인 뒤 추천 목록에 올라가요.'},0)}}
 }
 window.window.NAVN=1;addEventListener('hashchange',()=>{window.NAVN=(window.NAVN||1)+1});addEventListener('hashchange',render);
-fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
+fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;try{if(/[?&]test=1/.test(location.search)||sessionStorage.getItem('gtest'))sessionStorage.setItem('gtest','1')}catch(e){}if(TEST())D.items.forEach(it=>{if(it.testHist)it.hist=it.testHist});D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
