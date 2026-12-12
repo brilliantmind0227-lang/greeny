@@ -1,6 +1,6 @@
 """쿠팡 상품 사진 + 분야별 배경 → 제미나이(나노바나나)로 연출 사진 만들기.
 GEMINI_API_KEY 가 있을 때만 돌고, 이미 만든 상품은 건너뜁니다 (다시 만들려면 상품에 "regen": true)."""
-import base64, io, json, os, sys, time, urllib.request
+import base64, io, json, os, sys, time, urllib.request, urllib.error
 from PIL import Image
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -48,6 +48,9 @@ for it in data["items"]:
         for m in MODELS:
             try:
                 raw = gemini(m, parts); print("✓", it["id"], "←", m); break
+            except urllib.error.HTTPError as e:
+                print("  ", m, "실패:", e.code, e.read().decode("utf-8", "ignore")[:600].replace("\n", " "))
+                if e.code == 429: time.sleep(8)
             except Exception as e:
                 print("  ", m, "실패:", str(e)[:200])
         if not raw:
