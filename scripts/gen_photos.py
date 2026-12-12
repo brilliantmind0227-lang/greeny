@@ -49,8 +49,10 @@ for it in data["items"]:
             try:
                 raw = gemini(m, parts); print("✓", it["id"], "←", m); break
             except urllib.error.HTTPError as e:
-                print("  ", m, "실패:", e.code, e.read().decode("utf-8", "ignore")[:600].replace("\n", " "))
-                if e.code == 429: time.sleep(8)
+                b = e.read().decode("utf-8", "ignore"); print("  ", m, "실패:", e.code, b[:600].replace("\n", " "))
+                if "limit: 0" in b: print("무료 사용량이 0이라 결제 설정이 필요해요 → 중단"); sys.exit(0)
+                if e.code == 429 and "limit: 0" in str(getattr(e, "_b", "")): pass
+                if e.code == 429: time.sleep(3)
             except Exception as e:
                 print("  ", m, "실패:", str(e)[:200])
         if not raw:
