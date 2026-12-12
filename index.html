@@ -535,6 +535,7 @@ const ICN={
  '전체':['<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>','#E4EDEA'],
  '주방':['<path d="M4 10h16v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M2 10h2M20 10h2M9.5 6.5c0-1 1-1.2 1-2.5M13.5 6.5c0-1 1-1.2 1-2.5"/>','#F2E8DA'],
  '욕실':['<path d="M12 3.5s-6 6.4-6 10.3a6 6 0 0 0 12 0c0-3.9-6-10.3-6-10.3z"/><path d="M9.3 14.2a2.7 2.7 0 0 0 2.7 2.6"/>','#E1ECF0'],
+ '세탁':['<rect x="4.5" y="3.5" width="15" height="17" rx="2.5"/><circle cx="12" cy="13" r="4.2"/><path d="M7.5 6.5h2"/>','#E4ECF0'],
  '생활':['<path d="M8 9.5h7l1 10.5H7z"/><path d="M10 9.5V6.5h4.5l3 2M11 6.5V4h3"/>','#ECE8DF'],
  '외출':['<path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>','#E6ECDF'],
  '먹거리':['<path d="M12 8c-4 0-7 3-7 7s3 6 7 6 7-2 7-6-3-7-7-7z"/><path d="M12 8c0-2 1-4 3-5"/><path d="M12 8c-1.5-1.5-3.5-2-5-1.5"/>','#F3EEDB'],
@@ -548,7 +549,7 @@ const ICN={
  '소개':['IMG','#F0EEE9']};
 const ICT=k=>{const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<img src="img/logo-tree.png" alt="" style="width:40px;height:40px;object-fit:contain">':IC(v[0],v[2])}};
 V.home=()=>{
-  const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['먹거리','🍌'],['최저가','🏷️']];
+  const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['세탁','🫧'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['먹거리','🍌'],['최저가','🏷️']];
   const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);
   let L=D.items.filter(it=>(cat==='전체'||(cat==='최저가'?isLow(it):cat==='쿠팡'?!!it.url:it.cat===cat))&&(!q||it.name.includes(q)));
   const down=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));
@@ -566,13 +567,16 @@ V.home=()=>{
   '<div class="ig" id="ig">'+cats.map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+c[0]+'</button>'}).join('')+
   [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/qna','❓','이주의 질문'],['#/low','🔔','가격 알림'],['#/fav','💚','관심 상품'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>{const t=ICT(x[2]);return '<a href="'+x[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:x[1])+'</span>'+x[2]+'</a>'}).join('')+'</div><div class="igbar"><i id="igb"></i></div>'+(q||cat!=='전체'?'':XMAS())+
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
-  (()=>{const C=D.items.filter(it=>it.url);return C.length?sh2('🛒 쿠팡에서 <em>바로 사는</em> 친환경템','Greeny가 고른 상품 · 쿠팡 실제 사진','#/?c=쿠팡')+'<div class="kr">'+C.map(it=>KC(it,'쿠팡 연결')).join('')+'</div>':''})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
+  (()=>{const C=D.items.filter(it=>it.url).reverse();if(!C.length)return '';
+   const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
+   return row('✨ <em>새로 들어온</em> 상품','방금 Greeny에 올라온 순서예요 · 총 '+C.length+'개','#/?c=쿠팡',C.slice(0,12))+
+   [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=C.filter(it=>it.cat===c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
-  sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['tumbler','beeswrap','bag','shampoo','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
+  sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','beeswrap','shampoo','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
   (favs.length?sh2('<em>관심 상품</em>의 오늘 가격','💚 누른 상품만 모았어요','#/fav')+'<div class="pl'+(favs.length>3?' h':'')+'">'+favs.map(it=>pi(it)).join('')+'</div>':'')+
   sh2('이 가격이면 살 만해요','원하는 가격이 되면 바로 알려 드려요','#/low')+'<div class="hs">'+D.items.slice().sort((a,b)=>now(a)/lowN(a,60)-now(b)/lowN(b,60)).slice(0,6).map(bigCard).join('')+'</div>'+
   sh2('이럴 땐 이런 물건','친환경 살림, 묻고 답해요','#/qna')+'<div class="hs">'+QNA.map(qcard).join('')+'</div>'+
-  ticket('#/about','🪙','기부','수수료 일부는 환경단체에 보내요')+sh2('카테고리별 <em>최저가</em> 순위','오늘 가격이 가장 낮은 순서예요')+'<div class="chips">'+['전체','주방','욕실','외출','생활'].map(c=>'<button class="chip'+(c===(window.RK||'전체')?' on':'')+'" data-rk="'+c+'">'+c+'</button>').join('')+'</div>'+(()=>{const R=D.items.filter(it=>(window.RK||'전체')==='전체'||it.cat===window.RK).sort((a,b)=>now(a)-now(b));return '<div class="pl'+(R.length>3?' h':'')+'" style="margin-top:12px">'+R.map((it,n)=>pi(it,n+1)).join('')+'</div>'})()+
+  ticket('#/about','🪙','기부','수수료 일부는 환경단체에 보내요')+sh2('카테고리별 <em>최저가</em> 순위','오늘 가격이 가장 낮은 순서예요')+'<div class="chips">'+['전체','주방','세탁','욕실','외출','생활','먹거리'].map(c=>'<button class="chip'+(c===(window.RK||'전체')?' on':'')+'" data-rk="'+c+'">'+c+'</button>').join('')+'</div>'+(()=>{const R=D.items.filter(it=>(window.RK||'전체')==='전체'||it.cat===window.RK).sort((a,b)=>now(a)-now(b));return '<div class="pl'+(R.length>3?' h':'')+'" style="margin-top:12px">'+R.map((it,n)=>pi(it,n+1)).join('')+'</div>'})()+
   sh2('이번 주 추천 <em>'+(window.REC_CAT||'주방')+'</em> 살림템','일회용품을 줄이는 물건만 골랐어요')+'<div class="hs">'+recPick().map(it=>'<a class="rc" href="#/p/'+it.id+'"><span class="cov" style="background:'+it.bg+'">'+ICO(it)+'</span><b>'+esc(it.name)+'</b><small>'+won(now(it))+' · '+esc(it.eco.split(' ').slice(0,4).join(' '))+'…</small></a>').join('')+'</div><button class="refresh" id="rfr" type="button">↻ 새로운 추천 보기</button>'+
   sh2('요즘 <em>초록 집들이</em>','이웃의 친환경 살림을 구경해요','#/feed')+'<div class="grid2">'+allPosts().slice(0,4).map(pcard).join('')+'</div>')+FOOT()};
 const scene=p=>'<div class="scene" style="background:'+p.bg+'">'+p.scene.map(e=>'<span style="left:'+e[1]+'%;top:'+e[2]+'%;font-size:'+(e[3]*0.3).toFixed(1)+'cqw">'+e[0]+'</span>').join('')+'</div>';
