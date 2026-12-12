@@ -337,6 +337,8 @@ footer{padding:26px 18px 10px;font-size:11.5px;color:#9AA29D;text-align:center}
 @keyframes ring{0%{transform:scale(.55);opacity:1}100%{transform:scale(1.12);opacity:.45}}
 .pop{z-index:3}.taghint{margin:14px 18px 0;font-size:13px;color:#6B756F}.taghint b{color:#8E3B2E}
 .tags a .ph{transition:outline-color .15s;outline:3px solid transparent;outline-offset:-3px}.tags a.on .ph{outline-color:#8E3B2E}.tags a.on small:first-of-type{color:#8E3B2E;font-weight:800}
+.ios-tab{display:flex;background:#E2DFD8;border-radius:999px;padding:3px;margin:0 0 12px}.ios-tab button{flex:1;padding:9px 0;border-radius:999px;font-weight:700;font-size:14px;color:#555}.ios-tab .on{background:#fff;color:#1F6B6B;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.isheet h5{font-size:13.5px;color:#1F6B6B;margin:14px 2px 2px}.isheet .ip{max-height:88vh;overflow-y:auto}.isheet .kx{background:#8E3B2E!important;margin-top:2px}.isheet .kn{margin:8px 2px 0!important}
 </style>
 </head>
 <body>
@@ -448,11 +450,18 @@ addEventListener('beforeinstallprompt',e=>{e.preventDefault();DIP=e;if((location
 addEventListener('appinstalled',()=>{DIP=null;try{localStorage.setItem('greeny_inst_x','1')}catch(e){}render()});
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js')}catch(e){}
 const INSTALLBAR=()=>{let x=0;try{x=localStorage.getItem('greeny_inst_x')}catch(e){}if(STANDALONE()||x)return '';
- return '<div class="inst"><img src="img/icon-192.png" alt=""><span><b>Greeny 앱으로 더 편하게</b><small>홈 화면에 추가하면 앱처럼 바로 열려요</small></span><button class="ib" data-inst type="button">앱 설치</button><button class="ix" data-inst-x type="button" aria-label="닫기">×</button></div>'};
-function installSheet(){const d=document.createElement('div');d.className='isheet';
- const st=ISIOS?[['1','Safari 아래쪽 <b>공유 버튼</b>(네모에 위쪽 화살표)을 눌러요'],['2','목록을 올려 <b>홈 화면에 추가</b>를 눌러요'],['3','오른쪽 위 <b>추가</b>를 누르면 끝!']]:[['1','브라우저 오른쪽 위 <b>⋮ 메뉴</b>를 눌러요'],['2','<b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 눌러요'],['3','<b>설치</b>를 누르면 끝!']];
- d.innerHTML='<div class="ip"><img src="img/icon-192.png" alt=""><b>Greeny를 홈 화면에 추가하기</b>'+st.map(x=>'<p><i>'+x[0]+'</i><span>'+x[1]+'</span></p>').join('')+(ISIOS?'<small>카카오톡에서 열었다면 오른쪽 아래 ⋯ → <b>Safari로 열기</b> 후 해 주세요.</small>':'<small>카카오톡에서 열었다면 ⋮ → <b>다른 브라우저로 열기</b> 후 해 주세요.</small>')+'<button type="button" class="btn">알겠어요</button></div>';
- d.onclick=e=>{if(e.target===d||e.target.closest('.btn'))d.remove()};document.body.appendChild(d)}
+ return '<div class="inst"><img src="img/icon-192.png" alt=""><span><b>Greeny 앱으로 더 편하게</b><small>'+(ISKAKAO?'카카오톡에서 열었어요 · 설치 방법 보기':'홈 화면에 추가하면 앱처럼 바로 열려요')+'</small></span><button class="ib" data-inst type="button">앱 설치</button><button class="ix" data-inst-x type="button" aria-label="닫기">×</button></div>'};
+const ISKAKAO=/KAKAOTALK/i.test(navigator.userAgent),ISAND=/android/i.test(navigator.userAgent);
+const openExternal=()=>{const u=location.href.split('#')[0];if(ISAND&&ISKAKAO){location.href='intent://'+u.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;end';setTimeout(()=>{location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(u)},800)}else location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(u)};
+function installSheet(os){os=os||(ISIOS?'ios':'and');const d=document.createElement('div');d.className='isheet';
+ const G={ios:{kakao:[['카카오톡 화면 <b>오른쪽 아래 ⋯</b>(또는 공유 아이콘)을 눌러요'],['<b>Safari로 열기</b>(다른 브라우저로 열기)를 눌러요'],['Safari가 열리면 아래 순서대로 해요']],main:[['Safari 아래쪽 <b>공유 버튼</b>(네모에 위쪽 화살표)을 눌러요'],['목록을 올려 <b>홈 화면에 추가</b>를 눌러요'],['오른쪽 위 <b>추가</b>를 누르면 끝!']],tip:'크롬 등 다른 앱에서 열었다면 Safari에서 열어 주세요. 아이폰은 Safari에서만 홈 화면 추가가 잘 돼요.'},
+  and:{kakao:[['카카오톡 화면 <b>오른쪽 위 ⋮</b>를 눌러요'],['<b>다른 브라우저로 열기</b>를 누르고 <b>Chrome</b>을 골라요'],['Chrome이 열리면 아래 순서대로 해요']],main:[['Chrome <b>오른쪽 위 ⋮</b>를 눌러요'],['<b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 눌러요'],['<b>설치</b>를 누르면 끝!']],tip:'삼성 인터넷이라면 아래쪽 <b>☰ 메뉴 → 현재 페이지 추가 → 홈 화면</b>을 눌러요.'}}[os];
+ const li=(a,o)=>a.map((x,i)=>'<p><i>'+(i+1+o)+'</i><span>'+x[0]+'</span></p>').join('');
+ d.innerHTML='<div class="ip"><img src="img/icon-192.png" alt=""><b>Greeny를 홈 화면에 추가하기</b>'+
+  '<div class="ios-tab"><button data-os="ios" class="'+(os==='ios'?'on':'')+'">아이폰</button><button data-os="and" class="'+(os==='and'?'on':'')+'">안드로이드</button></div>'+
+  (ISKAKAO?'<button type="button" class="btn kx" data-ext>'+(ISIOS?'Safari로 열기':'Chrome으로 열기')+'</button><small class="kn">카카오톡 안에서는 앱 설치가 안 돼요. 위 버튼이 안 되면 아래처럼 직접 열어 주세요.</small>':'')+
+  '<h5>카카오톡에서 열었다면 먼저</h5>'+li(G.kakao,0)+'<h5>'+(os==='ios'?'Safari':'Chrome')+'에서 홈 화면에 추가</h5>'+li(G.main,3)+'<small>'+G.tip+'</small><button type="button" class="btn ok">알겠어요</button></div>';
+ d.onclick=e=>{const t=e.target;if(t===d||t.closest('.ok'))return d.remove();const o=t.closest('[data-os]');if(o){d.remove();installSheet(o.dataset.os)}if(t.closest('[data-ext]'))openExternal()};document.body.appendChild(d)}
 const DDAY=()=>{const n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil((x-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);return d>=0&&d<=30?(d?'D-'+d:'D-DAY'):''};
 const KHEAD=(favs,r)=>'<div class="kwrap"><div class="kt1"><a href="#/" class="kb"><img src="img/logo-tree.png" alt=""><b>Greeny</b><small class="byj">by Jay</small></a><span class="kic"><a href="#/alerts" aria-label="가격 알림">'+TAGI+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 바구니"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a></span></div>'+
  '<nav class="kt2">'+[['#/','추천','home'],['#/low','최저가','low'],['#/sale','세일','sale'],['#/xmas','선물','xmas',DDAY()],['#/feed','집들이','feed'],['#/qna','질문','qna'],['#/give','기부','give']].map(x=>'<a href="'+x[0]+'"'+(x[2]===(r||'home')?' class="on"':'')+'>'+(x[3]?'<sup>'+x[3]+'</sup>':'')+x[1]+'</a>').join('')+'</nav></div>';
