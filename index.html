@@ -365,7 +365,7 @@ const PAL={'#6C4FD8':'#1F6B6B','#5F0F8E':'#1F6B6B','#8E6CF0':'#2E8A86','#4F36B8'
  '#C8F560':'#E8DCC6','#B9F27C':'#E8DCC6','#FFF07A':'#E8DCC6','#3A3300':'#4A3B22','#C35BD9':'#B08A6A','#8D3BB5':'#7A5E45','RGBA(108,79,216':'rgba(31,107,107'};
 const TAGI='<svg class="tgi" viewBox="0 0 24 24" width="1.05em" height="1.05em" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 9.5v5M8 12.5l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const LEAF='<svg class="lf" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15zM5 19l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/image(\d+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://image$1.coupangcdn').replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
+const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
 document.querySelectorAll('style').forEach(st=>st.textContent=RC(st.textContent));
 const $=s=>document.querySelector(s),won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -409,7 +409,7 @@ const XMAS=()=>{const d=new Date(),m=d.getMonth()+1,dd=d.getDate();return (m===1
 const KC=(it,tag)=>{const p=Math.round((1-now(it)/avgN(it,30))*100);return '<div class="kc"><a href="#/p/'+it.id+'" class="kph" style="background:'+(it.bg||'#F3EEF8')+'">'+(it.photo?'<img src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+(tag?'<span class="ktag">'+tag+'</span>':'')+(isLow(it)?'<span class="kdot">60일<br>최저가</span>':'')+'</a><button class="kput'+(S.fav[it.id]?' on':'')+'" data-put="'+it.id+'"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(S.fav[it.id]?'담았어요':'담기')+'</button><a href="#/p/'+it.id+'" class="kt"><span class="kn">'+esc(it.name)+'</span>'+(p>=1?'<s>'+won(avgN(it,30))+'</s>':'')+'<span class="kp">'+(p>=1?'<em>'+p+'%</em>':'')+won(now(it))+'</span>'+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'<span class="keco">'+esc(it.eco||it.cat)+'</span></a></div>'};
 const SORTS=[['추천순',null],['낮은 가격순',(a,b)=>now(a)-now(b)],['할인 큰 순',(a,b)=>now(a)/avgN(a,30)-now(b)/avgN(b,30)],['60일 최저가 먼저',(a,b)=>isLow(b)-isLow(a)]];
 const LISTV=(L,title)=>{const so=SORTS[window.SO||0];L=L.slice();if(so[1])L.sort(so[1]);
-  return '<div class="sh"><h3>'+title+'</h3></div><div class="cc">'+[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['최저가','🏷️']].map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+(c[0]==='전체'?'전체보기':c[0])+'</button>'}).join('')+'</div>'+
+  return '<div class="sh"><h3>'+title+'</h3></div><div class="cc">'+[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['먹거리','🍌'],['최저가','🏷️']].map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+(c[0]==='전체'?'전체보기':c[0])+'</button>'}).join('')+'</div>'+
   '<div class="lt"><span>총 '+L.length+'개</span><label class="so">'+'<select id="so" aria-label="정렬">'+SORTS.map((x,n)=>'<option value="'+n+'"'+(n===(window.SO||0)?' selected':'')+'>'+x[0]+'</option>').join('')+'</select></label></div>'+
   (L.length?'<div class="kg">'+L.map(it=>KC(it,'')).join('')+'</div>':'<div class="empty">찾는 상품이 없어요</div>')};
 const V={};
@@ -446,6 +446,7 @@ const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음']
  ['🫧 욕실',[['#/?c=욕실','🫧','욕실 전체'],['#/p/bamboo','🪥','대나무 칫솔'],['#/p/shampoo','🫧','고체 샴푸바']]],
  ['🧻 생활',[['#/?c=생활','🧻','생활 전체'],['#/p/tissue','🧻','재생지 화장지'],['#/p/tissue2','🧻','대나무 롤화장지'],['#/p/tissue3','🧻','롤화장지 24롤'],['#/p/ziplock','🥪','실리콘 지퍼백']]],
  ['🎒 외출',[['#/?c=외출','🎒','외출 전체'],['#/p/tumbler','☕','텀블러'],['#/p/straw','🥤','스테인리스 빨대'],['#/p/bag','👜','장바구니']]],
+ ['🍌 먹거리',[['#/?c=먹거리','🍌','먹거리 전체'],['#/p/banana','🍌','유기농 바나나']]],
  ['🏡 초록 집들이',[['#/feed','🏡','집들이 구경'],['#/write','📸','우리집 자랑하기'],['#/qna','❓','이주의 질문']]],
  ['🐢 초록바구니',[['#/about','🐢','초록바구니 소개'],['#/fav','💚','관심 바구니'],['#/add','➕','상품 등록 신청']]]];
 V.cats=()=>{const k=window.CK||0;return '<div class="ch"><b>카테고리</b><span class="seg2"><a class="on">장보기</a><a href="#/feed">집들이</a></span></div>'+
@@ -481,6 +482,7 @@ const ICN={
  '욕실':['<path d="M12 3.5s-6 6.4-6 10.3a6 6 0 0 0 12 0c0-3.9-6-10.3-6-10.3z"/><path d="M9.3 14.2a2.7 2.7 0 0 0 2.7 2.6"/>','#E1ECF0'],
  '생활':['<path d="M8 9.5h7l1 10.5H7z"/><path d="M10 9.5V6.5h4.5l3 2M11 6.5V4h3"/>','#ECE8DF'],
  '외출':['<path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>','#E6ECDF'],
+ '먹거리':['<path d="M12 8c-4 0-7 3-7 7s3 6 7 6 7-2 7-6-3-7-7-7z"/><path d="M12 8c0-2 1-4 3-5"/><path d="M12 8c-1.5-1.5-3.5-2-5-1.5"/>','#F3EEDB'],
  '최저가':['<path d="M4 6.5l6 6 4-4 6 6"/><path d="M20 10.5v4h-4"/>','#F4E3DD','#8E3B2E'],
  '크리스마스':['<path d="M12 3.5l4.2 6H13.6l4 5.8H6.4l4-5.8H7.8z"/><path d="M12 15.3V20"/>','#1F6B6B','#F3E6C8'],
  '초록 집들이':['<path d="M3.5 11L12 4.5l8.5 6.5"/><path d="M5.5 9.8V20h13V9.8"/><path d="M10 20v-5h4v5"/>','#EDE6DC'],
@@ -491,7 +493,7 @@ const ICN={
  '소개':['IMG','#F0EEE9']};
 const ICT=k=>{const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<img src="img/logo-tree.png" alt="" style="width:40px;height:40px;object-fit:contain">':IC(v[0],v[2])}};
 V.home=()=>{
-  const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['최저가','🏷️']];
+  const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['먹거리','🍌'],['최저가','🏷️']];
   const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);
   let L=D.items.filter(it=>(cat==='전체'||(cat==='최저가'?isLow(it):cat==='쿠팡'?!!it.url:it.cat===cat))&&(!q||it.name.includes(q)));
   const down=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));
