@@ -410,6 +410,9 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .alink{width:100%;background:none;border:0;color:#6B756F;font-size:14px;padding:12px;text-decoration:underline}
 .gtoast{position:fixed;left:50%;bottom:110px;transform:translate(-50%,20px);opacity:0;z-index:70;background:rgba(23,32,27,.92);color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;font-weight:600;transition:.25s;white-space:nowrap}.gtoast.on{opacity:1;transform:translate(-50%,0)}
 .tgp{display:block;font-size:11.5px;font-weight:700;color:#1F6B6B;margin-top:3px}.tgp.hit{color:#C0392B}.tgp.off{color:#A4AAA6;font-weight:500}
+.gvx{margin:6px 16px 4px;background:linear-gradient(150deg,#1F6B6B,#134A4C);color:#fff;border-radius:20px;padding:22px 20px}.gvx small{opacity:.8;font-size:14px}.gvx>b{display:block;font-size:36px;font-weight:800;margin:4px 0}.gvx span{display:inline-block;background:rgba(255,255,255,.16);border-radius:999px;padding:4px 10px;font-size:13px}.gvx p{margin-top:14px;font-size:14px;line-height:1.6;opacity:.92}
+.gsteps{padding:6px 16px}.gs{display:flex;gap:12px;padding:12px 0}.gs+.gs{border-top:1px solid #F0EEE9}.gs>i{flex:0 0 28px;height:28px;border-radius:50%;background:#ECEAE5;color:#999;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center}.gs.now>i{background:#1F6B6B;color:#fff}.gs.done>i{background:#2E8A86;color:#fff}.gs b{font-size:15px}.gs em{font-style:normal;font-size:12px;color:#1F6B6B;background:#E4EFEC;border-radius:6px;padding:2px 6px;margin-left:4px}.gs small{display:block;color:#8A918C;font-size:13px;margin-top:2px}.gs .bar{margin-top:8px}.gs>div{flex:1}
+.mys{display:flex;margin-top:10px}.mys>div{flex:1;text-align:center}.mys>div+div{border-left:1px solid #F0EEE9}.mys b{display:block;font-size:24px;color:#1F6B6B}.mys small{color:#8A918C;font-size:12px;line-height:1.4}
 </style>
 </head>
 <body>
@@ -500,15 +503,16 @@ V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
     else{const L=ch==='전체'?on:ch==='60일 최저가'?low:ch==='가격 하락'?down:h;body+='<div class="g3">'+(L.map(it=>MINI(it,isLow(it))).join('')||'<div class="empty" style="grid-column:1/-1">해당하는 상품이 없어요</div>')+'</div>'}
     body+='<div class="fb" id="fb"><span>요즘 받는 알림,<br>어떠세요?</span><button data-fb="1">👍 괜찮아요</button><button data-fb="0">👎 불편해요</button></div>'}
   return '<div class="ph2"><b>알림 내역</b></div><div class="ctab"><a class="'+(tb==='price'?'on':'')+'" data-at="price">가격 알림</a><a class="'+(tb==='notice'?'on':'')+'" data-at="notice">공지사항</a></div>'+SAMPLE()+body+FOOT()};
-V.give=()=>{const g=D.give||{raised:0,goal:0};
+V.give=()=>{const g=D.give||{},R=g.raised||0,M=g.month||0,SL=g.sales,go=S.go||0,st=g.stage||1;
+  const steps=[['쿠팡 최종 승인','Greeny를 거친 누적 판매 15만 원'],['첫 정산','쿠팡 수수료가 처음 들어와요'],['첫 기부','수수료 일부를 환경단체에 보내요']];
   return '<div class="ph2"><b>기부</b></div>'+
-  '<div class="gv"><div class="gvh"><span>🛒</span><span>🪙</span><span>🐢</span><span>🌊</span></div><p class="gt">초록바구니 통해 <em>쇼핑</em>하면<br>수수료 일부가 <b>환경단체</b>로 가요.</p><a class="pbtn" href="#/about">어떻게 기부되나요?</a><div class="gvart">🌏</div></div>'+
-  '<h3 class="gh3">기부 현황</h3><p class="gsub">숫자는 실제로 모인 금액만 적어요</p>'+
-  '<div class="abox"><div class="gr"><b>올해 모인 수수료</b><em>'+won(g.raised)+'</em></div><div class="bar"><i style="width:'+(g.goal?Math.min(100,g.raised/g.goal*100):0)+'%"></i></div><small class="gnote">쿠팡 파트너스 승인 뒤부터 쌓여요. 아직 시작 전이에요.</small></div>'+
-  '<div class="abox"><div class="gr"><b>기부처</b><em style="color:#999">정하는 중</em></div><p class="gnote" style="margin-top:6px">하천·바다 쓰레기를 줄이는 환경단체에 보낼 계획이에요. 정해지면 공지사항에 올릴게요.</p></div>'+
-  '<div class="abox"><b>나의 초록 기록</b><table class="ledg"><tr><td>관심 바구니에 담은 상품</td><td><b>'+Object.keys(S.fav).length+'개</b></td></tr><tr><td>가격 알림 켠 상품</td><td><b>'+Object.values(S.alarm).filter(a=>a&&a.on).length+'개</b></td></tr></table><small class="gnote" style="margin-top:6px">이 휴대폰에만 저장돼요. 플라스틱을 얼마나 줄였는지 보여 주는 리포트는 실제 구매 기록을 받을 수 있게 되면 만들게요.</small></div>'+
+  '<div class="gvx"><small>Greeny로 모인 기부금</small><b>'+won(R)+'</b><span>'+(M?'이번 달 +'+won(M):'아직 첫 정산 전이에요')+'</span><p>Greeny를 거쳐 쿠팡에서 사면<br>수수료 일부가 환경단체로 가요. 사는 가격은 똑같아요.</p></div>'+
+  '<h3 class="gh3">기부까지 남은 단계</h3><p class="gsub">실제로 확인된 숫자만 적어요</p>'+
+  '<div class="abox gsteps">'+steps.map((x,n)=>{const k=n+1,c=k<st?'done':k===st?'now':'';return '<div class="gs '+c+'"><i>'+(k<st?'✓':k)+'</i><div><b>'+x[0]+(k===st?' <em>진행 중</em>':'')+'</b><small>'+x[1]+'</small>'+(k===1&&k===st?'<div class="bar"><i style="width:'+(SL?Math.min(100,SL/1500):0)+'%"></i></div><small class="gnote">'+(SL!=null?'지금 '+won(SL)+' / 150,000원':'판매 금액은 쿠팡 파트너스 리포트를 확인해서 올려요')+'</small>':'')+'</div></div>'}).join('')+'</div>'+
+  '<div class="abox"><b>나의 Greeny 기록</b><div class="mys"><div><b>'+go+'</b><small>Greeny에서<br>쿠팡으로 간 횟수</small></div><div><b>'+Object.keys(S.fav).length+'</b><small>관심 상품</small></div><div><b>'+Object.values(S.alarm).filter(a=>a&&a.on).length+'</b><small>가격 알림</small></div></div><small class="gnote" style="margin-top:8px;display:block">이 휴대폰에만 저장돼요. 실제로 샀는지는 Greeny가 알 수 없어서, 쿠팡으로 넘어간 횟수만 세요.</small></div>'+
   '<div class="abox"><b>월별 기부 내역 공개</b>'+((g.log&&g.log.length)?'<table class="ledg">'+g.log.map(l=>'<tr><td>'+esc(l.m)+' · '+esc(l.to||'')+'</td><td><b>'+won(l.v)+'</b></td></tr>').join('')+'</table>':'<p class="gnote" style="margin-top:6px">첫 정산이 끝나면 매달 받은 수수료, 뺀 세금, 기부한 곳과 금액을 여기에 올려요.</p>')+'</div>'+
-  '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>마음에 드는 상품의 「담기」나 「쿠팡 최저가 확인하기」를 눌러요</li><li>쿠팡에서 평소처럼 사요 (값은 똑같아요)</li><li>쿠팡이 주는 수수료 일부가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
+  '<div class="abox"><div class="gr"><b>기부처</b><em style="color:#999">정하는 중</em></div><p class="gnote" style="margin-top:6px">하천·바다 쓰레기를 줄이는 환경단체에 보낼 계획이에요. 정해지면 여기에 올릴게요.</p></div>'+
+  '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>Greeny에서 상품을 골라 「쿠팡에서 구매하러 가기」를 눌러요</li><li>쿠팡에서 평소처럼 사요. 24시간 안에 산 다른 상품도 함께 쳐요</li><li>쿠팡이 주는 수수료 일부가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
 
 const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','이름 새긴 텀블러']]],
  ['🏷️ 최저가',[['#/sale','📉','평소보다 싼 상품'],['#/low','🔔','이 가격이면 살 만해요'],['#/?c=최저가','🏷️','60일 최저가']]],
@@ -663,6 +667,7 @@ V.about=()=>head('소개')+'<div class="card" style="text-align:center;padding:1
   '<div class="card"><a class="btn ghost" href="#/add">➕ 쿠팡 상품 추천 신청하기</a></div>'+'<p style="text-align:center;margin:6px 0 14px"><a href="#/admin" class="note" style="text-decoration:underline">가격 입력 (관리자)</a></p>'+FOOT();
 const FOOT=()=>'<footer>초록바구니 · 친환경 최저가 취미 프로젝트<br>이 앱은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</footer>';
 
+document.addEventListener('click',e=>{const a=e.target.closest('a[rel~="sponsored"]');if(a){S.go=(S.go||0)+1;save()}},true);
 function toast(t){const o=document.querySelector('.gtoast');if(o)o.remove();const d=document.createElement('div');d.className='gtoast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.classList.add('on'),10);setTimeout(()=>{d.classList.remove('on');setTimeout(()=>d.remove(),300)},2600)}
 function alertSheet(id){const it=D.items.find(x=>x.id===id);if(!it)return;const n=now(it),r=x=>Math.floor(x/10)*10,lo=Math.min(...it.hist.map(x=>x[1]));
  const O=[['조금이라도 내리면',n-10],['5% 내리면',r(n*.95)],['10% 내리면',r(n*.9)]];if(lo<n)O.push(['역대 최저가 '+won(lo)+' 이하',lo]);

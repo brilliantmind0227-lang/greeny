@@ -17673,5 +17673,12 @@
    "bg": "#EEEDE8",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/a9b351842a9e3bf1a6d41e3f7da78e07@2x.jpg"
   }
- ]
+ ],
+ "give": {
+  "raised": 0,
+  "month": 0,
+  "sales": null,
+  "stage": 1,
+  "log": []
+ }
 }
