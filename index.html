@@ -362,6 +362,9 @@ img[src*="coupangcdn"]{object-fit:contain!important;background:#fff!important}
 .cpimg[class*=" bg-"]{isolation:isolate;filter:contrast(1.08) saturate(1.15) brightness(1.02)}
 .cpimg[class*=" bg-"] img{filter:none!important;-webkit-clip-path:inset(13% 2% 38% 2%);will-change:auto}
 .aib{position:absolute;right:8px;bottom:8px;z-index:2;font-size:10.5px;font-weight:700;color:#fff;background:rgba(0,0,0,.42);padding:2px 7px;border-radius:999px}
+/* 쿠팡 상품 사진: 필터·비네팅 없이 흰 바탕 그대로 깔끔하게 */
+.cpimg img{filter:none!important}.cpimg::after,.kph:has(.cpimg)::after,.pi .ph:has(.cpimg)::after,.mph:has(.cpimg)::after,.dimg:has(.cpimg)::after{display:none!important}
+.kph:has(.cpimg),.dimg:has(.cpimg){background:#fff!important;box-shadow:inset 0 0 0 1px #ECE9E3}
 </style>
 </head>
 <body>
@@ -382,7 +385,7 @@ const PAL={'#6C4FD8':'#1F6B6B','#5F0F8E':'#1F6B6B','#8E6CF0':'#2E8A86','#4F36B8'
 const TAGI='<svg class="tgi" viewBox="0 0 24 24" width="1.05em" height="1.05em" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 9.5v5M8 12.5l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const LEAF='<svg class="lf" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15zM5 19l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 /* 분야별 상품 배경 (나노바나나 배경을 받으면 img/bg/ 파일만 바꾸면 돼요) */
-const BGC={'주방':'wood','욕실':'stone','생활':'linen','먹거리':'linen','외출':'concrete'};
+const BGC={}; /* 배경 합성은 잠시 끔 — 흰 바탕 상품 사진만 깔끔하게. 다시 켜려면 {'주방':'wood','욕실':'stone','생활':'linen','먹거리':'linen','외출':'concrete'} */
 const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/<img([^>]*?src="([^"]*coupangcdn[^"]*)"[^>]*)>/g,(m,at,src)=>{const it=D.items.find(i=>i.photo===src),c=it&&BGC[it.cat];return '<span class="cpimg'+(c?' bg-'+c:'')+'"><img'+at+'></span>'}).replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
 document.querySelectorAll('style').forEach(st=>st.textContent=RC(st.textContent));
 const $=s=>document.querySelector(s),won=n=>Number(n).toLocaleString('ko-KR')+'원';
