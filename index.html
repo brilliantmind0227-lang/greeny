@@ -531,7 +531,7 @@ function openMenu(){if($('#dr'))return;const g=(t,a)=>'<p class="lb">'+t+'</p><d
   const close=()=>{d.classList.remove('show');setTimeout(()=>d.remove(),250)};
   d.onclick=e=>{const a=e.target.closest('a');if(e.target===d||e.target.closest('.x'))return close();if(a){if(a.dataset.cat){cat=a.dataset.cat;window.QQ='';if(location.hash==='#/'||location.hash===''){render()}}close()}};
   document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('show'))}
-document.addEventListener('click',e=>{if(e.target.closest('#menuBtn'))openMenu()});
+document.addEventListener('click',e=>{if(e.target.closest('#menuBtn'))openMenu();const h=e.target.closest('a[href="#/"]');if(h&&!h.dataset.cat&&(cat!=='전체'||window.QQ)){cat='전체';window.QQ='';if(location.hash==='#/'||location.hash===''){e.preventDefault();render()}}});
 function render(){const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
   const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):(V[r]||V.home)();const keep=window.__keepScroll;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');if(!keep)window.scrollTo(0,0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
