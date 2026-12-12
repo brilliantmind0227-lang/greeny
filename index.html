@@ -509,9 +509,9 @@ V.cats=()=>{const k=window.CK||0;return '<div class="ch"><b>카테고리</b><spa
 
 let DIP=null;const ISIOS=/iphone|ipad|ipod/i.test(navigator.userAgent),STANDALONE=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();DIP=e;if((location.hash||'#/')==='#/')render()});
-addEventListener('appinstalled',()=>{DIP=null;try{localStorage.setItem('greeny_inst_x','1')}catch(e){}render()});
+addEventListener('appinstalled',()=>{DIP=null;try{localStorage.setItem('greeny_inst_ok','1')}catch(e){}render()});
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js')}catch(e){}
-const INSTALLBAR=()=>{let x=0;try{x=localStorage.getItem('greeny_inst_x')}catch(e){}if(STANDALONE()||x)return '';
+const INSTALLBAR=()=>{let x=0;try{x=sessionStorage.getItem('greeny_inst_x')||localStorage.getItem('greeny_inst_ok')}catch(e){}if(STANDALONE()||x)return '';
  return '<div class="inst"><img src="img/icon-192.png" alt=""><span><b>Greeny 앱으로 더 편하게</b><small>'+(ISKAKAO?'카카오톡에서 열었어요 · 설치 방법 보기':'홈 화면에 추가하면 앱처럼 바로 열려요')+'</small></span><button class="ib" data-inst type="button">앱 설치</button><button class="ix" data-inst-x type="button" aria-label="닫기">×</button></div>'};
 const ISKAKAO=/KAKAOTALK/i.test(navigator.userAgent),ISAND=/android/i.test(navigator.userAgent);
 const openExternal=()=>{const u=location.href.split('#')[0];if(ISAND&&ISKAKAO){location.href='intent://'+u.replace(/^https?:\/\//,'')+'#Intent;scheme=https;package=com.android.chrome;end';setTimeout(()=>{location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(u)},800)}else location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(u)};
@@ -680,7 +680,7 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
   document.querySelectorAll('[data-ac]').forEach(b=>b.onclick=()=>{window.AC=b.dataset.ac;render()});document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>{window.AT=b.dataset.at;render()});document.querySelectorAll('[data-fb]').forEach(b=>b.onclick=()=>{$('#fb').innerHTML='<span>고마워요! 더 좋은 알림을 만들게요</span>'});document.querySelectorAll('[data-vw]').forEach(b=>b.onclick=()=>{window.VW=b.dataset.vw;render()});
   const so=$('#so');if(so)so.onchange=()=>{window.SO=+so.value;const y=window.scrollY;render();window.scrollTo(0,y)};
   document.querySelectorAll('[data-rk]').forEach(b=>b.onclick=()=>{window.RK=b.dataset.rk;const y=window.scrollY;render();window.scrollTo(0,y)});
-  document.querySelectorAll('[data-inst]').forEach(b=>b.onclick=async()=>{if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null}else installSheet()});document.querySelectorAll('[data-inst-x]').forEach(b=>b.onclick=()=>{try{localStorage.setItem('greeny_inst_x','1')}catch(e){}const y=scrollY;render();scrollTo(0,y)});
+  document.querySelectorAll('[data-inst]').forEach(b=>b.onclick=async()=>{if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null}else installSheet()});document.querySelectorAll('[data-inst-x]').forEach(b=>b.onclick=()=>{try{sessionStorage.setItem('greeny_inst_x','1')}catch(e){}const y=scrollY;render();scrollTo(0,y)});
   document.querySelectorAll('[data-sf]').forEach(b=>b.onchange=()=>{window.SF=Object.assign({},window.SF,{[b.dataset.sf]:b.checked});const y=scrollY;render();scrollTo(0,y)});const sso=$('#sso');if(sso)sso.onchange=()=>{window.SSO=+sso.value;const y=scrollY;render();scrollTo(0,y)};
   document.querySelectorAll('[data-kw]').forEach(b=>b.onclick=()=>{window.QQ=b.dataset.kw;render()});if(r==='search'&&!window.QQ){setTimeout(()=>{const i=$('#qq');i&&i.focus()},50)}
   const qq=$('#qq');if(qq){qq.oninput=()=>{window.QQ=qq.value;if(r!=='home'&&r!=='search'){location.hash='#/search';return}clearTimeout(window.QT);window.QT=setTimeout(()=>{render();const n=$('#qq');n.focus();n.setSelectionRange(n.value.length,n.value.length)},250)}}
