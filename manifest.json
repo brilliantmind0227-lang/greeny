@@ -1,0 +1,25 @@
+{
+ "name": "Greeny · 친환경 최저가",
+ "short_name": "Greeny",
+ "description": "친환경 살림템 최저가 알림 앱",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F0EEE9",
+ "theme_color": "#1F6B6B",
+ "lang": "ko",
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
