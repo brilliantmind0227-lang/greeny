@@ -3,11 +3,24 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: 제미나이로 상품 연출 사진 만들기
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          pip install -q pillow
+          python scripts/gen_photos.py
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "greeny-bot"; git config user.email "greeny-bot@users.noreply.github.com"
+            git add img/gen data/products.json && git commit -m "AI 연출 사진 생성 [skip ci]" && git push
+          fi
       - uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
