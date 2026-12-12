@@ -354,6 +354,10 @@ img[src*="coupangcdn"]{object-fit:contain!important;background:#fff!important}
 .kph::after,.cpimg::after,.dimg::after,.mph::after,.pi .ph::after,.pc .im::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;border-radius:inherit;
  background:radial-gradient(ellipse 85% 80% at 50% 42%,transparent 55%,rgba(28,18,8,.22) 100%),linear-gradient(165deg,rgba(255,196,120,.16) 0%,rgba(255,255,255,0) 45%,rgba(15,90,95,.14) 100%);mix-blend-mode:multiply}
 .pc .im{position:relative}.kph .ktag,.kph .kdot,.mph em,.pi .ph .rk,.pc .ex,.pc .by,.pc .bk,.bel{z-index:2}
+/* 분야별 배경 위에 상품 얹기 */
+.cpimg.bg-wood{background:url(img/bg/wood.jpg) center/cover}.cpimg.bg-stone{background:url(img/bg/stone.jpg) center/cover}.cpimg.bg-linen{background:url(img/bg/linen.jpg) center/cover}.cpimg.bg-concrete{background:url(img/bg/concrete.jpg) center/cover}
+.cpimg[class*=" bg-"] img{mix-blend-mode:multiply!important;background:transparent!important;width:calc(max(100cqw,100cqh) * .86)!important;clip-path:inset(13% 2% 38% 2%);transform:translate(-50%,-37.5%)!important}
+.cpimg[class*=" bg-"]::before{content:'';position:absolute;left:18%;right:18%;bottom:9%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(40,28,15,.28),rgba(40,28,15,0));filter:blur(2px)}
 </style>
 </head>
 <body>
@@ -373,7 +377,9 @@ const PAL={'#6C4FD8':'#1F6B6B','#5F0F8E':'#1F6B6B','#8E6CF0':'#2E8A86','#4F36B8'
  '#C8F560':'#E8DCC6','#B9F27C':'#E8DCC6','#FFF07A':'#E8DCC6','#3A3300':'#4A3B22','#C35BD9':'#B08A6A','#8D3BB5':'#7A5E45','RGBA(108,79,216':'rgba(31,107,107'};
 const TAGI='<svg class="tgi" viewBox="0 0 24 24" width="1.05em" height="1.05em" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 9.5v5M8 12.5l2 2 2-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const LEAF='<svg class="lf" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15zM5 19l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/<img([^>]*?coupangcdn[^>]*)>/g,'<span class="cpimg"><img$1></span>').replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
+/* 분야별 상품 배경 (나노바나나 배경을 받으면 img/bg/ 파일만 바꾸면 돼요) */
+const BGC={'주방':'wood','욕실':'stone','생활':'linen','먹거리':'linen','외출':'concrete'};
+const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/<img([^>]*?src="([^"]*coupangcdn[^"]*)"[^>]*)>/g,(m,at,src)=>{const it=D.items.find(i=>i.photo===src),c=it&&BGC[it.cat];return '<span class="cpimg'+(c?' bg-'+c:'')+'"><img'+at+'></span>'}).replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
 document.querySelectorAll('style').forEach(st=>st.textContent=RC(st.textContent));
 const $=s=>document.querySelector(s),won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
