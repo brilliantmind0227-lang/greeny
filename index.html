@@ -357,11 +357,11 @@ img[src*="coupangcdn"]{object-fit:contain!important;background:#fff!important}
 .pc .im{position:relative}.kph .ktag,.kph .kdot,.mph em,.pi .ph .rk,.pc .ex,.pc .by,.pc .bk,.bel{z-index:2}
 /* 분야별 배경 위에 상품 얹기 */
 .cpimg.bg-wood{background:url(img/bg/wood.jpg) center/cover}.cpimg.bg-stone{background:url(img/bg/stone.jpg) center/cover}.cpimg.bg-linen{background:url(img/bg/linen.jpg) center/cover}.cpimg.bg-concrete{background:url(img/bg/concrete.jpg) center/cover}
-.cpimg[class*=" bg-"] img{mix-blend-mode:multiply!important;background:transparent!important;width:calc(max(100cqw,100cqh) * .86)!important;clip-path:inset(13% 2% 38% 2%);transform:translate(-50%,-37.5%)!important}
+.cpimg[class*=" bg-"] img{mix-blend-mode:multiply!important;background:transparent!important;width:calc(max(100cqw,100cqh) * .86)!important;clip-path:inset(13% 7% 38% 7%);transform:translate(-50%,-37.5%)!important}
 .cpimg[class*=" bg-"]::before{content:'';position:absolute;left:18%;right:18%;bottom:9%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(40,28,15,.28),rgba(40,28,15,0));filter:blur(2px)}
 /* 사파리: 필터와 겹치기 효과를 같은 사진에 쓰면 사진이 사라지는 문제 피하기 */
 .cpimg[class*=" bg-"]{isolation:isolate;filter:contrast(1.08) saturate(1.15) brightness(1.02)}
-.cpimg[class*=" bg-"] img{filter:none!important;-webkit-clip-path:inset(13% 2% 38% 2%);will-change:auto}
+.cpimg[class*=" bg-"] img{filter:none!important;-webkit-clip-path:inset(13% 7% 38% 7%);will-change:auto}
 .aib{position:absolute;right:8px;bottom:8px;z-index:2;font-size:10.5px;font-weight:700;color:#fff;background:rgba(0,0,0,.42);padding:2px 7px;border-radius:999px}
 /* 쿠팡 상품 사진: 필터·비네팅 없이 흰 바탕 그대로 깔끔하게 */
 .cpimg img{filter:none!important}.cpimg::after,.kph:has(.cpimg)::after,.pi .ph:has(.cpimg)::after,.mph:has(.cpimg)::after,.dimg:has(.cpimg)::after{display:none!important}
@@ -497,8 +497,8 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .pnote blockquote svg{flex:none;margin-top:2px}.pnote blockquote p{margin:0;font-size:15px;line-height:1.55;color:#1E3A30;font-weight:600;word-break:keep-all}
 .pchk{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}.pchk li{display:flex;gap:6px;align-items:center;font-size:12.5px;color:#6B736D}.pchk svg{color:#1F6B6B;flex:none}
 .pdimg .cpimg{background:#fff}
-.pdimg .cpimg:not([class*=" bg-"]) img{clip-path:inset(12.5% 3% 37.5% 3%)!important;-webkit-clip-path:inset(12.5% 3% 37.5% 3%)!important}
-.pdimg .cpimg[class*=" bg-"] img{clip-path:inset(13% 4% 38% 4%)!important;-webkit-clip-path:inset(13% 4% 38% 4%)!important}
+.pdimg .cpimg:not([class*=" bg-"]) img{clip-path:inset(12.5% 7% 37.5% 7%)!important;-webkit-clip-path:inset(12.5% 7% 37.5% 7%)!important}
+.pdimg .cpimg[class*=" bg-"] img{clip-path:inset(13% 7% 38% 7%)!important;-webkit-clip-path:inset(13% 7% 38% 7%)!important}
 .pdimg{position:relative;background:#fff!important}
 .pdimg>.cpimg{position:absolute!important;inset:14%!important;width:auto!important;height:auto!important;background:#fff}
 .pdimg>img{position:absolute;inset:14%;width:72%!important;height:72%!important}
@@ -529,14 +529,17 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .khi img{background:#fff!important;object-fit:contain!important;padding:6px}
 .khi .kbx{position:absolute;display:block;overflow:hidden;background:#fff;border-radius:14px;box-shadow:0 12px 28px rgba(0,0,0,.16)}.khi .kbx.i1{border-radius:50%}.khi .kbx>img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;padding:6px;box-shadow:none!important;border:0!important;border-radius:0!important}
 .khi .kbx{background:transparent!important;box-shadow:none!important;border:0!important;overflow:visible}
-.khi .kbx .cpimg{background:transparent!important;container-type:normal}
-.khi .kbx img{mix-blend-mode:multiply;background:transparent!important;left:0!important;top:0!important;width:100%!important;height:100%!important;transform:none!important;object-fit:contain!important;padding:0!important;filter:drop-shadow(0 10px 14px rgba(0,0,0,.12))}
+.khi .kbx .cpimg{background:transparent!important}
+.khi .kbx img{mix-blend-mode:multiply;background:transparent!important;padding:0!important;filter:none!important}
+.khi .kbx .cpimg:not(.th) img{clip-path:inset(13% 7% 38% 7%)!important;-webkit-clip-path:inset(13% 7% 38% 7%)!important}
+.khi .kbx .cpimg.th img{left:0!important;top:0!important;width:100%!important;height:100%!important;transform:none!important;object-fit:contain!important}
 .khi .kbx.i1{border-radius:0!important}
 .khi .kbx.i0{width:170px!important;height:170px!important;bottom:56px!important}
 .khi .kbx.i1{width:120px!important;height:120px!important;right:170px!important}
 .cpimg.th{background:transparent!important}
 .cpimg.th img,.pdimg .cpimg.th img{clip-path:none!important;-webkit-clip-path:none!important;left:6%!important;top:6%!important;width:88%!important;height:88%!important;transform:none!important;object-fit:contain!important;mix-blend-mode:multiply;background:transparent!important;filter:none!important}
 .cpimg img{mix-blend-mode:multiply}
+.cpimg:not([class*=" bg-"]):not(.th) img{clip-path:inset(12.5% 7% 37.5% 7%)!important;-webkit-clip-path:inset(12.5% 7% 37.5% 7%)!important}
 </style>
 </head>
 <body>
@@ -1067,7 +1070,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797170139';
+const BUILD='1797170234';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
