@@ -59,7 +59,8 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/0258ddd3046cf2a06826c91e2167ff83@2x.jpg",
    "pick": 1,
    "real": true,
-   "wow": 5410
+   "wow": 5410,
+   "ship": "로켓배송"
   },
   {
    "id": "sugarwrap",
@@ -95,7 +96,8 @@
    "bg": "#F3E8DD",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/38adc4456defed525e3de00e560fba27@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "tissue",
@@ -148,7 +150,8 @@
    "ico": "🧻",
    "bg": "#F1EEF8",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/1e0b10be2df9a502acb68058e4d5477e@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "tissue4",
@@ -166,7 +169,8 @@
    "bg": "#F1EEF8",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/6b32cc2cca986132ad73d25922feacdd@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "shampoo",
@@ -184,7 +188,8 @@
    "bg": "#E3F1FA",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/c5bd81ab4f9f632b7d2ae36c44ec0403@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "banana",
@@ -203,7 +208,8 @@
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/43a987c203f0f667d656680060f38ff0@2x.jpg",
    "pick": 1,
    "pw": "유기농 인증을 받은 바나나예요",
-   "real": true
+   "real": true,
+   "ship": "로켓프레시"
   },
   {
    "id": "pasta",
@@ -593,7 +599,8 @@
    "bg": "#F5E1DC",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/de038001c9f29341299ab7af358c3e2a@2x.jpg",
    "real": true,
-   "wow": 20890
+   "wow": 20890,
+   "ship": "로켓프레시"
   },
   {
    "id": "xcard",
@@ -1373,7 +1380,8 @@
    "bg": "#EFE9DD",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "판매자로켓"
   },
   {
    "id": "shampoo2",
@@ -1409,7 +1417,8 @@
    "bg": "#EAF2E6",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/e16c10a97b54151757f92b783596af1a@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "gladwrap",
@@ -1799,7 +1808,8 @@
    "bg": "#FFF4D6",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/b2339169ba9c8f8f5c68a39fee570ac8@2x.jpg",
    "real": true,
-   "wow": 6030
+   "wow": 6030,
+   "ship": "로켓배송"
   },
   {
    "id": "calcium",
@@ -1816,7 +1826,8 @@
    "ico": "🥬",
    "bg": "#EAF3E3",
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/8130bf16ec5e05b813e980985b56e130@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "bleachcap",
@@ -1851,7 +1862,8 @@
    "bg": "#F3EEE4",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/cd7604a5eac2b4b4c5a0ad3d61c958c3@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "hellogreen",
@@ -2278,7 +2290,8 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/8c125958065951ff793b0dcc45828811@2x.jpg",
    "pick": 1,
    "real": true,
-   "wow": 7770
+   "wow": 7770,
+   "ship": "로켓배송"
   },
   {
    "id": "ecoverwool",
@@ -2316,7 +2329,8 @@
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/66c921d9cc035e1126cf1941c45aee44@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "ecoverbath",
@@ -2335,7 +2349,8 @@
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "판매자배송"
   },
   {
    "id": "ecoverrinse",
@@ -2354,7 +2369,8 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "ecovergift",
@@ -2373,7 +2389,8 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/0846187f2f384be934ce8f34e57a7dd9@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "nellie",
@@ -2503,7 +2520,8 @@
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/fb12c0f8499f38853ced58c9bba04fdd@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓프레시"
   },
   {
    "id": "froschkc",
@@ -2522,7 +2540,8 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7bbad916b83f389562d56a948db1fc09@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "froschmini",
@@ -2541,7 +2560,8 @@
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/941d286fb22effd7a64c9e5f709c5235@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓프레시"
   },
   {
    "id": "froschbath",
@@ -2560,7 +2580,8 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "avedahw",
@@ -2577,7 +2598,8 @@
    "ico": "🧴",
    "bg": "#EEE8E0",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/7af5836d93da491a8b06bab122da62f3@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "lushbar",
@@ -2966,7 +2988,8 @@
    "ico": "🧴",
    "bg": "#EEF0E6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/8781a64694fac218327df5f92d94cc45@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "melixir",
@@ -2983,7 +3006,8 @@
    "ico": "💄",
    "bg": "#F4E3DD",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7ae9aa0c0dd98f94b2399602541d75ed@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "methoddish",
@@ -3003,7 +3027,8 @@
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
    "real": true,
-   "wow": 15130
+   "wow": 15130,
+   "ship": "로켓프레시"
   },
   {
    "id": "ecodoodw",
@@ -3056,7 +3081,8 @@
    "ico": "💧",
    "bg": "#EEE8E0",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/a12739afe2a4b660219552c3ac0d7708@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "briochin",
@@ -3381,7 +3407,8 @@
    "bg": "#E6F0EE",
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/27d1408ff28c521581210c1afa824d2c@2x.jpg",
    "pick": 1,
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "aromatica",
@@ -3730,7 +3757,8 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/14ca5bb9ce246c162274215d9017e323@2x.jpg",
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": true
+   "real": true,
+   "ship": "로켓배송"
   },
   {
    "id": "ecodootoilet",
@@ -3877,7 +3905,8 @@
    "ico": "🛁",
    "bg": "#E4EEF2",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/61883963f4dc1934be1628e699ccab83@2x.jpg",
-   "real": true
+   "real": true,
+   "ship": "판매자배송"
   },
   {
    "id": "x3",
