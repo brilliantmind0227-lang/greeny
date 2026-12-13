@@ -113,7 +113,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
   const pts=v.length>1?v.map((x,i)=>(i/(v.length-1)*300).toFixed(1)+','+(40-(mx===mn?20:(x-mn)/(mx-mn)*32+4)).toFixed(1)).join(' '):'0,20 300,20';
   return '<a class="pc" href="/?app=1#/p/'+it.id+'"><span class="ph"><img src="'+esc(it.photo)+'" alt="" referrerpolicy="unsafe-url" loading="lazy"></span><b>'+esc(it.name)+'</b><span class="pr">'+won(n)+'</span><svg viewBox="0 0 300 44" preserveAspectRatio="none"><polyline points="'+pts+'" fill="none" stroke="#1F6B6B" stroke-width="2.5"/></svg><span class="bd">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</span></a>'}).join('');
  const cats=new Set(d.items.map(i=>i.cat));
- document.getElementById('nums').innerHTML=[[d.items.length+'개','등록 상품'],[R.length+'개','실제 쿠팡가 기록'],[cats.size+'개','생활 분야'],[(d.videos||[]).length+'편','영상 속 그 제품']].map(x=>'<div class="n"><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('');
+ document.getElementById('nums').innerHTML=[[d.items.length+'개','등록 상품'],[R.length+'개','실제 쿠팡가 기록'],[cats.size+'개','생활 분야'],[((n=>n?n+'편':'준비 중')((d.videos||[]).filter(v=>(v.items||[]).length).length)),'영상 속 그 제품']].map(x=>'<div class="n"><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('');
 }).catch(()=>{});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
