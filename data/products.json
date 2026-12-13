@@ -1812,7 +1812,10 @@
    "real": true,
    "wow": 6030,
    "ship": "로켓배송",
-   "src": "https://www.costco.co.kr/HomeKitchen/p/654932"
+   "src": "https://www.costco.co.kr/HomeKitchen/p/654932",
+   "cert": [
+    "환경부 환경표지"
+   ]
   },
   {
    "id": "calcium",
@@ -2275,7 +2278,10 @@
    "ico": "🫧",
    "bg": "#EEF2E4",
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/3ad47668880b31aa2581d06530b2c527@2x.jpg",
-   "src": "https://www.costco.co.kr/HomeKitchen/p/654932"
+   "src": "https://www.costco.co.kr/HomeKitchen/p/654932",
+   "cert": [
+    "환경부 환경표지"
+   ]
   },
   {
    "id": "lovemere",
@@ -5233,7 +5239,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b2",
@@ -5253,7 +5263,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b3",
@@ -5273,7 +5287,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b4",
@@ -5293,7 +5311,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b5",
@@ -5313,7 +5335,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b6",
@@ -5333,7 +5359,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b7",
@@ -5353,7 +5383,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b8",
@@ -5373,7 +5407,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b9",
@@ -5393,7 +5431,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b10",
@@ -5603,7 +5645,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b21",
@@ -5623,7 +5669,11 @@
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cert": [
+    "USDA 유기농 원료",
+    "Fair for Life 공정무역 원료"
+   ]
   },
   {
    "id": "b22",
@@ -9162,6 +9212,145 @@
   "log": []
  },
  "videos": [
+  {
+   "id": "ABKDu00_4ds",
+   "ch": "꿀주부 Honeyjubu",
+   "title": "일회용품 줄일 수 있는 현명한 방법 · 제로웨이스트 루틴",
+   "items": [
+    {
+     "t": 171,
+     "name": "대나무·스테인리스 차거름망",
+     "where": "티백 대신",
+     "same": false
+    },
+    {
+     "t": 273,
+     "name": "행주 (키친타올 대신)",
+     "where": "주방",
+     "same": false,
+     "p": "l20"
+    },
+    {
+     "t": 417,
+     "name": "소프넛 (설거지)",
+     "where": "주방",
+     "same": false
+    },
+    {
+     "t": 499,
+     "name": "베이킹소다",
+     "where": "청소",
+     "same": false,
+     "p": "x23"
+    },
+    {
+     "t": 670,
+     "name": "재사용 커피 필터",
+     "where": "주방",
+     "same": false
+    },
+    {
+     "t": 761,
+     "name": "삼베·천연 수세미",
+     "where": "주방",
+     "same": false,
+     "p": "l13"
+    }
+   ]
+  },
+  {
+   "id": "SJpCV0Gh75k",
+   "ch": "꿀주부 Honeyjubu",
+   "title": "일회용품 대신 쓰는 일상 속 물건들 · 밀랍랩·소창행주",
+   "items": [
+    {
+     "t": 35,
+     "name": "밀랍랩 (직접 만들기)",
+     "where": "일회용 랩 대신",
+     "same": false,
+     "p": "sugarwrap"
+    },
+    {
+     "t": 365,
+     "name": "실리콘 뚜껑·지퍼백",
+     "where": "비닐 지퍼백 대신",
+     "same": false,
+     "p": "plabag"
+    },
+    {
+     "t": 409,
+     "name": "무형광 소창행주",
+     "where": "주방",
+     "same": false,
+     "p": "l20"
+    },
+    {
+     "t": 508,
+     "name": "장바구니",
+     "where": "장보기",
+     "same": false,
+     "p": "ecobag"
+    },
+    {
+     "t": 575,
+     "name": "소프넛 (설거지)",
+     "where": "주방",
+     "same": false
+    }
+   ]
+  },
+  {
+   "id": "S6XPW1S0aZQ",
+   "ch": "꿀주부 Honeyjubu",
+   "title": "일회용품 함께 줄여요 · 제로웨이스트 매장 다녀온 날",
+   "items": [
+    {
+     "t": 131,
+     "name": "구연산 (물때 청소)",
+     "where": "주방·욕실",
+     "same": false
+    },
+    {
+     "t": 296,
+     "name": "머리 감는 비누 (샴푸바)",
+     "where": "욕실",
+     "same": false,
+     "p": "shampoo"
+    },
+    {
+     "t": 304,
+     "name": "식물성 치실",
+     "where": "욕실",
+     "same": false
+    },
+    {
+     "t": 322,
+     "name": "행주",
+     "where": "주방",
+     "same": false,
+     "p": "n49"
+    },
+    {
+     "t": 330,
+     "name": "종이 박스 테이프",
+     "where": "생활",
+     "same": false
+    },
+    {
+     "t": 338,
+     "name": "생분해 배변봉투",
+     "where": "반려견",
+     "same": false
+    },
+    {
+     "t": 355,
+     "name": "천연수세미",
+     "where": "주방",
+     "same": false,
+     "p": "l9"
+    }
+   ]
+  },
   {
    "id": "1c_aLqfLIgA",
    "ch": "소비요정의 도시탐구",
