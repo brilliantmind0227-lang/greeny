@@ -522,6 +522,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .kwow{display:block;margin:2px 2px 0;font-size:11.5px;color:#2B5BB5;font-weight:700}
 .shp{font-size:11.5px;font-weight:800;letter-spacing:-.2px}.shp-r{color:#2F6FE4}.shp-f{color:#2E9B47}.shp-s{color:#E8712A}.shp-n{color:#8A918C}
 .pdtt>.shp{display:block;margin-top:4px}
+.pdsrc2{display:inline-block;margin-left:4px;font-size:12px;color:#1F6B6B!important;text-decoration:underline}
 </style>
 </head>
 <body>
@@ -827,7 +828,7 @@ V.qna=()=>head('질문')+TABS('qna')+sh2('이럴 땐 이런 물건','친환경 �
   '<div class="card" style="text-align:center"><b>궁금한 친환경 살림이 있나요?</b><p class="note" style="margin:4px 0 12px">질문을 보내 주면 골라서 답해요</p><button class="btn ghost" id="askq" type="button">✉️ 질문 보내기</button></div>'+FOOT();
 V.xmas=()=>head('크리스마스 친환경 선물',1)+SAMPLE()+'<p class="note" style="margin:4px 20px 0">포장 쓰레기가 적고, 받은 뒤에도 오래 쓰는 선물만 골랐어요.</p>'+sh2('🎄 초록바구니 <em>선물 추천</em>','매일 쓰는 물건이라 일회용품이 바로 줄어요')+'<div class="hs">'+['tumbler','ecovergift','bamboo','ecobag','shampoo','sugarstraw'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(bigCard).join('')+'</div>'+(()=>{const G=BRO(ONE(D.items.filter(it=>it.url&&/선물|답례품|기프트|틴케이스|\(틴|2종 세트|\+ 칫솔/.test(it.name)).sort(PREC)));return G.length?sh2('🎁 친환경 <em>선물세트</em>','상자를 열면 바로 쓰는 세트라 포장이 덜 버려져요')+'<div class="kr s3" style="padding:0 16px">'+G.map(it=>KC(it,'')).join('')+'</div>':''})()+'<div class="card"><b>🎁 포장도 초록으로</b><p class="note" style="margin-top:4px">비닐 포장지 대신 신문지·천(보자기)으로 싸면 포장 쓰레기가 확 줄어요.</p></div>'+FOOT();
 V.sale=()=>V.low();V._sale=()=>{const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);const L=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));return head('평소보다 싼 상품',1)+SAMPLE()+'<div class="list">'+(L.map(row).join('')||'<div class="empty">지금은 없어요</div>')+'</div>'+FOOT()};
-const BINFO={'닥터브로너스':['1948년 미국에서 시작한 캐스틸 솝 브랜드','유기농 · 공정무역 원료'],'넬리':['캐나다에서 시작한 소다 세탁세제 브랜드','세탁 · 생활세제'],'에코버':['벨기에 친환경 세제 브랜드','식물 유래 성분 · 리필'],'프로쉬':['독일 친환경 세제 브랜드','재활용 플라스틱 용기'],'메소드':['미국 친환경 세제 브랜드','생활세제'],'에코두':['프랑스 친환경 세제 브랜드','세탁 · 주방 · 욕실'],'톤28':['포장을 줄인 한국 고체 화장품 브랜드','고체 샴푸 · 종이 포장'],'동구밭':['고체 비누·세제를 만드는 한국 사회적기업','플라스틱 프리'],'아로마티카':['한국 비건 뷰티 브랜드','비건 · 재활용 용기'],'러쉬':['영국 핸드메이드 화장품 브랜드','고체 제품 · 포장 줄이기'],'아베다':['미국 식물성 헤어·뷰티 브랜드','헤어 · 바디'],'슈가버블':['한국 친환경 세제 브랜드','주방 · 세탁세제']};
+const BINFO={'닥터브로너스':['1948년 미국에서 시작한 캐스틸 솝 브랜드','유기농 · 공정무역 원료'],'넬리':['캐나다에서 시작한 소다 세탁세제 브랜드','세탁 · 생활세제'],'에코버':['벨기에 친환경 세제 브랜드','식물 유래 성분 · 리필'],'프로쉬':['독일 친환경 세제 브랜드','100% 재활용 플라스틱 병'],'메소드':['미국 친환경 세제 브랜드','재생 플라스틱 병 · 리필 파우치'],'에코두':['프랑스 친환경 세제 브랜드','자연유래 성분 · 세탁 · 주방 · 욕실'],'톤28':['포장을 줄인 한국 고체 화장품 브랜드','고체 샴푸 · 종이 포장'],'동구밭':['고체 비누·세제를 만드는 한국 사회적기업','플라스틱 프리'],'아로마티카':['한국 비건 뷰티 브랜드','비건 · 재활용 용기'],'러쉬':['영국 핸드메이드 화장품 브랜드','고체 제품 · 포장 줄이기'],'아베다':['미국 식물성 헤어·뷰티 브랜드','헤어 · 바디'],'슈가버블':['한국 친환경 세제 브랜드','환경부 환경표지 인증']};
 const BCARD=it=>{const bn=BRN(it.name);if(!bn)return '';const b=bn.b,n=D.items.filter(x=>{const y=BRN(x.name);return y&&y.b===b}).length,inf=BINFO[b];if(n<2&&!inf)return '';return '<a href="#/search" class="bcd" data-bq="'+esc(b)+'"><span class="bav">'+esc(b.slice(0,1))+'</span><span class="btx"><b>'+esc(b)+' ›</b>'+(inf?'<small>'+esc(inf[0])+'</small><i>'+esc(inf[1])+'</i>':'')+'</span><em>Greeny 상품 '+n+'개</em></a>'};
 const PNAV=(it,hasVar)=>'<div class="pnav">'+[['pg','가격 그래프'],hasVar?['po','다른 옵션']:null,['pe',it.pick?'그린픽 이유':'그린픽 대안'],it.pick?['ps','비슷한 상품']:null].filter(Boolean).map(x=>'<button type="button" data-sec="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>';
 const VERD=it=>{const h=it.hist.length,dp=h>1?dPct2(it):0,av=avgN(it,60),n=now(it);let t,c='';
@@ -854,7 +855,7 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alar
    '<div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
    (it.wow?'<p class="pdw"><span>와우 회원</span><b>'+won(it.wow)+'</b><small>쿠팡 와우 할인 · 기간 한정일 수 있어요</small></p>':'')+'<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':'예시 가격')+'</p>'+
    '<div class="pdbg">'+(AGO(it)>=7?'<span class="bdg ago">↘ '+AGO(it)+'일 만에 최저가</span>':isLow(it)?'<span class="bdg">60일 최저가</span>':'')+chg(it)+'</div></div>'+
-  '<dl class="pdt">'+ROW('친환경 포인트',it.pick&&why?esc(why):'')+ROW('구성',esc(VLB(it.name)))+ROW('분야',esc(it.cat+(sb?' · '+sb:'')))+ROW('공인 인증',it.cert&&it.cert.length?it.cert.map(c=>'<span class="pdc">'+esc(c)+'</span>').join(''):'<span class="pdm">판매 페이지에서 확인 중</span>')+ROW('판매처','쿠팡 <span class="pdm">· Greeny는 가격 흐름만 알려 줘요</span>')+ROW('배송',it.ship?SHIP(it)+(it.ship==='판매자배송'?' <span class="pdm">· 쿠팡이 아닌 판매자가 보내요</span>':''):'')+ROW('가격 확인',(day||'예시')+' <a href="#" data-wrong="'+id+'">정보가 달라요</a>')+'</dl>'+
+  '<dl class="pdt">'+ROW('친환경 포인트',it.pick&&why?esc(why)+(it.src?' <a class="pdsrc2" href="'+esc(it.src)+'" target="_blank" rel="noopener">근거 보기 ›</a>':''):'')+ROW('구성',esc(VLB(it.name)))+ROW('분야',esc(it.cat+(sb?' · '+sb:'')))+ROW('공인 인증',it.cert&&it.cert.length?it.cert.map(c=>'<span class="pdc">'+esc(c)+'</span>').join(''):'<span class="pdm">판매 페이지에서 확인 중</span>')+ROW('판매처','쿠팡 <span class="pdm">· Greeny는 가격 흐름만 알려 줘요</span>')+ROW('배송',it.ship?SHIP(it)+(it.ship==='판매자배송'?' <span class="pdm">· 쿠팡이 아닌 판매자가 보내요</span>':''):'')+ROW('가격 확인',(day||'예시')+' <a href="#" data-wrong="'+id+'">정보가 달라요</a>')+'</dl>'+
   BCARD(it)+'</section>'+
   '<nav class="pnav">'+[['pg','가격 흐름'],hasVar?['po','옵션']:null,['pe',it.pick?'Greeny 노트':'그린픽 대안'],it.pick?['ps','비슷한 상품']:null].filter(Boolean).map((x,n)=>'<button type="button" data-sec="'+x[0]+'"'+(n?'':' class="on"')+'>'+x[1]+'</button>').join('')+'</nav>'+
   '<section class="psec" id="pg"><h3>가격 흐름</h3><div class="ranges"><button data-r="30">1개월</button><button data-r="60">2개월</button><button data-r="90" class="on">3개월</button></div><div class="chartw" id="cw"></div><div class="csum" id="csum"></div>'+
@@ -1041,7 +1042,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797161737';
+const BUILD='1797162156';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});

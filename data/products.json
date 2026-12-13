@@ -139,7 +139,7 @@
    "id": "tissue3",
    "name": "바스틀리 토일렛 3겹 롤화장지 24롤(12롤×2)",
    "cat": "생활",
-   "eco": "3겹 롤화장지 · 친환경 인증 정보는 확인 중이에요",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqhOlBqJP2",
    "hist": [
     [
@@ -215,7 +215,7 @@
    "id": "pasta",
    "name": "청정원 비스크로제 파스타 소스 600g",
    "cat": "먹거리",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqlKnRclAi",
    "hist": [
     [
@@ -587,7 +587,7 @@
    "id": "beef",
    "name": "목우촌 국내산 소고기 등심 구이용 300g (냉장)",
    "cat": "먹거리",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqlMBvU0BM",
    "hist": [
     [
@@ -606,7 +606,7 @@
    "id": "xcard",
    "name": "홀마크 크리스마스 카드 4p 세트 (혼합색상)",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqlO6hrvA4",
    "hist": [
     [
@@ -978,7 +978,7 @@
    "id": "xcard2",
    "name": "홀마크 크리스마스 입체 카드 2개 (혼합색상)",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqlUvJ0azc",
    "hist": [
     [
@@ -1350,7 +1350,7 @@
    "id": "sugarstraw",
    "name": "슈가랩 사탕수수 빨대 (대) 200개입",
    "cat": "주방",
-   "eco": "사탕수수 원료로 만든 빨대예요 (인증 여부는 판매 페이지 기준으로 확인 중)",
+   "eco": "사탕수수 원료로 만든 빨대예요",
    "url": "https://link.coupang.com/a/jqmKmXMEi4",
    "hist": [
     [
@@ -1362,7 +1362,8 @@
    "bg": "#E8F1E4",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/974950935d4c39c8bf3de63d8292e442@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "pw": "사탕수수 원료로 만든 빨대예요"
   },
   {
    "id": "ecobag",
@@ -1405,7 +1406,7 @@
    "id": "plabag",
    "name": "그린내일 생분해 PLA 지퍼백 중(M) 50개입",
    "cat": "주방",
-   "eco": "옥수수 전분 등에서 얻는 PLA 소재 지퍼백이에요 (생분해 인증 여부는 판매 페이지 기준으로 확인 중)",
+   "eco": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요",
    "url": "https://link.coupang.com/a/jqmXS6uqiq",
    "hist": [
     [
@@ -1418,13 +1419,14 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/e16c10a97b54151757f92b783596af1a@2x.jpg",
    "pick": 1,
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "pw": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요"
   },
   {
    "id": "gladwrap",
    "name": "글래드 프레스앤씰 매직랩 점보형 43.4m",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqm1BkOEIm",
    "hist": [
     [
@@ -1796,7 +1798,7 @@
    "id": "sugarbubble",
    "name": "슈가버블 주방세제 레몬 크러쉬 2.5L",
    "cat": "주방",
-   "eco": "대용량이라 작은 통 여러 개보다 플라스틱 통이 덜 나와요 (친환경 인증 여부는 판매 페이지 기준으로 확인 중)",
+   "eco": "환경부 환경표지 인증을 받은 국내 친환경 세제예요",
    "url": "https://link.coupang.com/a/jqnaZnFAFE",
    "hist": [
     [
@@ -1809,13 +1811,14 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/b2339169ba9c8f8f5c68a39fee570ac8@2x.jpg",
    "real": true,
    "wow": 6030,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://www.costco.co.kr/HomeKitchen/p/654932"
   },
   {
    "id": "calcium",
    "name": "자연그램 칼슘파우더 과일채소 세정제 150g 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqndvtUJDo",
    "hist": [
     [
@@ -1833,7 +1836,7 @@
    "id": "bleachcap",
    "name": "라비킷 쏙터블 캡슐 표백제 30개입 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqnpPMa4R2",
    "hist": [
     [
@@ -1869,7 +1872,7 @@
    "id": "hellogreen",
    "name": "헬로그린 중성 무향 세탁세제 3L",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "제품 사진에 환경부 환경표지가 보여요",
    "url": "https://link.coupang.com/a/jqnuJXl8Uu",
    "hist": [
     [
@@ -1882,13 +1885,13 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/33a27484cf9af87c434a112cfdfb7b16@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "제품 사진에 환경부 친환경 표지가 보여요 (상세 인증 내용은 판매 페이지에서 확인 중)"
+   "pw": "제품 사진에 환경부 환경표지가 보여요"
   },
   {
    "id": "sosoeasy",
    "name": "소소이지 이지 캡슐 세제 그리너리 머스크 30개입 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqnwiTcPV6",
    "hist": [
     [
@@ -1905,7 +1908,7 @@
    "id": "sbwash",
    "name": "슈가버블 세탁세제 내추럴버블 3L 3개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "환경부 환경표지 인증을 받은 국내 친환경 세제예요",
    "url": "https://link.coupang.com/a/jqnxu55PKC",
    "hist": [
     [
@@ -2271,7 +2274,8 @@
    ],
    "ico": "🫧",
    "bg": "#EEF2E4",
-   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/3ad47668880b31aa2581d06530b2c527@2x.jpg"
+   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/3ad47668880b31aa2581d06530b2c527@2x.jpg",
+   "src": "https://www.costco.co.kr/HomeKitchen/p/654932"
   },
   {
    "id": "lovemere",
@@ -2297,7 +2301,7 @@
    "id": "ecoverwool",
    "name": "에코버 울세탁 세제 750ml 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "url": "https://link.coupang.com/a/jqnzDBj8Jo",
    "hist": [
     [
@@ -2310,13 +2314,14 @@
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/6b15d6d1402ffb4eb3722848beb6b63b@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
+   "src": "https://ecover.com/en/int/our-mission"
   },
   {
    "id": "ecoverdw",
    "name": "에코버 올인원 식기세척기 세제 타블렛 440g 4개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "url": "https://link.coupang.com/a/jqnBXfBI1k",
    "hist": [
     [
@@ -2328,15 +2333,16 @@
    "bg": "#E8F0EA",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/66c921d9cc035e1126cf1941c45aee44@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://ecover.com/en/int/our-mission"
   },
   {
    "id": "ecoverbath",
    "name": "에코버 욕실 클리너 500ml 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "url": "https://link.coupang.com/a/jqnDh233xk",
    "hist": [
     [
@@ -2348,15 +2354,16 @@
    "bg": "#E4EEF2",
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
-   "ship": "판매자배송"
+   "ship": "판매자배송",
+   "src": "https://ecover.com/en/int/our-mission"
   },
   {
    "id": "ecoverrinse",
    "name": "에코버 식기세척기 세제 린스 450ml",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "url": "https://link.coupang.com/a/jqnElNWyu4",
    "hist": [
     [
@@ -2368,15 +2375,16 @@
    "bg": "#E8F0EA",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://ecover.com/en/int/our-mission"
   },
   {
    "id": "ecovergift",
    "name": "에코버 올인원 식기세척기 세제 레몬만다린 선물박스 (틴케이스·고무장갑·가위)",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "url": "https://link.coupang.com/a/jqnGNbORum",
    "hist": [
     [
@@ -2388,15 +2396,16 @@
    "bg": "#F4EEDC",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/0846187f2f384be934ce8f34e57a7dd9@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://ecover.com/en/int/our-mission"
   },
   {
    "id": "nellie",
    "name": "넬리 세탁세제 1.5kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmcF78urI",
    "hist": [
     [
@@ -2413,13 +2422,14 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/785793dcba00da0e66b549b3f562586b@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "nellie200",
    "name": "넬리 200회 소다 분말세제 3.29kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrl3vwEnOm",
    "hist": [
     [
@@ -2436,13 +2446,14 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/9b88626ce943c179a5b185aefaee93e7@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "nellieoxy",
    "name": "넬리 산소 표백제 1kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmxKcNWeG",
    "hist": [
     [
@@ -2459,13 +2470,14 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/f930fec811af408e08f0a04bda11d0a5@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "nelliepaw",
    "name": "넬리 포우 펫 겸용 가루 세탁세제 1.6kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmLeTD2ku",
    "hist": [
     [
@@ -2477,14 +2489,15 @@
    "bg": "#EEEDE4",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/c8bf952dcf9b6a1bb8171ea07acacfff@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "real": 1,
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "nelliebaby",
    "name": "넬리 베이비 세탁세제 틴 1kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmBRY06vI",
    "hist": [
     [
@@ -2501,13 +2514,14 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/55b7b867b63ae04881772f3ae97295ee@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "froschdw",
    "name": "프로쉬 올인원 베이킹소다 식기세척기 세제 30p 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "url": "https://link.coupang.com/a/jqnOFEVklM",
    "hist": [
     [
@@ -2519,15 +2533,16 @@
    "bg": "#E8F0EA",
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/fb12c0f8499f38853ced58c9bba04fdd@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": true,
-   "ship": "로켓프레시"
+   "ship": "로켓프레시",
+   "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304"
   },
   {
    "id": "froschkc",
    "name": "프로쉬 다목적 키친클리너 300ml",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "url": "https://link.coupang.com/a/jqnP5qu4Ye",
    "hist": [
     [
@@ -2539,15 +2554,16 @@
    "bg": "#E8F0EA",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7bbad916b83f389562d56a948db1fc09@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304"
   },
   {
    "id": "froschmini",
    "name": "프로쉬 그린레몬 식기세척기 세제 미니 450g",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "url": "https://link.coupang.com/a/jqnRi9i3fF",
    "hist": [
     [
@@ -2559,15 +2575,16 @@
    "bg": "#F3F2DC",
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/941d286fb22effd7a64c9e5f709c5235@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": true,
-   "ship": "로켓프레시"
+   "ship": "로켓프레시",
+   "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304"
   },
   {
    "id": "froschbath",
    "name": "프로쉬 라벤더 욕실 클리너 500ml 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "url": "https://link.coupang.com/a/jqnS4ADRDw",
    "hist": [
     [
@@ -2579,15 +2596,16 @@
    "bg": "#ECE8F2",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304"
   },
   {
    "id": "avedahw",
    "name": "아베다 샴퓨어 핸드 워시 240ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqofzwkdSC",
    "hist": [
     [
@@ -2605,7 +2623,7 @@
    "id": "lushbar",
    "name": "러쉬 이치 피치 마사지 바 70g",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqohlA98ea",
    "hist": [
     [
@@ -2977,7 +2995,7 @@
    "id": "primera",
    "name": "프리메라 오가니언스 2종 세트",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqoiwuLtwi",
    "hist": [
     [
@@ -2995,7 +3013,7 @@
    "id": "melixir",
    "name": "멜릭서 립 버터 03 레드벨벳 3.9g",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqok6quL48",
    "hist": [
     [
@@ -3013,7 +3031,7 @@
    "id": "methoddish",
    "name": "메소드 레몬민트 주방세제 1L 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "재생 플라스틱 병을 쓰고, 리필 파우치는 새 병 3개를 사는 것보다 플라스틱을 80% 덜 써요",
    "url": "https://link.coupang.com/a/jqopClnbRk",
    "hist": [
     [
@@ -3025,16 +3043,17 @@
    "bg": "#EEF3DC",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/b918746800040446ad9e0e4ef5338e71@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "재생 플라스틱 병을 쓰고, 리필 파우치는 새 병 3개를 사는 것보다 플라스틱을 80% 덜 써요",
    "real": true,
    "wow": 15130,
-   "ship": "로켓프레시"
+   "ship": "로켓프레시",
+   "src": "https://www.officecrave.com/method-00735.html"
   },
   {
    "id": "ecodoodw",
    "name": "에코두 식기세척기 타블렛 세제 30정 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrjOOzUUWi",
    "hist": [
     [
@@ -3046,14 +3065,15 @@
    "bg": "#E8F0EA",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/13c26e4ae764ff7669223d1f89467afd@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "real": 1,
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "kishdish",
    "name": "키쉬 주방 앤 젖병세제 500ml 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqoCKsQjgy",
    "hist": [
     [
@@ -3070,7 +3090,7 @@
    "id": "avedahair",
    "name": "아베다 라이트 엘리먼츠 스무딩 플루이드 헤어에센스 100ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqoFLWpD9E",
    "hist": [
     [
@@ -3088,7 +3108,7 @@
    "id": "briochin",
    "name": "브리오신 사봉 느와르 다목적 세정제 750ml",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jqoIhXKum4",
    "hist": [
     [
@@ -3744,7 +3764,7 @@
    "id": "ecodoobath",
    "name": "에코두 욕실세정제 무향 500ml 3개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrd7LF9El2",
    "hist": [
     [
@@ -3756,15 +3776,16 @@
    "bg": "#E4EEF2",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/14ca5bb9ce246c162274215d9017e323@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "ecodootoilet",
    "name": "에코두 변기세정제 민트 750ml 3개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkNRh8kuq",
    "hist": [
     [
@@ -3776,14 +3797,15 @@
    "bg": "#E4EEF2",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/b1e356322938fe5c829f5d497d4e9f5f@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "real": 1,
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "ecodoobath1",
    "name": "에코두 욕실세정제 무향 500ml 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkezKGR2G",
    "hist": [
     [
@@ -3795,14 +3817,15 @@
    "bg": "#E4EEF2",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/50deaff3a9b5a2074b02c9c8cb2ed0a9@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "real": 1,
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "ecodoobath2",
    "name": "에코두 욕실세정제 무향 500ml 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkhc4OMFM",
    "hist": [
     [
@@ -3814,8 +3837,9 @@
    "bg": "#E4EEF2",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/82eefd941b3ea8b92cd6824b9e018641@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "real": 1,
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "ecodoorefill1",
@@ -3875,7 +3899,7 @@
    "id": "ecodootoilet1",
    "name": "에코두 변기세정제 민트 750ml 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkrkgYVsy",
    "hist": [
     [
@@ -3887,14 +3911,15 @@
    "bg": "#E4EEF2",
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
-   "real": 1
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "real": 1,
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "ecoblanc",
    "name": "에코블랑 아기욕조 욕실세정제 2100ml + 500ml 세트",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrefcAKvi8",
    "hist": [
     [
@@ -3912,7 +3937,7 @@
    "id": "x3",
    "name": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrk7qjsJ4K",
    "hist": [
     [
@@ -3925,13 +3950,14 @@
    "real": 1,
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/31d2e2b0c6cd5dda3b2313d5c2453aec@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x5",
    "name": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrka9x69am",
    "hist": [
     [
@@ -3944,13 +3970,14 @@
    "real": 1,
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/5cbf0ba5e070f466ed12a290ed2f9b78@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x7",
    "name": "아이리벳 식기세척기 액체 세제 + 식기세척기 린스 세트, 1L, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrnjjcTr3s",
    "hist": [
     [
@@ -3967,7 +3994,7 @@
    "id": "x11",
    "name": "에코두 주방세제 버베나, 1L, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrki7qysKG",
    "hist": [
     [
@@ -3980,13 +4007,14 @@
    "real": 1,
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/634b1de76cb3e1303df3d6f431981ea4@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x14",
    "name": "에코두 주방세제 버베나, 1L, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrklya9xGm",
    "hist": [
     [
@@ -3999,13 +4027,14 @@
    "real": 1,
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/fb5f0d8ad402d1b7aaec6af185317b10@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x15",
    "name": "에코두 네토안트 후르츠잇 레검즈 과일세척제, 1개, 750ml",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkn8JGYjA",
    "hist": [
     [
@@ -4018,13 +4047,14 @@
    "real": 1,
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/3507725758c09ec28a14d4ed2f750bde@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x17",
    "name": "에코두 세탁세제 센서티브 무향, 1개, 2L",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkpICbf8S",
    "hist": [
     [
@@ -4037,13 +4067,14 @@
    "real": 1,
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/767decdd6f0384e9f0f7c5740bf08e42@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x18",
    "name": "에코두 세탁세제 센서티브 무향, 2개, 2L",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkqzqUO9Q",
    "hist": [
     [
@@ -4056,13 +4087,14 @@
    "real": 1,
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/2e9ad1592cd7cad720d7c35c149c9de0@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x20",
    "name": "에코두 울세제 본품, 1개, 750ml",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkr3XRC3M",
    "hist": [
     [
@@ -4075,13 +4107,14 @@
    "real": 1,
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/e60c4d06d54c4ac1496f24c7435481f9@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x23",
    "name": "암앤해머 프리지앤프리저 베이킹소다, 396.8g, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrkuxRdUgC",
    "hist": [
     [
@@ -4098,7 +4131,7 @@
    "id": "x24",
    "name": "에코두 액상세탁세제 라벤다 본품, 2L, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkvN2B56O",
    "hist": [
     [
@@ -4111,13 +4144,14 @@
    "real": 1,
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/0f76d5312f24948d3b6ed910d4b86e61@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x26",
    "name": "에코두 중성 세탁세제 피치, 2L, 1개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkwO6Z7sW",
    "hist": [
     [
@@ -4130,13 +4164,14 @@
    "real": 1,
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/a92aec16efcf0e8eba95c65fe101751b@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x27",
    "name": "에코두 주방세제 무향, 1L, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkxDucybs",
    "hist": [
     [
@@ -4149,13 +4184,14 @@
    "real": 1,
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x28",
    "name": "에코두 식기세척기 린스, 500ml, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkynlApA4",
    "hist": [
     [
@@ -4168,13 +4204,14 @@
    "real": 1,
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/3dec74f997fed966930099407458c4b9@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x29",
    "name": "에코두 식기세척기 타블렛 세제 450g, 1개, 30정",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkzg89vr2",
    "hist": [
     [
@@ -4187,13 +4224,14 @@
    "real": 1,
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/dd88897cd5f91d1a7583cf254c55654f@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x30",
    "name": "에코두 젠틀 주방용 세제 리퀴드 버베나, 500ml, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkz2AxBng",
    "hist": [
     [
@@ -4206,13 +4244,14 @@
    "real": 1,
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/14ed9df40dd651367a6d1ea38c4de2d5@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x31",
    "name": "에코두 주방세제 라벤더, 1개, 1L",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkA8HA2uq",
    "hist": [
     [
@@ -4225,13 +4264,14 @@
    "real": 1,
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/2f066f469a04b507938ca752d6513f86@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x32",
    "name": "에코두 주방세제 민트, 1L, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkBUn1Si4",
    "hist": [
     [
@@ -4244,13 +4284,14 @@
    "real": 1,
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/fddfd9aadfedbdb8ffd36ac9cc6c39f0@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x33",
    "name": "에코두 섬유유연제 피치, 1L, 1개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkCGF6MjA",
    "hist": [
     [
@@ -4263,13 +4304,14 @@
    "real": 1,
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/14aa5287ccba6e15c43f870e17f57dcf@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x34",
    "name": "에코두 주방세제 무향, 1L, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkDto2Zzw",
    "hist": [
     [
@@ -4282,13 +4324,14 @@
    "real": 1,
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/406bdc87c222112d7f23b6310edc0272@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x35",
    "name": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkEf8k8tM",
    "hist": [
     [
@@ -4301,13 +4344,14 @@
    "real": 1,
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bc4cf4ab99a369d8f005c20a02bb96d7@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x36",
    "name": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 4개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkFlcQO6K",
    "hist": [
     [
@@ -4320,13 +4364,14 @@
    "real": 1,
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/e074cd5efe145dc27b8f89557853b05c@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x40",
    "name": "에코두 네토안트 후르츠잇 레검즈 과일세척제, 2개, 750ml",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkH6PDJ9g",
    "hist": [
     [
@@ -4339,13 +4384,14 @@
    "real": 1,
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/7f1da624b0fec0c9e8890651274e789f@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x42",
    "name": "에코두 식기세척기 린스, 500ml, 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkIMTtcLk",
    "hist": [
     [
@@ -4358,13 +4404,14 @@
    "real": 1,
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/605d8963a717e305288bdb9859e52db1@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x43",
    "name": "에코두 중성 세탁세제 피치, 2L, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkJAeyfyC",
    "hist": [
     [
@@ -4377,13 +4424,14 @@
    "real": 1,
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/d04c5fedc7bfc1eb31d916603edcd6bd@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x45",
    "name": "에코두 세탁세제 센서티브 무향, 3개, 2L",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkLGEyJPM",
    "hist": [
     [
@@ -4396,13 +4444,14 @@
    "real": 1,
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/16b6f6a07095ce1439e46a4b491e6653@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x47",
    "name": "에코두 섬유유연제 피치, 1L, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkM8MAIyy",
    "hist": [
     [
@@ -4415,13 +4464,14 @@
    "real": 1,
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/71debe72108bbe359d596affbb2e6f64@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x49",
    "name": "에코두 주방세제 버베나, 1L, 4개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkOH608L6",
    "hist": [
     [
@@ -4434,13 +4484,14 @@
    "real": 1,
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/2efb01f342bb40cc195c28ad1c738ae3@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x50",
    "name": "에코두 액상세탁세제 라벤다 본품, 2L, 3개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkPrwPW56",
    "hist": [
     [
@@ -4453,13 +4504,14 @@
    "real": 1,
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/aedc390dc547d01b07a3629dd613ae27@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x51",
    "name": "에코두 식기세척기 타블렛 세제 450g, 4개, 30정",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkQisaUJU",
    "hist": [
     [
@@ -4472,13 +4524,14 @@
    "real": 1,
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6446668f20f9375314623d00f06c76a2@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x52",
    "name": "에코두 식기세척기 타블렛 세제 450g, 3개, 30정",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkRvnQOWG",
    "hist": [
     [
@@ -4491,13 +4544,14 @@
    "real": 1,
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/70b7f2227e27efbd92204381ce87d647@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x53",
    "name": "에코두 로봇청소기 호환 바닥 청소세제, 1개, 1L",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkSnN2RH2",
    "hist": [
     [
@@ -4510,13 +4564,14 @@
    "real": 1,
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/e442a2e24cfc023acdbba6847f566224@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x56",
    "name": "에코두 젠틀 주방용 세제 리퀴드 버베나, 500ml, 12개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkULJVz52",
    "hist": [
     [
@@ -4529,13 +4584,14 @@
    "real": 1,
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/72cdf444869040f44a67982e76027368@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x57",
    "name": "에코두 욕실세정제 무향, 500ml, 20개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkVyCpLoa",
    "hist": [
     [
@@ -4548,13 +4604,14 @@
    "real": 1,
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/e31dc01c05c349b34c801c65161fea99@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x59",
    "name": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 5개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrkXjbyAeW",
    "hist": [
     [
@@ -4567,13 +4624,14 @@
    "real": 1,
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/43e15d1377c34b42a696152630198724@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x62",
    "name": "에코두 주방세제 민트, 1L, 6개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrk0ut3dim",
    "hist": [
     [
@@ -4586,13 +4644,14 @@
    "real": 1,
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/d045415e85e1b29ea6d8898168f6520c@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x63",
    "name": "에코두 욕실세정제 무향, 500ml, 5개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrk1iKtemG",
    "hist": [
     [
@@ -4605,13 +4664,14 @@
    "real": 1,
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/a19ed18b31a37ffb1836a7cfc6e74b1f@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x65",
    "name": "에코두 울세제 본품, 10개, 750ml",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "url": "https://link.coupang.com/a/jrk20IZlbo",
    "hist": [
     [
@@ -4624,13 +4684,14 @@
    "real": 1,
    "photo": "https://image12.coupangcdn.com/image/affiliate/banner/0f050d2ca07a49f59390b8d486b39e03@2x.jpg",
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
+   "src": "https://m.oasis.co.kr/product/detail/19075"
   },
   {
    "id": "x68",
    "name": "리노베라 칼슘파우더 과일 채소 세정제 팬지, 150g, 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrk5DYzFJs",
    "hist": [
     [
@@ -4647,7 +4708,7 @@
    "id": "n4",
    "name": "넬리 100회 쓰는 소다 분말세제 리필, 1.5kg, 1개",
    "cat": "세탁",
-   "eco": "리필이라 새 통을 사지 않아도 돼요",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrl6RA9FL2",
    "hist": [
     [
@@ -4660,13 +4721,14 @@
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/914927367b842976cdc5053c5fffe4d2@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n6",
    "name": "액츠 퍼펙트 실내건조 드럼용 액상세제, 2.7L, 3개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrmqxpB0qy",
    "hist": [
     [
@@ -4683,7 +4745,7 @@
    "id": "n8",
    "name": "넬리 식기세척기세제, 1kg, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmtr2lI5d",
    "hist": [
     [
@@ -4696,13 +4758,14 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/03c4de25b22362a7f4bd1761280ec3a6@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n9",
    "name": "넬리 100회 쓰는 소다 분말세제 리필, 1.5kg, 2개",
    "cat": "세탁",
-   "eco": "리필이라 새 통을 사지 않아도 돼요",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmuS5hMZ2",
    "hist": [
     [
@@ -4715,13 +4778,14 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/ad9d80ca37a9651cded04787f41825b2@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n14",
    "name": "넬리 200회 쓰는 소다 분말세제 본품, 3.29kg, 1개입, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmAFC2rDg",
    "hist": [
     [
@@ -4734,13 +4798,14 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/140c3e29b62228c952efcd3b7422232d@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n17",
    "name": "넬리 식기세척기용 세제, 1kg, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmEsjtoBg",
    "hist": [
     [
@@ -4753,13 +4818,14 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/02fd416b496ff45ebafa7f3d0e6ca715@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n18",
    "name": "넬리 산소표백 유아세제 본품, 1kg, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmFuwEpzg",
    "hist": [
     [
@@ -4772,13 +4838,14 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/c46471ffb3fb4b0a23ad173e28459463@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n22",
    "name": "넬리 세탁세제, 1.5kg, 2개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmJ7xi5cq",
    "hist": [
     [
@@ -4791,13 +4858,14 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/ba5bbde467778ad3458c097151a18fba@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n24",
    "name": "넬리 키친 수세미, 10개입, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmMAd44f6",
    "hist": [
     [
@@ -4810,13 +4878,14 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/acdd46393615eda17dcd61ba4c33a4cc@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n25",
    "name": "넬리 베이비 세탁세제, 2개, 726g",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmNK3oWXJ",
    "hist": [
     [
@@ -4829,13 +4898,14 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/73fab91adeb440e0c07803be1f072bdc@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n26",
    "name": "넬리 소다 산소 표백제 블루, 1kg, 3개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmOQFLsrs",
    "hist": [
     [
@@ -4848,13 +4918,14 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/52584c4750480b3bd59da2a5854cc235@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n29",
    "name": "넬리 100회 쓰는 소다세제 리필, 1.5kg, 4개",
    "cat": "세탁",
-   "eco": "리필이라 새 통을 사지 않아도 돼요",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmRCVRQ72",
    "hist": [
     [
@@ -4867,13 +4938,14 @@
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/d6295592ee84d2416f302c15b00c6d4e@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n31",
    "name": "넬리 소다 산소 표백제 블루, 1kg, 4개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmTTIlaRU",
    "hist": [
     [
@@ -4886,13 +4958,14 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/494fdde8560993a3621730ec7ba62576@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n32",
    "name": "넬리 식기세척기세제, 1kg, 3개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmUZvQftY",
    "hist": [
     [
@@ -4905,13 +4978,14 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/0c36ee6f7ac41c1b3e5694ecd623aa31@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n34",
    "name": "넬리 소다 산소표백 유아세제, 2개, 900g",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmXgE1tC0",
    "hist": [
     [
@@ -4924,13 +4998,14 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/e0562d6b452ca5743e72f234a5bb74b9@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n35",
    "name": "넬리 세탁세제, 1.5kg, 3개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmYxslsfA",
    "hist": [
     [
@@ -4943,13 +5018,14 @@
    "photo": "https://image12.coupangcdn.com/image/affiliate/banner/6a779feefe1d241331aae845648be535@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n36",
    "name": "넬리 소다 산소표백 유아세제, 1개, 900g",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrmZJAwDYG",
    "hist": [
     [
@@ -4962,13 +5038,14 @@
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/8da89ed50663420310cf2a67e33164d0@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n39",
    "name": "넬리 베이비 세탁세제 틴, 2개, 1kg",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrm0Zij27g",
    "hist": [
     [
@@ -4981,13 +5058,14 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/f9bd5d61e5dde4528b94dee795055fb6@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n41",
    "name": "넬리 소다 산소 표백제 블루, 1kg, 6개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrm266rzUG",
    "hist": [
     [
@@ -5000,13 +5078,14 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/884181b912a750e22f50a61c870bc623@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n43",
    "name": "엄마의선택 스냅이지 과탄산 캡슐 표백제, 1개, 30개입",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrm4gp5p7s",
    "hist": [
     [
@@ -5023,7 +5102,7 @@
    "id": "n44",
    "name": "넬리 소다 산소표백 유아세제, 4개, 900g",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrm5ZIfB0K",
    "hist": [
     [
@@ -5036,13 +5115,14 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/b0fd6649160bf1c182091b2e077e7870@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n46",
    "name": "넬리 100회 쓰는 소다 분말세제 리필, 1.5kg, 3개",
    "cat": "세탁",
-   "eco": "리필이라 새 통을 사지 않아도 돼요",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrm7YxnwYe",
    "hist": [
     [
@@ -5055,7 +5135,8 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/bd09ad5b2996718d8033f85138d0fb6b@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n48",
@@ -5078,7 +5159,7 @@
    "id": "n49",
    "name": "넬리 스웨디스 주방행주 3종 세트, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrnaPlqabY",
    "hist": [
     [
@@ -5091,13 +5172,14 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/4414f5d6e69fb58a20693876f23b80bd@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n62",
    "name": "넬리 키친 수세미, 10개입, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrnneRGbXU",
    "hist": [
     [
@@ -5110,13 +5192,14 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ebbfc221af810b9267c2d03db2f71244@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "n65",
    "name": "넬리 세탁세제, 1.5kg, 4개",
    "cat": "세탁",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "url": "https://link.coupang.com/a/jrnpWiJ8Zo",
    "hist": [
     [
@@ -5129,13 +5212,14 @@
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/53c2cd7a38a051604c27268a827d066f@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
   },
   {
    "id": "b1",
    "name": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqdccCud2",
    "hist": [
     [
@@ -5148,13 +5232,14 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/34be99797e912e1e17c3425d920c9bb1@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b2",
    "name": "닥터브로너스 오가닉 보습/케어 립밤, 베이비마일드, 4g, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqesiWgLY",
    "hist": [
     [
@@ -5167,13 +5252,14 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/957ba60b033d27d21aa5111941817da3@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b3",
    "name": "닥터브로너스 오가닉 보습/케어 립밤, 베이비마일드, 4g, 3개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqfCG4NMW",
    "hist": [
     [
@@ -5186,13 +5272,14 @@
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/70657c96f43b4cea1d26a6f6184a9c01@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b4",
    "name": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시, 60ml, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqzjlWloG",
    "hist": [
     [
@@ -5205,13 +5292,14 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ac0f726cb53df1b95741f54e5e5f03c2@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b5",
    "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리, 475ml, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqgMhKzNA",
    "hist": [
     [
@@ -5224,13 +5312,14 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/d6124ead1c002fab27ed28c104ed5322@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b6",
    "name": "닥터브로너스 퓨어 캐스틸 솝 950ml 12종 택1, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqB4GyV64",
    "hist": [
     [
@@ -5243,13 +5332,14 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/61d0e4c65f6211c50014e1e3c718ffe4@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b7",
    "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 475ml, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqlyNtwXY",
    "hist": [
     [
@@ -5262,13 +5352,14 @@
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/7a5417d219910fe84fb3810e22159b47@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b8",
    "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 950ml, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrp6LxxxoO",
    "hist": [
     [
@@ -5281,13 +5372,14 @@
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/bce104db60b98f93cc13538ea2a49614@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b9",
    "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 950ml, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqvNf0CwS",
    "hist": [
     [
@@ -5300,13 +5392,14 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d0127be256af53341107e57a8e3d9dce@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b10",
    "name": "닥터브로너스 퓨어 캐스틸 솝 티트리 950ml + 전용펌프, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqjeJYOaa",
    "hist": [
     [
@@ -5319,13 +5412,13 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/07fc86b363f3d4685f590bdab77fc44c@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b11",
    "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 475ml, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqssz4ZeS",
    "hist": [
     [
@@ -5338,13 +5431,13 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/0ecb213c25263cac55544933d7fbd4e6@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b12",
    "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 950ml, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqh3BqPfw",
    "hist": [
     [
@@ -5357,13 +5450,13 @@
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/c9a341bd3e89a1d43a09bfc1c7c5077f@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b13",
    "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p, 475ml, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqkjo1dIG",
    "hist": [
     [
@@ -5376,13 +5469,13 @@
    "photo": "https://image12.coupangcdn.com/image/affiliate/banner/b17779520dba44b622e8fc04fde5112e@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b14",
    "name": "닥터브로너스 퓨어 캐스틸 솝 라벤더 950ml + 전용펌프, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrquDKirQW",
    "hist": [
     [
@@ -5395,13 +5488,13 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b572598b78675dd540ffa0df4d00b86a@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b15",
    "name": "닥터브로너스 퓨어 캐스틸 솝 페퍼민트 950ml + 전용펌프, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqnWcoOM8",
    "hist": [
     [
@@ -5414,13 +5507,13 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/70c93cf50d351489a9a5946f19d4df61@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b16",
    "name": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p, 475ml, 1세트",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqmM0soGy",
    "hist": [
     [
@@ -5433,13 +5526,13 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/95a543c424375d6ff1e2edb3013db972@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b17",
    "name": "닥터브로너스 퓨어 캐스틸 솝 베이비 950ml + 전용펌프, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqwRJR5Ua",
    "hist": [
     [
@@ -5452,13 +5545,13 @@
    "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/70b25be8bdeafd4e22f02d52cd971ee1@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b18",
    "name": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 2개, 950ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrp4yKTZGC",
    "hist": [
     [
@@ -5471,13 +5564,13 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/e1026da92513331504f3d516c2aeb9cd@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b19",
    "name": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 10개, 475ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqxWtg0f6",
    "hist": [
     [
@@ -5490,13 +5583,13 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/bdf78d3e906f7118797fb17837930d9b@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b20",
    "name": "닥터브로너스 얼그레이 퓨어 캐스틸 솝, 1개입, 1개, 475ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqqeEYIcS",
    "hist": [
     [
@@ -5509,13 +5602,14 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/4fded2cdd353cd0c38cf578f9c189ff3@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b21",
    "name": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트, 1개, 1.01L",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqrjdWXVk",
    "hist": [
     [
@@ -5528,13 +5622,14 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/28faf029013febbf88ed8dc4e85d94ea@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b22",
    "name": "닥터브로너스 전용 펌프, 단품, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqAIkGiC4",
    "hist": [
     [
@@ -5545,13 +5640,14 @@
    "ico": "🧴",
    "bg": "#E4EEF2",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/59a90c03536bcc2f512e84f6418b43e3@2x.jpg",
-   "real": 1
+   "real": 1,
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b23",
    "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqtBM7Qom",
    "hist": [
     [
@@ -5564,13 +5660,13 @@
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/909bd92c418c301fe437f60c3e8b6e34@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "b24",
    "name": "닥터브로너스 얼그레이 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 475ml, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
    "url": "https://link.coupang.com/a/jrqo7h6Oo8",
    "hist": [
     [
@@ -5583,13 +5679,13 @@
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/5de4ecc8986aed9c1fcd1b80df36d910@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "유기농·공정무역 원료를 내세우는 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
+   "src": "https://drbronner.com/about/our-customers/product-certifications"
   },
   {
    "id": "t1",
    "name": "민티드 울트라 민트 고체치약 90p, 63g, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrqLvZoTyC",
    "hist": [
     [
@@ -5603,13 +5699,14 @@
    "real": 1,
    "rv": 17839,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t2",
    "name": "민티드 프리미엄 고체치약 90p, 63g, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrqNHerPuS",
    "hist": [
     [
@@ -5623,13 +5720,14 @@
    "real": 1,
    "rv": 17839,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t3",
    "name": "민티드 프리미엄 고체치약 + 미니케이스, 63g, 90정",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrqOWH7vb2",
    "hist": [
     [
@@ -5643,13 +5741,14 @@
    "real": 1,
    "rv": 17839,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t4",
    "name": "루민트플러스 가루 압축 특허성분 고체치약 치석침착 잇몸질환 충치예방 구취제거 1박스 30회분, 1개, 140g",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrqQp3PNxk",
    "hist": [
     [
@@ -5669,7 +5768,7 @@
    "id": "t5",
    "name": "루민트플러스 가루 압축 특허성분 고체치약 치석침착 잇몸질환 충치예방 구취제거 1박스 30회분, 2개, 140g",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrqRs5tcA0",
    "hist": [
     [
@@ -5689,7 +5788,7 @@
    "id": "t6",
    "name": "민티드 마일드민트 고체치약 90p, 63g, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrqSubFCG4",
    "hist": [
     [
@@ -5703,13 +5802,14 @@
    "real": 1,
    "rv": 645,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t7",
    "name": "민티드 마일드민트 고체치약 90p, 63g, 2개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrqTxBF9To",
    "hist": [
     [
@@ -5723,13 +5823,14 @@
    "real": 1,
    "rv": 645,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t8",
    "name": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정), 1개, 63g",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrqUDFfYw8",
    "hist": [
     [
@@ -5749,7 +5850,7 @@
    "id": "t9",
    "name": "bchord 데일리 고체치약 아쿠아민트향 63g, 1개",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrqVEH3c4q",
    "hist": [
     [
@@ -5769,7 +5870,7 @@
    "id": "t10",
    "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트, 1세트",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrq0zJc7u8",
    "hist": [
     [
@@ -5783,13 +5884,14 @@
    "real": 1,
    "rv": 401,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t11",
    "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트, 2세트",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "url": "https://link.coupang.com/a/jrq1wWW66m",
    "hist": [
     [
@@ -5803,13 +5905,14 @@
    "real": 1,
    "rv": 401,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
+   "src": "https://the-edit.co.kr/67998"
   },
   {
    "id": "t12",
    "name": "루미 고체 치약 휴대용 60정(30정 2개), 2개, 30 Tablets",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrq2wWjQhU",
    "hist": [
     [
@@ -5829,7 +5932,7 @@
    "id": "t13",
    "name": "루미 고체 치약 대용량 200정, 1개, 200개입",
    "cat": "욕실",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "url": "https://link.coupang.com/a/jrq3BIL0yi",
    "hist": [
     [
@@ -7988,7 +8091,7 @@
    "id": "l1",
    "name": "프로그 고운 아가베 천연펄프 수세미, 6개입, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrfV8drzM",
    "hist": [
     [
@@ -8008,7 +8111,7 @@
    "id": "l2",
    "name": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrgOLh1iK",
    "hist": [
     [
@@ -8028,7 +8131,7 @@
    "id": "l3",
    "name": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 20개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrhBMdxRs",
    "hist": [
     [
@@ -8048,7 +8151,7 @@
    "id": "l4",
    "name": "페스트세븐 천연수세미, 1개입, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrriZm1tAW",
    "hist": [
     [
@@ -8068,7 +8171,7 @@
    "id": "l5",
    "name": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는, 1세트, R99571A(5개 세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrjXaqltA",
    "hist": [
     [
@@ -8088,7 +8191,7 @@
    "id": "l6",
    "name": "달빛풍선 제로웨이스트 주방 천연수세미 25cm, 1세트, 4개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrkPNDGDs",
    "hist": [
     [
@@ -8108,7 +8211,7 @@
    "id": "l7",
    "name": "마마포레스트 생분해 메쉬 수세미, 3개입, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrlSVtBoy",
    "hist": [
     [
@@ -8128,7 +8231,7 @@
    "id": "l8",
    "name": "코멧 건강한 천연 수세미, 5개입, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrmHmCalw",
    "hist": [
     [
@@ -8148,7 +8251,7 @@
    "id": "l9",
    "name": "어반파파 어썸루파 천연수세미, 4개, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrnDlTtQG",
    "hist": [
     [
@@ -8168,7 +8271,7 @@
    "id": "l10",
    "name": "컨티뉴어스 양면 수세미, 3개입, 15개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrroB5NX64",
    "hist": [
     [
@@ -8186,7 +8289,7 @@
    "id": "l11",
    "name": "컨티뉴어스 양면 수세미, 3개입, 20개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrrpz2oAgu",
    "hist": [
     [
@@ -8204,7 +8307,7 @@
    "id": "l12",
    "name": "동구밭 수세미 대형, 1개입, 2개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrrrcCxdRc",
    "hist": [
     [
@@ -8222,7 +8325,7 @@
    "id": "l13",
    "name": "동구밭 플라스틱 프리 천연수세미, 3개, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrqnSyFFI",
    "hist": [
     [
@@ -8242,7 +8345,7 @@
    "id": "l14",
    "name": "클린인 그린 천연 수세미, 6개입, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrshUQNc4",
    "hist": [
     [
@@ -8262,7 +8365,7 @@
    "id": "l15",
    "name": "천연 수세미 걸이 형 대용량 진짜 자연 루파 주방 설거지 스펀지 고리 다용도 세척용, 1세트, 12개, R99793A",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrs9sxQZ2",
    "hist": [
     [
@@ -8282,7 +8385,7 @@
    "id": "l16",
    "name": "이지앤 옥수수 수세미, 1개, 10개입",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrt0jnb2a",
    "hist": [
     [
@@ -8302,7 +8405,7 @@
    "id": "l17",
    "name": "클라체 친환경 천연 수세미, 4개, 1세트, 일반형(20~25cm)",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrru7ScuS4",
    "hist": [
     [
@@ -8322,7 +8425,7 @@
    "id": "l18",
    "name": "하이제이디 루파 천연 수세미 주방 제로웨이스트, 5개, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrw2OYNjg",
    "hist": [
     [
@@ -8342,7 +8445,7 @@
    "id": "l19",
    "name": "클라체 친환경 천연 수세미, 6개, 1세트, 일반형(20~25cm)",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrv0GJxE4",
    "hist": [
     [
@@ -8362,7 +8465,7 @@
    "id": "l20",
    "name": "생활미소 강화 소창 행주 5p, 1개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrqXGyse4X",
    "hist": [
     [
@@ -8382,7 +8485,7 @@
    "id": "l21",
    "name": "생활미소 강화 소창 행주 5p, 6개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrq9zQOzHE",
    "hist": [
     [
@@ -8402,7 +8505,7 @@
    "id": "l22",
    "name": "생활미소 강화 소창 행주 5p, 15개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrcqXYNhY",
    "hist": [
     [
@@ -8422,7 +8525,7 @@
    "id": "l23",
    "name": "생활미소 강화 소창 행주 5p, 20개",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrreCn3PIi",
    "hist": [
     [
@@ -8442,7 +8545,7 @@
    "id": "l24",
    "name": "지구오필리아 주방 천연수세미 10개 (10~15cm), 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrrxNHJPmC",
    "hist": [
     [
@@ -8462,7 +8565,7 @@
    "id": "l25",
    "name": "모던하우스 잘말라 위생적인 대나무사 수세미, 3개입, 1세트",
    "cat": "주방",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "url": "https://link.coupang.com/a/jrryHlik1Y",
    "hist": [
     [
@@ -8482,7 +8585,7 @@
    "id": "g1",
    "name": "원이네 포켓 휴대용 장바구니, 블랙, 1개",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrnZY2URo",
    "hist": [
     [
@@ -8502,7 +8605,7 @@
    "id": "g2",
    "name": "휴대용 접이식 3초 장바구니, 캐럿, 2개",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrpwR9bhc",
    "hist": [
     [
@@ -8522,7 +8625,7 @@
    "id": "g3",
    "name": "벨리안 휴대용 접이식 장바구니 46 x 66 cm 2종 세트, 다이아, 별과닻, 1세트",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrqAy686u",
    "hist": [
     [
@@ -8542,7 +8645,7 @@
    "id": "g4",
    "name": "[개별OPP포장] 대용량 접이식 장바구니 대형 포켓형 휴대용 시장/마트 바구니 보조가방 쇼핑백 에코백, 1개, gwd2.도트",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrsdoYiXs",
    "hist": [
     [
@@ -8562,7 +8665,7 @@
    "id": "g5",
    "name": "휴대용 접이식 정사각 장바구니, 플라밍고, 1개",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrvePWnJc",
    "hist": [
     [
@@ -8582,7 +8685,7 @@
    "id": "g6",
    "name": "큽니다 46cm X 40cm 휴대용 접이식장바구니, 1개, XC63",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrwkCFhAq",
    "hist": [
     [
@@ -8602,7 +8705,7 @@
    "id": "g7",
    "name": "휴대용 접이식 장바구니 에코백 라지 대형 빅사이즈 쇼퍼백, 혼합 미키, 1개",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrxq16de8",
    "hist": [
     [
@@ -8622,7 +8725,7 @@
    "id": "g8",
    "name": "노마드 리유저블 쇼퍼백 캠핑가방 52L, 블랙, 1단, 2개",
    "cat": "외출",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
    "url": "https://link.coupang.com/a/jrrBK8YMsC",
    "hist": [
     [
@@ -8642,7 +8745,7 @@
    "id": "p1",
    "name": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지, 30m, 30개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrqYXVbske",
    "hist": [
     [
@@ -8662,7 +8765,7 @@
    "id": "p2",
    "name": "자연쓰임 프리미엄 대나무 천연펄프 화장지 3겹 30m 30롤 2팩 총 60롤, 30개입, 2개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrq6KicdVI",
    "hist": [
     [
@@ -8682,7 +8785,7 @@
    "id": "p4",
    "name": "디어커스 3겹 뱀부500 화장지, 30m, 18개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrcIY2Wey",
    "hist": [
     [
@@ -8702,7 +8805,7 @@
    "id": "p5",
    "name": "디어커스 3겹 뱀부500 화장지, 30m, 18개입, 2개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrxlaYDfh",
    "hist": [
     [
@@ -8722,7 +8825,7 @@
    "id": "p6",
    "name": "브릭홈 프리미엄 3겹 무표백 대나무 화장지, 1개, 30롤, 27m",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrq9SgteQ8",
    "hist": [
     [
@@ -8742,7 +8845,7 @@
    "id": "p7",
    "name": "그리네라 먼지없는 깨끗한 뱀부 퓨어 3겹 대나무 화장지, 1개, 12롤, 27m",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrlCp9H0C",
    "hist": [
     [
@@ -8762,7 +8865,7 @@
    "id": "p8",
    "name": "가치생활 오가닉 대나무 천연펄프 3겹 고급롤화장지, 30m, 30개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrq24xemLk",
    "hist": [
     [
@@ -8782,7 +8885,7 @@
    "id": "p9",
    "name": "크리넥스 밤부케어 대나무 화장지, 25m, 24개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrq1gRlQkv",
    "hist": [
     [
@@ -8802,7 +8905,7 @@
    "id": "p10",
    "name": "크리넥스 3겹 밤부케어 화장지, 25m, 12개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrq5vFVgy",
    "hist": [
     [
@@ -8822,7 +8925,7 @@
    "id": "p11",
    "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지, 27m, 6개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrr9nMKlg",
    "hist": [
     [
@@ -8842,7 +8945,7 @@
    "id": "p12",
    "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지, 27m, 6개입, 2개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrwd2AGEn",
    "hist": [
     [
@@ -8862,7 +8965,7 @@
    "id": "p13",
    "name": "하우스클래스 대나무펄프 3겹 데코 고급 롤화장지, 30m, 30개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrdPmSFuS",
    "hist": [
     [
@@ -8882,7 +8985,7 @@
    "id": "p14",
    "name": "바스틀리 토일렛 3겹 롤화장지, 33m, 12롤, 2개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrq45JVJS0",
    "hist": [
     [
@@ -8900,7 +9003,7 @@
    "id": "p15",
    "name": "담이연 먼지없는 친환경 대나무 화장지 천연펄프 무형광 휴지 3겹 30m 30롤 1팩, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrblGvJdc",
    "hist": [
     [
@@ -8920,7 +9023,7 @@
    "id": "p16",
    "name": "[국내제조] 어슬릭 대나무휴지 천연펄프 3겹 프리미엄 먼지적은 화장지, 2개, 30롤, 30m",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrm2iH3K0",
    "hist": [
     [
@@ -8940,7 +9043,7 @@
    "id": "p18",
    "name": "노브레이너 비욘드페이퍼300 오리지널 - 3겹 롤화장지 친환경 대나무 휴지, 24개입, 1개, 30m",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrru2CmW2m",
    "hist": [
     [
@@ -8960,7 +9063,7 @@
    "id": "p19",
    "name": "Pampas 대나무 3겹 화장지, 27m, 30롤, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrrpBNS7P2",
    "hist": [
     [
@@ -8980,7 +9083,7 @@
    "id": "p20",
    "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹), 1개, 12롤, 33m",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "url": "https://link.coupang.com/a/jrroxdw73I",
    "hist": [
     [
@@ -9000,7 +9103,7 @@
    "id": "p22",
    "name": "쿠팡 베이직 천연펄프 3겹 롤 화장지, 30m, 30개입, 2개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrrzzoa1xA",
    "hist": [
     [
@@ -9018,7 +9121,7 @@
    "id": "p23",
    "name": "쿠팡베이직 네추럴 3겹 천연펄프 롤화장지 30m, 12개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrrAFUqkjQ",
    "hist": [
     [
@@ -9036,7 +9139,7 @@
    "id": "p24",
    "name": "깨끗한나라 순수 프리미엄 더 퍼스트 천연펄프 3겹 고급롤화장지, 30m, 30개입, 1개",
    "cat": "생활",
-   "eco": "친환경 근거는 확인 중이에요 (쿠팡 판매 페이지 표시 기준으로 채울 예정)",
+   "eco": "",
    "url": "https://link.coupang.com/a/jrrCdgvDtA",
    "hist": [
     [
