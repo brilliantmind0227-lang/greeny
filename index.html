@@ -496,6 +496,9 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .pnote blockquote{margin:0;display:flex;gap:10px;padding:16px;border-radius:16px;background:linear-gradient(160deg,#F4FAF6,#E7F3EC);color:#1F6B6B}
 .pnote blockquote svg{flex:none;margin-top:2px}.pnote blockquote p{margin:0;font-size:15px;line-height:1.55;color:#1E3A30;font-weight:600;word-break:keep-all}
 .pchk{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}.pchk li{display:flex;gap:6px;align-items:center;font-size:12.5px;color:#6B736D}.pchk svg{color:#1F6B6B;flex:none}
+.pdimg .cpimg{background:#fff}
+.pdimg .cpimg:not([class*=" bg-"]) img{clip-path:inset(12.5% 3% 37.5% 3%)!important;-webkit-clip-path:inset(12.5% 3% 37.5% 3%)!important}
+.pdimg .cpimg[class*=" bg-"] img{clip-path:inset(13% 4% 38% 4%)!important;-webkit-clip-path:inset(13% 4% 38% 4%)!important}
 </style>
 </head>
 <body>
@@ -1001,7 +1004,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797159391';
+const BUILD='1797159655';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
