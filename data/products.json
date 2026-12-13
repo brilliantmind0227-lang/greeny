@@ -51,7 +51,7 @@
    "hist": [
     [
      "2026-12-13",
-     5410
+     6300
     ]
    ],
    "ico": "🧼",
@@ -59,7 +59,7 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/0258ddd3046cf2a06826c91e2167ff83@2x.jpg",
    "pick": 1,
    "real": true,
-   "wowFrom": 6300
+   "wow": 5410
   },
   {
    "id": "sugarwrap",
@@ -586,14 +586,14 @@
    "hist": [
     [
      "2026-12-13",
-     20890
+     25990
     ]
    ],
    "ico": "🥩",
    "bg": "#F5E1DC",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/de038001c9f29341299ab7af358c3e2a@2x.jpg",
    "real": true,
-   "wowFrom": 25990
+   "wow": 20890
   },
   {
    "id": "xcard",
@@ -1792,14 +1792,14 @@
    "hist": [
     [
      "2026-12-13",
-     6030
+     6700
     ]
    ],
    "ico": "🍋",
    "bg": "#FFF4D6",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/b2339169ba9c8f8f5c68a39fee570ac8@2x.jpg",
    "real": true,
-   "wowFrom": 6700
+   "wow": 6030
   },
   {
    "id": "calcium",
@@ -2270,7 +2270,7 @@
    "hist": [
     [
      "2026-12-13",
-     7770
+     18900
     ]
    ],
    "ico": "🫧",
@@ -2278,7 +2278,7 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/8c125958065951ff793b0dcc45828811@2x.jpg",
    "pick": 1,
    "real": true,
-   "wowFrom": 18900
+   "wow": 7770
   },
   {
    "id": "ecoverwool",
@@ -2994,7 +2994,7 @@
    "hist": [
     [
      "2026-12-13",
-     15130
+     23700
     ]
    ],
    "ico": "🍋",
@@ -3003,7 +3003,7 @@
    "pick": 1,
    "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)",
    "real": true,
-   "wowFrom": 23700
+   "wow": 15130
   },
   {
    "id": "ecodoodw",

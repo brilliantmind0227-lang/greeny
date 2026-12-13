@@ -518,6 +518,8 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .pdsrc{text-align:left;margin:4px 20px 0}
 .pdh{padding-top:12px;border-top:1px solid #EEF0EE;margin:10px 20px 0;padding-left:0;padding-right:0}
 .pdp{margin-top:8px}.pdp em{order:3;font-size:18px;margin-left:auto}
+.pdw{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0 0;font-size:13px}.pdw span{background:#EAF2FF;color:#2B5BB5;font-weight:800;font-size:11px;padding:2px 7px;border-radius:6px}.pdw b{color:#2B5BB5}.pdw small{color:#9AA29D;font-size:11.5px;width:100%}
+.kwow{display:block;margin:2px 2px 0;font-size:11.5px;color:#2B5BB5;font-weight:700}
 </style>
 </head>
 <body>
@@ -611,7 +613,7 @@ const BRN=n=>{const t=String(n).replace('닥터 브로너스','닥터브로너�
 const ONEL=it=>{const e=String(it.eco||'').split(' · ')[0].trim();return e.length>3&&!/근거는 확인|확인 중/.test(e)?e:''};
 const KNM=it=>{const bn=BRN(it.name);return (bn?'<span class="kbr">'+esc(bn.b)+'</span>':'')+'<span class="kn">'+esc(bn?bn.r:it.name)+'</span>'+(ONEL(it)?'<span class="kds">'+esc(ONEL(it))+'</span>':'')};
 const KC=(it,tag)=>{const p=Math.round((1-now(it)/avgN(it,30))*100),low=isLow(it),tim=low||p>=3,f=S.fav[it.id];
- return '<div class="kc fc"><div class="fpw"><a href="#/p/'+it.id+'" class="fph">'+(it.photo?'<img data-e="'+(it.ico||EMO[it.cat]||'🌱')+'" src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+(low||tim?'<span class="fbs">'+(low?'<b class="fb1">60일 최저가</b>':'<b class="fb2">구매 타이밍</b>')+'</span>':'')+(it.srcPhoto?'<span class="aib">AI 연출</span>':'')+'</a><button class="fplus'+(f?' on':'')+'" data-put="'+it.id+'" aria-label="관심 바구니에 담기">'+(f?'✓':'+')+'</button></div><a href="#/p/'+it.id+'" class="kt">'+'<span class="fdl'+(it.url?'':' g')+'">'+(it.pick?'<span class="gpb">🌿그린픽</span>':'')+(it.url?(it.pick?'쿠팡':'쿠팡 바로구매'):'가격 기록 중')+'</span>'+KNM(it)+'<span class="fpr"><b>'+won(now(it))+'</b>'+(p>=1?'<i>▼ '+p+'%</i>':'')+(it.real?'<em class="rl">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</em>':'')+'</span>'+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'</a></div>'};
+ return '<div class="kc fc"><div class="fpw"><a href="#/p/'+it.id+'" class="fph">'+(it.photo?'<img data-e="'+(it.ico||EMO[it.cat]||'🌱')+'" src="'+it.photo+'" alt="" loading="lazy">':'<span class="ke">'+it.ico+'</span>')+(low||tim?'<span class="fbs">'+(low?'<b class="fb1">60일 최저가</b>':'<b class="fb2">구매 타이밍</b>')+'</span>':'')+(it.srcPhoto?'<span class="aib">AI 연출</span>':'')+'</a><button class="fplus'+(f?' on':'')+'" data-put="'+it.id+'" aria-label="관심 바구니에 담기">'+(f?'✓':'+')+'</button></div><a href="#/p/'+it.id+'" class="kt">'+'<span class="fdl'+(it.url?'':' g')+'">'+(it.pick?'<span class="gpb">🌿그린픽</span>':'')+(it.url?(it.pick?'쿠팡':'쿠팡 바로구매'):'가격 기록 중')+'</span>'+KNM(it)+'<span class="fpr"><b>'+won(now(it))+'</b>'+(p>=1?'<i>▼ '+p+'%</i>':'')+(it.real?'<em class="rl">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</em>':'')+'</span>'+(it.wow?'<span class="kwow">와우 '+won(it.wow)+'</span>':'')+(UNIT(it)?'<span class="kunit">'+UNIT(it).u+'당 '+won(UNIT(it).p)+'</span>':'')+'</a></div>'};
 const UNITV=it=>{const v=it.name.match(/(\d+(?:\.\d+)?)\s*(ml|mL|L|g|kg)(?![a-z])/);if(!v)return null;let q=+v[1],u=v[2].toLowerCase();if(u==='l'){q*=1000;u='ml'}if(u==='kg'){q*=1000;u='g'}const c=it.name.slice(v.index+v[0].length).match(/(\d+)\s*(개|병|팩)(?!입)/);const n=c?+c[1]:1,t=q*n;if(!t)return null;return {u:'100'+u,p:Math.round(now(it)/t*100)}};
 const UPR=it=>UNIT(it)?UNIT(it).p:1e12;
 const BKEY=n=>String(n).replace(/\[[^\]]*\]|\([^)]*\)/g,'').replace(/[\d.]+\s*(ml|mL|L|kg|g|개입|개|롤|정|매|p|P|세트|회분|회|m)/g,'').replace(/[,+x×\/]/g,' ').replace(/\s+/g,'').replace(/본품|전용펌프|펌프/g,'');
@@ -847,7 +849,7 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alar
   (it.photo?'<p class="pdsrc">'+(it.srcPhoto?'쿠팡 사진을 바탕으로 AI가 연출한 이미지':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡 파트너스':'이해를 돕기 위한 그림')+'</p>':'')+
   '<div class="pdh">'+(why&&!it.pick?'<p class="pds">'+esc(why.split(' · ')[0])+'</p>':'')+
    '<div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
-   '<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':'예시 가격')+'</p>'+
+   (it.wow?'<p class="pdw"><span>와우 회원</span><b>'+won(it.wow)+'</b><small>쿠팡 와우 할인 · 기간 한정일 수 있어요</small></p>':'')+'<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':'예시 가격')+'</p>'+
    '<div class="pdbg">'+(AGO(it)>=7?'<span class="bdg ago">↘ '+AGO(it)+'일 만에 최저가</span>':isLow(it)?'<span class="bdg">60일 최저가</span>':'')+chg(it)+'</div></div>'+
   '<dl class="pdt">'+ROW('친환경 포인트',it.pick&&why?esc(why):'')+ROW('구성',esc(VLB(it.name)))+ROW('분야',esc(it.cat+(sb?' · '+sb:'')))+ROW('공인 인증',it.cert&&it.cert.length?it.cert.map(c=>'<span class="pdc">'+esc(c)+'</span>').join(''):'<span class="pdm">판매 페이지에서 확인 중</span>')+ROW('판매처','쿠팡 <span class="pdm">· Greeny는 가격 흐름만 알려 줘요</span>')+ROW('가격 확인',(day||'예시')+' <a href="#" data-wrong="'+id+'">정보가 달라요</a>')+'</dl>'+
   BCARD(it)+'</section>'+
@@ -1036,7 +1038,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797161155';
+const BUILD='1797161215';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
