@@ -12,6 +12,23 @@ export class PriceStore extends DurableObject {
     await this.ctx.storage.put("p", p);
     return p[id] || [];
   }
+  // 익명 반응 숫자: 누가 했는지는 저장하지 않고, 날짜별·상품별 횟수만 셉니다
+  async ev(id, t, date) {
+    const k = "e:" + date, d = (await this.ctx.storage.get(k)) || {};
+    const r = d[id] || (d[id] = {});
+    r[t] = (r[t] || 0) + 1;
+    await this.ctx.storage.put(k, d);
+    const old = new Date(Date.parse(date) - 90 * 864e5).toISOString().slice(0, 10);
+    await this.ctx.storage.delete("e:" + old);
+  }
+  async pop(days) {
+    const out = {}, now = Date.parse(today());
+    for (let i = 0; i < days; i++) {
+      const d = (await this.ctx.storage.get("e:" + new Date(now - i * 864e5).toISOString().slice(0, 10))) || {};
+      for (const [id, r] of Object.entries(d)) { const o = out[id] || (out[id] = {}); for (const [t, n] of Object.entries(r)) o[t] = (o[t] || 0) + n; }
+    }
+    return out;
+  }
 }
 
 const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
@@ -36,6 +53,17 @@ export default {
         out[id] = await st.put(id, date, price);
       }
       return J({ ok: true, saved: out });
+    }
+    if (u.pathname === "/api/ev" && req.method === "POST") {
+      let b; try { b = JSON.parse((await req.text()).slice(0, 500)); } catch { return J({ ok: false }, 400); }
+      const id = String(b.id || ""), t = String(b.t || "");
+      if (!/^[\w-]{1,40}$/.test(id) || !["view", "fav", "go"].includes(t)) return J({ ok: false }, 400);
+      await st.ev(id, t, today());
+      return J({ ok: true });
+    }
+    if (u.pathname === "/api/pop" && req.method === "GET") {
+      const days = Math.min(90, Math.max(1, parseInt(u.searchParams.get("days") || "7", 10) || 7));
+      return J({ days, items: await st.pop(days) });
     }
     return J({ error: "없는 주소" }, 404);
   }
