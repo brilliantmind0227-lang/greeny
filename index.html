@@ -781,14 +781,14 @@ V.home=()=>{
   const q=(window.QQ||'').trim(),cats=[['전체','🛒'],['주방','🍽️'],['세탁','🫧'],['욕실','🫧'],['생활','🧻'],['외출','🎒'],['먹거리','🍌'],['최저가','🏷️']];
   const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);
   let L=D.items.filter(it=>(q||ECO(it))&&(cat==='전체'||(cat==='최저가'?isLow(it):cat==='쿠팡'?!!it.url:it.cat===cat))&&(!q||it.name.includes(q)));
-  const subs=SUBR[cat]?SUBR[cat].map(x=>x[0]).filter(n=>L.some(it=>subOf(it)===n)):[];if(window.SUB&&!subs.includes(window.SUB))window.SUB='';if(window.SUB)L=L.filter(it=>subOf(it)===window.SUB);if(!q&&cat!=='전체'&&cat!=='최저가'){const g={};ONE(L).sort(PREC).forEach(it=>{const b=BRN(it.name).b||it.name.split(' ')[0];(g[b]=g[b]||[]).push(it)});const G=Object.values(g);L=[];for(let k=0;G.some(x=>x[k]);k++)G.forEach(x=>{if(x[k])L.push(x[k])});L.mixed=1;}
+  const subs=SUBR[cat]?SUBR[cat].map(x=>x[0]).filter(n=>L.some(it=>subOf(it)===n)):[];if(window.SUB&&!subs.includes(window.SUB))window.SUB='';if(window.SUB)L=L.filter(it=>subOf(it)===window.SUB);if(!q&&cat!=='전체'&&cat!=='최저가'){const g={};ONE(L).sort(PREC).forEach(it=>{const b=(BRN(it.name)||{}).b||it.name.split(' ')[0];(g[b]=g[b]||[]).push(it)});const G=Object.values(g);L=[];for(let k=0;G.some(x=>x[k]);k++)G.forEach(x=>{if(x[k])L.push(x[k])});L.mixed=1;}
   const down=D.items.filter(it=>ECO(it)&&pct(it)>=1).sort((a,b)=>pct(b)-pct(a));
   const favs=D.items.filter(it=>S.fav[it.id]);
   const pi=(it,rk)=>{const p=pct(it);return '<a class="pi" href="#/p/'+it.id+'"><span class="ph" style="background:'+(it.bg||'#F3EEF8')+'">'+(rk?'<span class="rk">'+rk+'</span>':'')+ICO(it)+'</span><span style="flex:1;min-width:0"><span class="nm">'+esc(it.name)+'</span>'+(p>=1?'<div class="was">30일 평균 '+won(avgN(it,30))+'</div>':'')+'<div class="now">'+(p>=1?'<em>'+p+'%</em>':'')+won(now(it))+'</div><div class="meta">'+(isLow(it)?'<span class="bdg" style="margin:0 4px 0 0">60일 최저가</span>':'')+esc(it.cat)+' · 💚 '+(S.fav[it.id]?'관심 상품':'담기')+'</div></span></a>'};
   const LP={tumbler:'img/tumbler.jpg',bag:'img/bag.jpg',dishbar:'img/dishbar.jpg',bamboo:'img/bamboo.jpg',shampoo:'img/shampoo.jpg',tissue:'img/tissue.jpg',refill:'img/refill.jpg'};const P=id=>(D.items.find(x=>x.id===id)||{}).photo||LP[id];const mx=down.length?Math.max(...down.map(pct)):0;
   
   const ticket=(href,ic,a,b)=>'<div class="tkw"><a class="tk" href="'+href+'"><span class="tka">'+ic+' <b>'+a+'</b><i></i>'+b+'</span><span class="tkb"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C4FD8" stroke-width="2.2" stroke-linecap="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></span></a></div>';
-  const GI_=id=>D.items.find(x=>x.id===id);const NMS=ids=>ids.map(GI_).filter(Boolean).map(it=>{const b=BRN(it.name);return (b.b?b.b+' ':'')+b.r.split(/[ ,]/).slice(0,2).join(' ')}).join(' · ');
+  const GI_=id=>D.items.find(x=>x.id===id);const NMS=ids=>ids.map(GI_).filter(Boolean).map(it=>{const b=BRN(it.name)||{b:"",r:it.name};return (b.b?b.b+' ':'')+b.r.split(/[ ,]/).slice(0,2).join(' ')}).join(' · ');
   const realIds=BR1(ONE(D.items.filter(it=>ECO(it)&&it.real&&it.photo&&it.url).sort(PREC))).map(x=>x.id);
   const dIds=down.filter(it=>it.photo).slice(0,3).map(x=>x.id);
   const famIds=BR1(ONE(D.items.filter(it=>it.pick&&it.photo&&it.url&&FAMI(it)<4&&['세탁','주방'].includes(it.cat)&&!/립|밤|로션/.test(it.name)).sort(PREC))).slice(0,3).map(x=>x.id);
@@ -1090,7 +1090,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797205371';
+const BUILD='1797205585';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
