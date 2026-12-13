@@ -616,7 +616,7 @@ V.home=()=>{
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   (()=>{const C=D.items.filter(it=>it.url).reverse();if(!C.length)return '';
    const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
-   return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',C.filter(it=>it.pick).sort((a,b)=>(b.real?1:0)-(a.real?1:0)).slice(0,10))+row('🏆 지금 쿠팡 <em>인기</em> 상품','분야별 1·2위 · 쿠팡 랭킹순 · 광고 제외','#/top',(typeof TOPC!=='undefined'?TOPC.flatMap(c=>TOPL(c).slice(0,2)):[]))+row('✨ <em>새로 들어온</em> 상품','방금 Greeny에 올라온 순서예요 · 총 '+C.length+'개','#/?c=쿠팡',C.filter(it=>!it.top).slice(0,12))+
+   return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',C.filter(it=>it.pick).sort((a,b)=>(b.real?1:0)-(a.real?1:0)).slice(0,10))+row('🏆 지금 쿠팡 <em>인기</em> 상품','분야별 1·2위 · 쿠팡랭킹순','#/top',(typeof TOPC!=='undefined'?TOPC.flatMap(c=>TOPL(c).slice(0,2)):[]))+row('✨ <em>새로 들어온</em> 상품','방금 Greeny에 올라온 순서예요 · 총 '+C.length+'개','#/?c=쿠팡',C.filter(it=>!it.top).slice(0,12))+
    [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=C.filter(it=>it.cat===c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/sale')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
   sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','shampoo','lushbar','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
@@ -673,7 +673,7 @@ const TOPC=['세탁세제','섬유유연제','주방세제','욕실세정제','�
 const TOPL=c=>D.items.filter(it=>it.top&&it.top.c===c&&it.url).sort((a,b)=>a.top.r-b.top.r);
 const RKC=it=>KC(it,'').replace('<div class="kc fc">','<div class="kc fc rkw"><span class="rkb'+(it.top.r<=3?' g':'')+'">'+it.top.r+'</span>');
 V.top=()=>{const c=window.TCC||TOPC[0],L=TOPL(c),more=window.TMORE;const d=L[0]?L[0].top.d.slice(5).replace('-','/'):'';
- return head('쿠팡 인기 TOP')+SAMPLE()+sh2('🏆 지금 쿠팡에서 <em>많이 사는</em> 상품','쿠팡 랭킹순 · '+d+' 기준 · 광고 상품 제외')+
+ return head('쿠팡 인기 TOP')+SAMPLE()+sh2('🏆 지금 쿠팡에서 <em>많이 사는</em> 상품','쿠팡 파트너스 「쿠팡랭킹순」 · '+d+' 기준')+
  '<div class="sbar">'+TOPC.map(n=>'<button class="'+(n===c?'on':'')+'" data-tc="'+n+'">'+n+'</button>').join('')+'</div>'+
  '<p class="note" style="margin:8px 20px 0">🌿 그린픽이 붙은 상품은 친환경 근거를 확인한 상품이에요. 같은 분야 그린픽 대안은 상품을 누르면 볼 수 있어요.</p>'+
  (L.length?'<div class="kg">'+L.slice(0,more?20:10).map(RKC).join('')+'</div>'+(L.length>10&&!more?'<div style="text-align:center;margin:18px 0 0"><button class="btn ghost" id="tmore" type="button">11~'+L.length+'위 더보기</button></div>':''):'<div class="empty">아직 순위를 모으는 중이에요</div>')+FOOT()};
