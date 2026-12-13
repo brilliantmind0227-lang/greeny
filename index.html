@@ -511,7 +511,7 @@ const ONE=L=>{const g={};L.forEach(it=>{const k=BKEY(it.name),c=g[k];if(!c||(it.
 const BRD=n=>String(n).replace('닥터 브로너스','닥터브로너스').replace(/\[[^\]]*\]\s*/g,'').trim().split(/\s+/)[0].replace(/^NELLIE'S$/i,'넬리');
 const BR1=L=>{const u=new Set(),t={};return L.filter(it=>{const b=BRD(it.name),k=it.cat+'/'+(subOf(it)||'');if(u.has(b)||(t[k]||0)>=2)return false;u.add(b);t[k]=(t[k]||0)+1;return true})};
 const REC=(a,b)=>(b.pick?1:0)-(a.pick?1:0)||(b.real?1:0)-(a.real?1:0)||(b.rv||0)-(a.rv||0)||(now(a)/avgN(a,30))-(now(b)/avgN(b,30));
-const FAM=['닥터브로너스','에코버','프로쉬','메소드','러쉬','아베다','아로마티카','넬리','톤28','동구밭','에코두','슈가버블','크리넥스','자연쓰임'];
+const FAM=['닥터브로너스','넬리','에코버','프로쉬','메소드','러쉬','아베다','아로마티카','톤28','동구밭','에코두','슈가버블','크리넥스','자연쓰임'];
 const FAMI=it=>{const n=it.name.replace('닥터 브로너스','닥터브로너스');const i=FAM.findIndex(b=>n.startsWith(b)||n.includes(' '+b));return i<0?99:i};
 const PREC=(a,b)=>FAMI(a)-FAMI(b)||REC(a,b);
 const SORTS=[['추천순',REC],['낮은 가격순',(a,b)=>now(a)-now(b)],['할인 큰 순',(a,b)=>now(a)/avgN(a,30)-now(b)/avgN(b,30)],['60일 최저가 먼저',(a,b)=>isLow(b)-isLow(a)],['개당 가격 낮은순',(a,b)=>UPR(a)-UPR(b)]];
