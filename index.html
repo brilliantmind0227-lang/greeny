@@ -685,15 +685,15 @@ V.give=()=>{const g=D.give||{},R=g.raised||0,M=g.month||0,SL=g.sales,go=S.go||0,
   '<div class="abox"><div class="gr"><b>기부처</b><em style="color:#999">정하는 중</em></div><p class="gnote" style="margin-top:6px">하천·바다 쓰레기를 줄이는 환경단체에 보낼 계획이에요. 정해지면 여기에 올릴게요.</p></div>'+
   '<div class="abox"><b>쇼핑하는 방법</b><ol class="gol"><li>Greeny에서 상품을 골라 「쿠팡에서 구매하러 가기」를 눌러요</li><li>쿠팡에서 평소처럼 사요. 24시간 안에 산 다른 상품도 함께 쳐요</li><li>쿠팡이 주는 수수료 일부가 기부금으로 모여요</li></ol><small class="gnote">이 코너는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></div>'+FOOT()};
 
-const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','이름 새긴 텀블러']]],
- ['🏷️ 최저가',[['#/low','📉','평소보다 싼 상품'],['#/low','🔔','이 가격이면 살 만해요'],['#/?c=최저가','🏷️','60일 최저가']]],
+const CATG=[['🎄 크리스마스',[['#/xmas','🎁','친환경 선물 모음'],['#/p/tumbler','☕','스탠리 트래블 머그']]],
+ ['🏷️ 최저가',[['#/low','📉','평소보다 싼 상품'],['#/?c=최저가','🏷️','60일 최저가']]],
  ['🍽️ 주방',[['#/?c=주방','🍽️','주방 전체'],['#/p/dishbar','🧼','고체 설거지바'],['#/p/tone28','🧼','톤28 고체 주방세제'],['#/p/sugarwrap','🎋','사탕수수랩']]],
- ['🫧 욕실',[['#/?c=욕실','🫧','욕실 전체'],['#/p/bamboo','🪥','대나무 칫솔'],['#/p/shampoo','🫧','고체 샴푸바']]],
- ['🧻 생활',[['#/?c=생활','🧻','생활 전체'],['#/p/tissue','🧻','재생지 화장지'],['#/p/tissue2','🧻','대나무 롤화장지'],['#/p/tissue3','🧻','롤화장지 24롤'],['#/p/tissue4','🧻','대나무 화장지 12롤']]],
+ ['🫧 욕실',[['#/?c=욕실','🫧','욕실 전체'],['#/p/bamboo','🪥','어린이 대나무 칫솔'],['#/p/shampoo','🫧','고체 샴푸바']]],
+ ['🧻 생활',[['#/?c=생활','🧻','생활 전체'],['#/p/tissue','🧻','대나무 화장지 30롤'],['#/p/tissue2','🧻','대나무 롤화장지'],['#/p/tissue3','🧻','롤화장지 24롤'],['#/p/tissue4','🧻','대나무 화장지 12롤']]],
  ['🎒 외출',[['#/?c=외출','🎒','외출 전체'],['#/p/tumbler','☕','텀블러']]],
  ['🍌 먹거리',[['#/?c=먹거리','🍌','먹거리 전체'],['#/p/banana','🍌','유기농 바나나']]],
- ['🏡 초록 집들이',[['#/feed','🏡','집들이 구경'],['#/write','📸','우리집 자랑하기']]],
- ['🐢 초록바구니',[['#/about','🐢','초록바구니 소개'],['#/fav','💚','관심 바구니'],['#/add','➕','상품 등록 신청']]]];
+ ['🏡 집들이',[['#/feed','🏡','집들이 구경'],['#/write','📸','우리집 자랑하기']]],
+ ['🐢 Greeny',[['#/about','🐢','Greeny 소개'],['#/fav','💚','관심상품'],['#/add','➕','상품 등록 신청']]]];
 V.cats=()=>{const k=window.CK||0;return '<div class="ch"><b>카테고리</b><span class="seg2"><a class="on">장보기</a><a href="#/feed">집들이</a></span></div>'+
  '<div class="ctk"><span>🔔 원하는 가격이 되면 알려 드려요</span><a href="#/low">알림 켜기 ›</a></div><div class="cpane"><div class="cl">'+CATG.map((g,n)=>'<button class="'+(n===k?'on':'')+'" data-ck="'+n+'">'+g[0].slice(g[0].indexOf(' ')+1)+'</button>').join('')+'</div><div class="cr">'+
  CATG.map((g,n)=>'<section id="cg'+n+'"><h4><span>'+g[0].split(' ')[0]+'</span>'+g[0].slice(g[0].indexOf(' ')+1)+'<i>›</i></h4>'+g[1].map(x=>{const it=x[0].startsWith('#/p/')&&D.items.find(i=>i.id===x[0].slice(4));return '<a href="'+x[0]+'"><span>'+x[1]+'</span>'+(it?esc(it.name):x[2])+(it&&it.url?' <em class="cpb">쿠팡</em>':'')+'</a>'}).join('')+'</section>').join('')+'</div></div>'};
@@ -1041,7 +1041,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797161503';
+const BUILD='1797161664';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
