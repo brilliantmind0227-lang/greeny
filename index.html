@@ -502,6 +502,22 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .pdimg{position:relative;background:#fff!important}
 .pdimg>.cpimg{position:absolute!important;inset:14%!important;width:auto!important;height:auto!important;background:#fff}
 .pdimg>img{position:absolute;inset:14%;width:72%!important;height:72%!important}
+.pverd{display:flex;align-items:center;gap:8px;padding:12px 18px;background:linear-gradient(100deg,#1F6B6B,#2E8B72);color:#fff;font-size:14px;font-weight:600;position:relative}
+.pverd b{font-weight:800}.pverd small{font-weight:500;opacity:.8;margin-left:4px;font-size:12px}.pverd svg{flex:none}
+.pverd::after{content:'';position:absolute;left:34px;bottom:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#22706C}
+.pverd.wait{background:linear-gradient(100deg,#5B6B63,#7A8A80)}.pverd.wait::after{border-top-color:#5E6E66}
+.pverd.up{background:linear-gradient(100deg,#8A6A3B,#A8834B)}.pverd.up::after{border-top-color:#8C6C3D}
+.pdtop{display:flex;align-items:center;gap:16px;padding:22px 20px 6px;position:relative}
+.pd .pdimg{flex:none;width:132px;height:132px;aspect-ratio:auto;border-radius:16px;border:1px solid #EEF0EE;background:#fff!important}
+.pdimg>.cpimg{inset:4%!important;border-radius:12px}
+.pdimg>img{inset:4%!important;width:92%!important;height:92%!important;object-fit:contain}
+.pdtt{flex:1;min-width:0;padding-right:28px}
+.pdtop .pdfav{position:absolute;top:16px;right:12px}
+.pdtop .pdn{font-size:17px;margin-top:4px}
+.pdo{margin:4px 0 0;font-size:12.5px;color:#9AA29D}
+.pdsrc{text-align:left;margin:4px 20px 0}
+.pdh{padding-top:12px;border-top:1px solid #EEF0EE;margin:10px 20px 0;padding-left:0;padding-right:0}
+.pdp{margin-top:8px}.pdp em{order:3;font-size:18px;margin-left:auto}
 </style>
 </head>
 <body>
@@ -809,6 +825,13 @@ V.sale=()=>V.low();V._sale=()=>{const pct=it=>Math.round((1-now(it)/avgN(it,30))
 const BINFO={'닥터브로너스':['1948년 미국에서 시작한 캐스틸 솝 브랜드','유기농 · 공정무역 원료'],'넬리':['캐나다에서 시작한 소다 세탁세제 브랜드','세탁 · 생활세제'],'에코버':['벨기에 친환경 세제 브랜드','식물 유래 성분 · 리필'],'프로쉬':['독일 친환경 세제 브랜드','재활용 플라스틱 용기'],'메소드':['미국 친환경 세제 브랜드','생활세제'],'에코두':['프랑스 친환경 세제 브랜드','세탁 · 주방 · 욕실'],'톤28':['포장을 줄인 한국 고체 화장품 브랜드','고체 샴푸 · 종이 포장'],'동구밭':['고체 비누·세제를 만드는 한국 사회적기업','플라스틱 프리'],'아로마티카':['한국 비건 뷰티 브랜드','비건 · 재활용 용기'],'러쉬':['영국 핸드메이드 화장품 브랜드','고체 제품 · 포장 줄이기'],'아베다':['미국 식물성 헤어·뷰티 브랜드','헤어 · 바디'],'슈가버블':['한국 친환경 세제 브랜드','주방 · 세탁세제']};
 const BCARD=it=>{const bn=BRN(it.name);if(!bn)return '';const b=bn.b,n=D.items.filter(x=>{const y=BRN(x.name);return y&&y.b===b}).length,inf=BINFO[b];if(n<2&&!inf)return '';return '<a href="#/search" class="bcd" data-bq="'+esc(b)+'"><span class="bav">'+esc(b.slice(0,1))+'</span><span class="btx"><b>'+esc(b)+' ›</b>'+(inf?'<small>'+esc(inf[0])+'</small><i>'+esc(inf[1])+'</i>':'')+'</span><em>Greeny 상품 '+n+'개</em></a>'};
 const PNAV=(it,hasVar)=>'<div class="pnav">'+[['pg','가격 그래프'],hasVar?['po','다른 옵션']:null,['pe',it.pick?'그린픽 이유':'그린픽 대안'],it.pick?['ps','비슷한 상품']:null].filter(Boolean).map(x=>'<button type="button" data-sec="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>';
+const VERD=it=>{const h=it.hist.length,dp=h>1?dPct2(it):0,av=avgN(it,60),n=now(it);let t,c='';
+ if(h<7){t='가격 기록을 모으는 중이에요 <small>'+h+'일째 · 7일부터 판단해요</small>';c=' wait'}
+ else if(isLow(it))t='지금이 <b>60일 중 가장 싼</b> 가격이에요';
+ else if(dp>=3)t='평소보다 <b>'+dp+'% 싸요</b> · 사기 좋은 때예요';
+ else if(n>av*1.03){t='평소보다 비싸요 · <b>조금 기다려 보세요</b>';c=' up'}
+ else t='평소 가격이에요';
+ return '<div class="pverd'+c+'">'+ICO2(c===' up'?'drop':'low',18)+'<span>'+t+'</span></div>'};
 const HEART=on=>'<svg width="26" height="26" viewBox="0 0 24 24" fill="'+(on?'#1F6B6B':'none')+'" stroke="'+(on?'#1F6B6B':'#9AA29D')+'" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.6 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg>';
 V.nf=()=>head('찾는 화면이 없어요',1)+'<div class="empty">없는 상품이거나 주소가 바뀌었어요.<br><br><a href="#/" style="text-decoration:underline">홈으로 가기</a></div>'+FOOT();
 V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alarm[id]&&S.alarm[id].p>0?S.alarm[id]:{on:false,p:Math.max(10,Math.floor(now(it)*.95/10)*10)};
@@ -816,12 +839,14 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alar
   const why=it.pick?(it.pw||it.eco||''):(ONEL(it)||'');
   const ROW=(k,v)=>v?'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>':'';
   return head(esc(it.name),1)+SAMPLE()+
-  '<section class="pd">'+
-  (it.photo?'<div class="pdimg"><img data-e="'+(it.ico||EMO[it.cat]||'🌱')+'" src="'+it.photo+'" alt="'+esc(it.name)+'"></div>'+
-   '<p class="pdsrc">'+(it.srcPhoto?'쿠팡 상품 사진을 바탕으로 AI가 연출한 이미지예요':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡 파트너스':'이해를 돕기 위한 그림이에요. 실제 상품과 다를 수 있어요')+'</p>':'')+
-  '<div class="pdh"><div class="pdbl">'+(bn?'<a href="#/search" data-bq="'+esc(bn.b)+'" class="pdb">'+esc(bn.b)+' ›</a>':'<span class="pdb g">'+esc(it.cat)+'</span>')+(it.pick?'<span class="pdpk">'+ICO2('leaf',13)+'그린픽</span>':'')+'<button class="pdfav" id="fav" aria-label="관심 상품">'+HEART(S.fav[id])+'</button></div>'+
-   '<h1 class="pdn">'+esc(bn?bn.r:it.name)+'</h1>'+(why?'<p class="pds">'+esc(why.split(' · ')[0])+'</p>':'')+
-   '<div class="pdp">'+(dp>0?'<em>'+dp+'%</em>':'')+'<b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+'</div>'+
+  '<section class="pd">'+VERD(it)+
+  '<div class="pdtop">'+(it.photo?'<div class="pdimg"><img data-e="'+(it.ico||EMO[it.cat]||'🌱')+'" src="'+it.photo+'" alt="'+esc(it.name)+'"></div>':'')+
+   '<div class="pdtt"><div class="pdbl">'+(bn?'<a href="#/search" data-bq="'+esc(bn.b)+'" class="pdb">'+esc(bn.b)+' ›</a>':'<span class="pdb g">'+esc(it.cat)+'</span>')+(it.pick?'<span class="pdpk">'+ICO2('leaf',12)+'그린픽</span>':'')+'</div>'+
+   '<h1 class="pdn">'+esc(bn?bn.r:it.name)+'</h1><p class="pdo">'+esc(VLB(it.name))+'</p></div>'+
+   '<button class="pdfav" id="fav" aria-label="관심 상품">'+HEART(S.fav[id])+'</button></div>'+
+  (it.photo?'<p class="pdsrc">'+(it.srcPhoto?'쿠팡 사진을 바탕으로 AI가 연출한 이미지':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡 파트너스':'이해를 돕기 위한 그림')+'</p>':'')+
+  '<div class="pdh">'+(why&&!it.pick?'<p class="pds">'+esc(why.split(' · ')[0])+'</p>':'')+
+   '<div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
    '<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':'예시 가격')+'</p>'+
    '<div class="pdbg">'+(AGO(it)>=7?'<span class="bdg ago">↘ '+AGO(it)+'일 만에 최저가</span>':isLow(it)?'<span class="bdg">60일 최저가</span>':'')+chg(it)+'</div></div>'+
   '<dl class="pdt">'+ROW('친환경 포인트',it.pick&&why?esc(why):'')+ROW('구성',esc(VLB(it.name)))+ROW('분야',esc(it.cat+(sb?' · '+sb:'')))+ROW('공인 인증',it.cert&&it.cert.length?it.cert.map(c=>'<span class="pdc">'+esc(c)+'</span>').join(''):'<span class="pdm">판매 페이지에서 확인 중</span>')+ROW('판매처','쿠팡 <span class="pdm">· Greeny는 가격 흐름만 알려 줘요</span>')+ROW('가격 확인',(day||'예시')+' <a href="#" data-wrong="'+id+'">정보가 달라요</a>')+'</dl>'+
@@ -1010,7 +1035,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797159957';
+const BUILD='1797160366';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
