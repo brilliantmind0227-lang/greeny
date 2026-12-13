@@ -770,8 +770,8 @@ V.home=()=>{
   sh2('이 가격이면 살 만해요','원하는 가격이 되면 바로 알려 드려요','#/low')+'<div class="hs">'+D.items.slice().sort((a,b)=>now(a)/lowN(a,60)-now(b)/lowN(b,60)).slice(0,6).map(bigCard).join('')+'</div>'+
   
   ticket('#/about','🪙','기부','수수료 일부는 환경단체에 보내요')+sh2('카테고리별 <em>최저가</em> 순위','오늘 가격이 가장 낮은 순서예요')+'<div class="chips">'+['전체','주방','세탁','욕실','외출','생활','먹거리'].map(c=>'<button class="chip'+(c===(window.RK||'전체')?' on':'')+'" data-rk="'+c+'">'+c+'</button>').join('')+'</div>'+(()=>{const R=D.items.filter(it=>(window.RK||'전체')==='전체'||it.cat===window.RK).sort((a,b)=>now(a)-now(b));return '<div class="pl'+(R.length>3?' h':'')+'" style="margin-top:12px">'+R.map((it,n)=>pi(it,n+1)).join('')+'</div>'})()+
-  sh2('이번 주 추천 <em>'+(window.REC_CAT||'주방')+'</em> 살림템','일회용품을 줄이는 물건만 골랐어요')+'<div class="hs">'+recPick().map(it=>'<a class="rc" href="#/p/'+it.id+'"><span class="cov" style="background:'+it.bg+'">'+ICO(it)+'</span><b>'+esc(it.name)+'</b><small>'+won(now(it))+' · '+esc(it.eco.split(' ').slice(0,4).join(' '))+'…</small></a>').join('')+'</div><button class="refresh" id="rfr" type="button">↻ 새로운 추천 보기</button>'+
-  sh2('요즘 <em>초록 집들이</em>','이웃의 친환경 살림을 구경해요','#/feed')+'<div class="grid2">'+allPosts().slice(0,4).map(pcard).join('')+'</div>')+FOOT()};
+  sh2('<em>'+(window.REC_CAT||'주방')+'</em> 그린픽 추천','이 분야 그린픽 중 유명 브랜드·리뷰 많은 순 · 브랜드당 1개')+'<div class="hs">'+recPick().map(it=>'<a class="rc" href="#/p/'+it.id+'"><span class="cov" style="background:'+it.bg+'">'+ICO(it)+'</span><b>'+esc(it.name)+'</b><small>'+won(now(it))+' · '+esc(it.eco.split(' ').slice(0,4).join(' '))+'…</small></a>').join('')+'</div><button class="refresh" id="rfr" type="button">↻ 새로운 추천 보기</button>'+
+  sh2('요즘 <em>집들이</em>','이웃의 친환경 살림을 구경해요','#/feed')+'<div class="grid2">'+allPosts().slice(0,4).map(pcard).join('')+'</div>')+FOOT()};
 const scene=p=>'<div class="scene" style="background:'+p.bg+'">'+p.scene.map(e=>'<span style="left:'+e[1]+'%;top:'+e[2]+'%;font-size:'+(e[3]*0.3).toFixed(1)+'cqw">'+e[0]+'</span>').join('')+'</div>';
 const allPosts=()=>(S.my||[]).map(m=>Object.assign({mine:1},m)).concat(POSTS);
 const pcard=p=>'<a class="pc" href="#/post/'+p.id+'"><span class="im" style="display:block">'+(p.mine||p.photo?'<img class="myimg" src="'+(p.img||p.photo)+'" alt="" loading="lazy">':scene(p))+(p.mine?'<span class="ex">내 글</span>':'<span class="ex">예시 사진</span>')+'<span class="by"><span class="av">'+(p.mine?'🙂':'🐢')+'</span>'+(p.mine?'나':'초록바구니')+'</span><span class="bk">'+(S.scrap&&S.scrap[p.id]?'🔖':'🏷️')+'</span></span><b>'+esc(p.t)+'</b><small>'+(p.date||'')+' · 상품 '+((p.pins||p.tags||[]).length)+'개</small></a>';
@@ -795,8 +795,8 @@ V.write=()=>head('집들이 올리기',1)+'<div class="card wr"><label class="bt
   '<button class="btn" id="wsave" style="margin-top:16px">올리기</button><p class="note" style="margin-top:8px">지금은 로그인 없는 앱이라 글이 <b>이 휴대폰에만</b> 저장돼요. 다른 사람에게 보여 주려면 올린 뒤 「카톡으로 보내기」를 눌러 운영자에게 보내 주세요. 얼굴·집 주소가 보이는 사진은 피해 주세요.</p></div>'+FOOT();
 const bigCard=it=>{const on=S.alarm[it.id]&&S.alarm[it.id].on;const gap=now(it)-lowN(it,60);return '<div class="bc"><a class="top2" href="#/p/'+it.id+'"><span class="cov" style="background:'+it.bg+'">'+ICO(it)+'</span><span><span class="nm2">'+esc(it.name)+'</span><div class="sub2">'+(it.hist.length>=7?'60일 최저 '+won(lowN(it,60)):'지금 '+won(now(it))+(it.real?' · 쿠팡가':' · 가격 확인 전'))+'</div><span class="tagp">'+(it.hist.length<7?'가격 기록 모으는 중':gap<=0?'지금이 최저가':'최저가까지 '+won(gap))+'</span></span></a><p class="desc">'+esc(it.eco)+'</p><button class="act'+(on?' on':'')+'" data-al="'+it.id+'" type="button">'+(on?'🔔 알림 받는 중':'🔔 최저가 알림 받기')+'</button></div>'};
 const qcard=q=>{const it=D.items.find(x=>x.id===q.p)||{};return '<a class="qc" href="#/qna" style="background:'+q.bg+'"><span class="ql">'+q.tag+'</span><h4>💌 '+q.wk+' 초록 질문</h4><p class="qq">'+esc(q.q)+'</p><span class="an"><div><b>🐢 초록바구니</b><p>'+esc(q.a)+'</p></div><span class="mini">'+(it.id?ICO(it):'🌱')+'</span></span></a>'};
-const RECS=['주방','욕실','외출','생활'];
-const recPick=()=>{const c=window.REC_CAT||'주방';return D.items.filter(it=>it.cat===c).concat(D.items.filter(it=>it.cat!==c)).slice(0,4)};
+const RECS=['주방','세탁','욕실','생활','외출'];
+const recPick=()=>{const c=window.REC_CAT||'주방';return BR1(ONE(D.items.filter(it=>it.pick&&it.url&&it.cat===c).sort(PREC))).slice(0,6)};
 V.low=()=>{const pct=it=>it.hist.length>1?Math.round((1-now(it)/avgN(it,30))*100):0,U=D.items.filter(it=>it.url);
   const LW=U.filter(isLow).sort((a,b)=>pct(b)-pct(a)),DR=U.filter(it=>pct(it)>=3).sort((a,b)=>pct(b)-pct(a)),GP=U.filter(it=>it.pick&&(isLow(it)||pct(it)>0)).sort((a,b)=>pct(b)-pct(a)),RL=U.filter(it=>it.real).sort((a,b)=>b.hist[b.hist.length-1][0].localeCompare(a.hist[a.hist.length-1][0]));
   const row=(id,t,sub,L)=>L.length?'<div id="ls-'+id+'">'+sh2(t,sub)+'<div class="kr s3">'+L.slice(0,12).map(it=>KC(it,'')).join('')+'</div></div>':'';
@@ -1041,7 +1041,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797161664';
+const BUILD='1797161737';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
