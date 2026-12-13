@@ -764,7 +764,7 @@ function openMenu(){if($('#dr'))return;const g=(t,a)=>'<p class="lb">'+t+'</p><d
   d.onclick=e=>{const a=e.target.closest('a');if(e.target===d||e.target.closest('.x'))return close();if(a){if(a.dataset.cat){cat=a.dataset.cat;window.QQ='';if(location.hash==='#/'||location.hash===''){render()}}close()}};
   document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('show'))}
 document.addEventListener('click',e=>{if(e.target.closest('#menuBtn'))openMenu();const h=e.target.closest('a[href="#/"]');if(h&&!h.dataset.cat&&(cat!=='전체'||window.QQ)){cat='전체';window.QQ='';if(location.hash==='#/'||location.hash===''){e.preventDefault();render()}}});
-document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.dataset.e){const sp=document.createElement('span');sp.className='ke imgfb';sp.textContent=t.dataset.e;t.replaceWith(sp)}},true);
+document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.dataset.e){const c=t.closest('.kc,.pi,.bc,.hc,.pc,.ftop,.rc');if(c)c.remove();else t.remove()}},true);
 function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeURIComponent(cm[1]);history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
   const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.home)();const keep=window.__keepScroll;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');if(!keep)window.scrollTo(0,0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
@@ -832,7 +832,7 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
     S.req.unshift({u,t:Date.now()});save();render();setTimeout(()=>{const m=$('#msg');if(m)m.textContent='✓ 신청했어요! 확인 뒤 추천 목록에 올라가요.'},0)}}
 }
 window.window.NAVN=1;addEventListener('hashchange',()=>{window.NAVN=(window.NAVN||1)+1});addEventListener('hashchange',render);
-fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;try{if(/[?&]test=1/.test(location.search)||sessionStorage.getItem('gtest'))sessionStorage.setItem('gtest','1')}catch(e){}if(TEST())D.items.forEach(it=>{if(it.testHist)it.hist=it.testHist});D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
+fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.items=(D.items||[]).filter(it=>it.photo);try{if(/[?&]test=1/.test(location.search)||sessionStorage.getItem('gtest'))sessionStorage.setItem('gtest','1')}catch(e){}if(TEST())D.items.forEach(it=>{if(it.testHist)it.hist=it.testHist});D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
