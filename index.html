@@ -680,7 +680,7 @@ V.home=()=>{
   SAMPLE()+alertBox()+(!q&&cat==='전체'?HOW():'')+
   (q?'':'<div class="hero" id="hero">'+slides.map((x,n)=>'<a class="slide" href="'+x[6]+'" style="background:'+x[0]+'"><span class="t1">'+x[2]+'<br>'+x[3]+'</span><span class="t2" style="color:'+x[1]+'">'+x[4].replace('\n','<br>')+'</span>'+(x[7]?'<span class="off" style="background:'+x[1]+'">'+x[7]+'</span>':'')+'<span class="col">'+x[5].map((id,k)=>P(id)?'<img class="c'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="cnt">'+(n+1)+'/'+slides.length+'</span></a>').join('')+'</div>')+
   (!q&&cat!=='전체'?'<div class="cbar">'+cats.map(c=>'<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'">'+c[0]+'</button>').join('')+'</div>'+(subs.length>1?'<div class="sbar"><button class="'+(window.SUB?'':'on')+'" data-sub="">전체 '+D.items.filter(it=>it.cat===cat).length+'</button>'+subs.map(n=>'<button class="'+(window.SUB===n?'on':'')+'" data-sub="'+n+'">'+n+'</button>').join('')+'</div>':''):'<div class="ig" id="ig">'+cats.map(c=>{const t=ICT(c[0]);return '<button class="'+(c[0]===cat?'on':'')+'" data-c="'+c[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:c[1])+'</span>'+c[0]+'</button>'}).join('')+
-  [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/qna','❓','이주의 질문'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>{const t=ICT(x[2]);return '<a href="'+x[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:x[1])+'</span>'+x[2]+'</a>'}).join('')+'</div><div class="igbar"><i id="igb"></i></div>')+(q||cat!=='전체'?'':XMAS())+
+  [['#/xmas','🎄','크리스마스',1],['#/feed','🏡','초록 집들이'],['#/write','📸','우리집 자랑'],['#/about','🐢','소개']].map(x=>{const t=ICT(x[2]);return '<a href="'+x[0]+'"><span class="ci" style="background:'+(t?t.bg:'')+'">'+(t?t.h:x[1])+'</span>'+x[2]+'</a>'}).join('')+'</div><div class="igbar"><i id="igb"></i></div>')+(q||cat!=='전체'?'':XMAS())+
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   (()=>{const C=D.items.filter(it=>it.url).reverse();if(!C.length)return '';
    const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
@@ -926,7 +926,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797150316';
+const BUILD='1797150373';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
