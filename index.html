@@ -509,6 +509,7 @@ const BKEY=n=>String(n).replace(/\[[^\]]*\]|\([^)]*\)/g,'').replace(/[\d.]+\s*(m
 const PACK=it=>{const m=it.name.match(/(\d+)\s*(개|세트)(?!입)/g);return m?Math.max(...m.map(x=>parseInt(x))):1};
 const ONE=L=>{const g={};L.forEach(it=>{const k=BKEY(it.name),c=g[k];if(!c||(it.rv||0)>(c.rv||0)||((it.rv||0)===(c.rv||0)&&PACK(it)<PACK(c)))g[k]=it});const keep=new Set(Object.values(g));return L.filter(it=>keep.has(it))};
 const BRD=n=>String(n).replace('닥터 브로너스','닥터브로너스').replace(/\[[^\]]*\]\s*/g,'').trim().split(/\s+/)[0].replace(/^NELLIE'S$/i,'넬리');
+const BRO=L=>{const u=new Set();return L.filter(it=>{const b=BRD(it.name),k=FAMI(it)<99?b:b+'/'+it.cat;if(u.has(k))return false;u.add(k);return true})};
 const BR1=L=>{const u=new Set(),t={};return L.filter(it=>{const b=BRD(it.name),k=it.cat+'/'+(subOf(it)||'');if(u.has(b)||(t[k]||0)>=2)return false;u.add(b);t[k]=(t[k]||0)+1;return true})};
 const REC=(a,b)=>(b.pick?1:0)-(a.pick?1:0)||(b.real?1:0)-(a.real?1:0)||(b.rv||0)-(a.rv||0)||(now(a)/avgN(a,30))-(now(b)/avgN(b,30));
 const FAM=['닥터브로너스','넬리','에코버','프로쉬','메소드','러쉬','아베다','아로마티카','톤28','동구밭','에코두','슈가버블','크리넥스','자연쓰임'];
@@ -545,7 +546,7 @@ V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
     else{const L=ch==='전체'?on:ch==='60일 최저가'?low:ch==='가격 하락'?down:h;body+='<div class="g3">'+(L.map(it=>MINI(it,isLow(it))).join('')||'<div class="empty" style="grid-column:1/-1">해당하는 상품이 없어요</div>')+'</div>'}
     body+='<div class="fb" id="fb"><span>요즘 받는 알림,<br>어떠세요?</span><button data-fb="1">👍 괜찮아요</button><button data-fb="0">👎 불편해요</button></div>'}
   return '<div class="ph2"><b>알림 내역</b></div><div class="ctab"><a class="'+(tb==='price'?'on':'')+'" data-at="price">가격 알림</a><a class="'+(tb==='notice'?'on':'')+'" data-at="notice">공지사항</a></div>'+SAMPLE()+body+FOOT()};
-V.pick=()=>{const L=ONE(D.items.filter(it=>it.pick&&it.url).sort(PREC)),C=[...new Set(L.map(it=>it.cat))],c=window.PC&&C.includes(window.PC)?window.PC:'전체',F=c==='전체'?L:L.filter(it=>it.cat===c);
+V.pick=()=>{const L=BRO(ONE(D.items.filter(it=>it.pick&&it.url).sort(PREC))),C=[...new Set(L.map(it=>it.cat))],c=window.PC&&C.includes(window.PC)?window.PC:'전체',F=c==='전체'?L:L.filter(it=>it.cat===c);
  return '<div class="gph"><span>🌿 Greeny 그린픽</span><h2>플라스틱은 줄이고,<br>가격은 제일 쌀 때</h2><p>Greeny가 기준을 세워 고른 친환경 살림템이에요.</p><div class="gcr"><b>그린픽 기준</b><i>① 공인 친환경 인증이 있거나</i><i>② 플라스틱·일회용을 확실히 줄이는 상품 (고체·리필·대나무·다회용)</i></div></div>'+
  '<div class="sbar">'+['전체',...C].map(n=>'<button class="'+(n===c?'on':'')+'" data-pc="'+n+'">'+n+' '+(n==='전체'?L.length:L.filter(it=>it.cat===n).length)+'</button>').join('')+'</div><div class="kg">'+F.map(it=>KC(it,'')).join('')+'</div>'+FOOT()};
 V.give=()=>{const g=D.give||{},R=g.raised||0,M=g.month||0,SL=g.sales,go=S.go||0,st=g.stage||1;
@@ -869,9 +870,9 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797143168';
+const BUILD='1797143896';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
-async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const BUILD='1797143168']+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
+async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
 setInterval(()=>{if(!document.hidden&&window.scrollY<50)chk()},10*60*1000);})();
 </script>
