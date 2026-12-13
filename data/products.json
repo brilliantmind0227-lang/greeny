@@ -21,7 +21,8 @@
    "ico": "🪥",
    "bg": "#E7F3E1",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b29c9df5634bb59f2e73275c586e182c@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "dishbar",
@@ -38,7 +39,8 @@
    "ico": "🧼",
    "bg": "#FDF1DC",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/d01bbcd2b86fb39d49d50971891bb183@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "tone28",
@@ -410,7 +412,8 @@
    ],
    "ico": "🧼",
    "bg": "#FDF1DC",
-   "photo": "https://image2.coupangcdn.com/image/affiliate/banner/0258ddd3046cf2a06826c91e2167ff83@2x.jpg"
+   "photo": "https://image2.coupangcdn.com/image/affiliate/banner/0258ddd3046cf2a06826c91e2167ff83@2x.jpg",
+   "pick": 1
   },
   {
    "id": "sugarwrap",
@@ -427,7 +430,8 @@
    "ico": "🎋",
    "bg": "#EEF3E4",
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/dfd9cb2b6d46d5c1cbea4045518798fb@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "tumbler",
@@ -799,7 +803,8 @@
    ],
    "ico": "☕",
    "bg": "#F3E8DD",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/38adc4456defed525e3de00e560fba27@2x.jpg"
+   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/38adc4456defed525e3de00e560fba27@2x.jpg",
+   "pick": 1
   },
   {
    "id": "tissue",
@@ -1171,7 +1176,8 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEF8",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d765399eecee97b31c758a053695ad70@2x.jpg"
+   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d765399eecee97b31c758a053695ad70@2x.jpg",
+   "pick": 1
   },
   {
    "id": "tissue2",
@@ -1543,7 +1549,8 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEF8",
-   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/23b5e4ee8dcc3f653710fde37a522ca1@2x.jpg"
+   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/23b5e4ee8dcc3f653710fde37a522ca1@2x.jpg",
+   "pick": 1
   },
   {
    "id": "tissue3",
@@ -2287,7 +2294,8 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEF8",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/6b32cc2cca986132ad73d25922feacdd@2x.jpg"
+   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/6b32cc2cca986132ad73d25922feacdd@2x.jpg",
+   "pick": 1
   },
   {
    "id": "shampoo",
@@ -2659,7 +2667,8 @@
    ],
    "ico": "🫧",
    "bg": "#E3F1FA",
-   "photo": "https://image11.coupangcdn.com/image/affiliate/banner/c5bd81ab4f9f632b7d2ae36c44ec0403@2x.jpg"
+   "photo": "https://image11.coupangcdn.com/image/affiliate/banner/c5bd81ab4f9f632b7d2ae36c44ec0403@2x.jpg",
+   "pick": 1
   },
   {
    "id": "banana",
@@ -3031,7 +3040,9 @@
    ],
    "ico": "🍌",
    "bg": "#FFF6D9",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/43a987c203f0f667d656680060f38ff0@2x.jpg"
+   "photo": "https://static.coupangcdn.com/image/affiliate/banner/43a987c203f0f667d656680060f38ff0@2x.jpg",
+   "pick": 1,
+   "pw": "유기농 인증을 받은 바나나예요"
   },
   {
    "id": "pasta",
@@ -4536,7 +4547,8 @@
    "ico": "🥤",
    "bg": "#E8F1E4",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/974950935d4c39c8bf3de63d8292e442@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "ecobag",
@@ -4908,7 +4920,8 @@
    ],
    "ico": "👜",
    "bg": "#EFE9DD",
-   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg"
+   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg",
+   "pick": 1
   },
   {
    "id": "shampoo2",
@@ -4925,7 +4938,8 @@
    "ico": "🧼",
    "bg": "#E6EEF2",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/b96269a75b94476c52ce75be828bf27d@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "plabag",
@@ -5297,7 +5311,8 @@
    ],
    "ico": "🛍️",
    "bg": "#EAF2E6",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/e16c10a97b54151757f92b783596af1a@2x.jpg"
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/e16c10a97b54151757f92b783596af1a@2x.jpg",
+   "pick": 1
   },
   {
    "id": "gladwrap",
@@ -6802,7 +6817,8 @@
    ],
    "ico": "🧺",
    "bg": "#F3EEE4",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/cd7604a5eac2b4b4c5a0ad3d61c958c3@2x.jpg"
+   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/cd7604a5eac2b4b4c5a0ad3d61c958c3@2x.jpg",
+   "pick": 1
   },
   {
    "id": "hellogreen",
@@ -6819,7 +6835,9 @@
    "ico": "🫧",
    "bg": "#E8F1EC",
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/33a27484cf9af87c434a112cfdfb7b16@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "제품 사진에 환경부 친환경 표지가 보여요 (상세 인증 내용은 판매 페이지에서 확인 중)"
   },
   {
    "id": "sosoeasy",
@@ -7580,7 +7598,8 @@
    ],
    "ico": "🫧",
    "bg": "#EEF0E6",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/8c125958065951ff793b0dcc45828811@2x.jpg"
+   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/8c125958065951ff793b0dcc45828811@2x.jpg",
+   "pick": 1
   },
   {
    "id": "ecoverwool",
@@ -7597,7 +7616,9 @@
    "ico": "🧶",
    "bg": "#E8EFF2",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/6b15d6d1402ffb4eb3722848beb6b63b@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecoverdw",
@@ -7969,7 +7990,9 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/66c921d9cc035e1126cf1941c45aee44@2x.jpg"
+   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/66c921d9cc035e1126cf1941c45aee44@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecoverbath",
@@ -8341,7 +8364,9 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg"
+   "photo": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecoverrinse",
@@ -8713,7 +8738,9 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg"
+   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecovergift",
@@ -9085,7 +9112,9 @@
    ],
    "ico": "🎁",
    "bg": "#F4EEDC",
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/0846187f2f384be934ce8f34e57a7dd9@2x.jpg"
+   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/0846187f2f384be934ce8f34e57a7dd9@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "nellie",
@@ -9102,7 +9131,9 @@
    "ico": "🫧",
    "bg": "#EAF0EC",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/785793dcba00da0e66b549b3f562586b@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "nellie200",
@@ -9119,7 +9150,9 @@
    "ico": "🫧",
    "bg": "#EAF0EC",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/9b88626ce943c179a5b185aefaee93e7@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "nellieoxy",
@@ -9136,7 +9169,9 @@
    "ico": "🫧",
    "bg": "#EAF0EC",
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/f930fec811af408e08f0a04bda11d0a5@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "nelliepaw",
@@ -9508,7 +9543,9 @@
    ],
    "ico": "🐾",
    "bg": "#EEEDE4",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/c8bf952dcf9b6a1bb8171ea07acacfff@2x.jpg"
+   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/c8bf952dcf9b6a1bb8171ea07acacfff@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "nelliebaby",
@@ -9525,7 +9562,9 @@
    "ico": "🫧",
    "bg": "#EAF0EC",
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/55b7b867b63ae04881772f3ae97295ee@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "froschdw",
@@ -9897,7 +9936,9 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/fb12c0f8499f38853ced58c9bba04fdd@2x.jpg"
+   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/fb12c0f8499f38853ced58c9bba04fdd@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "froschkc",
@@ -10269,7 +10310,9 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7bbad916b83f389562d56a948db1fc09@2x.jpg"
+   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7bbad916b83f389562d56a948db1fc09@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "froschmini",
@@ -10641,7 +10684,9 @@
    ],
    "ico": "🍋",
    "bg": "#F3F2DC",
-   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/941d286fb22effd7a64c9e5f709c5235@2x.jpg"
+   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/941d286fb22effd7a64c9e5f709c5235@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "froschbath",
@@ -11013,7 +11058,9 @@
    ],
    "ico": "🧽",
    "bg": "#ECE8F2",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg"
+   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "avedahw",
@@ -12873,7 +12920,9 @@
    ],
    "ico": "🍋",
    "bg": "#EEF3DC",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/b918746800040446ad9e0e4ef5338e71@2x.jpg"
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/b918746800040446ad9e0e4ef5338e71@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecodoodw",
@@ -13245,7 +13294,9 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/13c26e4ae764ff7669223d1f89467afd@2x.jpg"
+   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/13c26e4ae764ff7669223d1f89467afd@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "kishdish",
@@ -13668,7 +13719,8 @@
    "ico": "🧼",
    "bg": "#E8F0E6",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/96bcfd3126a1a1cb6ba571165c13c285@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "tone28rinse",
@@ -13939,7 +13991,8 @@
      "2026-12-13",
      19610
     ]
-   ]
+   ],
+   "pick": 1
   },
   {
    "id": "minted",
@@ -14311,7 +14364,8 @@
    ],
    "ico": "🪥",
    "bg": "#E6F0EE",
-   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/27d1408ff28c521581210c1afa824d2c@2x.jpg"
+   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/27d1408ff28c521581210c1afa824d2c@2x.jpg",
+   "pick": 1
   },
   {
    "id": "aromatica",
@@ -14328,7 +14382,8 @@
    "ico": "🧼",
    "bg": "#E8F0E6",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/bc90b29ffb885b58324db9895d1a44cd@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "agavesponge",
@@ -14349,7 +14404,8 @@
    "ico": "🧽",
    "bg": "#EFEBDD",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/8cf952e47851b63e2461c7506203a44e@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "shampoo2x4",
@@ -14620,7 +14676,8 @@
      "2026-12-13",
      20990
     ]
-   ]
+   ],
+   "pick": 1
   },
   {
    "id": "woolball",
@@ -14637,7 +14694,8 @@
    "ico": "🧶",
    "bg": "#EEEDE8",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/a9b351842a9e3bf1a6d41e3f7da78e07@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "ecodoobath",
@@ -15009,7 +15067,9 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/14ca5bb9ce246c162274215d9017e323@2x.jpg"
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/14ca5bb9ce246c162274215d9017e323@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecodootoilet",
@@ -15381,7 +15441,9 @@
    ],
    "ico": "🚽",
    "bg": "#E4EEF2",
-   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/b1e356322938fe5c829f5d497d4e9f5f@2x.jpg"
+   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/b1e356322938fe5c829f5d497d4e9f5f@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecodoobath1",
@@ -15753,7 +15815,9 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/50deaff3a9b5a2074b02c9c8cb2ed0a9@2x.jpg"
+   "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/50deaff3a9b5a2074b02c9c8cb2ed0a9@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecodoobath2",
@@ -16125,7 +16189,9 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/82eefd941b3ea8b92cd6824b9e018641@2x.jpg"
+   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/82eefd941b3ea8b92cd6824b9e018641@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecodoorefill1",
@@ -16497,7 +16563,8 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg"
+   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg",
+   "pick": 1
   },
   {
    "id": "ecodoorefill12",
@@ -16514,7 +16581,8 @@
    "ico": "🧽",
    "bg": "#E4EEF2",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/42b695f521926068e52ac297680eafa2@2x.jpg",
-   "real": 1
+   "real": 1,
+   "pick": 1
   },
   {
    "id": "ecodoorefill2",
@@ -16886,7 +16954,8 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg"
+   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg",
+   "pick": 1
   },
   {
    "id": "ecodootoilet1",
@@ -17258,7 +17327,9 @@
    ],
    "ico": "🚽",
    "bg": "#E4EEF2",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg"
+   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg",
+   "pick": 1,
+   "pw": "식물 유래·생분해 성분을 내세우는 친환경 세제 브랜드예요 (인증 표시는 판매 페이지에서 확인 중)"
   },
   {
    "id": "ecoblanc",
