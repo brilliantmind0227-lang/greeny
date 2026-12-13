@@ -9399,8 +9399,7 @@
      "t": 49,
      "name": "큰 보관 용기 (일회용 랩 대신)",
      "where": "주방",
-     "same": false,
-     "p": "sugarwrap"
+     "same": false
     },
     {
      "t": 482,
