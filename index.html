@@ -540,6 +540,8 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 /*th*/.cpimg.th img,.pdimg .cpimg.th img{clip-path:none!important;-webkit-clip-path:none!important;left:6%!important;top:6%!important;width:88%!important;height:88%!important;transform:none!important;object-fit:contain!important;mix-blend-mode:multiply;background:transparent!important;filter:brightness(1.06) contrast(1.05)!important}
 .cpimg img{mix-blend-mode:multiply}
 .cpimg:not([class*=" bg-"]):not(.th) img{clip-path:inset(12.5% 7% 37.5% 7%)!important;-webkit-clip-path:inset(12.5% 7% 37.5% 7%)!important}
+.khi .kbx.i0{width:200px!important;height:200px!important;right:14px!important;bottom:48px!important}
+.kht .k3{max-width:52%;display:block}
 </style>
 </head>
 <body>
@@ -737,7 +739,7 @@ const DDAY=()=>{const n=new Date(),x=new Date(n.getFullYear(),11,25),d=Math.ceil
 const KHEAD=(favs,r)=>'<div class="kwrap"><div class="kt1"><a href="#/" class="kb"><img src="img/logo-tree.png" alt=""><b>Greeny</b><small class="byj">by Jay</small></a><span class="kic"><a href="#/alerts" aria-label="가격 알림">'+TAGI+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 바구니"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a></span></div>'+
  '<nav class="kt2">'+[['#/','추천','home'],['#/low','최저가','low'],['#/pick','🌿그린픽','pick'],['#/feed','집들이','feed'],['#/top','쿠팡 TOP20','top'],['#/xmas','선물','xmas',DDAY()],['#/give','기부','give']].map(x=>'<a href="'+x[0]+'"'+(x[2]===(r||'home')?' class="on"':'')+'>'+(x[3]?'<sup>'+x[3]+'</sup>':'')+x[1]+'</a>').join('')+'</nav></div>';
 const KHERO=(S0,P)=>{const bgs=['#EFE3D8','#E1EBE7','#E3E8EE'],dates=['12.12 - 12.25','매일 오전 업데이트','상시 진행'];
- return '<div class="kh" id="kh">'+S0.map((x,n)=>'<a class="khs" href="'+x[6]+'" style="background:'+bgs[n%3]+'"><span class="kht"><span class="k1">'+x[2]+'</span><span class="k2">'+x[3].replace(/<\/?b>/g,'')+'</span><span class="k3">'+x[4].split('\n').join(' ')+'</span></span><span class="khd">'+dates[n%3]+'</span><span class="khi">'+x[5].filter(id=>P(id)).slice(0,2).map((id,k)=>P(id)?'<span class="kbx i'+k+'"><img src="'+P(id)+'" alt=""></span>':'').join('')+'</span>'+(x[7]?'<span class="khb">'+x[7].replace(/<\/?b>/g,'')+'</span>':'')+'<span class="khc"><i>❚❚</i><span><b>'+(n+1)+'</b> | '+S0.length+'&nbsp; 전체보기 ›</span></span></a>').join('')+'</div>'};
+ return '<div class="kh" id="kh">'+S0.map((x,n)=>'<a class="khs" href="'+x[6]+'" style="background:'+bgs[n%3]+'"><span class="kht"><span class="k1">'+x[2]+'</span><span class="k2">'+x[3].replace(/<\/?b>/g,'')+'</span><span class="k3">'+x[4].split('\n').join(' ')+'</span></span><span class="khd">'+dates[n%3]+'</span><span class="khi">'+x[5].filter(id=>P(id)).slice(0,1).map((id,k)=>P(id)?'<span class="kbx i'+k+'"><img src="'+P(id)+'" alt=""></span>':'').join('')+'</span>'+(x[7]?'<span class="khb">'+x[7].replace(/<\/?b>/g,'')+'</span>':'')+'<span class="khc"><i>❚❚</i><span><b>'+(n+1)+'</b> | '+S0.length+'&nbsp; 전체보기 ›</span></span></a>').join('')+'</div>'};
 const IC=(d,c)=>'<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="'+(c||'#1F6B6B')+'" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
 const ICN={
  '전체':['<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>','#E4EDEA'],
@@ -775,9 +777,11 @@ V.home=()=>{
   const famIds=BR1(ONE(D.items.filter(it=>it.pick&&it.photo&&it.url&&FAMI(it)<4&&['세탁','주방'].includes(it.cat)&&!/립|밤|로션/.test(it.name)).sort(PREC))).slice(0,3).map(x=>x.id);
   const rIds=realIds.filter(id=>!famIds.includes(id)&&!/립|밤/.test(GI_(id).name)).slice(0,3);
   const xIds=['ecovergift','tumbler','shampoo'].filter(id=>GI_(id)&&GI_(id).photo);
-  const slides=[['#F6E3DA','#B4472C','크리스마스에 찾아온','<b>플라스틱 없는 선물</b>',NMS(xIds),xIds,'#/xmas',''],
-   (dIds.length>=2?['#E3F8EC','#0E9A58','지금 평소보다','<b>싸게 살 수 있어요</b>',NMS(dIds),dIds,'#/low',mx?'최대<br><b>'+mx+'%</b>':'']:['#E3F8EC','#0E9A58','오늘 쿠팡 가격을','<b>직접 확인했어요</b>',NMS(rIds),rIds,'#/low','']),
-   ['#E1ECF6','#2F6FB0','세제 하나부터 바꾸는','<b>유명 친환경 브랜드</b>',NMS(famIds),famIds,'#/pick','']];
+  const ONE1=id=>{const it=GI_(id);return it?[(BRN(it.name).b?BRN(it.name).b+' ':'')+BRN(it.name).r.replace(/,.*$/,'')+'\n'+won(now(it)),[id]]:['',[]]};
+  const s1=ONE1('tumbler'),s2=ONE1('b7'),s3=ONE1('nelliebaby');
+  const slides=[['#F6E3DA','#B4472C','크리스마스에 찾아온','<b>플라스틱 없는 선물</b>',s1[0],s1[1],'#/p/tumbler',''],
+   ['#E3F8EC','#0E9A58','오늘 쿠팡 가격을','<b>직접 확인했어요</b>',s2[0],s2[1],'#/p/b7',''],
+   ['#E1ECF6','#2F6FB0','세제 하나부터 바꾸는','<b>유명 친환경 브랜드</b>',s3[0],s3[1],'#/p/nelliebaby','']];
   return KHEAD(favs)+'<div class="gh"><div class="brand"><a href="#/" class="bl"><img class="lgm" src="img/logo-tree.png" alt=""><b>초록바구니</b></a><span class="seg"><a class="on" href="#/">장보기</a><a href="#/feed">집들이</a></span><span class="bi"><a href="#/alerts" aria-label="알림 내역"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M6 10a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6zM10 20a2 2 0 0 0 4 0"/></svg>'+(hits().length?'<span class="dot">'+hits().length+'</span>':'')+'</a><a href="#/fav" aria-label="관심 상품 바구니"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>'+(favs.length?'<span class="dot">'+favs.length+'</span>':'')+'</a><a href="#/cats" id="menuBtn" aria-label="카테고리"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a></span></div><label class="sbox"><input id="qq" placeholder="초록바구니에서 친환경 살림템을 찾아보세요!" value="'+esc(q)+'" aria-label="상품 검색"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6C4FD8" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></label></div>'+(q||cat!=='전체'?'':KHERO(slides,P)+INSTALLBAR())+
   SAMPLE()+alertBox()+(!q&&cat==='전체'?HOW():'')+
   (q?'':'<div class="hero" id="hero">'+slides.map((x,n)=>'<a class="slide" href="'+x[6]+'" style="background:'+x[0]+'"><span class="t1">'+x[2]+'<br>'+x[3]+'</span><span class="t2" style="color:'+x[1]+'">'+x[4].replace('\n','<br>')+'</span>'+(x[7]?'<span class="off" style="background:'+x[1]+'">'+x[7]+'</span>':'')+'<span class="col">'+x[5].map((id,k)=>P(id)?'<img class="c'+k+'" src="'+P(id)+'" alt="">':'').join('')+'</span><span class="cnt">'+(n+1)+'/'+slides.length+'</span></a>').join('')+'</div>')+
@@ -1070,7 +1074,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797170296';
+const BUILD='1797170368';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
