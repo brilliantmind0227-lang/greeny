@@ -555,7 +555,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .khd{top:200px!important;bottom:auto!important;z-index:4}
 .khc{z-index:5}
 .khtag{position:absolute;left:22px;bottom:30px;z-index:4;font-size:11px;color:#fff;background:rgba(0,0,0,.35);padding:3px 8px;border-radius:999px}.khp .khd{display:none!important}
-.ci{position:relative;overflow:hidden}.ci .cim{position:absolute;inset:6%;display:block}.ci .cim .cpimg{background:#fff!important}
+.ci{position:relative;overflow:hidden}.ci .cim{position:absolute;inset:auto!important;left:8%!important;top:8%!important;width:84%!important;height:84%!important;display:block;background-repeat:no-repeat}.ci .cim .cpimg{background:#fff!important}
 </style>
 </head>
 <body>
@@ -771,8 +771,8 @@ const ICN={
  '관심 상품':['<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>','#F4E3DD','#8E3B2E'],
  '우리집 자랑':['<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>','#EEE8DE'],
  '소개':['IMG','#F0EEE9']};
-const REPI={'세탁':'nelliebaby','주방':'x11','욕실':'b7','생활':'tissue4','외출':'tumbler','먹거리':'banana','크리스마스':'ecovergift'};
-const ICT=k=>{const rp=REPI[k]&&(D.items||[]).find(x=>x.id===REPI[k]);if(rp&&rp.photo)return {bg:'#fff',h:'<span class="cim"><img src="'+rp.photo+'" alt=""></span>'};const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<img src="img/logo-tree.png" alt="" style="width:40px;height:40px;object-fit:contain">':IC(v[0],v[2])}};
+const REPI={'세탁':'nelliebaby','주방':'x11','욕실':'b7','생활':'tissue4','외출':'tumbler','먹거리':'banana'};
+const ICT=k=>{if(k==='크리스마스')return {bg:'#fff',h:'<img src="img/logo-tree.png" alt="" style="width:46px;height:46px;object-fit:contain">'};const rp=REPI[k]&&(D.items||[]).find(x=>x.id===REPI[k]);if(rp&&rp.photo){const th=/\/thumbnails\//.test(rp.photo);return {bg:'#fff',h:'<span class="cim" style="background-image:url(\''+rp.photo+'\');background-size:'+(th?'contain':'104% auto')+';background-position:center '+(th?'center':'24.5%')+'"></span>'}};const v=ICN[k];if(!v)return null;return {bg:v[1],h:v[0]==='IMG'?'<img src="img/logo-tree.png" alt="" style="width:40px;height:40px;object-fit:contain">':IC(v[0],v[2])}};
 const HOW=()=>{let off=0;try{off=localStorage.getItem('greeny_how')==='1'}catch(e){}if(off)return '';
  return '<div class="how"><div class="howh"><b>Greeny 사용 방법 🌿</b><button type="button" id="howx" aria-label="사용 방법 닫기">✕</button></div><div class="hows">'+[['<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>','둘러보기','그린픽·최저가'],['<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.5A4 4 0 0 1 12 8a4 4 0 0 1 7 2.5C19 15.6 12 20 12 20z"/></svg>','＋로 담기','알림 가격 정하기'],['<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>','알림 오면','쿠팡에서 구매'],['<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F6B6B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c2 0 2-1.5 4.5-1.5S10 15 12 15s2-1.5 4.5-1.5S19 15 21 15"/><path d="M3 19c2 0 2-1.5 4.5-1.5S10 19 12 19s2-1.5 4.5-1.5S19 19 21 19"/><path d="M12 11V4M9 6.5 12 4l3 2.5"/></svg>','수수료 일부','환경단체로']].map((x,n)=>'<div><span><i>'+(n+1)+'</i>'+x[0]+'</span><b>'+x[1]+'</b><small>'+x[2]+'</small></div>').join('')+'</div></div>'};
 V.home=()=>{
@@ -1088,7 +1088,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797205008';
+const BUILD='1797205133';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
