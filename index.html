@@ -351,7 +351,7 @@ img[src*="coupangcdn"]{object-fit:contain!important;background:#fff!important}
 .kph .cpimg{position:absolute;inset:0}
 .cpimg img{position:absolute!important;left:50%!important;top:50%!important;right:auto!important;bottom:auto!important;width:calc(max(100cqw,100cqh) * 1.12)!important;height:auto!important;max-width:none!important;aspect-ratio:auto!important;transform:translate(-50%,-37.5%)!important;border-radius:0!important;object-fit:fill!important;margin:0!important;box-shadow:none!important;border:0!important;background:#fff!important}
 /* 시네마 필터 */
-.kph img,.cpimg img,.pimg,.mph img,.cim img,.cov img,.dimg img,.pc .myimg,.big2 .myimg{filter:contrast(1.1) saturate(1.18) brightness(1.03) sepia(.07)}
+.kph img,.cpimg img,.pimg,.mph img,.cim img,.cov img,.dimg img,.pc .myimg,.big2 .myimg{filter:saturate(1.12)}
 .kph::after,.cpimg::after,.dimg::after,.mph::after,.pi .ph::after,.pc .im::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;border-radius:inherit;
  background:radial-gradient(ellipse 85% 80% at 50% 42%,transparent 55%,rgba(28,18,8,.22) 100%),linear-gradient(165deg,rgba(255,196,120,.16) 0%,rgba(255,255,255,0) 45%,rgba(15,90,95,.14) 100%);mix-blend-mode:multiply}
 .pc .im{position:relative}.kph .ktag,.kph .kdot,.mph em,.pi .ph .rk,.pc .ex,.pc .by,.pc .bk,.bel{z-index:2}
@@ -536,6 +536,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .khi .kbx.i1{width:120px!important;height:120px!important;right:170px!important}
 .cpimg.th{background:transparent!important}
 .cpimg.th img,.pdimg .cpimg.th img{clip-path:none!important;-webkit-clip-path:none!important;left:6%!important;top:6%!important;width:88%!important;height:88%!important;transform:none!important;object-fit:contain!important;mix-blend-mode:multiply;background:transparent!important;filter:none!important}
+.cpimg img{mix-blend-mode:multiply}
 </style>
 </head>
 <body>
@@ -1066,7 +1067,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797170077';
+const BUILD='1797170139';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
