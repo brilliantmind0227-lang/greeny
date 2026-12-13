@@ -523,6 +523,7 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .shp{font-size:11.5px;font-weight:800;letter-spacing:-.2px}.shp-r{color:#2F6FE4}.shp-f{color:#2E9B47}.shp-s{color:#E8712A}.shp-n{color:#8A918C}
 .pdtt>.shp{display:block;margin-top:4px}
 .pdsrc2{display:inline-block;margin-left:4px;font-size:12px;color:#1F6B6B!important;text-decoration:underline}
+.vpc .im{display:block;aspect-ratio:1}.vpc .im img{width:100%;height:100%;object-fit:cover;display:block}.vpc .vpl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:15px}.vpc b{-webkit-line-clamp:2!important}.vps{list-style:none;margin:6px 0 0;padding:0}.vps li{font-size:12.5px;color:var(--sub);line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vps li:before{content:'· '}.vps li.more{color:#1F6B6B;font-weight:700}.vps li.more:before{content:''}.vgrid{row-gap:20px}
 </style>
 </head>
 <body>
@@ -776,7 +777,7 @@ V.home=()=>{
 const scene=p=>'<div class="scene" style="background:'+p.bg+'">'+p.scene.map(e=>'<span style="left:'+e[1]+'%;top:'+e[2]+'%;font-size:'+(e[3]*0.3).toFixed(1)+'cqw">'+e[0]+'</span>').join('')+'</div>';
 const allPosts=()=>(S.my||[]).map(m=>Object.assign({mine:1},m)).concat(POSTS);
 const pcard=p=>'<a class="pc" href="#/post/'+p.id+'"><span class="im" style="display:block">'+(p.mine||p.photo?'<img class="myimg" src="'+(p.img||p.photo)+'" alt="" loading="lazy">':scene(p))+(p.mine?'<span class="ex">내 글</span>':'<span class="ex">예시 사진</span>')+'<span class="by"><span class="av">'+(p.mine?'🙂':'🐢')+'</span>'+(p.mine?'나':'초록바구니')+'</span><span class="bk">'+(S.scrap&&S.scrap[p.id]?'🔖':'🏷️')+'</span></span><b>'+esc(p.t)+'</b><small>'+(p.date||'')+' · 상품 '+((p.pins||p.tags||[]).length)+'개</small></a>';
-const VROW=()=>{const V=(D.videos||[]).filter(v=>(v.items||[]).length);return V.length?'<div class="sh2" style="display:block"><h3>📺 영상 속 <em>그 제품</em></h3><p class="note" style="margin-top:2px">랜선 집들이에 나온 살림템, 쿠팡 최저가로</p></div><div class="vrow">'+V.map(v=>'<a class="vcard" href="#/v/'+v.id+'"><span class="vth"><img src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="" loading="lazy"><i>▶</i></span><b>'+esc(v.title)+'</b><small>'+esc(v.ch)+' · 제품 '+v.items.length+'개</small></a>').join('')+'</div>':''};
+const VROW=()=>{const V=(D.videos||[]).filter(v=>(v.items||[]).length);const nm=x=>x.name.replace(/\s*\(.*?\)/g,'');return V.length?'<div class="sh2" style="display:block"><h3>📺 영상 속 <em>그 제품</em></h3><p class="note" style="margin-top:2px">유튜브 살림 영상에 나온 물건, 쿠팡에서 바로 찾기</p></div><div class="grid2 vgrid">'+V.map(v=>'<a class="pc vpc" href="#/v/'+v.id+'"><span class="im"><img src="https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg" alt="" loading="lazy"><i class="vpl">▶</i><span class="by">'+esc(v.ch.split(' ')[0])+'</span></span><b>'+esc(v.title)+'</b><ul class="vps">'+v.items.slice(0,4).map(x=>'<li>'+esc(nm(x))+'</li>').join('')+(v.items.length>4?'<li class="more">외 '+(v.items.length-4)+'개</li>':'')+'</ul></a>').join('')+'</div>':''};
 V.v=id=>{const v=(D.videos||[]).find(x=>x.id===id);if(!v||!(v.items||[]).length)return V.feed();const st=window.VST||0;
  return head('영상 속 그 제품',1)+'<div class="vbox"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/'+v.id+'?playsinline=1&rel=0'+(st?'&start='+st+'&autoplay=1':'')+'" title="'+esc(v.title)+'" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div>'+
  '<div class="card"><b>'+esc(v.title)+'</b><p class="note" style="margin-top:4px">출처: 유튜브 「'+esc(v.ch)+'」 · <a href="https://youtu.be/'+v.id+'" target="_blank" rel="noopener" style="text-decoration:underline">원본 영상 보기</a></p></div>'+
@@ -1046,7 +1047,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797167580';
+const BUILD='1797167867';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
