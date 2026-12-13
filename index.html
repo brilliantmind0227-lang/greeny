@@ -528,6 +528,14 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .hero .col img{background:#fff;object-fit:contain!important;padding:8px}.hero .t2{font-size:15px!important;line-height:1.5!important}
 .khi img{background:#fff!important;object-fit:contain!important;padding:6px}
 .khi .kbx{position:absolute;display:block;overflow:hidden;background:#fff;border-radius:14px;box-shadow:0 12px 28px rgba(0,0,0,.16)}.khi .kbx.i1{border-radius:50%}.khi .kbx>img{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;padding:6px;box-shadow:none!important;border:0!important;border-radius:0!important}
+.khi .kbx{background:transparent!important;box-shadow:none!important;border:0!important;overflow:visible}
+.khi .kbx .cpimg{background:transparent!important;container-type:normal}
+.khi .kbx img{mix-blend-mode:multiply;background:transparent!important;left:0!important;top:0!important;width:100%!important;height:100%!important;transform:none!important;object-fit:contain!important;padding:0!important;filter:drop-shadow(0 10px 14px rgba(0,0,0,.12))}
+.khi .kbx.i1{border-radius:0!important}
+.khi .kbx.i0{width:170px!important;height:170px!important;bottom:56px!important}
+.khi .kbx.i1{width:120px!important;height:120px!important;right:170px!important}
+.cpimg.th{background:transparent!important}
+.cpimg.th img,.pdimg .cpimg.th img{clip-path:none!important;-webkit-clip-path:none!important;left:6%!important;top:6%!important;width:88%!important;height:88%!important;transform:none!important;object-fit:contain!important;mix-blend-mode:multiply;background:transparent!important;filter:none!important}
 </style>
 </head>
 <body>
@@ -549,7 +557,7 @@ const TAGI='<svg class="tgi" viewBox="0 0 24 24" width="1.05em" height="1.05em" 
 const LEAF='<svg class="lf" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true"><path d="M5 19C5 10 11 5 20 4c-1 9-6 15-15 15zM5 19l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 /* 분야별 상품 배경 (나노바나나 배경을 받으면 img/bg/ 파일만 바꾸면 돼요) */
 const BGC={}; /* 배경 합성은 잠시 끔 — 흰 바탕 상품 사진만 깔끔하게. 다시 켜려면 {'주방':'wood','욕실':'stone','생활':'linen','먹거리':'linen','외출':'concrete'} */
-const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/<img([^>]*?src="([^"]*coupangcdn[^"]*)"[^>]*)>/g,(m,at,src)=>{const it=D.items.find(i=>i.photo===src),c=it&&BGC[it.cat];return '<span class="cpimg'+(c?' bg-'+c:'')+'"><img'+at.replace(/@2x\.jpg/,'@3x.jpg')+' onerror="this.onerror=null;this.src=this.src.replace(\'@3x\',\'@2x\').replace(\'492x492ex\',\'292x292ex\')"></span>'}).replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
+const RC=s=>String(s).replace(/#[0-9a-f]{6}\b|rgba\(108,79,216/gi,m=>PAL[m.toUpperCase()]||m).replace(/\u{1F49A}/gu,'<i class="hrt">♥</i>').replace(/\u{1F331}/gu,LEAF).replace(/src="https:\/\/(\w+)\.coupangcdn/g,'referrerpolicy="unsafe-url" src="https://$1.coupangcdn').replace(/<img([^>]*?src="([^"]*coupangcdn[^"]*)"[^>]*)>/g,(m,at,src)=>{const it=D.items.find(i=>i.photo===src),c=it&&BGC[it.cat];return '<span class="cpimg'+(/\/thumbnails\//.test(src)?' th':(c?' bg-'+c:''))+'"><img'+at.replace(/@2x\.jpg/,'@3x.jpg')+' onerror="this.onerror=null;this.src=this.src.replace(\'@3x\',\'@2x\').replace(\'492x492ex\',\'292x292ex\')"></span>'}).replace(/\u{1F422}/gu,'<img class="avi" src="img/logo-tree.png" alt="">').replace(/\u{1F90D}/gu,'<i class="hrt">♡</i>').replace(/\u{1F514}/gu,TAGI).replace(/\u{1F515}/gu,TAGI.replace('class="tgi"','class="tgi" style="opacity:.45"')).replace(/초록바구니|초록상회/g,'Greeny').replace(/img\/logo-mark\.png/g,'img/logo-tree.png');
 document.querySelectorAll('style').forEach(st=>st.textContent=RC(st.textContent));
 const $=s=>document.querySelector(s),won=n=>Number(n).toLocaleString('ko-KR')+'원';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -865,7 +873,7 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alar
    '<div class="pdtt"><div class="pdbl">'+(bn?'<a href="#/search" data-bq="'+esc(bn.b)+'" class="pdb">'+esc(bn.b)+' ›</a>':'<span class="pdb g">'+esc(it.cat)+'</span>')+(it.pick?'<span class="pdpk">'+ICO2('leaf',12)+'그린픽</span>':'')+'</div>'+SHIP(it)+
    '<h1 class="pdn">'+esc(bn?bn.r:it.name)+'</h1><p class="pdo">'+esc(VLB(it.name))+'</p></div>'+
    '<button class="pdfav" id="fav" aria-label="관심 상품">'+HEART(S.fav[id])+'</button></div>'+
-  (it.photo?'<p class="pdsrc">'+(it.srcPhoto?'쿠팡 사진을 바탕으로 AI가 연출한 이미지':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡 파트너스':'이해를 돕기 위한 그림')+'</p>':'')+
+  (it.photo?'<p class="pdsrc">'+(it.srcPhoto?'쿠팡 사진을 바탕으로 AI가 연출한 이미지':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡'+(PLAIN(it)?'':' 파트너스')+'':'이해를 돕기 위한 그림')+'</p>':'')+
   '<div class="pdh">'+(why&&!it.pick?'<p class="pds">'+esc(why.split(' · ')[0])+'</p>':'')+
    '<div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
    (it.wow?'<p class="pdw"><span>와우 회원</span><b>'+won(it.wow)+'</b><small>쿠팡 와우 할인 · 기간 한정일 수 있어요</small></p>':'')+'<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':'예시 가격')+'</p>'+
@@ -1058,7 +1066,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797169905';
+const BUILD='1797170077';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
