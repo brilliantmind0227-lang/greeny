@@ -660,7 +660,7 @@ const BKEY=n=>String(n).replace(/\[[^\]]*\]|\([^)]*\)/g,'').replace(/[\d.]+\s*(m
 const PACK=it=>{const m=it.name.match(/(\d+)\s*(개|세트)(?!입)/g);return m?Math.max(...m.map(x=>parseInt(x))):1};
 const ONE=L=>{const g={};L.forEach(it=>{const k=GKEY(it.name),c=g[k];if(!c||(it.rv||0)>(c.rv||0)||((it.rv||0)===(c.rv||0)&&PACK(it)<PACK(c)))g[k]=it});const keep=new Set(Object.values(g));return L.filter(it=>keep.has(it))};
 const BRD=n=>String(n).replace('닥터 브로너스','닥터브로너스').replace(/\[[^\]]*\]\s*/g,'').trim().split(/\s+/)[0].replace(/^NELLIE'S$/i,'넬리');
-const COLW=['프로스트 화이트','트와일라잇','로즈쿼츠 2.0','로즈쿼츠','블랙 2.0','블랙','하이드렌지아','드라이드 파인','크림','화이트','네이비','민트그린'];
+const COLW=['오트밀그레이','프로스트 화이트','트와일라잇','로즈쿼츠 2.0','로즈쿼츠','블랙 2.0','블랙','하이드렌지아','드라이드 파인','크림','화이트','네이비','민트그린'];
 const SCN=['베이비 마일드','베이비마일드','레몬만다린','레몬민트','그린레몬','페퍼민트','유칼립투스','시트러스','센서티브','얼그레이','라벤더','라벤다','티트리','버베나','아몬드','오렌지','베이비','무향','민트','피치','로즈','레몬'];
 const SCNT=n=>{for(const c of COLW)if(String(n).includes(c))return c;if(/택1/.test(n))return '향 골라 담기';if(/닥터/.test(n)&&/베이비/.test(n))return '베이비 마일드';for(const w of SCN)if(String(n).includes(w))return w.replace('라벤다','라벤더').replace('베이비마일드','베이비 마일드');return ''};
 const GKEY=n=>{let t=String(n).replace('닥터 브로너스','닥터브로너스').replace(/방문설치|고객직접설치/g,' ');COLW.forEach(w=>{t=t.split(w).join(' ')});SCN.forEach(w=>{t=t.split(w).join(' ')});t=t.replace(/페이스\s*앤\s*바디\s*워시|페이스\s*앤\s*바디|바디워시|보습\/케어|클렌저|퓨어|택1|\d+종|단품|본품|전용\s*펌프|펌프\s*\d*\s*[p개]?/g,' ');return BRD(n)+'|'+BKEY(t).replace(/세트/g,'')};
@@ -1094,7 +1094,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797231919';
+const BUILD='1797231974';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
