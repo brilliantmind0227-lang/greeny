@@ -9215,7 +9215,10 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/777b186f1a1121712a130faeee0f8838@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14",
+   "pick": 1,
+   "pw": "플라스틱 병 대신 종이팩에 담은 생수예요"
   },
   {
    "id": "soymilk",
@@ -9227,7 +9230,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/13df26af6c7031301c3b2b8f51d5fa60@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "baeksan",
@@ -9239,7 +9243,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "estrasun",
@@ -9251,7 +9256,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/f873bc0df1824cabb2a41243129a41c0@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "estramoist",
@@ -9263,7 +9269,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/9af28d502624b23cf8442fd5f8369628@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "estrafoam",
@@ -9275,7 +9282,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/1ba2acdaea45c512156349b4cd5b0337@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "cotner",
@@ -9287,7 +9295,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/19961925b1d580a5ce2bcfdb2912553e@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   },
   {
    "id": "hanulbori",
@@ -9299,7 +9308,8 @@
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/b475c238dcbd7c8c068f89db14f9f0f3@2x.jpg",
-   "noprice": 1
+   "noprice": 1,
+   "added": "2026-12-14"
   }
  ],
  "give": {
