@@ -10023,5 +10023,15 @@
    "title": "소비요정의 랜선 집들이",
    "items": []
   }
+ ],
+ "promos": [
+  {
+   "id": "rlux",
+   "title": "R.LUX 크리스마스 숍",
+   "sub": "크리스마스를 위한 특별한 선물 · 키엘·설화수 등",
+   "until": "2026-12-20",
+   "url": "https://link.coupang.com/a/jtbWi0YGY0",
+   "img": "img/promo-rlux.jpg"
+  }
  ]
 }
