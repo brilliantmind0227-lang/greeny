@@ -9686,6 +9686,34 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송"
+  },
+  {
+   "id": "tumblerbk",
+   "name": "스탠리 카페 투고 트래블 머그 473ml 블랙 2.0",
+   "cat": "외출",
+   "eco": "하루 한 잔이면 1년에 일회용 컵 약 365개를 줄여요",
+   "url": "https://link.coupang.com/a/jtb7HMGZhc",
+   "ico": "☕",
+   "bg": "#F3E8DD",
+   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/0edfabf83c5ebf1a71aea6eaf14c1688@2x.jpg",
+   "ship": "로켓배송",
+   "hist": [],
+   "noprice": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tumbler354",
+   "name": "스탠리 카페 투고 트래블 머그 354ml 로즈쿼츠",
+   "cat": "외출",
+   "eco": "하루 한 잔이면 1년에 일회용 컵 약 365개를 줄여요",
+   "url": "https://link.coupang.com/a/jtb9jmPEbY",
+   "ico": "☕",
+   "bg": "#F3E8DD",
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/ef770105c4affddb2ea3b98c2945466e@2x.jpg",
+   "ship": "로켓배송",
+   "hist": [],
+   "noprice": 1,
+   "added": "2026-12-14"
   }
  ],
  "give": {
