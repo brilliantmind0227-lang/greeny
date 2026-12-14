@@ -647,7 +647,7 @@ const HI=k=>'<i class="hi">'+ICO2(k,20)+'</i>';
 const sh2=(t,p,h)=>'<div class="sh2"><div><h3>'+t+'</h3>'+(p?'<p>'+p+'</p>':'')+'</div>'+(h?'<a class="cv" href="'+h+'">전체보기 ›</a>':'')+'</div>';
 const XMAS=()=>{const d=new Date(),m=d.getMonth()+1,dd=d.getDate();return (m===12&&dd<=26)||(m===11&&dd>=20)?'<a class="xm" href="#/xmas" aria-label="크리스마스 친환경 선물 보기"><img src="xm/strip.png" alt="Happy Holidays · Merry Christmas"><span class="xgo">🎁 선물 고르기 ›</span></a>':''};
 const GENW=new Set(['휴대용','천연','친환경','대나무','유기농','고체','국산','리퀴드','프리미엄','순면','실리콘','스테인리스','무향','어린이','대용량','생분해','다회용','일회용','종이','에코','올인원','고농축','소창','옥수수','쿠팡','국내산','미국산','실내건조','일반','드럼','무형광','뉴','New','NEW','2in1']);
-const BRN=n=>{const t=String(n).replace('닥터 브로너스','닥터브로너스').replace(/^\[[^\]]*\]\s*/,'').trim(),w=t.split(/\s+/);if(w.length<2||GENW.has(w[0])||/^[\d(]/.test(w[0]))return null;return {b:w[0],r:t.slice(w[0].length).trim()}};
+const BRN=n=>{const t=String(n).replace('닥터 브로너스','닥터브로너스').replace('게런티드바이바스틀리','바스틀리').replace(/^\[[^\]]*\]\s*/,'').trim(),w=t.split(/\s+/);if(w.length<2||GENW.has(w[0])||/^[\d(]/.test(w[0]))return null;return {b:w[0],r:t.slice(w[0].length).trim()}};
 const ONEL=it=>{const e=String(it.eco||'').split(' · ')[0].trim();return e.length>3&&!/근거는 확인|확인 중/.test(e)?e:''};
 const KNM=it=>{const bn=BRN(it.name);return (bn?'<span class="kbr">'+esc(bn.b)+'</span>':'')+'<span class="kn">'+esc(bn?bn.r:it.name)+'</span>'+(ONEL(it)?'<span class="kds">'+esc(ONEL(it))+'</span>':'')};
 const SHIP=it=>it.ship?'<span class="shp shp-'+({'로켓배송':'r','로켓프레시':'f','판매자로켓':'s','판매자배송':'n'}[it.ship]||'n')+'">'+(it.ship==='판매자배송'?'':'🚀')+it.ship+'</span>':'';
@@ -1091,7 +1091,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797220056';
+const BUILD='1797220442';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
