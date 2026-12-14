@@ -9032,24 +9032,6 @@
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
   },
   {
-   "id": "p14",
-   "name": "바스틀리 토일렛 3겹 롤화장지, 33m, 12롤, 2개",
-   "cat": "생활",
-   "eco": "",
-   "url": "https://link.coupang.com/a/jrq45JVJS0",
-   "hist": [
-    [
-     "2026-12-13",
-     35990
-    ]
-   ],
-   "ico": "🧻",
-   "bg": "#F1EEE6",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/dad2a06c5dff7f79e45bc1bb72cdad84@2x.jpg",
-   "real": 1,
-   "rv": 1015
-  },
-  {
    "id": "p15",
    "name": "담이연 먼지없는 친환경 대나무 화장지 천연펄프 무형광 휴지 3겹 30m 30롤 1팩, 1개",
    "cat": "생활",
@@ -9222,6 +9204,102 @@
    "ship": "로켓배송",
    "rv": 678,
    "note": "와우쿠폰 적용가 (정가 849,000원)"
+  },
+  {
+   "id": "gipeun",
+   "name": "기픈물 저스트 종이팩 해양심층수, 500ml, 30개",
+   "cat": "먹거리",
+   "eco": "플라스틱 병 대신 종이팩에 담은 생수예요",
+   "url": "https://link.coupang.com/a/jsVmOOS1Js",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/777b186f1a1121712a130faeee0f8838@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "soymilk",
+   "name": "곡물도감 국산 서리태 가득 콩물두유, 180ml, 30개",
+   "cat": "먹거리",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsU4C632Sy",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/13df26af6c7031301c3b2b8f51d5fa60@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "baeksan",
+   "name": "백산수 유라벨, 500ml, 40개",
+   "cat": "먹거리",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsU7QvOBae",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "estrasun",
+   "name": "에스트라 더마UV365 장벽수분 무기자차 선크림 SPF50+ PA++++, 40ml, 1개",
+   "cat": "욕실",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsU9KDfKDc",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/f873bc0df1824cabb2a41243129a41c0@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "estramoist",
+   "name": "에스트라 테라크네 365 수딩 액티브 모이스처라이저, 60ml, 1개",
+   "cat": "욕실",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsVaw7agZE",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/9af28d502624b23cf8442fd5f8369628@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "estrafoam",
+   "name": "에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 1개",
+   "cat": "욕실",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsVbojOLzo",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/1ba2acdaea45c512156349b4cd5b0337@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "cotner",
+   "name": "라비킷 코트너 건조기시트 섬유유연제 비누향 본품, 40개입, 1개",
+   "cat": "세탁",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsVj3HxZqC",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/19961925b1d580a5ce2bcfdb2912553e@2x.jpg",
+   "noprice": 1
+  },
+  {
+   "id": "hanulbori",
+   "name": "하늘보리, 500ml, 24개",
+   "cat": "먹거리",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsW2p1Q9sq",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/b475c238dcbd7c8c068f89db14f9f0f3@2x.jpg",
+   "noprice": 1
   }
  ],
  "give": {
@@ -9508,7 +9586,7 @@
      "name": "종이팩 생수",
      "where": "주방",
      "same": false,
-     "q": "종이팩 생수"
+     "p": "gipeun"
     },
     {
      "t": 530,
