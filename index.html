@@ -1015,7 +1015,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.dataset.e&&!/@3x/.test(t.getAttribute('src')||'')){const c=t.closest('.kc,.pi,.bc,.hc,.pc,.ftop,.rc');if(c)c.remove();else t.remove()}},true);
 (()=>{const b=document.createElement('button');b.id='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';b.onclick=()=>scrollTo({top:0,behavior:'smooth'});document.body.appendChild(b);const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f()})();
 function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeURIComponent(cm[1]);history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
-  const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');if(!keep)window.scrollTo(0,0);
+  const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;const PK=location.hash+'|'+(typeof cat!=='undefined'?cat:'');const back=!window.__fwd&&window.POS&&window.POS[PK]!=null&&r!=='p';window.__fwd=0;window.__PK=PK;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');if(back){const y=window.POS[PK];window.scrollTo(0,y);setTimeout(()=>window.scrollTo(0,y),80);setTimeout(()=>window.scrollTo(0,y),400)}else if(!keep)window.scrollTo(0,0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
   document.querySelectorAll('[data-put]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();const id=b.dataset.put;navigator.vibrate&&navigator.vibrate(15);if(S.fav[id]){delete S.fav[id];if(S.alarm[id])S.alarm[id].on=false;save();toast('관심 상품에서 뺐어요');const y=scrollY;render();scrollTo(0,y)}else alertSheet(id)});
   const kh=$('#kh');clearInterval(window.KHT);if(kh&&kh.children.length>1){window.KHT=setInterval(()=>{if(!document.body.contains(kh))return clearInterval(window.KHT);const w=kh.clientWidth,n=Math.round(kh.scrollLeft/w);kh.scrollTo({left:((n+1)%kh.children.length)*w,behavior:'smooth'})},4500)}
@@ -1091,11 +1091,15 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797222041';
+const BUILD='1797224015';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
 setInterval(()=>{if(!document.hidden&&window.scrollY<50)chk()},10*60*1000);})();
+</script>
+<script>
+window.POS={};addEventListener('scroll',()=>{if(window.__PK)window.POS[window.__PK]=scrollY},{passive:true});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&!a.hasAttribute('data-back'))window.__fwd=1;const b=e.target.closest('[data-c],[data-sub],[data-ck]');if(b)window.__fwd=1},true);
 </script>
 </body>
 </html>
