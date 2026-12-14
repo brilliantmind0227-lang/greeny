@@ -662,7 +662,7 @@ const BRD=n=>String(n).replace('닥터 브로너스','닥터브로너스').repla
 const SCN=['베이비 마일드','베이비마일드','레몬만다린','레몬민트','그린레몬','페퍼민트','유칼립투스','시트러스','센서티브','얼그레이','라벤더','라벤다','티트리','버베나','아몬드','오렌지','베이비','무향','민트','피치','로즈','레몬'];
 const SCNT=n=>{if(/택1/.test(n))return '향 골라 담기';if(/닥터/.test(n)&&/베이비/.test(n))return '베이비 마일드';for(const w of SCN)if(String(n).includes(w))return w.replace('라벤다','라벤더').replace('베이비마일드','베이비 마일드');return ''};
 const GKEY=n=>{let t=String(n).replace('닥터 브로너스','닥터브로너스');SCN.forEach(w=>{t=t.split(w).join(' ')});t=t.replace(/페이스\s*앤\s*바디\s*워시|페이스\s*앤\s*바디|바디워시|보습\/케어|클렌저|퓨어|택1|\d+종|단품|본품|전용\s*펌프|펌프\s*\d*\s*[p개]?/g,' ');return BRD(n)+'|'+BKEY(t).replace(/세트/g,'')};
-const VLB=n=>{const sc=SCNT(n),m=String(n).replace(/\[[^\]]*\]/g,'').match(/[\d.]+\s*(ml|mL|L|kg|g|개입|개|롤|정|매|p|P|세트|회분|회|m)(?![a-zA-Z가-힣])/g);const tp=/치약|타블렛|식기세척기/.test(n);const z=m?[...new Set(m.map(x=>x.trim()).filter(x=>!/^1\s*(개|개입|세트)$/.test(x)&&(tp||!/^\d+\s*[pP]$/.test(x))))].join(' · '):'';const ex=/펌프/.test(n)?'펌프 포함':'';return [sc,z,ex].filter(Boolean).join(' · ')||'기본'};
+const VLB=n=>{const sc=SCNT(n),m=String(n).replace(/\[[^\]]*\]/g,'').match(/[\d.]+\s*(ml|mL|L|kg|g|개입|개|롤|정|매|p|P|세트|회분|회|m)(?![a-zA-Z가-힣])/g);const tp=/치약|타블렛|식기세척기/.test(n);const z=m?[...new Set(m.map(x=>x.trim()).filter(x=>!/^1\s*(개|개입|세트)$/.test(x)&&(tp||!/^\d+\s*[pP]$/.test(x))))].join(' · '):'';const ex=/펌프/.test(n)?'펌프 포함':'';const pq=(String(n).match(/(\d+)\s*[pP]\b/)||[])[1],dz=(String(n).match(/\(디자인 ([^)]+)\)/)||[])[1];return [sc,z,ex,pq&&!tp?pq+'장':'',dz?'디자인 '+dz:''].filter(Boolean).join(' · ')||'기본'};
 const SIBS=it=>{const k=GKEY(it.name);return D.items.filter(x=>x.photo&&GKEY(x.name)===k).sort((a,c)=>SCNT(a.name).localeCompare(SCNT(c.name))||now(a)-now(c))};
 const VAR=it=>{const A=SIBS(it);if(A.length<2)return '';const sc=SCNT(it.name),SS=[...new Set(A.map(x=>SCNT(x.name)))],L=SS.length>1?A.filter(x=>SCNT(x.name)===sc):A;const VL=n=>{const v=VLB(n);return SS.length>1&&sc?(v.startsWith(sc)?v.slice(sc.length).replace(/^ · /,''):v)||'기본':v};
  const us=L.map(UNIT).filter(Boolean),same=us.length===L.length&&us.every(u=>u.u===us[0].u),best=same&&new Set(us.map(u=>u.p)).size>1?Math.min(...us.map(u=>u.p)):-1;
@@ -806,7 +806,7 @@ V.home=()=>{
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   (()=>{const C=D.items.filter(it=>it.url&&ECO(it)).reverse();if(!C.length)return '';
    const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
-   const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=GP.filter(x=>x.added).concat(GP.filter(x=>!x.added)).slice(0,10);return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))).slice(0,12))+
+   const NW=ONE(D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1)));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=GP.filter(x=>x.added).concat(GP.filter(x=>!x.added)).slice(0,10);return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))).slice(0,12))+
    [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=C.filter(it=>it.cat===c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/low')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
   sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','shampoo','lushbar','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
@@ -866,7 +866,7 @@ const ECO=it=>!!(it.pick||(it.eco&&it.eco.trim()));
 const TOPC=['세탁세제','섬유유연제','주방세제','욕실세정제','화장지'];
 const TOPL=c=>D.items.filter(it=>it.top&&it.top.c===c&&it.url).sort((a,b)=>a.top.r-b.top.r);
 const RKC=it=>KC(it,'').replace('<div class="kc fc">','<div class="kc fc rkw"><span class="rkb'+(it.top.r<=3?' g':'')+'">'+it.top.r+'</span>');
-V.new=()=>{const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));return head('새로 들어온 상품',1)+'<p class="note" style="padding:4px 20px 0">Greeny에 최근 새로 올라온 상품이에요</p>'+(NW.length?'<div class="kg" style="padding:12px 16px">'+NW.map(it=>KC(it,'')).join('')+'</div>':'<div class="empty">아직 새 상품이 없어요</div>')};
+V.new=()=>{const NW=ONE(D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1)));return head('새로 들어온 상품',1)+'<p class="note" style="padding:4px 20px 0">Greeny에 최근 새로 올라온 상품이에요</p>'+(NW.length?'<div class="kg" style="padding:12px 16px">'+NW.map(it=>KC(it,'')).join('')+'</div>':'<div class="empty">아직 새 상품이 없어요</div>')};
 V.top=()=>{const c=window.TCC||TOPC[0],L=TOPL(c),more=window.TMORE;const d=L[0]?L[0].top.d.slice(5).replace('-','/'):'';
  return head('쿠팡 TOP20')+SAMPLE()+sh2('🏆 지금 쿠팡에서 <em>많이 사는</em> 상품','쿠팡 파트너스 「쿠팡랭킹순」 · '+d+' 기준')+
  '<div class="sbar">'+TOPC.map(n=>'<button class="'+(n===c?'on':'')+'" data-tc="'+n+'">'+n+'</button>').join('')+'</div>'+
@@ -1091,7 +1091,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797220442';
+const BUILD='1797221140';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});

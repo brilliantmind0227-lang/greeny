@@ -9340,6 +9340,32 @@
    "real": 1,
    "wow": 16730,
    "ship": "로켓배송"
+  },
+  {
+   "id": "xcard2p",
+   "name": "홀마크 크리스마스 카드 2p 세트 (디자인 XPX1324)",
+   "cat": "생활",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsZSh2gRJk",
+   "hist": [],
+   "ico": "🎄",
+   "bg": "#E9F0EA",
+   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/a23e7f0e758b04eb71f90e6d518e700f@2x.jpg",
+   "noprice": 1,
+   "added": "2026-12-14"
+  },
+  {
+   "id": "xcard2p2",
+   "name": "홀마크 크리스마스 카드 2p 세트 (디자인 XPX1196)",
+   "cat": "생활",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jsZU32kTq8",
+   "hist": [],
+   "ico": "🎄",
+   "bg": "#E9F0EA",
+   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/56c912e432fa346b1b722ae773d273c1@2x.jpg",
+   "noprice": 1,
+   "added": "2026-12-14"
   }
  ],
  "give": {
