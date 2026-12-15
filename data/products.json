@@ -9818,12 +9818,17 @@
    "pick": 1,
    "pw": "건조기 대신 전기 없이 빨래를 말려요",
    "url": "https://link.coupang.com/a/jtcHWP06h2",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     37710
+    ]
+   ],
    "ico": "🧺",
    "bg": "#F1F1EE",
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/a8373a8f2687e6ec4f9790c90ad93bde@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "real": 1
   },
   {
    "id": "dryrack2",
@@ -9846,12 +9851,17 @@
    "eco": "건조기 대신 전기 없이 빨래를 말려요",
    "pw": "건조기 대신 전기 없이 빨래를 말려요",
    "url": "https://link.coupang.com/a/jtcKwdu2nY",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     49900
+    ]
+   ],
    "ico": "🧺",
    "bg": "#F1F1EE",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6bdcb59f55a9a5630624fd24f57a719b@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "real": 1
   },
   {
    "id": "dryrack4",
@@ -9874,12 +9884,18 @@
    "eco": "건조기 대신 전기 없이 빨래를 말려요",
    "pw": "건조기 대신 전기 없이 빨래를 말려요",
    "url": "https://link.coupang.com/a/jtcMujaSWG",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     45000
+    ]
+   ],
    "ico": "🧺",
    "bg": "#F1F1EE",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/577c3bbc08ceb8328ec7d0ee7307e83a@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "real": 1,
+   "wow": 31030
   },
   {
    "id": "thermosfood",
