@@ -633,10 +633,10 @@ body:not(.xmasbg) .kc .fdl{color:#6A2BE8}
 body:not(.xmasbg) .pdpk{background:#F2F2F5!important;color:#6A2BE8!important;border-radius:4px!important}
 /* 컬리처럼: 상품 사진 뒤 화강암 질감, 회색·보라 작은 칩, 주황빛 빨강 */
 body:not(.xmasbg) .cpimg{inset:0!important;border-radius:0!important}
-body:not(.xmasbg) .cpimg.cut{background:#E6E6E8 url(img/bg/granite.jpg) center/320px!important}
+body:not(.xmasbg) .cpimg.cut{background:#CFCFCF url(img/bg/granite.jpg) center/cover!important}
 body:not(.xmasbg) .cpimg.cut img{mix-blend-mode:normal!important;background:transparent!important;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))!important}
 body:not(.xmasbg) .fph,body:not(.xmasbg) .kc .fph{background:#fff!important;box-shadow:inset 0 0 0 1px #EFEFF2!important;border-radius:4px!important}
-body:not(.xmasbg) .fph:has(.cut){background:#E6E6E8 url(img/bg/granite.jpg) center/320px!important;box-shadow:none!important}
+body:not(.xmasbg) .fph:has(.cut){background:#CFCFCF url(img/bg/granite.jpg) center/cover!important;box-shadow:none!important}
 body:not(.xmasbg) .gpb{background:#F2F2F5!important;color:#6A2BE8!important;border-radius:4px!important;padding:3px 7px!important;font-weight:700!important}
 body:not(.xmasbg) .fpr .rl{background:#F2F2F5!important;color:#666!important;border-radius:4px!important;font-weight:600!important}
 body:not(.xmasbg) .shp{background:#F2F2F5;color:#6A2BE8;border-radius:4px;padding:2px 6px;font-weight:700}
@@ -1232,7 +1232,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797318367';
+const BUILD='1797318535';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
