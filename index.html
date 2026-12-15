@@ -632,9 +632,11 @@ body:not(.xmasbg) .kc .fdl{color:#6A2BE8}
 
 body:not(.xmasbg) .pdpk{background:#F2F2F5!important;color:#6A2BE8!important;border-radius:4px!important}
 /* 컬리처럼: 상품 사진 뒤 화강암 질감, 회색·보라 작은 칩, 주황빛 빨강 */
-body:not(.xmasbg) .cpimg{inset:0!important;border-radius:0!important;background:#DCDCDF url(img/bg/granite.jpg) center/320px!important}
-body:not(.xmasbg) .cpimg img{mix-blend-mode:multiply!important;background:transparent!important}
-body:not(.xmasbg) .fph,body:not(.xmasbg) .kc .fph{background:#DCDCDF url(img/bg/granite.jpg) center/320px!important;box-shadow:none!important;border-radius:4px!important}
+body:not(.xmasbg) .cpimg{inset:0!important;border-radius:0!important}
+body:not(.xmasbg) .cpimg.cut{background:#E6E6E8 url(img/bg/granite.jpg) center/320px!important}
+body:not(.xmasbg) .cpimg.cut img{mix-blend-mode:normal!important;background:transparent!important;filter:drop-shadow(0 6px 8px rgba(0,0,0,.12))!important}
+body:not(.xmasbg) .fph,body:not(.xmasbg) .kc .fph{background:#fff!important;box-shadow:inset 0 0 0 1px #EFEFF2!important;border-radius:4px!important}
+body:not(.xmasbg) .fph:has(.cut){background:#E6E6E8 url(img/bg/granite.jpg) center/320px!important;box-shadow:none!important}
 body:not(.xmasbg) .gpb{background:#F2F2F5!important;color:#6A2BE8!important;border-radius:4px!important;padding:3px 7px!important;font-weight:700!important}
 body:not(.xmasbg) .fpr .rl{background:#F2F2F5!important;color:#666!important;border-radius:4px!important;font-weight:600!important}
 body:not(.xmasbg) .shp{background:#F2F2F5;color:#6A2BE8;border-radius:4px;padding:2px 6px;font-weight:700}
@@ -1114,14 +1116,34 @@ const BSETS=[{t:'크리스마스에 찾아온 플라스틱 없는 선물',ids:['
 function closeSheet(fromPop){const w=document.getElementById('bsh');if(!w)return;w.classList.remove('on');document.body.style.overflow='';setTimeout(()=>w.remove(),280);if(!fromPop&&history.state&&history.state.bsh)history.back()}
 function openSheet(n){const B=BSETS[n];if(!B)return;const L=B.ids.map(id=>D.items.find(x=>x.id===id)).filter(it=>it&&it.url);closeSheet(1);
  const w=document.createElement('div');w.id='bsh';w.innerHTML='<div class="bsh-bg"></div><div class="bsh"><div class="bsh-h"><i class="grab"></i><div><b>'+esc(B.t)+'</b><small>'+L.length+'개 상품 · 배너 속 그 제품</small></div><button class="bsh-x" aria-label="닫기">×</button></div><div class="bsh-l"><div class="bsh-g">'+RC(L.map(it=>KC(it,'')).join(''))+'</div><p class="note" style="margin:14px 4px 0">[광고] 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받아요.</p></div></div>';
- document.body.appendChild(w);document.body.style.overflow='hidden';history.pushState({bsh:1},'');requestAnimationFrame(()=>requestAnimationFrame(()=>w.classList.add('on')));
+ document.body.appendChild(w);document.body.style.overflow='hidden';CUT(w);history.pushState({bsh:1},'');requestAnimationFrame(()=>requestAnimationFrame(()=>w.classList.add('on')));
  w.querySelector('.bsh-bg').onclick=()=>closeSheet();w.querySelector('.bsh-x').onclick=()=>closeSheet();
  w.querySelectorAll('.bsh-l a').forEach(a=>a.addEventListener('click',()=>{document.body.style.overflow='';w.remove()}));
  const h=w.querySelector('.bsh-h'),sh=w.querySelector('.bsh');let y0=null;h.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});h.addEventListener('touchmove',e=>{if(y0==null)return;const d=Math.max(0,e.touches[0].clientY-y0);sh.style.transform='translateY('+d+'px)'},{passive:true});h.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientY-(y0||0);y0=null;sh.style.transform='';if(d>90)closeSheet()})}
 window.addEventListener('popstate',()=>{if(document.getElementById('bsh'))closeSheet(1)});
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('[data-bs]');if(a){e.preventDefault();openSheet(+a.dataset.bs)}});
+
+/* 상품 사진 배경 지우기: 사진 가장자리와 이어진 흰 바탕만 투명하게 → 그 뒤에 화강암 질감.
+   상품 안쪽 흰 부분은 건드리지 않아요. 사진을 읽을 수 없으면(CORS) 원래 사진 그대로 둬요. */
+const CUTM=new Map();
+function cutOne(img){const sp=img.parentElement;if(!sp||img.dataset.cut)return;img.dataset.cut='1';const src=img.currentSrc||img.src;if(!/coupangcdn/.test(src))return;
+ const done=u=>{if(u){img.src=u;sp.classList.add('cut')}};if(CUTM.has(src)){const v=CUTM.get(src);if(v&&v.then)v.then(done);else done(v);return}
+ const p=new Promise(res=>{const im=new Image();im.crossOrigin='anonymous';im.referrerPolicy='unsafe-url';im.onerror=()=>res(null);im.onload=()=>{try{
+  const W=im.naturalWidth,H=im.naturalHeight;if(!W||!H)return res(null);const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');x.drawImage(im,0,0);
+  const d=x.getImageData(0,0,W,H),a=d.data,seen=new Uint8Array(W*H),q=new Int32Array(W*H);let h=0,t=0;
+  const wh=i=>{const k=i*4;return a[k]>236&&a[k+1]>236&&a[k+2]>236&&Math.max(a[k],a[k+1],a[k+2])-Math.min(a[k],a[k+1],a[k+2])<14};
+  const push=i=>{if(!seen[i]&&wh(i)){seen[i]=1;q[t++]=i}};
+  const sq=/\/thumbnails\//.test(src)?[0,0,W-1,H-1]:[Math.round(W*.07),Math.round(H*.13),Math.round(W*.93),Math.round(H*.62)];
+  for(let X=0;X<W;X++){push(X);push((H-1)*W+X);push(sq[1]*W+X);push(sq[3]*W+X)}for(let Y=0;Y<H;Y++){push(Y*W);push(Y*W+W-1);push(Y*W+sq[0]);push(Y*W+sq[2])}
+  while(h<t){const i=q[h++],X=i%W,Y=(i-X)/W;if(X>0)push(i-1);if(X<W-1)push(i+1);if(Y>0)push(i-W);if(Y<H-1)push(i+W)}
+  let n=0;for(let i=0;i<W*H;i++)if(seen[i]){a[i*4+3]=0;n++}
+  for(let i=0;i<W*H;i++){if(seen[i])continue;const X=i%W;let e=0;if(X>0&&seen[i-1])e++;if(X<W-1&&seen[i+1])e++;if(i>=W&&seen[i-W])e++;if(i<W*H-W&&seen[i+W])e++;if(e){const k=i*4;const l=(a[k]+a[k+1]+a[k+2])/3;if(l>200)a[k+3]=Math.round(255*(1-e/5))}}
+  if(n<W*H*.05)return res(null);x.putImageData(d,0,0);res(c.toDataURL('image/png'))}catch(e){res(null)}};im.src=src});
+ CUTM.set(src,p);p.then(u=>{CUTM.set(src,u);done(u)})}
+function CUT(root){if(document.body.classList.contains('xmasbg'))return;(root||document).querySelectorAll('.cpimg img:not([data-cut])').forEach(img=>{if(img.complete)cutOne(img);else img.addEventListener('load',()=>cutOne(img),{once:true})})}
 function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeURIComponent(cm[1]);history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
   const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;const PK=location.hash+'|'+(typeof cat!=='undefined'?cat:'');const back=!window.__fwd&&window.POS&&window.POS[PK]!=null&&r!=='p';window.__fwd=0;window.__PK=PK;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');document.body.classList.toggle('xmasbg',r==='xmas');if(back){const y=window.POS[PK];window.scrollTo(0,y);setTimeout(()=>window.scrollTo(0,y),80);setTimeout(()=>window.scrollTo(0,y),400)}else if(!keep)window.scrollTo(0,0);
+  setTimeout(()=>CUT(),0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
   document.querySelectorAll('[data-put]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();const id=b.dataset.put;navigator.vibrate&&navigator.vibrate(15);if(S.fav[id]){delete S.fav[id];if(S.alarm[id])S.alarm[id].on=false;save();toast('관심 상품에서 뺐어요');const y=scrollY;render();scrollTo(0,y)}else alertSheet(id)});
   const kh=$('#kh');clearInterval(window.KHT);if(kh&&kh.children.length>1){window.KHT=setInterval(()=>{if(!document.body.contains(kh))return clearInterval(window.KHT);const w=kh.clientWidth,n=Math.round(kh.scrollLeft/w);kh.scrollTo({left:((n+1)%kh.children.length)*w,behavior:'smooth'})},4500)}
@@ -1197,7 +1219,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797317899';
+const BUILD='1797318092';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
