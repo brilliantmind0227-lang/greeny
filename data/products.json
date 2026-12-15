@@ -2383,6 +2383,10 @@
     [
      "2026-12-13",
      7100
+    ],
+    [
+     "2026-12-15",
+     7100
     ]
    ],
    "ico": "🍽️",
@@ -2390,7 +2394,7 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg",
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
-   "real": true,
+   "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission"
   },
@@ -5554,6 +5558,10 @@
     [
      "2026-12-13",
      34000
+    ],
+    [
+     "2026-12-15",
+     30000
     ]
    ],
    "ico": "🧴",
