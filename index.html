@@ -17,8 +17,8 @@
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://greeny.yenvan201478.workers.dev/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#E0246F">
-<link rel="icon" href="img/favicon-64.png?v=2"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
+<meta name="theme-color" content="#E62E7A">
+<link rel="icon" href="img/favicon-64.png?v=3"><link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=3">
 <style>
 :root{--bg:#FAF9F6;--card:#fff;--ink:#1A1F1C;--sub:#6B756F;--line:#ECE9E2;--green:#E0246F;--green2:#0F5C39;--mint:#F2EFE7;--down:#1F6FD1;--up:#FA622F;--warn:#FFF4D6;--r:18px}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -679,6 +679,11 @@ body:not(.xmasbg) .fdl,body:not(.xmasbg) .kc .fdl{color:#8A8A8F!important;font-w
 .hpr .hpw{position:relative;flex:0 0 37%;width:37%;scroll-snap-align:start}
 .hpr .hpw .kc{width:100%!important;flex:none!important}
 .hpr .hpn{position:absolute;left:8px;top:6px;z-index:4;font:900 34px/1 -apple-system,'Helvetica Neue',sans-serif;color:#111;text-shadow:0 0 6px #fff,0 0 2px #fff}
+
+/* 대표색: 핑크→보라 그라데이션 (상단 바·주요 버튼·로고 아이콘) */
+.kt1{background:linear-gradient(105deg,#F0306E 0%,#C02BB8 52%,#5A2BE0 100%)!important}
+.fgo,.ib[data-inst],.ash .abtn,.ash button.on.go{background:linear-gradient(105deg,#F0306E 0%,#C02BB8 52%,#5A2BE0 100%)!important;border:0!important;color:#fff!important}
+body:not(.xmasbg) .kc .fbs .fb1{background:linear-gradient(105deg,#F0306E 0%,#C02BB8 52%,#5A2BE0 100%)!important}
 </style>
 </head>
 <body>
@@ -1270,7 +1275,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797328878';
+const BUILD='1797328977';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
