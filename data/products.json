@@ -10196,6 +10196,69 @@
    "real": 1,
    "src": "https://ecover.com/en/int/our-mission",
    "pick": 1
+  },
+  {
+   "id": "ecoverdw2",
+   "name": "에코버 올인원 식기세척기 세제 타블렛 440g 2개",
+   "cat": "주방",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
+   "src": "https://ecover.com/en/int/our-mission",
+   "pick": 1,
+   "url": "https://link.coupang.com/a/jveLTjLSYS",
+   "hist": [
+    [
+     "2026-12-15",
+     23100
+    ]
+   ],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
+   "added": "2026-12-15",
+   "real": 1
+  },
+  {
+   "id": "ecoversoft",
+   "name": "에코버 섬유유연제 사과꽃 아몬드 750ml 2개",
+   "cat": "세탁",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
+   "src": "https://ecover.com/en/int/our-mission",
+   "pick": 1,
+   "url": "https://link.coupang.com/a/jveM48THpc",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg",
+   "added": "2026-12-15",
+   "noprice": 1
+  },
+  {
+   "id": "ecoverapc",
+   "name": "에코버 다목적 세정제 레몬그라스 앤 오렌지 500ml",
+   "cat": "생활",
+   "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
+   "src": "https://ecover.com/en/int/our-mission",
+   "pick": 1,
+   "url": "https://link.coupang.com/a/jveN44Pulo",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/ccf24d0d90ddc3361c642bd6db858e0a@2x.jpg",
+   "added": "2026-12-15",
+   "noprice": 1
+  },
+  {
+   "id": "macpopstar",
+   "name": "맥 맥시멀 슬릭 새틴 립스틱, 1개, 팝스타 핑크",
+   "cat": "생활",
+   "eco": "",
+   "url": "https://link.coupang.com/a/jvePe1YbAW",
+   "hist": [],
+   "ico": "🛒",
+   "bg": "#F3EEE6",
+   "photo": "https://static.coupangcdn.com/image/affiliate/banner/182f87a64aedc5333d5f922b7b018e3b@2x.jpg",
+   "added": "2026-12-15",
+   "noprice": 1
   }
  ],
  "give": {
