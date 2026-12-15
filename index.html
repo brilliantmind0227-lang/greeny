@@ -668,8 +668,8 @@ body:not(.xmasbg) .fph .cpimg{border-radius:12px!important;overflow:hidden}
 #bsh .fph{border-radius:12px!important}
 
 /* 쿠팡 파트너스 대가성 문구: 모든 화면 최상단, 본문과 구별되게 */
-.adisc{margin:0;padding:14px 16px;background:#FFF1EA;color:#D9480F;font-size:17px;line-height:1.45;font-weight:800;text-align:center;border-bottom:1px solid #FFD8C2}
-.adisc b{font-weight:900;margin-right:4px;font-size:19px}
+.adisc{margin:0;padding:12px 16px;background:#FFF1EA;color:#111;font-size:14.5px;line-height:1.45;font-weight:700;text-align:center;border-bottom:1px solid #FFD8C2}
+.adisc b{font-weight:800;margin-right:4px;font-size:14.5px}
 .adisc.in{margin:0 0 14px;border:1px solid #FFD8C2;border-radius:8px}
 
 /* 상품마다 「쿠팡」 표시는 검정 */
@@ -1275,7 +1275,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797338353';
+const BUILD='1797338559';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
