@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://greeny.yenvan201478.workers.dev/og-image-v2.jpg">
 <link rel="icon" href="img/icon-192.png">
 <style>
-:root{--t:#00674B;--td:#134A4C;--tl:#2E8A86;--bg:#F0EEE9;--sand:#E8DCC6;--red:#8E3B2E;--ink:#17201B}
+:root{--t:#6A2BE8;--td:#134A4C;--tl:#2E8A86;--bg:#F0EEE9;--sand:#E8DCC6;--red:#8E3B2E;--ink:#17201B}
 *{margin:0;box-sizing:border-box}
 body{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Pretendard','Noto Sans KR','Noto Sans CJK KR',sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -52,7 +52,7 @@ section{padding:84px 0}section.alt{background:#fff}
 .give .hb{font-size:120px;text-align:center;color:#E9B7A8}
 footer{padding:46px 0 60px;color:#8A918C;font-size:13.5px;line-height:1.8}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:900px){.hero .w,.give{grid-template-columns:1fr}.phone{display:none}.cards{grid-template-columns:repeat(2,1fr)}.feat,.steps,.nums{grid-template-columns:1fr}nav .m{display:none}h1{font-size:38px}}
-.prom{margin-top:12px;font-weight:700;color:#00674B;font-size:15px}</style>
+.prom{margin-top:12px;font-weight:700;color:#6A2BE8;font-size:15px}</style>
 </head>
 <body>
 <nav><div class="w"><a class="lg" href="/pc.html"><img src="img/logo-tree.png" alt=""><b>Greeny</b><small>by Jay</small></a>
@@ -111,7 +111,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  const R=d.items.filter(i=>i.real&&i.url),pick=R.slice().sort((a,b)=>b.hist.length-a.hist.length).slice(0,4);
  document.getElementById('cards').innerHTML=pick.map(it=>{const v=it.hist.map(h=>h[1]),n=v[v.length-1],mn=Math.min(...v),mx=Math.max(...v);
   const pts=v.length>1?v.map((x,i)=>(i/(v.length-1)*300).toFixed(1)+','+(40-(mx===mn?20:(x-mn)/(mx-mn)*32+4)).toFixed(1)).join(' '):'0,20 300,20';
-  return '<a class="pc" href="/?app=1#/p/'+it.id+'"><span class="ph"><img src="'+esc(it.photo)+'" alt="" referrerpolicy="unsafe-url" loading="lazy"></span><b>'+esc(it.name)+'</b><span class="pr">'+won(n)+'</span><svg viewBox="0 0 300 44" preserveAspectRatio="none"><polyline points="'+pts+'" fill="none" stroke="#00674B" stroke-width="2.5"/></svg><span class="bd">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</span></a>'}).join('');
+  return '<a class="pc" href="/?app=1#/p/'+it.id+'"><span class="ph"><img src="'+esc(it.photo)+'" alt="" referrerpolicy="unsafe-url" loading="lazy"></span><b>'+esc(it.name)+'</b><span class="pr">'+won(n)+'</span><svg viewBox="0 0 300 44" preserveAspectRatio="none"><polyline points="'+pts+'" fill="none" stroke="#6A2BE8" stroke-width="2.5"/></svg><span class="bd">'+it.hist[it.hist.length-1][0].slice(5).replace('-','/')+' 쿠팡가</span></a>'}).join('');
  const cats=new Set(d.items.map(i=>i.cat));
  document.getElementById('nums').innerHTML=[[d.items.length+'개','등록 상품'],[R.length+'개','실제 쿠팡가 기록'],[cats.size+'개','생활 분야'],[((n=>n?n+'편':'준비 중')((d.videos||[]).filter(v=>(v.items||[]).length).length)),'영상 속 그 제품']].map(x=>'<div class="n"><b>'+x[0]+'</b><small>'+x[1]+'</small></div>').join('');
 }).catch(()=>{});
