@@ -145,7 +145,7 @@
    "id": "tissue3",
    "name": "바스틀리 토일렛 3겹 롤화장지 24롤(12롤×2)",
    "cat": "생활",
-   "eco": "",
+   "eco": "나무 대신 밀짚 펄프 100%로 만든 3겹 화장지예요 · 무향·무색소, 포장에 생분해 인증 표시",
    "url": "https://link.coupang.com/a/jqhOlBqJP2",
    "hist": [
     [
@@ -157,7 +157,9 @@
    "bg": "#F1EEF8",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/1e0b10be2df9a502acb68058e4d5477e@2x.jpg",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "src": "https://www.vastlykorea.com",
+   "pick": 1
   },
   {
    "id": "tissue4",
