@@ -559,6 +559,22 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .cr h4 .cgi{width:46px!important;height:46px!important;border-radius:50%!important;flex:none;display:inline-block;margin-right:10px;vertical-align:middle;box-shadow:0 0 0 1px #E6E1D8}.cr h4 .cgi img{width:36px!important;height:36px!important;margin:5px}
 .cr a .cit{width:42px!important;height:42px!important;border-radius:10px!important;flex:none;display:inline-block;box-shadow:0 0 0 1px #ECE7DE}.cr a .cdot{width:42px;height:42px;flex:none;display:inline-flex;align-items:center;justify-content:center}.cr a .cdot:after{content:'';width:6px;height:6px;border-radius:50%;background:#1F6B6B}.cr a{display:flex!important;align-items:center;gap:12px}.cr a .ctx{flex:1;min-width:0}
 .prm{padding:4px 16px 0;display:grid;gap:10px}.prmc{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:10px;box-shadow:0 0 0 1px #ECE7DE;text-decoration:none;color:inherit}.prmc img{width:96px;height:96px;border-radius:12px;object-fit:cover;flex:none}.prmc span{display:flex;flex-direction:column;gap:3px;min-width:0}.prmc b{font-size:16px}.prmc i{font-style:normal;font-size:13px;color:var(--sub)}.prmc em{font-style:normal;font-size:13px;color:#1F6B6B;font-weight:700}
+
+body.xmasbg .kwrap,body.xmasbg .kwrap>*{background:#A32D26!important}
+body.xmasbg .kwrap .kt2{background:#F7EDE2!important;border-bottom:3px solid #1F5A3D!important}
+/* 선물 코너 크리스마스 배경 */
+body.xmasbg{background:#F7EDE2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23ffffff' opacity='.9'%3E%3Ccircle cx='14' cy='18' r='2.2'/%3E%3Ccircle cx='76' cy='9' r='1.6'/%3E%3Ccircle cx='103' cy='52' r='2.4'/%3E%3Ccircle cx='40' cy='66' r='1.5'/%3E%3Ccircle cx='86' cy='98' r='2'/%3E%3Ccircle cx='18' cy='104' r='1.7'/%3E%3C/g%3E%3Cg fill='none' stroke='%23C9A27A' stroke-width='1.1' opacity='.45' stroke-linecap='round'%3E%3Cpath d='M58 32v14M51 39h14M53 34l10 10M63 34l-10 10'/%3E%3Cpath d='M100 80v10M95 85h10M96.5 81.5l7 7M103.5 81.5l-7 7'/%3E%3C/g%3E%3C/svg%3E") repeat}
+body.xmasbg #app{background:transparent!important}
+body.xmasbg #app>header{background:linear-gradient(180deg,#9E2B25 0%,#B5352C 100%)!important;color:#fff!important;border-bottom:4px solid #1F5A3D;box-shadow:inset 0 -8px 0 -4px #E9C46A}
+body.xmasbg #app>header *{color:#fff!important}
+body.xmasbg #app>header::after{content:'🎄 Merry Christmas';position:absolute;right:16px;top:50%;transform:translateY(-50%);font:600 12px/1 Georgia,serif;letter-spacing:.04em;color:#F6E3B0}
+body.xmasbg #app>header{position:relative}
+body.xmasbg .sh2 em{color:#B5352C!important;font-style:normal}
+body.xmasbg .sh2 b,body.xmasbg .sh2 h2,body.xmasbg .sh2 h3{color:#1F5A3D}
+body.xmasbg .hs>*,body.xmasbg .kr .kc{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(120,40,30,.08)}
+body.xmasbg .kr .kc{padding:8px 8px 10px}
+body.xmasbg .card{background:#fff!important;border:2px dashed #1F5A3D!important;border-radius:16px!important;padding:16px!important;margin:24px 18px 0!important}
+body.xmasbg .note{color:#5C4A3A}
 </style>
 </head>
 <body>
@@ -1018,7 +1034,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.dataset.e&&!/@3x/.test(t.getAttribute('src')||'')){const c=t.closest('.kc,.pi,.bc,.hc,.pc,.ftop,.rc');if(c)c.remove();else t.remove()}},true);
 (()=>{const b=document.createElement('button');b.id='totop';b.type='button';b.setAttribute('aria-label','맨 위로');b.innerHTML='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>';b.onclick=()=>scrollTo({top:0,behavior:'smooth'});document.body.appendChild(b);const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f()})();
 function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeURIComponent(cm[1]);history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
-  const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;const PK=location.hash+'|'+(typeof cat!=='undefined'?cat:'');const back=!window.__fwd&&window.POS&&window.POS[PK]!=null&&r!=='p';window.__fwd=0;window.__PK=PK;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');if(back){const y=window.POS[PK];window.scrollTo(0,y);setTimeout(()=>window.scrollTo(0,y),80);setTimeout(()=>window.scrollTo(0,y),400)}else if(!keep)window.scrollTo(0,0);
+  const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;const PK=location.hash+'|'+(typeof cat!=='undefined'?cat:'');const back=!window.__fwd&&window.POS&&window.POS[PK]!=null&&r!=='p';window.__fwd=0;window.__PK=PK;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');document.body.classList.toggle('xmasbg',r==='xmas');if(back){const y=window.POS[PK];window.scrollTo(0,y);setTimeout(()=>window.scrollTo(0,y),80);setTimeout(()=>window.scrollTo(0,y),400)}else if(!keep)window.scrollTo(0,0);
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
   document.querySelectorAll('[data-put]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();const id=b.dataset.put;navigator.vibrate&&navigator.vibrate(15);if(S.fav[id]){delete S.fav[id];if(S.alarm[id])S.alarm[id].on=false;save();toast('관심 상품에서 뺐어요');const y=scrollY;render();scrollTo(0,y)}else alertSheet(id)});
   const kh=$('#kh');clearInterval(window.KHT);if(kh&&kh.children.length>1){window.KHT=setInterval(()=>{if(!document.body.contains(kh))return clearInterval(window.KHT);const w=kh.clientWidth,n=Math.round(kh.scrollLeft/w);kh.scrollTo({left:((n+1)%kh.children.length)*w,behavior:'smooth'})},4500)}
@@ -1094,7 +1110,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797315435';
+const BUILD='1797315557';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
