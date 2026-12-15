@@ -824,8 +824,8 @@ V.home=()=>{
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   (()=>{const C=D.items.filter(it=>it.url&&ECO(it)).reverse();if(!C.length)return '';
    const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
-   const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=DSH(GP,'gp').slice(0,10);return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+PROMO()+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))).slice(0,12))+
-   [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=C.filter(it=>it.cat===c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/low')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
+   const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=DSH(GP,'gp').slice(0,10);return row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+PROMO()+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',DSH(BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))),'cheap').slice(0,12))+
+   [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=DSH(C.filter(it=>it.cat===c[0]),'c'+c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/low')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
   sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','shampoo','lushbar','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
   (favs.length?sh2('<em>관심 상품</em>의 오늘 가격','💚 누른 상품만 모았어요','#/fav')+'<div class="pl'+(favs.length>3?' h':'')+'">'+favs.map(it=>pi(it)).join('')+'</div>':'')+
@@ -861,7 +861,9 @@ const RECS=['주방','세탁','욕실','생활','외출'];
 /* 매일 바뀌는 순서: 한국 날짜(자정 기준)로 섞어서, 같은 날엔 누구에게나 같은 순서로 보여요 */
 const DAYK=()=>new Date(Date.now()+9*36e5).toISOString().slice(0,10);
 const DNUM=()=>Math.floor((Date.now()+9*36e5)/864e5);
-const DSH=(L,salt)=>{let h=2166136261;for(const c of DAYK()+'|'+(salt||''))h=Math.imul(h^c.charCodeAt(0),16777619);h=h||1;const r=()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return (h>>>0)/4294967296};const a=L.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const ROT='day';/* 'day'=매일 자정에 바뀜, 'visit'=앱에 들어올 때마다 바뀜 */
+const SEEDK=()=>ROT==='visit'?(window.__vs||(window.__vs=String(Math.random()))):DAYK();
+const DSH=(L,salt)=>{let h=2166136261;for(const c of SEEDK()+'|'+(salt||''))h=Math.imul(h^c.charCodeAt(0),16777619);h=h||1;const r=()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return (h>>>0)/4294967296};const a=L.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const RCAT=()=>window.REC_CAT||RECS[DNUM()%RECS.length];
 const recPick=()=>{const c=RCAT();return DSH(BR1(ONE(D.items.filter(it=>it.pick&&it.url&&it.cat===c).sort(PREC))),'rec'+c).slice(0,6)};
 V.low=()=>{const pct=it=>it.hist.length>1?Math.round((1-now(it)/avgN(it,30))*100):0,U=D.items.filter(it=>it.url);
@@ -1115,7 +1117,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797315736';
+const BUILD='1797315814';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
