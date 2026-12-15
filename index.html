@@ -560,21 +560,38 @@ body.pd nav.tab{display:none}body.pd .app{padding-bottom:calc(96px + env(safe-ar
 .cr a .cit{width:42px!important;height:42px!important;border-radius:10px!important;flex:none;display:inline-block;box-shadow:0 0 0 1px #ECE7DE}.cr a .cdot{width:42px;height:42px;flex:none;display:inline-flex;align-items:center;justify-content:center}.cr a .cdot:after{content:'';width:6px;height:6px;border-radius:50%;background:#1F6B6B}.cr a{display:flex!important;align-items:center;gap:12px}.cr a .ctx{flex:1;min-width:0}
 .prm{padding:4px 16px 0;display:grid;gap:10px}.prmc{display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:10px;box-shadow:0 0 0 1px #ECE7DE;text-decoration:none;color:inherit}.prmc img{width:96px;height:96px;border-radius:12px;object-fit:cover;flex:none}.prmc span{display:flex;flex-direction:column;gap:3px;min-width:0}.prmc b{font-size:16px}.prmc i{font-style:normal;font-size:13px;color:var(--sub)}.prmc em{font-style:normal;font-size:13px;color:#1F6B6B;font-weight:700}
 
-body.xmasbg .kwrap,body.xmasbg .kwrap>*{background:#A32D26!important}
-body.xmasbg .kwrap .kt2{background:#F7EDE2!important;border-bottom:3px solid #1F5A3D!important}
-/* 선물 코너 크리스마스 배경 */
-body.xmasbg{background:#F7EDE2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='%23ffffff' opacity='.9'%3E%3Ccircle cx='14' cy='18' r='2.2'/%3E%3Ccircle cx='76' cy='9' r='1.6'/%3E%3Ccircle cx='103' cy='52' r='2.4'/%3E%3Ccircle cx='40' cy='66' r='1.5'/%3E%3Ccircle cx='86' cy='98' r='2'/%3E%3Ccircle cx='18' cy='104' r='1.7'/%3E%3C/g%3E%3Cg fill='none' stroke='%23C9A27A' stroke-width='1.1' opacity='.45' stroke-linecap='round'%3E%3Cpath d='M58 32v14M51 39h14M53 34l10 10M63 34l-10 10'/%3E%3Cpath d='M100 80v10M95 85h10M96.5 81.5l7 7M103.5 81.5l-7 7'/%3E%3C/g%3E%3C/svg%3E") repeat}
-body.xmasbg #app{background:transparent!important}
-body.xmasbg #app>header{background:linear-gradient(180deg,#9E2B25 0%,#B5352C 100%)!important;color:#fff!important;border-bottom:4px solid #1F5A3D;box-shadow:inset 0 -8px 0 -4px #E9C46A}
-body.xmasbg #app>header *{color:#fff!important}
-body.xmasbg #app>header::after{content:'🎄 Merry Christmas';position:absolute;right:16px;top:50%;transform:translateY(-50%);font:600 12px/1 Georgia,serif;letter-spacing:.04em;color:#F6E3B0}
-body.xmasbg #app>header{position:relative}
-body.xmasbg .sh2 em{color:#B5352C!important;font-style:normal}
-body.xmasbg .sh2 b,body.xmasbg .sh2 h2,body.xmasbg .sh2 h3{color:#1F5A3D}
-body.xmasbg .hs>*,body.xmasbg .kr .kc{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(120,40,30,.08)}
-body.xmasbg .kr .kc{padding:8px 8px 10px}
-body.xmasbg .card{background:#fff!important;border:2px dashed #1F5A3D!important;border-radius:16px!important;padding:16px!important;margin:24px 18px 0!important}
-body.xmasbg .note{color:#5C4A3A}
+/* 선물 코너: 럭셔리 크리스마스 숍 */
+body.xmasbg{background:#fff}
+body.xmasbg #app{background:#fff!important}
+body.xmasbg .kwrap,body.xmasbg .kwrap>*{background:#1F2A1C!important}
+body.xmasbg .kwrap .kt2{background:#fff!important;border-bottom:1px solid #E8E8E8!important}
+body.xmasbg #app>header{background:#fff!important;border-bottom:1px solid #EFEFEF;justify-content:center;position:relative;padding:14px 18px}
+body.xmasbg #app>header b{flex:none;font:800 19px/1.2 -apple-system,"Helvetica Neue",sans-serif;letter-spacing:.02em;color:#111}
+body.xmasbg #app>header .back{position:absolute;left:14px;top:50%;transform:translateY(-50%)}
+body.xmasbg .sample{display:none}
+.xhero{position:relative;margin:0;height:min(96vw,500px);overflow:hidden;color:#fff;
+ background:radial-gradient(circle at 18% 72%,rgba(255,214,140,.95) 0 2px,transparent 3px),radial-gradient(circle at 34% 64%,rgba(255,214,140,.9) 0 2px,transparent 3px),radial-gradient(circle at 52% 70%,rgba(255,214,140,.95) 0 2.5px,transparent 4px),radial-gradient(circle at 66% 58%,rgba(255,214,140,.85) 0 2px,transparent 3px),radial-gradient(circle at 80% 66%,rgba(255,214,140,.95) 0 2.5px,transparent 4px),radial-gradient(circle at 90% 48%,rgba(255,214,140,.9) 0 2px,transparent 3px),radial-gradient(circle at 74% 30%,rgba(255,214,140,.8) 0 1.5px,transparent 3px),radial-gradient(circle at 26% 84%,rgba(255,214,140,.85) 0 2px,transparent 3px),radial-gradient(ellipse at 70% 60%,#5A6E44 0%,#45573A 45%,#34432B 100%)}
+.xhero .xhi{position:absolute;right:-6%;bottom:-4%;width:68%;aspect-ratio:1;border-radius:50%;background:url(img/banner-xmas.jpg) 40% 60%/170% auto no-repeat;box-shadow:0 0 0 6px rgba(255,255,255,.08),0 20px 60px rgba(0,0,0,.35)}
+.xhero .xt{position:absolute;left:24px;top:28px;right:24px}
+.xhero .xt b{display:block;font:800 44px/1.02 -apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.01em}
+.xhero .xt span{display:block;margin-top:14px;font-size:19px;line-height:1.4;font-weight:600;opacity:.95}
+.xhero .xl{position:absolute;left:24px;bottom:22px;font:800 20px/1 -apple-system,"Helvetica Neue",sans-serif;letter-spacing:.02em}
+.xhero .xl small{display:block;font:500 11px/1.4 -apple-system,sans-serif;letter-spacing:0;opacity:.75;margin-top:6px}
+.xnote{margin:10px 16px 0;font-size:11.5px;line-height:1.5;color:#A3A3A3;text-align:center}
+body.xmasbg .note{color:#8A8A8A;text-align:center}
+body.xmasbg .sh2{justify-content:flex-start!important;text-align:left!important;margin:40px 20px 16px!important;padding-bottom:14px;border-bottom:1px solid #EFEFEF}
+body.xmasbg .sh2 *{color:#111!important;font-style:normal}
+body.xmasbg .sh2 small,body.xmasbg .sh2 p,body.xmasbg .sh2 span{color:#888!important}
+body.xmasbg .gpb{background:#111!important;color:#fff!important;border-radius:0!important;padding:2px 6px!important;font-weight:800;letter-spacing:.02em}
+body.xmasbg .hs>*{background:#fff;border:1px solid #EDEDED;border-radius:0;box-shadow:none}
+body.xmasbg .kr.s3{gap:0!important;padding:0!important;border-top:1px solid #EFEFEF}
+body.xmasbg .kr.s3 .kc{border-right:1px solid #EFEFEF;border-bottom:1px solid #EFEFEF;padding:14px 12px 16px;border-radius:0;background:#fff}
+body.xmasbg .fpr b{color:#D0021B}
+body.xmasbg .kbr{color:#111!important;font-weight:800;letter-spacing:.01em}
+body.xmasbg .fdl{color:#666!important}
+body.xmasbg .fplus{background:#fff!important;color:#111!important;border:1px solid #DDD!important;box-shadow:0 2px 8px rgba(0,0,0,.12)!important}
+body.xmasbg .rl{background:none!important;color:#999!important;padding:0!important}
+body.xmasbg .card{background:#F7F7F5!important;border:0!important;border-radius:0!important;padding:20px!important;margin:36px 0 0!important}
 </style>
 </head>
 <body>
@@ -900,7 +917,7 @@ V.top=()=>{const c=window.TCC||TOPC[0],L=TOPL(c),more=window.TMORE;const d=L[0]?
 V.qna=()=>head('질문')+TABS('qna')+sh2('이럴 땐 이런 물건','친환경 살림, 묻고 답해요')+QNA.map(q=>{const it=D.items.find(x=>x.id===q.p);return '<div class="qa"><span class="ql" style="font-size:12px;font-weight:800;background:#EFEAFD;color:#6C4FD8;padding:3px 9px;border-radius:999px">'+q.tag+' · '+q.wk+'</span><p style="font-size:17px;font-weight:800;margin-top:10px;line-height:1.45">Q. '+esc(q.q)+'</p><div class="who"><span class="av" style="width:32px;height:32px">🐢</span><span style="flex:1"><b>초록바구니</b><p style="font-size:14.5px;margin-top:2px;line-height:1.55">'+esc(q.a)+'</p></span></div>'+(it?'<a class="pi" href="#/p/'+it.id+'" style="margin-top:12px"><span class="ph" style="flex-basis:64px;height:64px;font-size:30px;background:'+it.bg+'">'+ICO(it)+'</span><span><span class="nm">'+esc(it.name)+'</span><div class="now" style="font-size:15px">'+won(now(it))+'</div></span></a>':'')+'</div>'}).join('')+
   '<div class="card" style="text-align:center"><b>궁금한 친환경 살림이 있나요?</b><p class="note" style="margin:4px 0 12px">질문을 보내 주면 골라서 답해요</p><button class="btn ghost" id="askq" type="button">✉️ 질문 보내기</button></div>'+FOOT();
 const PROMO=()=>{const t=new Date(Date.now()+9*36e5).toISOString().slice(0,10);const P=(D.promos||[]).filter(x=>!x.until||x.until>=t);return P.length?sh2('🎁 진행 중인 <em>쿠팡 기획전</em>','기간 한정 · 친환경 상품만 모은 곳은 아니에요')+'<div class="prm">'+P.map(x=>'<a class="prmc" href="'+esc(x.url)+'" target="_blank" rel="noopener sponsored"><img src="'+esc(x.img)+'" alt=""><span><b>'+esc(x.title)+'</b><i>'+esc(x.sub)+'</i><em>~'+x.until.slice(5).replace('-','/')+'까지 · 쿠팡에서 보기 ›</em></span></a>').join('')+'</div><p class="note" style="margin:6px 20px 0">[광고] 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 받아요.</p>':''};
-V.xmas=()=>head('크리스마스 친환경 선물',1)+SAMPLE()+'<p class="note" style="margin:4px 20px 0">포장 쓰레기가 적고, 받은 뒤에도 오래 쓰는 선물만 골랐어요.</p>'+sh2('🎄 초록바구니 <em>선물 추천</em>','매일 쓰는 물건이라 일회용품이 바로 줄어요')+'<div class="hs">'+['tumbler','ecovergift','bamboo','ecobag','shampoo','sugarstraw'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(bigCard).join('')+'</div>'+(()=>{const G=BRO(ONE(D.items.filter(it=>it.url&&/선물|답례품|기프트|틴케이스|\(틴|2종 세트|\+ 칫솔/.test(it.name)).sort(PREC)));return G.length?sh2('🎁 친환경 <em>선물세트</em>','상자를 열면 바로 쓰는 세트라 포장이 덜 버려져요')+'<div class="kr s3" style="padding:0 16px">'+G.map(it=>KC(it,'')).join('')+'</div>':''})()+'<div class="card"><b>🎁 포장도 초록으로</b><p class="note" style="margin-top:4px">비닐 포장지 대신 신문지·천(보자기)으로 싸면 포장 쓰레기가 확 줄어요.</p></div>'+FOOT()+PROMO();
+V.xmas=()=>head('CHRISTMAS SHOP',1)+'<div class="xhero"><span class="xhi"></span><span class="xt"><b>CHRISTMAS<br>GIFT SHOP</b><span>플라스틱 없이 건네는<br>특별한 선물</span></span><span class="xl">GREENY<small>연출 이미지</small></span></div><p class="xnote">포장 쓰레기가 적고, 받은 뒤에도 오래 쓰는 선물만 골랐어요. 가격과 혜택은 쿠팡에서 바뀔 수 있어요.</p>'+sh2('오늘의 에디터 PICK','매일 쓰는 물건이라 일회용품이 바로 줄어요')+'<div class="hs">'+['tumbler','ecovergift','bamboo','ecobag','shampoo','sugarstraw'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(bigCard).join('')+'</div>'+(()=>{const G=BRO(ONE(D.items.filter(it=>it.url&&/선물|답례품|기프트|틴케이스|\(틴|2종 세트|\+ 칫솔/.test(it.name)).sort(PREC)));return G.length?sh2('GIFT SET','상자를 열면 바로 쓰는 세트라 포장이 덜 버려져요')+'<div class="kr s3" style="padding:0 16px">'+G.map(it=>KC(it,'')).join('')+'</div>':''})()+'<div class="card"><b>🎁 포장도 초록으로</b><p class="note" style="margin-top:4px">비닐 포장지 대신 신문지·천(보자기)으로 싸면 포장 쓰레기가 확 줄어요.</p></div>'+FOOT()+PROMO();
 V.sale=()=>V.low();V._sale=()=>{const pct=it=>Math.round((1-now(it)/avgN(it,30))*100);const L=D.items.filter(it=>pct(it)>=1).sort((a,b)=>pct(b)-pct(a));return head('평소보다 싼 상품',1)+SAMPLE()+'<div class="list">'+(L.map(row).join('')||'<div class="empty">지금은 없어요</div>')+'</div>'+FOOT()};
 const BINFO={'닥터브로너스':['1948년 미국에서 시작한 캐스틸 솝 브랜드','유기농 · 공정무역 원료'],'넬리':['캐나다에서 시작한 소다 세탁세제 브랜드','세탁 · 생활세제'],'에코버':['벨기에 친환경 세제 브랜드','식물 유래 성분 · 리필'],'프로쉬':['독일 친환경 세제 브랜드','100% 재활용 플라스틱 병'],'메소드':['미국 친환경 세제 브랜드','재생 플라스틱 병 · 리필 파우치'],'에코두':['프랑스 친환경 세제 브랜드','자연유래 성분 · 세탁 · 주방 · 욕실'],'톤28':['포장을 줄인 한국 고체 화장품 브랜드','고체 샴푸 · 종이 포장'],'동구밭':['고체 비누·세제를 만드는 한국 사회적기업','플라스틱 프리'],'아로마티카':['한국 비건 뷰티 브랜드','비건 · 재활용 용기'],'러쉬':['영국 핸드메이드 화장품 브랜드','고체 제품 · 포장 줄이기'],'아베다':['미국 식물성 헤어·뷰티 브랜드','헤어 · 바디'],'슈가버블':['한국 친환경 세제 브랜드','환경부 환경표지 인증']};
 const BCARD=it=>{const bn=BRN(it.name);if(!bn)return '';const b=bn.b,n=D.items.filter(x=>{const y=BRN(x.name);return y&&y.b===b}).length,inf=BINFO[b];if(n<2&&!inf)return '';return '<a href="#/search" class="bcd" data-bq="'+esc(b)+'"><span class="bav">'+esc(b.slice(0,1))+'</span><span class="btx"><b>'+esc(b)+' ›</b>'+(inf?'<small>'+esc(inf[0])+'</small><i>'+esc(inf[1])+'</i>':'')+'</span><em>Greeny 상품 '+n+'개</em></a>'};
@@ -1117,7 +1134,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797315814';
+const BUILD='1797315907';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
