@@ -672,7 +672,7 @@ body:not(.xmasbg) .fph .cpimg{border-radius:12px!important;overflow:hidden}
 .adisc.in{margin:0 0 14px;border:1px solid #FFD8C2;border-radius:8px}
 
 /* 상품마다 「쿠팡」 표시는 검정 */
-body:not(.xmasbg) .fdl,body:not(.xmasbg) .kc .fdl{color:#111!important}
+body:not(.xmasbg) .fdl,body:not(.xmasbg) .kc .fdl{color:#8A8A8F!important;font-weight:600!important}
 </style>
 </head>
 <body>
@@ -1251,7 +1251,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797320687';
+const BUILD='1797320772';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
