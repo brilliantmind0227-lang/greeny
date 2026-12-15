@@ -90,15 +90,20 @@
     [
      "2026-12-13",
      41500
+    ],
+    [
+     "2026-12-15",
+     42000
     ]
    ],
    "ico": "☕",
    "bg": "#F3E8DD",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/38adc4456defed525e3de00e560fba27@2x.jpg",
    "pick": 1,
-   "real": true,
+   "real": 1,
    "ship": "로켓배송",
-   "oldurl": "https://link.coupang.com/a/jqie9UclR6"
+   "oldurl": "https://link.coupang.com/a/jqie9UclR6",
+   "wow": 37300
   },
   {
    "id": "tissue",
@@ -9697,9 +9702,14 @@
    "bg": "#F3E8DD",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/0edfabf83c5ebf1a71aea6eaf14c1688@2x.jpg",
    "ship": "로켓배송",
-   "hist": [],
-   "noprice": 1,
-   "added": "2026-12-14"
+   "hist": [
+    [
+     "2026-12-15",
+     36550
+    ]
+   ],
+   "added": "2026-12-14",
+   "real": 1
   },
   {
    "id": "tumbler354",
@@ -9711,9 +9721,15 @@
    "bg": "#F3E8DD",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/ef770105c4affddb2ea3b98c2945466e@2x.jpg",
    "ship": "로켓배송",
-   "hist": [],
-   "noprice": 1,
-   "added": "2026-12-14"
+   "hist": [
+    [
+     "2026-12-15",
+     35000
+    ]
+   ],
+   "added": "2026-12-14",
+   "real": 1,
+   "wow": 31490
   },
   {
    "id": "tumblerfw",
