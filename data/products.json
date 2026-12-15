@@ -9903,13 +9903,19 @@
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "url": "https://link.coupang.com/a/jtcRuMEoPQ",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     69500
+    ]
+   ],
    "ico": "🍱",
    "bg": "#F1EFEA",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/860f68d8d4ec3727ddc9698d2a958f10@2x.jpg",
-   "noprice": 1,
    "added": "2026-12-14",
-   "pick": 1
+   "pick": 1,
+   "wow": 57990,
+   "real": 1
   },
   {
    "id": "thermoslunchbk",
@@ -9918,12 +9924,19 @@
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "url": "https://link.coupang.com/a/jtcSv9aM2K",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     69500
+    ]
+   ],
    "ico": "🍱",
    "bg": "#F1EFEA",
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/c033bfafe01958fd75809e6e31523669@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "wow": 57990,
+   "ship": "로켓배송",
+   "real": 1
   },
   {
    "id": "thermoslunchcb",
@@ -9946,12 +9959,18 @@
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "url": "https://link.coupang.com/a/jtcVVAuC0y",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     132030
+    ]
+   ],
    "ico": "🍱",
    "bg": "#F1EFEA",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "wow": 54040,
+   "real": 1
   },
   {
    "id": "moshujar",
@@ -9961,12 +9980,17 @@
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온보냉 용기예요",
    "pick": 1,
    "url": "https://link.coupang.com/a/jtcYnOySlg",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-15",
+     38050
+    ]
+   ],
    "ico": "🥣",
    "bg": "#F1EFEA",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "real": 1
   }
  ],
  "give": {
