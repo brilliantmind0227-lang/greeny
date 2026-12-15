@@ -659,6 +659,12 @@ body:not(.xmasbg) .fpr i{color:#FA622F!important}
 /* 친환경 요소는 초록 포인트 (대표색 핑크와 구분) */
 body:not(.xmasbg) .gpb,body:not(.xmasbg) .kc .gpb{background:#E9F6EE!important;color:#1F8A4C!important}
 body:not(.xmasbg) .pdpk{background:#E9F6EE!important;color:#1F8A4C!important}
+
+/* 화강암 배경을 못 쓸 때: 컬리처럼 둥근 네모 안에 상품 */
+body:not(.xmasbg) .fph,body:not(.xmasbg) .kc .fph{border-radius:12px!important;overflow:hidden}
+body:not(.xmasbg) .fph:not(:has(.cut)){background:#fff!important;box-shadow:inset 0 0 0 1.5px #E2E2E7!important}
+body:not(.xmasbg) .fph .cpimg{border-radius:12px!important;overflow:hidden}
+#bsh .fph{border-radius:12px!important}
 </style>
 </head>
 <body>
@@ -1236,7 +1242,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797319759';
+const BUILD='1797319902';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
