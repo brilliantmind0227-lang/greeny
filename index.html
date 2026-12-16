@@ -1287,12 +1287,12 @@ function render(){const cm=location.hash.match(/\?c=([^&]+)/);if(cm){cat=decodeU
     S.req.unshift({u,t:Date.now()});save();render();setTimeout(()=>{const m=$('#msg');if(m)m.textContent='✓ 신청했어요! 확인 뒤 추천 목록에 올라가요.'},0)}}
 }
 window.window.NAVN=1;addEventListener('hashchange',()=>{window.NAVN=(window.NAVN||1)+1});addEventListener('hashchange',render);
-fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.items=(D.items||[]).filter(it=>it.photo);try{FAV0=new Set(Object.keys(S.fav).filter(k=>S.fav[k]))}catch(e){}{const m=location.hash.match(/^#\/p\/([\w-]+)/);if(m&&D.items.some(x=>x.id===m[1]))setTimeout(()=>ev(m[1],'view'),0)}try{if(/[?&]test=1/.test(location.search)||sessionStorage.getItem('gtest'))sessionStorage.setItem('gtest','1')}catch(e){}if(TEST())D.items.forEach(it=>{if(it.testHist)it.hist=it.testHist});else D.items.forEach(it=>{if(!it.real&&it.hist.length>1)it.hist=it.hist.slice(-1)});UPD();D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
+fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.items=(D.items||[]).filter(it=>it.photo&&!it.hold);try{FAV0=new Set(Object.keys(S.fav).filter(k=>S.fav[k]))}catch(e){}{const m=location.hash.match(/^#\/p\/([\w-]+)/);if(m&&D.items.some(x=>x.id===m[1]))setTimeout(()=>ev(m[1],'view'),0)}try{if(/[?&]test=1/.test(location.search)||sessionStorage.getItem('gtest'))sessionStorage.setItem('gtest','1')}catch(e){}if(TEST())D.items.forEach(it=>{if(it.testHist)it.hist=it.testHist});else D.items.forEach(it=>{if(!it.real&&it.hist.length>1)it.hist=it.hist.slice(-1)});UPD();D.realN=D.items.filter(it=>it.real).length;render();return loadReal()}).then(()=>notifyHits()).catch(()=>{$('#app').innerHTML=head('Greeny')+'<div class="empty">가격 정보를 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</div>'});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797431180';
+const BUILD='1797431427';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
