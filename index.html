@@ -668,7 +668,7 @@ body:not(.xmasbg) .fph .cpimg{border-radius:12px!important;overflow:hidden}
 #bsh .fph{border-radius:12px!important}
 
 /* 쿠팡 파트너스 대가성 문구: 모든 화면 최상단, 본문과 구별되게 */
-.pdad{margin:10px 0 0;padding:9px 11px;background:#FFF1EA;border:1px solid #FFD8C2;border-radius:8px;color:#111;font-size:13.5px;line-height:1.45;font-weight:600;word-break:keep-all}.pdad b{font-weight:800;margin-right:3px}
+.pdad{margin:2px 0 12px;padding:10px 14px;background:#FFF1EA;border:1px solid #FFD8C2;border-radius:8px;color:#111;font-size:14px;line-height:1.45;font-weight:600;word-break:keep-all}.pdad b{font-weight:800;margin-right:3px}
 .adisc{margin:0;padding:12px 16px;background:#FFF1EA;color:#111;font-size:14.5px;line-height:1.45;font-weight:700;text-align:center;border-bottom:1px solid #FFD8C2}
 .adisc b{font-weight:800;margin-right:4px;font-size:14.5px}
 .adisc.in{margin:0 0 14px;border:1px solid #FFD8C2;border-radius:8px}
@@ -1033,11 +1033,11 @@ V.p=id=>{const it=D.items.find(x=>x.id===id);if(!it)return V.nf();const a=S.alar
   '<section class="pd">'+VERD(it)+
   '<div class="pdtop">'+(it.photo?'<div class="pdimg"><img data-e="'+(it.ico||EMO[it.cat]||'🌱')+'" src="'+it.photo+'" alt="'+esc(it.name)+'"></div>':'')+
    '<div class="pdtt"><div class="pdbl">'+(bn?'<a href="#/search" data-bq="'+esc(bn.b)+'" class="pdb">'+esc(bn.b)+' ›</a>':'<span class="pdb g">'+esc(it.cat)+'</span>')+(it.pick?'<span class="pdpk">'+ICO2('leaf',12)+'그린픽</span>':'')+'</div>'+SHIP(it)+
-   '<h1 class="pdn">'+esc(bn?bn.r:it.name)+'</h1><p class="pdo">'+esc(VLB(it.name))+'</p><p class="pdad"><b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></div>'+
+   '<h1 class="pdn">'+esc(bn?bn.r:it.name)+'</h1><p class="pdo">'+esc(VLB(it.name))+'</p></div>'+
    '<button class="pdfav" id="fav" aria-label="관심 상품">'+HEART(S.fav[id])+'</button></div>'+
   (it.photo?'<p class="pdsrc">'+(it.srcPhoto?'쿠팡 사진을 바탕으로 AI가 연출한 이미지':/^https?:/.test(it.photo)?'이미지 출처: 쿠팡'+(PLAIN(it)?'':' 파트너스')+'':'이해를 돕기 위한 그림')+'</p>':'')+
   '<div class="pdh">'+(why&&!it.pick?'<p class="pds">'+esc(why.split(' · ')[0])+'</p>':'')+
-   '<div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
+   '<p class="pdad"><b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p><div class="pdp"><b>'+won(now(it))+'</b>'+(it.hist.length>1&&avgN(it,60)>now(it)?'<s>'+won(avgN(it,60))+'</s>':'')+(dp>0?'<em>▼ '+dp+'%</em>':'')+'</div>'+
    (it.wow?'<p class="pdw"><span>와우 회원</span><b>'+won(it.wow)+'</b><small>쿠팡 와우 할인 · 기간 한정일 수 있어요</small></p>':'')+'<p class="pdu">'+(u?u.u+'당 <b>'+won(u.p)+'</b>':'')+(u&&day?'<i></i>':'')+(day?day+' 쿠팡가':(it.noprice?'쿠팡에서 가격 확인':'예시 가격'))+'</p>'+
    '<div class="pdbg">'+(AGO(it)>=7?'<span class="bdg ago">↘ '+AGO(it)+'일 만에 최저가</span>':isLow(it)?'<span class="bdg">60일 최저가</span>':'')+chg(it)+'</div></div>'+
   '<dl class="pdt">'+ROW('친환경 포인트',it.pick&&why?esc(why)+(it.src?' <a class="pdsrc2" href="'+esc(it.src)+'" target="_blank" rel="noopener">근거 보기 ›</a>':''):'')+ROW('구성',esc(VLB(it.name)))+ROW('분야',esc(it.cat+(sb?' · '+sb:'')))+ROW('공인 인증',it.cert&&it.cert.length?it.cert.map(c=>'<span class="pdc">'+esc(c)+'</span>').join(''):'')+ROW('판매처','쿠팡 <span class="pdm">· Greeny는 가격 흐름만 알려 줘요</span>')+ROW('배송',it.ship?SHIP(it)+(it.ship==='판매자배송'?' <span class="pdm">· 쿠팡이 아닌 판매자가 보내요</span>':''):'')+ROW('가격 확인',(day||'예시')+' <a href="#" data-wrong="'+id+'">정보가 달라요</a>')+'</dl>'+
@@ -1277,7 +1277,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797405858';
+const BUILD='1797406031';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
