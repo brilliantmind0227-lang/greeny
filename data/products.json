@@ -10921,7 +10921,39 @@
    "ch": "그린한 하루 | 깔끔살림",
    "title": "더이상 사지 않는 생활용품 5가지",
    "added": "2026-12-16",
-   "items": []
+   "items": [
+    {
+     "name": "이케아 외베르매트 실리콘 커버",
+     "where": "주방",
+     "same": false,
+     "p": "sugarwrap"
+    },
+    {
+     "name": "다이소 단미니 고무장갑 세트 3개입",
+     "where": "주방",
+     "same": false,
+     "p": "frognitrile6"
+    },
+    {
+     "name": "실리팟 지퍼백",
+     "where": "주방",
+     "same": false,
+     "p": "plabag"
+    },
+    {
+     "name": "오늘새로 스텐 수세미",
+     "where": "주방",
+     "same": false,
+     "p": "n24"
+    },
+    {
+     "name": "다이소 옥수수 망사 수세미",
+     "where": "주방",
+     "same": false,
+     "p": "l16"
+    }
+   ],
+   "desc": 1
   },
   {
    "id": "ABKDu00_4ds",
