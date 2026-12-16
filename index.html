@@ -671,6 +671,7 @@ body:not(.xmasbg) .fph .cpimg{border-radius:12px!important;overflow:hidden}
 .adisc{margin:0;padding:12px 16px;background:#FFF1EA;color:#111;font-size:14.5px;line-height:1.45;font-weight:700;text-align:center;border-bottom:1px solid #FFD8C2}
 .adisc b{font-weight:800;margin-right:4px;font-size:14.5px}
 .adisc.in{margin:0 0 14px;border:1px solid #FFD8C2;border-radius:8px}
+.adisc.two{font-size:clamp(10px,2.9vw,12.5px);padding:9px 10px;letter-spacing:-.3px;line-height:1.4}.adisc.two b{font-size:inherit}
 
 /* 상품마다 「쿠팡」 표시는 검정 */
 body:not(.xmasbg) .fdl,body:not(.xmasbg) .kc .fdl{color:#8A8A8F!important;font-weight:600!important}
@@ -933,7 +934,7 @@ V.home=()=>{
   (q||cat!=='전체'?LISTV(L,q?'「'+esc(q)+'」 검색 결과':(cat==='최저가'?'60일 최저가 상품':cat+' 상품')):
   (()=>{const C=D.items.filter(it=>it.url&&ECO(it)).reverse();if(!C.length)return '';
    const row=(t,sub,href,L)=>L.length?sh2(t,sub,href)+'<div class="kr">'+L.map(it=>KC(it,'')).join('')+'</div>':'';
-   const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=DSH(GP.filter(PRETTY),'gp').concat(DSH(GP.filter(it=>!PRETTY(it)),'gp2')).slice(0,10);return '<p class="adisc in" style="margin:16px 16px 4px"><b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료 일부는 환경단체에 전달해요.</p>'+row('🌿 이번 주 <em>그린픽</em>','플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+'<div id="hpop"></div>'+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+PROMO()+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',DSH(BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))),'cheap').slice(0,12))+
+   const NW=D.items.filter(it=>it.added&&it.url).sort((a,b)=>(b.added>a.added?1:-1));const GP=BR1(ONE(C.filter(it=>it.pick).sort(PREC)));const gp=DSH(GP.filter(PRETTY),'gp').concat(DSH(GP.filter(it=>!PRETTY(it)),'gp2')).slice(0,10);return '<p class="adisc in two" style="margin:16px 16px 4px"><b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료 일부는 환경단체에 전달해요.</p>'+row('🌿 오늘의 <em>그린픽</em>','매일 바뀌어요 · 플라스틱을 줄이는 친환경 살림템만','#/pick',gp)+'<div id="hpop"></div>'+(NW.length?row('🆕 새로 들어온 <em>상품</em>','Greeny에 이번 주 새로 올라왔어요','#/new',NW):'')+PROMO()+row('💸 <em>만원 이하</em>로 시작하는 친환경','부담 없이 바꿔 보기 좋은 그린픽','#/pick',DSH(BR1(ONE(C.filter(it=>it.pick&&now(it)>0&&now(it)<=10000).sort((a,b)=>(b.rv||0)-(a.rv||0)))),'cheap').slice(0,12))+
    [['세탁','🫧 <em>세탁</em> 세제·표백제'],['주방','🍽️ <em>주방</em> 세제·살림'],['욕실','🛁 <em>욕실</em> 샴푸바·클리너'],['생활','🧻 <em>생활</em> 화장지·잡화'],['외출','👜 <em>외출</em> 장바구니·텀블러'],['먹거리','🍌 <em>먹거리</em>']].map(c=>{const L=DSH(C.filter(it=>it.cat===c[0]),'c'+c[0]);return row(c[1],L.length+'개 상품','#/?c='+c[0],L)}).join('')})()+sh2('🏷️ 지금 <em>평소보다 싼</em> 상품','최근 30일 평균보다 내려갔어요','#/low')+(down.length?'<div class="kr">'+down.map(it=>KC(it,'평균보다 ↓')).join('')+'</div>':'<div class="empty">지금은 평소보다 싼 상품이 없어요</div>')+
   ticket('#/low','🔔','가격 알림','원하는 가격 되면 알려 받기')+
   sh2('🎄 크리스마스 <em>친환경 선물</em>','포장부터 플라스틱 없이 골라 봤어요','#/xmas')+'<div class="kr">'+['ecovergift','xcard2','xcard','tumbler','shampoo','lushbar','bamboo'].map(id=>D.items.find(x=>x.id===id)).filter(Boolean).map(it=>KC(it,'선물 추천')).join('')+'</div>'+
@@ -1190,7 +1191,7 @@ function HPOP(){const el=document.getElementById('hpop');if(!el||el.dataset.on)r
  get(1).then(L=>L.length>=3?[L,'오늘']:get(7).then(L7=>[L7,'이번 주'])).then(([L,when])=>{L=ONE(L.map(x=>x.it)).slice(0,10);if(L.length<3||!document.body.contains(el))return;
   el.innerHTML=RC(sh2('🔥 '+when+' 많이 찾은 <em>상품</em>','Greeny에서 쿠팡으로 많이 넘어간 순서예요 · 실제 기록')+'<div class="kr hpr">'+L.map((it,i)=>'<div class="hpw"><span class="hpn">'+(i+1)+'</span>'+KC(it,'')+'</div>').join('')+'</div>');CUT(el);BINDPUT(el)}).catch(()=>{})}
 
-/* 「이번 주 그린픽」 첫 화면용: 병·틴·텀블러처럼 디자인이 예쁜 브랜드의 낱개 상품 먼저.
+/* 「오늘의 그린픽」 첫 화면용: 병·틴·텀블러처럼 디자인이 예쁜 브랜드의 낱개 상품 먼저.
    리필 봉투·대량 묶음·원단은 뒤로. (쿠팡 사진을 직접 보고 고른 게 아니라 이름으로 고른 기준이에요) */
 const PRETTYB=/에코버|닥터브로너스|넬리|스탠리|톤28|동구밭|민티드|써모스|모슈|메소드|프로쉬|에코두|러쉬|아로마티카|슈가버블|락앤락/;
 const PRETTY=it=>PRETTYB.test(it.name)&&!/리필|원단|대용량|[3-9]개|\d{2}개|[3-9]p|\d{2}p|[3-9]세트|박스\s*\d|생지/i.test(it.name);
@@ -1275,7 +1276,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797398519';
+const BUILD='1797398671';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
