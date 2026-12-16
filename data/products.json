@@ -10862,26 +10862,26 @@
     {
      "name": "inp 친환경 옥수수 칫솔",
      "where": "욕실",
-     "same": true,
-     "q": "inp 옥수수칫솔"
+     "same": false,
+     "p": "bamboo"
     },
     {
      "name": "디어얼스 고체 치약",
      "where": "욕실",
-     "same": true,
-     "q": "디어얼스 고체치약"
+     "same": false,
+     "p": "minted"
     },
     {
      "name": "디어얼스 소창 티백",
      "where": "주방",
-     "same": true,
-     "q": "디어얼스 소창 티백"
+     "same": false,
+     "p": "l20"
     },
     {
      "name": "G'WRAP 다시 쓰는 그랩 (밀랍 푸드랩)",
      "where": "주방",
-     "same": true,
-     "q": "그랩 밀랍랩"
+     "same": false,
+     "p": "sugarwrap"
     },
     {
      "name": "더 피커 삼베 커피 필터",
@@ -10892,14 +10892,14 @@
     {
      "name": "이크(eeeek) 실리콘 빨대",
      "where": "외출",
-     "same": true,
-     "q": "이크 실리콘 빨대"
+     "same": false,
+     "p": "sugarstraw"
     },
     {
      "name": "예고은삼베 삼베 수세미",
      "where": "주방",
-     "same": true,
-     "q": "예고은삼베 수세미"
+     "same": false,
+     "p": "l25"
     },
     {
      "name": "더 피커 신문지 연필·문구류",
