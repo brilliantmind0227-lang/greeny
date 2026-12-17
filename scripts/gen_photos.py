@@ -38,6 +38,8 @@ def gemini(model, parts):
 path = "data/products.json"; data = json.load(open(path, encoding="utf-8")); changed = False
 for it in data["items"]:
     src = it.get("srcPhoto") or it.get("photo", "")
+    if "kurly.com" in it.get("url", ""):
+        continue  # 컬리 사진은 그대로 써요
     if not src.startswith("http") or (it.get("srcPhoto") and not it.get("regen") and os.path.exists(it["photo"])):
         continue
     out = f"img/gen/{it['id']}.jpg"
