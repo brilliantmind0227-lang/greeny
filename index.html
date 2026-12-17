@@ -1090,7 +1090,7 @@ V.about=()=>head('소개')+'<div class="card" style="text-align:center;padding:1
   '<div class="card about"><b>초록바구니의 약속</b><ol class="prom"><li>공인 인증 정보만 배지로 보여 줘요. 앱이 직접 「친환경 점수」를 매기지 않아요.</li><li>가격은 운영자가 쿠팡에서 직접 확인하거나, 쿠팡 파트너스가 허락한 방식(API)으로만 가져와요. 쿠팡 화면을 몰래 긁어 오지 않아요.</li><li>받은 수수료와 기부 내역은 매달 「기부」 화면에 공개해요.</li></ol></div>'+
   '<div class="card about"><b>🧪 작게 시작해요</b><p>지금은 주방·세탁·욕실·생활·외출·먹거리 6개 분야, 50여 개 상품으로 시작했어요. 가족·지인과 먼저 써 보고 불편한 점을 고쳐서 넓혀 갈 계획이에요.</p></div>'+
   '<div class="card"><a class="btn ghost" href="#/add">➕ 쿠팡 상품 추천 신청하기</a></div>'+'<p style="text-align:center;margin:6px 0 14px"><a href="#/admin" class="note" style="text-decoration:underline">Greeny 관리</a></p>'+FOOT();
-const FOOT=()=>'<footer>Greeny · 친환경 최저가 쇼핑<br>이 앱은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료 일부는 환경단체에 전달해요.</footer>';
+const FOOT=()=>KPAGE()?'<footer>Greeny · 친환경 최저가 쇼핑<br>이 상품은 컬리 일반 링크라 Greeny가 받는 수수료가 없어요.</footer>':'<footer>Greeny · 친환경 최저가 쇼핑<br>이 앱은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 받은 수수료 일부는 환경단체에 전달해요.</footer>';
 
 document.addEventListener('click',e=>{const a=e.target.closest('a[rel~="sponsored"]');if(a){S.go=(S.go||0)+1;save()}},true);
 const SITE='https://greeny.yenvan201478.workers.dev/';
@@ -1217,12 +1217,13 @@ const PRETTYB=/에코버|닥터브로너스|넬리|스탠리|톤28|동구밭|민
 const PRETTY=it=>PRETTYB.test(it.name)&&!/리필|원단|대용량|[3-9]개|\d{2}개|[3-9]p|\d{2}p|[3-9]세트|박스\s*\d|생지/i.test(it.name);
 function BINDPUT(root){root.querySelectorAll('[data-put]').forEach(b=>b.onclick=e=>{e.preventDefault();e.stopPropagation();const id=b.dataset.put;navigator.vibrate&&navigator.vibrate(15);if(S.fav[id]){delete S.fav[id];if(S.alarm[id])S.alarm[id].on=false;save();toast('관심 상품에서 뺐어요');const y=scrollY;render();scrollTo(0,y)}else alertSheet(id)})}
 /* 공정위 심사지침·쿠팡 파트너스 가이드: 모든 화면의 첫 부분에, 본문보다 크고 다른 색으로 경제적 이해관계를 표시 */
-function ADTOP(){const app=document.getElementById('app');if(!app)return;const p=document.createElement('p');p.className='adtop';p.setAttribute('role','note');p.innerHTML='<b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';const k=app.querySelector('.kwrap')||app.querySelector('header')||app.querySelector('.ch');if(k)k.after(p);else app.prepend(p)}
+const KPAGE=()=>{const m=location.hash.match(/^#\/p\/([^?&/]+)/);const it=m&&D&&D.items&&D.items.find(x=>x.id===decodeURIComponent(m[1]));return it&&KUR(it)?it:null};
+function ADTOP(){const app=document.getElementById('app');if(!app||KPAGE())return;const p=document.createElement('p');p.className='adtop';p.setAttribute('role','note');p.innerHTML='<b>[광고]</b> 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';const k=app.querySelector('.kwrap')||app.querySelector('header')||app.querySelector('.ch');if(k)k.after(p);else app.prepend(p)}
 function render(){const fm=location.hash.match(/^#\/fav\?add=([^&]+)/);if(fm){let n=0;decodeURIComponent(fm[1]).split(',').forEach(t=>{const [id,p]=t.split('~');if(!id||!(D.items||[]).some(x=>x.id===id))return;if(!S.fav[id])n++;S.fav[id]=true;if(p&&+p>0){S.alarm[id]={on:true,p:+p}}});save();history.replaceState(null,'','#/fav');setTimeout(()=>toast(n?'관심상품 '+n+'개를 불러왔어요':'이미 다 담겨 있어요'),300)}let HD=location.hash;try{HD=decodeURIComponent(HD)}catch(e){}const cm=HD.match(/\?c=([^&]+)/);if(cm){cat=cm[1];const sm=HD.match(/&s=([^&]+)/);window.SUB=sm?sm[1]:'';history.replaceState(null,'','#/')}const h=location.hash.replace(/^#\/?/,'').replace(/\?.*$/,'').split('/'),r=h[0]||'home';
   const v=r==='p'?V.p(h[1]):r==='post'?V.post(h[1]):r==='v'?V.v(h[1]):(V[r]||V.nf)();const keep=window.__keepScroll;const PK=location.hash+'|'+(typeof cat!=='undefined'?cat:'');const back=!window.__fwd&&window.POS&&window.POS[PK]!=null&&r!=='p';window.__fwd=0;window.__PK=PK;$('#app').innerHTML=RC((r==='home'?'':KHEAD(D.items.filter(it=>S.fav[it.id]),r))+v);ADTOP();$('#app').className='app'+(r==='home'?' wide':'');document.body.classList.toggle('pd',r==='p');document.body.classList.toggle('xmasbg',r==='xmas');if(back){const y=window.POS[PK];window.scrollTo(0,y);setTimeout(()=>window.scrollTo(0,y),80);setTimeout(()=>window.scrollTo(0,y),400)}else if(!keep)window.scrollTo(0,0);
   setTimeout(()=>CUT(),0);
   setTimeout(HPOP,0);
-  {const T0='Greeny · 지구도 지갑도 가볍게';let it=r==='p'&&D.items.find(x=>x.id===h[1]);document.title='[광고] '+(it?it.name+' · Greeny':T0)}
+  {const T0='Greeny · 지구도 지갑도 가볍게';let it=r==='p'&&D.items.find(x=>x.id===h[1]);document.title=(it&&KUR(it)?'':'[광고] ')+(it?it.name+' · Greeny':T0)}
   document.querySelectorAll('nav.tab a').forEach(a=>a.classList.toggle('on',a.dataset.t===(r==='p'||r==='sale'||r==='low'||r==='qna'?'home':r==='post'||r==='write'?'feed':r==='add'?'about':r)));
   BINDPUT(document);
   const kh=$('#kh');clearInterval(window.KHT);if(kh&&kh.children.length>1){window.KHT=setInterval(()=>{if(!document.body.contains(kh))return clearInterval(window.KHT);const w=kh.clientWidth,n=Math.round(kh.scrollLeft/w);kh.scrollTo({left:((n+1)%kh.children.length)*w,behavior:'smooth'})},4500)}
