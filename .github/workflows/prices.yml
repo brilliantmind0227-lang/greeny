@@ -1,12 +1,12 @@
 name: 쿠팡 가격 받아오기
 on:
   schedule:
-    - cron: "23 * * * *"   # 매시간 15개씩만 (쿠팡 검색 API 시간당 한도 때문에 조금씩 나눠서 확인)
+    - cron: "23 * * * *"   # 매시간 12개씩만 (쿠팡 검색 API 시간당 한도 때문에 조금씩 나눠서 확인)
   workflow_dispatch:
     inputs:
       max_calls:
         description: 검색 최대 횟수
-        default: "15"
+        default: "12"
       debug_n:
         description: 못 찾은 상품 로그 개수
         default: "0"
@@ -23,6 +23,6 @@ jobs:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           GREENY_ADMIN_KEY: ${{ secrets.GREENY_ADMIN_KEY }}
-          MAX_CALLS: ${{ github.event.inputs.max_calls || '15' }}
+          MAX_CALLS: ${{ github.event.inputs.max_calls || '12' }}
           DEBUG_N: ${{ github.event.inputs.debug_n || '0' }}
         run: python3 scripts/coupang_prices.py

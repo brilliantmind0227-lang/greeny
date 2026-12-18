@@ -3,7 +3,7 @@
 #   COUPANG_ACCESS_KEY, COUPANG_SECRET_KEY : 쿠팡 파트너스 API 키
 #   GREENY_ADMIN_KEY                        : 있으면 받은 가격을 /api/price 에도 기록 (가격 그래프용)
 # 한 카테고리를 못 받아도 예전 목록은 지우지 않고 그대로 둡니다.
-import hashlib, hmac, json, os, sys, time, urllib.parse, urllib.request
+import hashlib, hmac, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 AK = os.environ.get("COUPANG_ACCESS_KEY", "").strip()
 SK = os.environ.get("COUPANG_SECRET_KEY", "").strip()
@@ -14,6 +14,11 @@ BASE = "/v2/providers/affiliate_open_api/apis/openapi/v1/products"
 OUT = "data/coupang_lists.json"
 TOPN = 50
 GAP = 3.0  # 호출 사이 쉬는 초
+PAUSE_UNTIL = "2026-12-19T08:00:00Z"  # 12/18 시간당 한도 초과로 막힘 → 풀린 뒤부터 다시
+
+
+class Blocked(Exception):
+    pass
 # 쿠팡 파트너스 카테고리 번호 (Greeny와 잘 맞는 생활 분야만)
 CATS = [
     ("1014", "생활용품"), ("1013", "주방용품"), ("1010", "뷰티"), ("1011", "출산/유아동"),
@@ -32,8 +37,15 @@ def get(path, params):
     q = urllib.parse.urlencode(params)
     req = urllib.request.Request(API + path + ("?" + q if q else ""), headers={
         "Authorization": sign("GET", path, q), "Content-Type": "application/json;charset=UTF-8"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        body = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            body = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise Blocked(f"HTTP {e.code}")
+        raise
+    if str(body.get("rCode")) in ("403", "429"):
+        raise Blocked(f"응답 코드 {body.get('rCode')}: {body.get('rMessage')}")
     if str(body.get("rCode")) != "0":
         raise RuntimeError(f"응답 코드 {body.get('rCode')}: {body.get('rMessage')}")
     data = body.get("data")
@@ -74,6 +86,8 @@ def post_prices(rows):
 def main():
     if not (AK and SK):
         print("쿠팡 키가 없어서 건너뜀"); return 0
+    if time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) < PAUSE_UNTIL:
+        print("쿠팡 API 사용 제한이 풀릴 때까지 쉬어요:", PAUSE_UNTIL); return 0
     try:
         old = json.load(open(OUT, encoding="utf-8"))
     except Exception:
@@ -81,11 +95,13 @@ def main():
     now = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 9 * 3600))
     out = {"updated": now, "cats": [n for _, n in CATS], "top": old.get("top", {}), "topd": old.get("topd", {}),
            "gold": old.get("gold", []), "goldd": old.get("goldd", "")}
-    ok = 0
+    ok = 0; blocked = False
     for cid, name in CATS:
         try:
             try:
                 res = get(f"{BASE}/bestcategories/{cid}", {"limit": TOPN, "imageSize": "512x512"})
+            except Blocked:
+                raise
             except Exception as e:
                 print(f"{name}: limit {TOPN} 실패({e}) → 20개로 다시")
                 time.sleep(GAP)
@@ -94,12 +110,13 @@ def main():
             if L:
                 out["top"][name] = L[:TOPN]; out["topd"][name] = now; ok += 1
             print(f"{name}: {len(L)}개")
+        except Blocked as e:
+            print(f"{name}: 사용 한도에 걸려 이번 실행은 멈춰요 - {e}"); blocked = True; break
         except Exception as e:
             print(f"{name}: 실패 - {e}")
-            if "429" in str(e) or "limit" in str(e).lower():
-                break
         time.sleep(GAP)
     try:
+        if blocked: raise Blocked("앞에서 한도에 걸림")
         res = get(f"{BASE}/goldbox", {"imageSize": "512x512"})
         G = [x for x in (slim(p, i + 1) for i, p in enumerate(res)) if x]
         if G:
@@ -108,8 +125,10 @@ def main():
     except Exception as e:
         print(f"골드박스: 실패 - {e}")
     out["top"] = {k: v for k, v in out["top"].items() if k in out["cats"]}
+    if not ok and out["goldd"] != now:
+        print("새로 받은 게 없어서 파일은 그대로 둬요"); return 0
     open(OUT, "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
-    if ADMIN:
+    if ADMIN and ok:
         seen, rows = set(), []
         for L in list(out["top"].values()) + [out["gold"]]:
             for x in L:
