@@ -116,8 +116,8 @@ def main():
                 if x["pid"] not in seen:
                     seen.add(x["pid"]); rows.append({"id": "cp" + x["pid"], "price": x["p"]})
         try:
-            for i in range(0, len(rows), 200):
-                post_prices(rows[i:i + 200])
+            for i in range(0, len(rows), 100):  # 서버가 한 번에 100개까지 받아요
+                post_prices(rows[i:i + 100])
             print("가격 기록:", len(rows), "개")
         except Exception as e:
             print("가격 기록 실패:", e)

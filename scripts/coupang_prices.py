@@ -73,7 +73,7 @@ def main():
     if not ADMIN:
         print("GREENY_ADMIN_KEY 가 없어서 가격을 기록할 수 없음 - 건너뜀"); return 0
     d = json.load(open("data/products.json", encoding="utf-8"))
-    items = sorted((it for it in d["items"] if str(it.get("url", "")).startswith("https://link.coupang.com/a/")),
+    items = sorted((it for it in d["items"] if re.match(r"https://link\.coupang\.com/(a|re)/", str(it.get("url", "")))),
                    key=lambda it: it["id"])
     if not items:
         return 0
