@@ -1,0 +1,36 @@
+name: 쿠팡 TOP50·골드박스 받아오기
+on:
+  schedule:
+    - cron: "43 22,9 * * *"   # 하루 2번 (한국 시간 아침 7:43 골드박스 바뀐 뒤, 저녁 6:43)
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: coupang-lists
+  cancel-in-progress: false
+jobs:
+  lists:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: 쿠팡 파트너스 API로 카테고리 TOP50·골드박스 받기
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+          GREENY_ADMIN_KEY: ${{ secrets.GREENY_ADMIN_KEY }}
+        run: python3 scripts/coupang_lists.py
+      - name: 바뀌었으면 저장하고 사이트 다시 배포
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain data/coupang_lists.json)" ]; then
+            git config user.name "greeny-bot"; git config user.email "greeny-bot@users.noreply.github.com"
+            git add data/coupang_lists.json
+            git commit -m "쿠팡 TOP50·골드박스 자동 갱신 [skip ci]"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+            gh workflow run deploy.yml --ref main
+          else
+            echo "바뀐 내용 없음"
+          fi
