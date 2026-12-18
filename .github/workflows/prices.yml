@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: "17 21,3,9,15 * * *"   # 하루 4번 (한국 시간 6:17, 12:17, 18:17, 0:17) 전체 상품 확인
   workflow_dispatch:
+    inputs:
+      max_calls:
+        description: 검색 최대 횟수
+        default: "1000"
+      debug_n:
+        description: 못 찾은 상품 로그 개수
+        default: "0"
 permissions:
   contents: read
 jobs:
@@ -16,4 +23,6 @@ jobs:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
           GREENY_ADMIN_KEY: ${{ secrets.GREENY_ADMIN_KEY }}
+          MAX_CALLS: ${{ github.event.inputs.max_calls || '1000' }}
+          DEBUG_N: ${{ github.event.inputs.debug_n || '0' }}
         run: python3 scripts/coupang_prices.py

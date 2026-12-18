@@ -11,7 +11,8 @@ SK = os.environ.get("COUPANG_SECRET_KEY", "").strip()
 ADMIN = os.environ.get("GREENY_ADMIN_KEY", "").strip()
 SITE = os.environ.get("GREENY_SITE", "https://greeny.yenvan201478.workers.dev")
 MAX_CALLS = int(os.environ.get("MAX_CALLS", "1000"))  # 한 번 실행할 때 최대 검색 횟수
-GAP = float(os.environ.get("CALL_GAP", "0.8"))        # 검색 사이 쉬는 초 (쿠팡 기본 한도 분당 100회 → 약 75회로 여유 있게)
+GAP = float(os.environ.get("CALL_GAP", "0.8"))
+DEBUG = int(os.environ.get("DEBUG_N", "0") or 0)  # 못 찾은 상품 몇 개를 로그에 보여 줄지 (점검용)        # 검색 사이 쉬는 초 (쿠팡 기본 한도 분당 100회 → 약 75회로 여유 있게)
 API = "https://api-gateway.coupang.com"
 PATH = "/v2/providers/affiliate_open_api/apis/openapi/v1/products/search"
 
@@ -69,11 +70,15 @@ def main():
         except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤
             print(f"검색 중단 ({it['id']}): {e}"); break
         calls += 1
+        hit = False
         for p in res:
+            if norm(p.get("productName")) == norm(it["name"]): hit = True
             price = p.get("productPrice")
             for gid in by_name.get(norm(p.get("productName")), []):
                 if isinstance(price, (int, float)) and price > 0 and gid not in found:
                     found[gid] = int(price)
+        if DEBUG and not hit and calls <= DEBUG:
+            print("못 찾음:", it["name"], " ⇢ ", " | ".join((p.get("productName") or "") for p in res[:3]))
         time.sleep(GAP)
     print(f"검색 {calls}회, 이름이 정확히 맞은 상품 {len(found)}개")
     if found:
