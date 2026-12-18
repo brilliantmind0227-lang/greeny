@@ -10,8 +10,8 @@ AK = os.environ.get("COUPANG_ACCESS_KEY", "").strip()
 SK = os.environ.get("COUPANG_SECRET_KEY", "").strip()
 ADMIN = os.environ.get("GREENY_ADMIN_KEY", "").strip()
 SITE = os.environ.get("GREENY_SITE", "https://greeny.yenvan201478.workers.dev")
-MAX_CALLS = int(os.environ.get("MAX_CALLS", "10"))   # 한 번 실행할 때 검색 횟수 (쿠팡 호출 제한에 맞춰 조절)
-GAP = float(os.environ.get("CALL_GAP", "4"))          # 검색 사이 쉬는 초
+MAX_CALLS = int(os.environ.get("MAX_CALLS", "1000"))  # 한 번 실행할 때 최대 검색 횟수
+GAP = float(os.environ.get("CALL_GAP", "0.8"))        # 검색 사이 쉬는 초 (쿠팡 기본 한도 분당 100회 → 약 75회로 여유 있게)
 API = "https://api-gateway.coupang.com"
 PATH = "/v2/providers/affiliate_open_api/apis/openapi/v1/products/search"
 
