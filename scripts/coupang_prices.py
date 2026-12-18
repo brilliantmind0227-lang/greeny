@@ -10,7 +10,8 @@ AK = os.environ.get("COUPANG_ACCESS_KEY", "").strip()
 SK = os.environ.get("COUPANG_SECRET_KEY", "").strip()
 ADMIN = os.environ.get("GREENY_ADMIN_KEY", "").strip()
 SITE = os.environ.get("GREENY_SITE", "https://greeny.yenvan201478.workers.dev")
-MAX_CALLS = int(os.environ.get("MAX_CALLS", "1000"))  # 한 번 실행할 때 최대 검색 횟수
+MAX_CALLS = int(os.environ.get("MAX_CALLS", "15"))  # 한 번 실행할 때 최대 검색 횟수 (쿠팡 검색 API는 시간당 한도가 있어요 — 매시간 조금씩)
+PAUSE_UNTIL = "2026-12-19T08:00:00Z"  # 12/18 시간당 한도 초과로 막힘 → 풀린 뒤(12/19 오후 5시)부터 다시 시작
 GAP = float(os.environ.get("CALL_GAP", "0.8"))
 DEBUG = int(os.environ.get("DEBUG_N", "0") or 0)  # 못 찾은 상품 몇 개를 로그에 보여 줄지 (점검용)        # 검색 사이 쉬는 초 (쿠팡 기본 한도 분당 100회 → 약 75회로 여유 있게)
 API = "https://api-gateway.coupang.com"
@@ -68,6 +69,8 @@ def post_prices(rows):
 
 
 def main():
+    if time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) < PAUSE_UNTIL:
+        print("쿠팡 검색 API 사용 제한이 풀릴 때까지 쉬어요:", PAUSE_UNTIL); return 0
     if not (AK and SK):
         print("COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 가 없어서 건너뜀"); return 0
     if not ADMIN:
@@ -88,7 +91,7 @@ def main():
         kw = re.sub(r"\[[^\]]*\]", "", it["name"]).split(",")[0].strip()[:50]  # 옵션(쉼표 뒤)은 빼고 검색
         try:
             res = search(kw)
-        except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤
+        except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤 (더 부르지 않기)
             print(f"검색 중단 ({it['id']}): {e}"); break
         calls += 1
         hit = False

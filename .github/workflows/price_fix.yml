@@ -1,0 +1,16 @@
+name: 가격 기록 바로잡기
+on:
+  push:
+    branches: [main]
+    paths: [data/price_fix.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GREENY_ADMIN_KEY: ${{ secrets.GREENY_ADMIN_KEY }}
+        run: python3 scripts/price_fix.py
