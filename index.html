@@ -729,6 +729,8 @@ const ATTL=[[0,'🌰','씨앗'],[7,'🌱','새싹'],[30,'🌳','나무'],[100,'�
 const ATTB=n=>ATTL.filter(x=>n>=x[0]).pop();
 function ATTUP(){const a=S.att=S.att||{n:0,best:0,last:'',days:[]};const t=KDAY();if(a.last===t)return 0;const before=ATTB(a.best||0);a.n=a.last===KDAY(1)?a.n+1:1;a.last=t;a.best=Math.max(a.best||0,a.n);a.days=(a.days||[]).concat(t).slice(-7);const after=ATTB(a.best);try{localStorage.setItem(SK,JSON.stringify(S))}catch(e){}return after!==before?2:1}
 window.__ATT=ATTUP();
+/* 앱을 닫지 않고 다음 날 다시 열면(백그라운드에서 돌아오면) 그때도 출석을 체크해요 */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;const g=ATTUP();if(g&&typeof render==='function'){window.__ATT=g;const y=scrollY;render();scrollTo(0,y)}});
 const EVON=location.protocol==='https:'&&!/claude|localhost/.test(location.hostname)&&!/[?&]test=1/.test(location.search);
 const ev=(id,t)=>{if(!EVON||!id)return;try{const d=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);let m={};try{m=JSON.parse(localStorage.getItem('greeny_ev')||'{}')}catch(e){}if(m.d!==d)m={d,s:{}};const k=t+':'+id;if(m.s[k])return;m.s[k]=1;localStorage.setItem('greeny_ev',JSON.stringify(m));const b=JSON.stringify({id,t});navigator.sendBeacon?navigator.sendBeacon('/api/ev',new Blob([b],{type:'text/plain'})):fetch('/api/ev',{method:'POST',body:b,keepalive:true})}catch(e){}};
 let FAV0=null;const save=()=>{try{if(FAV0)Object.keys(S.fav).forEach(id=>{if(S.fav[id]&&!FAV0.has(id))ev(id,'fav')});FAV0=new Set(Object.keys(S.fav).filter(k=>S.fav[k]));localStorage.setItem(SK,JSON.stringify(S))}catch(e){}};
@@ -1134,7 +1136,7 @@ function alertSheet(id){const it=D.items.find(x=>x.id===id);if(!it)return;const 
 function notifyHits(){try{S.nt=S.nt||{};const h=hits().filter(it=>S.nt[it.id]!==now(it));if(!h.length)return;h.forEach(it=>S.nt[it.id]=now(it));save();
  if('Notification'in window&&Notification.permission==='granted'&&navigator.serviceWorker)navigator.serviceWorker.ready.then(r=>h.forEach(it=>r.showNotification('Greeny · 원하는 가격이 됐어요',{body:it.name+' '+won(now(it))+' (목표 '+won(S.alarm[it.id].p)+')',icon:'img/icon-192.png',tag:'g-'+it.id,data:{url:'#/p/'+it.id}}))).catch(()=>{})}catch(e){}}
 function UPD(){const ds=D.items.filter(it=>it.real&&it.hist.length).map(it=>it.hist[it.hist.length-1][0]).sort();if(ds.length)D.updated=ds[ds.length-1]}
-function loadReal(){return fetch('/api/prices',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>{let k=0;D.items.forEach(it=>{const h=p[it.id];if(h&&h.length){if(!it.sh)it.sh=it.hist;it.hist=h;it.real=1;k++}});UPD();D.realN=D.items.filter(it=>it.real).length;if(k){const y=scrollY;render();scrollTo(0,y)}}).catch(()=>{})}
+function loadReal(){return fetch('/api/prices',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(p=>{let k=0;D.items.forEach(it=>{const h=p[it.id];if(h&&h.length){if(!it.sh)it.sh=it.hist;it.hist=h;it.real=1;it.noprice=0;k++}});UPD();D.realN=D.items.filter(it=>it.real).length;if(k){const y=scrollY;render();scrollTo(0,y)}}).catch(()=>{})}
 function chart(it,n){const box=$('#cw');if(!box)return;if(it.hist.length<2){box.innerHTML='<p class="note" style="padding:28px 0;text-align:center">실제 가격 기록을 모으는 중이에요 ('+it.hist.length+'일째). 이틀 이상 쌓이면 그래프가 그려져요.</p>';const sm=$('#csum');if(sm)sm.innerHTML='';return}{const v=it.hist.slice(-n).map(x=>x[1]),sm=$('#csum');if(sm)sm.innerHTML='<p><i class="up">▲</i>최고가<b class="up">'+won(Math.max(...v))+'</b></p><p><i>–</i>평균가<b>'+won(Math.round(v.reduce((a,b)=>a+b,0)/v.length))+'</b></p><p><i class="dn">▼</i>최저가<b class="dn">'+won(Math.min(...v))+'</b></p>'}const a=it.hist.slice(-n),W=box.clientWidth||320,H=170,pl=4,pr=4,pt=22,pb=22;
   const vs=a.map(x=>x[1]),mn=Math.min(...vs),mx=Math.max(...vs),pad=(mx-mn)*.15||mn*.05,lo=mn-pad,hi=mx+pad;
   const X=i=>pl+i/(a.length-1)*(W-pl-pr),Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);
@@ -1300,7 +1302,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797562698';
+const BUILD='1797564085';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
