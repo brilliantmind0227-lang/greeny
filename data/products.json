@@ -1349,7 +1349,10 @@
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 01:57",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecoverdw",
@@ -1428,7 +1431,9 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpid": "7055245794"
+   "cpid": "7055245794",
+   "cpchk": "2026-12-20 01:57",
+   "cpmiss": 1
   },
   {
    "id": "ecovergift",
@@ -1450,7 +1455,10 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 01:57",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "nellie",
@@ -1599,7 +1607,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/NSC2JP4VUWDjJgAUNZc0isycAz-7XNZ7HWqB3NeqNYnJGSdSDdutX1iq3PDbwd_VPEB0Oqr_jON2NZaWOb35faMi9dS6CytAK8oaDlP7uumtzFWEfdqQdywdomiSOF5C0MrekfG3fcON_3FfYRGImbQy9iRiVPunGM0YSwHbg-MPZgRrueJl6f4cc-SGx9tvS7xl8h6H2wIt5XxipBJrwaYj_mrRQUs5mbfZ25ZYb7OfgyUmjFBu-6BwSDujdqpeWiavyqFNDt58xwZjg9Xf0sa42-xc87O-cUPs3bXu02Ol1MmKpJsiJOtUQSkSBZCin1cRh_DefaJW3FxGkmELjf_gcq4deESv7pZsDqYJOOyDo9_LdWBvIhu5qH3hMZEbDw9EucqbrOKS_MXLPwnVbherCMymBi09Sklj2as5gSMbbDGVYvda5K7VHFP5qE4PJeI0rvXeVzsxrpocgmsljzMN-pBXZnyOPuRaHqGN5eT41YxCrALavppywZL3NjXkhnXnnkpqujh21bxcVt24",
+   "photo": "https://ads-partners.coupang.com/image1/ekHKV-Nw_xuYS5Wwen9fzejaUrw7T3_tZJ8Jhrpu9BdnOzPGE9itwx_yjFtUDSvvKFeiXK_Jn9h8U0z7-qEY8fRAI4222Nm0D0RHsBjMdLFpbtv7mfcNzMur6xICaqGu6N5MCLtnCyyvXDATSMJV_DGvsd4XuwHqMeP5kiZVpNr70R7wHKjvSezNOZJeA-PtjUWq-Ja6N-n0CAloFDZhkCu6eDtiSJyoKjgcFjgRFmjcNUKSqXhbjaE2IjZKUw6q_4iy_RQ1u3zD1ydHx7u_30DQ-4h9nMYn8QZ47mNj_SC7lAaIOo5gbttzH_KPIRulTHSJHH5rk8eHceNbEEDPwWivdw2iUhIoCUmgQdhBcQi1z7wdnrBnP-Qgx4x6j6-2Ft_UZaTBJXYaVY8epoUO4U2qMFoZj3OxgAgI9Jx-rcH_gjfWpCpSu5c1emDMMMzngfYERXK4ExdF-RT2tjsH_qTEtU6kutfgoelARsttgbv2NhmsUxsn88z4gP9wBrBBPkU0K4SBggk5nKKQqwZZUjOZjrBs8BJxo7QE60iBdaFpAeRKGtfmvlkEGT7g-Dr6BykV7PDvAyxZaQ2whOOntaYjyRQJEDJZUerh5y1wZbK0eNWFVVS7M7RmpMg5h4E=",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -1651,7 +1659,7 @@
    ],
    "ico": "🍋",
    "bg": "#F3F2DC",
-   "photo": "https://ads-partners.coupang.com/image1/EBBwTIsoMvQP7pCnEEkYsrsPlDzGjPH3FengEUb6c9xUvGHpuBC0PHischvX1XjObX-xj4Ka-M8Pl9db2lssGazCeHmUOCDODWkHASMO7rPDkeMqa_o4rMaY6YKoFdp9V2J4BSimktF5j4k4PRiojlLqJAzhp3swz1LLANHgBEtJkgxvcuXeteyUBA4IWeBiJ6NQEH2OpLArHmWLVhVOe5WGLgwjs0L38HMSv2NIlwFD4I_x_RV8xgNiCQGHhp_wLR_boHQbJ9c9hnr1uK0ajjFuGmljHnYxXAB2ua6yhlXShu3h-pu4JKHt_m0_w3OAukreysfH8cxPSkMeeXxEMMCRe0aUGurWxUb1FNpZM3dDFO7eUU5PdPH-Ru7oWDSCaYjD0BJ90Ei1CpV0MFsBl9M01rwHFM41qFj5h60rYMftNEc--yoQ5185BfOdVjhlo9cKnItd6tX2VJ_nGGgcG5BvEvU1ut236Jjcfz_QcnQr-Br3Sf1ln8nmW3wI2yjUzpARslMBZGlY2EhkQQj6Bg==",
+   "photo": "https://ads-partners.coupang.com/image1/gNszmxfEB0OagR-JgJ4JzweEkRUBWfGKtyUC8-PCUnjQty9ZWxPdZfbrLvfFVel0ZhC2RfzegId_XeQbZCS31vdid8avBy5soA7mSj8BC0XI4vPX8JP-QwzYzveR71aRYRJAUSZ188LAk8DQb4zmr2SM9kysYgthHP0rVq-GsJkXRWttef2H3AVT7y-CSK53fCRY-1tWnFRL48aeEzOI4Gz17qjG7qldr7-wM_YAJcLFQ4hWDzNiwDSd_HsQc2YHLcLiy4d1HYpcbYzaA7XTF11gQQO8SeV96c-uCVmXs1ygWNR7RjMTZkCoEivmKtA2bFAhhrK67LwTJxxuWkf2TEOgkP38OQNdlTcVA2RaL2vGyBr2VzbB6RIaxVns1yeeIlu4ARZUe9cw0VNoDXpGkqGyjGKEUrSQl9h_60Brj1-0Kw4MZ6hUut89TAhRkyp7IIThEmiSnQVTCWEuLIBrpYlBBnCaBRR2qw3BuXyjDXjCeUo_6Oc74qlgcL9yjvkh57I2ZjXYfejy-R-vrZj8eiU63wjrOqKaRkmXqWStS0hItc-Mk3ffI8OVxkcO6edqdgGoaSfu_DHVXpTtREIvIGK4wipS5do5Rfg6T1L2I9TVhWaHyYMrMLCByQ1Bak0=",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -1677,7 +1685,7 @@
    ],
    "ico": "🧽",
    "bg": "#ECE8F2",
-   "photo": "https://ads-partners.coupang.com/image1/S0FDDyoljFvFev0AS-AMQ4g3QBq216FXvWggaO6t5evB7BDitRwNFRiRY1CIMb8T9vA-XN489wz96N56t_UQw0F3xZx417Po19l-yjz5kwa_TRvuq3TudUU0PeiuzDVdWq_4MUvHQLwziiEPHwhlsGXsV9l84PDFYaRy-SdLybDTgvY0muR8ruL6WyAsab99oTJJcKUVEXCJwqnm7x2vXz4_4A0spvCRUhmQJ5acSEiksjSfXxejzIkS0B4uTzjJObd9ChWIKZiBEp0YjTAuOEna4E7gyTBXtbAVi8_g1VbWGYxFxXR8cM2r2U6MxItoxMVHzL4gmGWFXrwsIaa6OqFc9AFE9AkoygbupibUT4jNMZ9Nmlsc5QH3Y9a6CoDgIIayYx0LfzGJL8ZSMZSD0xn0xF_4mQ82NJbT6634zKkfGQqdatKIOYmSvKyV6WMJrP8VtuhILfDJkh0la-CWjg_rmosZ65teoEEneca8eWwLsjelm2I4kv2BXLpjI6BslDsWx2aKLEkVydR5TERuR3Hcpysk0bsgfZDolotZ2VT392Rf96N3v8bYbQ7kyCsvXiixvD6DCpxf3_K14lKtvtzCLES9A1JtEliYriOT_nMYvaIqmiSF8Z89hoE=",
+   "photo": "https://ads-partners.coupang.com/image1/Ww6xPsLRR1pdk8ueWzfTTPPDdFkqPEjotGYLZp4PYUSYhkReQUjM_0qUersWom7nxoRtCxUaaUtKqOYcVOQZ3kVl7lyuZGS-PqOdNdwOuNFhIEoYlbi9N0Fn9lyhj6i_Ug6ysMjJ8CKR0ptcSiVC18_Im9vTy6WNVww9nZsuQD16qJZhVa1ZcGDuHiZ5kVCbPcrr4OS0Nie-xQcMQAovFLtyYgFijqZVcEAGj2zzEbvi1oc8rYizthQF3cvaH11Y8HhFy4n6iBX_fAPGibM-FKdSr0u7UuclGDIzaerzU0l9PMq4lIzAbYUMOEds3Xgjb571AMYqRJgAGFz5RQMyByhT9FwZyHsTKEwpvltc3--d9PCiGiwMsMvF4cJMlypLRtXf2UiXbGc239CQ4TzR4NoOU3oQnHB0WzEk9Dvmf8TYhlBkIHdkAtzBKmMKjmdf2xp_UOY_VPAlOWgKdQ1e5H00m1x4YBLw5cxbgeXg4PJvkoBvyZBv4P2TCnQdU0lUV6cqtgfDbGU70e7adiSc4z3b5bETeeCiMYqVSgGCT0V4Bl0Npz1rey6hrjtg9pA8m32PSg==",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -1687,7 +1695,8 @@
    "oldname": "프로쉬 라벤더 욕실 클리너 500ml 2개",
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg",
    "cpid": "9265055430",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-20 01:57"
   },
   {
    "id": "avedahw",
@@ -7168,14 +7177,15 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/cee3038456240a0e869c42d5e82e8bd5@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/7biHuwHOUMUeX82f7U1USYEYkpcVx4yBWUlSLUYsvPR79jmc3_PYWC8of-VoVUG13wrRpn-GPXrX58UAn2wBEuGncVpjoGQ3kV9ArYBi2ABxKp_oCLF2COEqBL-FUhEMG3deE6hDzh0xAeJNmP8pbrNFJ9TP3ftX9eD95tp72f9S5eU3Un8IgKku16Dk4zmiLdnqTReG7YmMtvYJQd8VS9RJKkadQCi9NslfhwakbcSqXRD9G0qeWHiBeeW4OD6ZnwcllshMcazoKGN9xw-PXTXbMkr35AWtPM9CaZZY5mH0B_agWEyCo3Fl-HVni1Cff1NnFO3ZYreD6qf3IsMjq6913B8du-eyQG7gE2PmpghvC6wVa3aGy1zOOnZskzHZEDIIProx4TOWd-ADxLzXyrFkvlWPmldkC3sYpVxutujDkXX5t-exs-UmODohHNRXbyRI_WbzMoUYfml8Ir3crUYLRRWh-c1gYYa7y21ql_qr5e5rFZEN8KBm5mzfaSkev5WvokLKnkkvNdlZjLWvUVAQ-yfvqUo4KIiV_etvqL7v1tocHlu3",
    "real": 1,
    "rv": 1457,
    "top": {
     "c": "욕실세정제",
     "r": 19,
     "d": "2026-12-13"
-   }
+   },
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/cee3038456240a0e869c42d5e82e8bd5@2x.jpg"
   },
   {
    "id": "rB20",
@@ -8684,59 +8694,77 @@
   },
   {
    "id": "estrasun",
-   "name": "에스트라 더마UV365 장벽수분 무기자차 선크림 SPF50+ PA++++, 40ml, 1개",
+   "name": "에스트라 더마UV365 장벽수분 무기자차 선크림 SPF50+ PA++++",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jsU9KDfKDc",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7214805551&itemId=18267931341&vendorItemId=86250975014&traceid=V0-153-fc07850b8d20cef3&requestid=20261220015710712084331695&token=31850C%7CMIXED&pt=0&slot=5",
+   "hist": [
+    [
+     "2026-12-20",
+     15900
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/f873bc0df1824cabb2a41243129a41c0@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/pvZiw4Fnf7zJyNdcpi_XCG820Zk9iWmUJWoL-1OoLHSl4JdFHEDKK7dQUNVVg8UXjo5l5qjoUPwetrGtG-Leg19BfMpWTrxGj0UmzLD1h9MqrJMOgpPOKUzUg0VgBoYr6hPZmEFUbgYKUM_r2xRtlvjmVLKgGFaiXGUWn7rGCtPxH3GPSKzgPYHElzdJeDcOmgAT4hg8JGicdLSPatoRRkpzxt3adgxXHXTreW1nctQYB1flTYi9REnajkZJj5yw-IfZjUKgMWvoVvKttp65nAY-rvwKlEtjOYcFAZ2NE_0wEjglQk0oF7Z2y06MTIwiyxQKDTTvV-Lu-HL9SCf2IGxjvz1hziIqS_m8tCZm-QjwCLLflT6ZnnrvG1k11mxd0zmkuEL1kQkfMeA2BcwqMjobr7iuaWKIQvMCNuGjunOphiwCYMsxQQNUAxap6L-NQRkRVUq9St7IicZIYdGIMLQJ2N9dGbBOhM_6Osjlmljq7l9GUS3eYuOLSaEhbq2k-kbPLhSJKRfr0UVXzzNpbyDe8WoiRgaXCU35Z0V_qcZuATos06Ji_RVwZwIeG6R_a_hRuueNip_7ng8UdfDCCdinfCagB4vvIbLyk3M=",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 01:57",
+   "oldurl": "https://link.coupang.com/a/jsU9KDfKDc",
+   "oldname": "에스트라 더마UV365 장벽수분 무기자차 선크림 SPF50+ PA++++, 40ml, 1개",
+   "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/f873bc0df1824cabb2a41243129a41c0@2x.jpg",
+   "cpid": "7214805551",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "estramoist",
-   "name": "에스트라 테라크네 365 수딩 액티브 모이스처라이저, 60ml, 1개",
+   "name": "에스트라 테라크네 365 수딩 액티브 모이스처 라이저",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jsVaw7agZE",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7346766500&itemId=18896000026&vendorItemId=86251200873&traceid=V0-153-640c111fb1c76879&requestid=20261220015709460179188927&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-14",
-     33000
+     "2026-12-20",
+     22490
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/9af28d502624b23cf8442fd5f8369628@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/VB2gnBx7-GKb-McTVKk2xcLrdni-mkXK7rlTOuPh8IQQSrm2l8cWW5Jdqp52ytICLnm182ZjOHYlJ0uexh7GpRo47dhKmhqS2ej1x8tbBEV9PbvR3BWloWo_zqSdBOu1cq1s_MzI6yyyM_CRu9UEDYRqugFE2BPxlaPNupw7UJRbD9jz4bxB0rb5ae5k4dbFCLUhiHIombzVG0rKTn3ZRoMzESMgzomzgCYZoh8pnPUgiAmd7QcCvZJX7hsFA6xev0c8Tx9e21A1mjaJAEQLu9iBWkFAPCXb-r5_g8JgPLS_jFFt1TYnOXMkzrZrejDDs1-oJK7HV2aB3aNo5fUG9bIAb39pRGMugmpuk-r0ZgfVujvhW6ws3YDCnHF9XwOWY1zu1htlVLLy87d3VaWAT-obhGuuOVtZagOo4xP-wa4JojQQlRlvIcxnbctFLwuqXlU94sfCJGj8vVB2Ns2BXM6z9dDCVoURA6sF2n7bhwquymp6IGgB8xyLw7sO9wEX6JsjG8Ug1RI_jhpSUiMckShUBDpbfUyP8Z9cTlXiBnE92t7pjPxsMlBO6ltVmeRvSdLGaUQ2bDg7",
    "added": "2026-12-14",
    "real": 1,
-   "wow": 20190,
    "ship": "로켓프레시",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 01:57",
+   "oldurl": "https://link.coupang.com/a/jsVaw7agZE",
+   "oldname": "에스트라 테라크네 365 수딩 액티브 모이스처라이저, 60ml, 1개",
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/9af28d502624b23cf8442fd5f8369628@2x.jpg",
+   "cpid": "7346766500",
+   "relinked": "2026-12-20"
   },
   {
    "id": "estrafoam",
-   "name": "에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 1개",
+   "name": "에스트라 테라크네365 클리어 딥 클렌징 폼",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jsVbojOLzo",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6248879245&itemId=20262086742&vendorItemId=79922807680&traceid=V0-153-cc99717350a5e4ad&requestid=20261220015708116005148992&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-14",
-     23000
+     "2026-12-20",
+     16290
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/1ba2acdaea45c512156349b4cd5b0337@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/sMwfjgg3k4x86d_psMtsPkrmDixjEAJ1nOyGEZiKlZTQ9r0V9Veh4ghjmybFMiZBr1yP2vUKfH2VWzlQYvoOzVcSBaIuC6tD3ex17xC-fZsucy0NG0tWpoRqRKYwV2v6DyRiCazo7ZPwjA5cNeaPJgqrc5_FOnDui1qbRL1OvuwL_zmI7lmmJvnOBBRgq1Qkoii8Ofm1EFJjJHHVI67hbg_so3badKgkaCYOaJwRutbu5OoYvBWknCKaTMfSu5U80p5U-jPj8PPV-l0XJekUwDTzdWKbZfuPlb8ORyXsulICm18hUKRk5DGeg-2e2aaq2HRsSanM54ENtv4J1ydu8no1X-zMU8m7dE_YYPN9mKdA1L4_Cx_8YeTvqyePFls16jpd12Ink7gSmusrv8qtCMKWDI7kI8Aea0G6_82LWNonrSZ_Bot7xAtYm6xxcNYTTcv-hwILH75ViDWX6mBIR8I2QfPkC0uLnQ8SaV1qpLFsuPnJ7a-9VyqR19xbNfbPeh7YjCYil6LuiD7qn6cXOjN3PPDUJbNrUOYFHmbTppRJZaEKnwEIQxbY3RIYD4P900bHvajwW-yAsqsQ",
    "added": "2026-12-14",
    "real": 1,
-   "wow": 15570,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 01:57",
+   "oldurl": "https://link.coupang.com/a/jsVbojOLzo",
+   "oldname": "에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 1개",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/1ba2acdaea45c512156349b4cd5b0337@2x.jpg",
+   "cpid": "6248879245",
+   "relinked": "2026-12-20"
   },
   {
    "id": "cotner",
@@ -9694,10 +9722,11 @@
    "hist": [],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/_Bq8TwUMS5DvzNYJ_OSnhxTgvZ6MZ6GlBC4C3BTGqAW69G-mWop16cMjmz4aGVl39_GN4U_xZ8kX2_GAm92qEeOC4Dj8RemKvpF-ABWjj-bFH4suaxZ_cIe15syjfxccVkRmmCDTlOzB6GJYqSCM0GbSigG85PWevVsC7pFzd_-MZ-2A9cGJiV96n5u7HdeXnOC57VOMKZoeVac4kJ9Olsbzl-DGHhucMdUz_gk5EMjnW15e5Mt4zThDNdr5Jq4CG80xSnrDodWuY6219KAQBIaHRwWsQ7unzeSN7fHSmFCdSMtnm7_5sKDWenAGtIQL8pVr-BoaphyYUz8zctUD0-4X29_DFf4HTcFLd6gcFTgA5PjUgwgrFC2oHR4ZPBtnHHRLmWuPTJpC7lP0trLI2Tgz0HSaXAIrYg8KLHqkKQ-V1ifLivT1YR_RuOjB5r21zoWmsvkVHIOmWNFy7C_9lU59oHfdRCFOGGO1X0sEYwJtKP58tYBiq6UVmS1HcwTEut3sNfT7iJEqPWvHLqwrvBiZbQMd2bgMROehAf-APXeIiZl--CmYng==",
    "added": "2026-12-15",
    "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 01:57",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg"
   },
   {
    "id": "ecoverapc",
@@ -9958,7 +9987,10 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/67b5cbbfeac5efec5a60d7abbdf2da06@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 01:57",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "frognitrile6",
@@ -9972,7 +10004,10 @@
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/61fd005089f0850a7e911c651ea19e80@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 01:57",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "bassopomace1l",
@@ -10140,7 +10175,10 @@
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/46de468aaa75070ae3dd5f9e45ac9ff6@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 01:57",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "joarttreegray",
@@ -10171,17 +10209,27 @@
   },
   {
    "id": "flahavanquick500",
-   "name": "플라하반 퀵오리지날 오트밀 드럼 500g",
+   "name": "플라하반 퀵오리지날 오트밀 드럼",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwyLBrj97A",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7458382612&itemId=19434449066&vendorItemId=3153953672&traceid=V0-153-964446f63cc6812d&requestid=20261220015712023138743899&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     15000
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/0647e81f5150611ce767f5dde3ca9252@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/A0lbcM0QKegA2a3kAwLAbYROBkMpNmolgH5KJ8Y0xN8fBBbsnuGq_HvPZUaefnIOGyWLbzLCmU4ADRLdOoEkip_MkVRlcrXa92sUFNYV_M42sbqbCNm5IoDqUyds0DW-ewZFa0QYEzdaA_N0OYuqXPjvG1NHDbAAd3_L4K7-5RuNr_Y_2P0vhfFIYqRyUaUHvJ_i0QX3qAtZdKVeVHWmMTKjjuvZ1W7IZnZVPbBKRZRhk2AWyXddwFDvZ3f_3B_N4gwpKZ6DRirAT1CA2vvJSXUjyQ7GT0sUzmF7hMJPculwz_A3DAGzeHGSufmuni1UrzNanX-OHU1iHwCbwIuCtQ82Ke3hLhLjV-OqMyT-G3o8Prst_uOwb9ATC61hWRWydSLV4Zw4I8E6kwiuFREss_yAz9XLodOHz5wKB7eA7nsdpLl2vIT0T47XiimRYVUtYi8a2DSA__QO1mEUlTVKf-jKLbxc_s9ny76TVICaLWNZ2BVQhMwyWTnkoMZ2kywkfG8kMFQoveQSDrC7D-Yre_z4DUHvNEAJrGt8uVbUH-emLRDBEOUmJNnPbDspFsXORrRSmQRgHQ0TCJBhbq-hht1u2Us2MhGczmONpdKjCkhMsmjdwLyt_m8VzOyBl04Q1BtHwLMiKSyzQSM_o2wjOt_ShNT5gIyq",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 01:57",
+   "oldurl": "https://link.coupang.com/a/jwyLBrj97A",
+   "oldname": "플라하반 퀵오리지날 오트밀 드럼 500g",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/0647e81f5150611ce767f5dde3ca9252@2x.jpg",
+   "cpid": "7458382612",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "vividchili280",
