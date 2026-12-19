@@ -11,7 +11,11 @@ on:
         description: 못 찾은 상품 로그 개수
         default: "0"
 permissions:
-  contents: read
+  contents: write
+  actions: write
+concurrency:
+  group: coupang-prices
+  cancel-in-progress: false
 jobs:
   prices:
     runs-on: ubuntu-latest
@@ -19,6 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 쿠팡 파트너스 API로 가격 확인 후 기록
+        id: run
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
@@ -26,3 +31,13 @@ jobs:
           MAX_CALLS: ${{ github.event.inputs.max_calls || '12' }}
           DEBUG_N: ${{ github.event.inputs.debug_n || '0' }}
         run: python3 scripts/coupang_prices.py
+      - name: 상품 목록 바뀐 것 저장 (다시 연결·숨김·확인 시각)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain data/products.json)" ]; then
+            git config user.name "greeny-bot"; git config user.email "greeny-bot@users.noreply.github.com"
+            git add data/products.json && git commit -qm "쿠팡 가격 확인: 다시 연결·숨김 기록 [skip ci]"
+            for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+            if [ "${{ steps.run.outputs.changed_site }}" = "1" ]; then gh workflow run deploy.yml --ref main; fi
+          fi

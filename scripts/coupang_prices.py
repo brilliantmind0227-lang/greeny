@@ -68,6 +68,14 @@ def post_prices(rows):
         return json.load(r)
 
 
+def base(name):
+    first = re.sub(r"\[[^\]]*\]", " ", name or "").split(",")[0]
+    return key(first).split("|")[0]
+
+
+MISS_LIMIT = 2  # 이만큼 연속으로 못 찾으면 사이트에서 숨겨요 (hold=1, 지우지 않고 보관)
+
+
 def main():
     if time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()) < PAUSE_UNTIL:
         print("쿠팡 검색 API 사용 제한이 풀릴 때까지 쉬어요:", PAUSE_UNTIL); return 0
@@ -75,18 +83,29 @@ def main():
         print("COUPANG_ACCESS_KEY / COUPANG_SECRET_KEY 가 없어서 건너뜀"); return 0
     if not ADMIN:
         print("GREENY_ADMIN_KEY 가 없어서 가격을 기록할 수 없음 - 건너뜀"); return 0
-    d = json.load(open("data/products.json", encoding="utf-8"))
-    items = sorted((it for it in d["items"] if re.match(r"https://link\.coupang\.com/(a|re)/", str(it.get("url", "")))),
-                   key=lambda it: it["id"])
+    P = "data/products.json"
+    d = json.load(open(P, encoding="utf-8"))
+    items = [it for it in d["items"] if not it.get("hold") and re.match(r"https://link\.coupang\.com/(a|re)/", str(it.get("url", "")))]
     if not items:
         return 0
+    try:
+        api = json.load(urllib.request.urlopen(SITE + "/api/prices", timeout=30))
+    except Exception as e:
+        print("가격 기록을 못 읽어서 이번엔 검색만 해요:", e); api = None
+    today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
+    stamp = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 9 * 3600))
+    # 처음 한 번: 12/18 전체 확인 때 가격을 못 찾은 상품은 「1번 못 찾음」으로 시작
+    for it in (items if api is not None else []):
+        if "cpmiss" not in it and not it.get("cpid") and not any(dt >= "2026-12-18" and v > 0 for dt, v in api.get(it["id"], [])):
+            it["cpmiss"] = 1
     by_name = {}
     for it in items:
-        by_name.setdefault(key(it["name"]), []).append(it["id"])
-    # 실행할 때마다 다음 상품 묶음으로 넘어가요 (시간 기준이라 따로 저장할 상태가 없어요)
-    start = (int(time.time() // 3600) * MAX_CALLS) % len(items)
-    batch = (items[start:] + items[:start])[:MAX_CALLS]
-    found, calls = {}, 0
+        by_name.setdefault(key(it["name"]), []).append(it)
+    used = {str(x.get("cpid")) for x in d["items"] if x.get("cpid")}
+    # 오래 확인 안 한 상품부터
+    batch = sorted(items, key=lambda it: (it.get("cpchk", ""), it["id"]))[:MAX_CALLS]
+    found, calls, relinked, hidden = {}, 0, [], []
+    clear = []
     for it in batch:
         kw = re.sub(r"\[[^\]]*\]", "", it["name"]).split(",")[0].strip()[:50]  # 옵션(쉼표 뒤)은 빼고 검색
         try:
@@ -94,20 +113,49 @@ def main():
         except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤 (더 부르지 않기)
             print(f"검색 중단 ({it['id']}): {e}"); break
         calls += 1
-        hit = False
-        for p in res:
-            if key(p.get("productName")) == key(it["name"]): hit = True
-            price = p.get("productPrice")
-            for gid in by_name.get(key(p.get("productName")), []):
-                if isinstance(price, (int, float)) and price > 0 and gid not in found:
-                    found[gid] = int(price)
-        if DEBUG and not hit and calls <= DEBUG:
-            print("못 찾음:", it["name"], " ⇢ ", " | ".join((p.get("productName") or "") for p in res[:3]))
+        it["cpchk"] = stamp
         time.sleep(GAP)
-    print(f"검색 {calls}회, 이름이 정확히 맞은 상품 {len(found)}개")
+        for p in res:  # 이름·용량·수량까지 같은 상품은 모두 가격 기록 (이번 검색 대상이 아니어도)
+            price = p.get("productPrice")
+            if isinstance(price, (int, float)) and price > 0:
+                for x in by_name.get(key(p.get("productName")), []):
+                    if x["id"] not in found:
+                        found[x["id"]] = int(price); x.pop("cpmiss", None)
+        if it["id"] in found:
+            continue
+        # 같은 옵션이 없으면: 옵션 표기 없는 쿠팡 대표 상품으로 다시 연결
+        cand = next((p for p in res if str(p.get("productId")) not in used and "," not in (p.get("productName") or "")
+                     and base(p.get("productName")) == base(it["name"]) and p.get("productUrl") and p.get("productImage")
+                     and isinstance(p.get("productPrice"), (int, float)) and p["productPrice"] > 0), None)
+        if cand:
+            used.add(str(cand.get("productId")))
+            it["oldurl"], it["oldname"], it["oldphoto"] = it["url"], it["name"], it.get("photo", "")
+            it["url"], it["name"], it["photo"] = cand["productUrl"], cand["productName"].strip(), cand["productImage"]
+            it["cpid"] = str(cand.get("productId")); it["hist"] = [[today, int(cand["productPrice"])]]
+            it["real"] = 1; it["relinked"] = today
+            for k in ("noprice", "wow", "cpmiss"): it.pop(k, None)
+            for dt, _ in (api or {}).get(it["id"], []):
+                clear.append({"id": it["id"], "date": dt, "price": 0})
+            found[it["id"]] = int(cand["productPrice"])
+            relinked.append(f"{it['oldname']} → {it['name']}")
+            continue
+        it["cpmiss"] = it.get("cpmiss", 0) + 1
+        if it["cpmiss"] >= MISS_LIMIT:
+            it["hold"] = 1; it["holdwhy"] = f"쿠팡 검색 {it['cpmiss']}번 못 찾음 ({today})"
+            hidden.append(it["name"])
+        if DEBUG and calls <= DEBUG:
+            print("못 찾음:", it["name"], " ⇢ ", " | ".join((p.get("productName") or "") for p in res[:3]))
+    if clear:
+        post_prices(clear)
     if found:
-        out = post_prices([{"id": k, "price": v} for k, v in found.items()])
-        print("기록:", len(out.get("saved", {})), "개")
+        rows = [{"id": k, "price": v} for k, v in found.items()]
+        for i in range(0, len(rows), 100):
+            post_prices(rows[i:i + 100])
+    open(P, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    for r in relinked: print("다시 연결:", r)
+    for h in hidden: print("숨김:", h)
+    print(f"검색 {calls}회 · 가격 기록 {len(found)}개 · 다시 연결 {len(relinked)}개 · 숨김 {len(hidden)}개")
+    open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write(f"changed_site={1 if (relinked or hidden) else 0}\n")
     return 0
 
 
