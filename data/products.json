@@ -1589,7 +1589,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0EC",
-   "photo": "https://ads-partners.coupang.com/image1/wXvYvTKNCUa2vThmwd2W0PFmjxk_JwFA8qT0tQpNWYYckDXp7v2moxmuJEoNsdd0XsBjdi91kdzrf0d0FYM1IJwTzDPwIXTMcSU8pWZ8DMCtttxrf3vEaC8IleW0IPynx2CMhApwfRdCDPxokvZErm7utM-1rhlRPhvpN_zyAZ1RLL_iwMchpQh61osG4zGCd9WK01-O4rlvQyLmfDjPfG31-nOkh1hcPOl4lNIDVUC_fjQFSzdpdbMumlA3THlMtz71KWpy_5eEDNcr7v_oVICd99vTrt3b9aD_LHgpoCU5Vri977HsRrI6IJqTpl4-JzDpdMKL8dsZYZowYEXZy3Ka2UY1si6lSWK1OoGerRp2gCb-i1TYoDFsJ1v6afjBE_NQoBgiGPLmXc2eAShaHp2rgJsQAx72QDHiO9ayxjzSQF7IvCAJJzE6JzoH6nuOIcPXthNK4tZSUmKVR3ggE8n_BdbcyMgmZE8DsquALLuRjc6j-67IY_VDe0CMcJTMeB02YjcKjCR9aOclBvE=",
+   "photo": "https://ads-partners.coupang.com/image1/FxApDUq3b7jW98SlF6Csx2JGZkyjF7t8RLnLUX5PsvttB9PP36VlKG3Jg4ziYmBbJpBd8vpgd2zDwDpuoTtZaWu1dkac7ffOg_ldmgeSSjyVSdI_fNYLK7h9eu3foYZbXtSvLI5iFn_u5lXOWFhzGFrOjVjMAXO5zllnSuTCeV9FcvKcU4DKGTbe_drorKKXoRXCIV60_VsHkYVk2C3E1LJYnNOhCxUbIEdFZy3cG4oj8iOGJ0fXowxb_B9O-XyV6yI_kDYy2N1W8-eGBINK98h4HrmNzihqjnUd1iN4nJ0RuYOt2s1JpmdOQiuLylIEoLZxrw1e4G31wCVtk1sD0RrG72AiuYdmAvvinyNERW1_mXgysqAolBciE_68EX2hYxfMpCzRqeCEUsWJX0iGgbDFFeCkdxlUemvKD9yyvL6IZ2B0S6vPWCulaQ7Fkng8mOzRRD0JOYw2c9evwav4G0uIYek02dW-kQs8cYcbKWqsXbH54g2KuUH_1EdHGztEN9kRUccqdgaLvtE0A1Ot4upiXF3qGmAkdsd3_mppUKtd2psgZmrHKqDJnA==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -2226,7 +2226,10 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 08:47",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "aromatica",
@@ -3651,7 +3654,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/gRNyB1GidelRD7s4gdnj440uUHV7Qn8Emn8wWKMG0zQoSlalXvszbEURPrmd_4EolMcA_NXsufQJoWjm5_C41f2rIKwR9Db_nuZsaX-am_mNCx4nhB7KxYtP-NEsn3rG4bpeUYAf8ll7uop1E8S6Cs6mRWKD2RHnIzZHQcC-T8Lvws5jdNRbY3V6Q050OzOHMoWakHyXGjJxS9wWU_zhEjxnn-nXEMp2OfjVrfonvkZbKsK_X0mjSwSRA-wsfCjKY8w9m7c7uCKunYCQyuon1-VenZ0xKxJ65F8ufEmErXQQdfdn5bGVfUycQz-TNyUI7FMcOqo_VbZuFoFMamfqcLIEh0YGUkdJlHY-qUhCo9VJAiP8epxjApwqVuRijy4bCv_LPTfBJ9Y8csODJnlEnjctGsigGzq6h_tggU5LPncxZS3JW-IXLQYLZpNSEmpY_COYvcd-IjmGnnTIx_aiMg6Wq7AMWsAVTugdKQEgitzzTbI9on88zWcvmF00aFFx-yBloslqjedIwt5KwFnFIc4rMqoZCIHIekjIG8r96B_g7cFKD_EoL7kWvs3nEn3qXcTBpNJSdphyuWU1_9wq",
+   "photo": "https://ads-partners.coupang.com/image1/oqee1z8L7f0alT8oop292OUuOC_7zB1mCUDOxdLhTGJlUd9XmZepM_4aiTaPrqzG3_x2Eh8nEuwRtZzSKhXm3HkrJXrC5wYvN8jh7KSvEJCXqv7iJxVgOUBY3x2CUjqW9bX5dr39cCKMArntSPG1-VtIE7sSly3iA27IJ5SkuVxC_xNCxJfqdQjtECpBtzlZ94tMsrF647NcH5BFz_eAWumAbUfnoEoreIRzu4BQcGABGNTVgxij-fIHkZwu6d8E1EWw8vLPuiFNoh_9tfw7bNircaDaEmGFlBYZCzDNM__mznMqSFg_Duw-ZN00XlABTBdyIw2GOouku5O3ormy-kKfk_onX6HyTXdW91xpL6cUepJvYYae9oTtuuZ4jvrf_UYRz9T3VnpZY3UMcnrZ1BB16CEqV0yMFfmj2y4-dTcw8CrhZfpuJ8nNDUzN8T0kATXDbBl_m3nN2ITZm8xtH2bYHaKBndI86A5uZO-oGrdslsdcCWHj1GNz6-Ssp8O_7AshfJu9tzIQTuOMrfyyDaEUViQv2XKD5mvp3f2LH-OQ2cLunEBNQlrE5kyYehhP1Cj6JmlNpf_PgJNmZz1RTlaNFD4D8C-Yp_z4ggfF_zSgXDreEkoG_zRhgOM0VtvSQqLaNA==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -3936,28 +3939,29 @@
   },
   {
    "id": "n14",
-   "name": "넬리 200회 쓰는 소다 분말세제 본품, 3.29kg, 1개입, 2개",
+   "name": "넬리 200회 쓰는 소다 분말세제 본품",
    "cat": "세탁",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmAFC2rDg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6671620210&itemId=15677350709&vendorItemId=85007451405&traceid=V0-153-97337c20aa8ed249&requestid=20261220084740898240111513&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     74640
-    ],
-    [
-     "2026-12-15",
+     "2026-12-20",
      71800
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image11.coupangcdn.com/image/affiliate/banner/140c3e29b62228c952efcd3b7422232d@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/_PTnjWW8Occbw-jH_NveRJbLulb1f9HRr_l8RmRlNSzteXvEdHsu_TdG0d8XWdu7sypIKrJSeve9ziJje3ofY1tyvUnQrPy2tWwdTXeGR9bs1ec2eelrvgxx9831Q0JDiMaX9dUAydiVWiJPbL433EGFnPsmULErgpZWVl37rKvoHYMeldqzHUbSgmi5qvpAyL6lxsRHR89w_dHio2h6rObW3kZuKNXI12YK2UXQftynnf52Zhnv5LAKM0ZkQEe2GCPnSoo7he4Mtg1cy6pt_k6pd7hp7YJDzzna7VNtRokaSFbk4cDEk2qtvgwBeutUz2_D9NW5mc0S6Nx-ZW7V5uzxipeJ_Kc4Ddc6DAs031OfUUXoqKpJy4bPKjGATT__QZ9VzRycW560cUjgE4xLjYFh1_G-9MD63dgirbZlsrasoDXUmPgXxoTgj0PO6DomopXpbX5LsSbTe9fzKsF1Pm1RB1UKc3KL4OvrYM-pBjrwGrWx8qkCtQkQvEys5Ypb17isD9NSx6azV-tpXTtJO2m9fjUPPKpPMUHB9c_cdLeh2puZ8bZQkSPwllg9hnhbKhCm",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmAFC2rDg",
+   "oldname": "넬리 200회 쓰는 소다 분말세제 본품, 3.29kg, 1개입, 2개",
+   "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/140c3e29b62228c952efcd3b7422232d@2x.jpg",
+   "cpid": "6671620210",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n17",
@@ -3977,12 +3981,13 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image6.coupangcdn.com/image/affiliate/banner/02fd416b496ff45ebafa7f3d0e6ca715@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/v1ivmYRJPsvDHi45vwxK7C7oEKGnr7FZzKuGgEomFNXMXXaAIMR-UhnEci-i-AmT3ICSN85sm-_owDb0fxknG2c2uVmpp_8foYur7E8Fw8N9GTcEQSqI5Q_J3XtGjgPzKW4tkj8qCZCKSW2iO3i_BF9rNaDvI2TcNuiSTJZ3Q4DA__XiU2ihMXb_aJvLKFEwPlBd6VxKhnbEDDhvQ-C3e-011U1B88es3T0zpyzk3-ozE1ln7b-ec_m3dvVsGk2PhWpQi-g8NDTT-_8wKjkvAQWBaG6VLJ_Qn3WsXuXUHgFK0N71_CYEGSNVfXS3w6Y3cC7uy7DZtsWF8tEr5LXGMZML2Mq3EPhg8vd62zN0xVfzmauMFFVcBIP4KPsOwO6BcPPayHpOaImnxMpxFdkdj26Pf0nWADq4cuMn72xWgdZHLLDpj-baAG4SWW8I66SqRyBvbamxEyqLe1IZvm3PETmXvg1ra9qIkC7ZwZmJZQwcGNYmfFd3f7UDUDlWslAhjlYg5aIXgw5g2fc7rejtUsvdbpRb3toD7YxJGaQfeq3FkXqWoF1ufEXMlLGCZsqOaUM-LA1wk5fgEa-pGpcXzR8eCQd8Ybjtjw8o",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/02fd416b496ff45ebafa7f3d0e6ca715@2x.jpg"
   },
   {
    "id": "n18",
@@ -4007,120 +4012,140 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 08:47",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "n22",
-   "name": "넬리 세탁세제, 1.5kg, 2개",
+   "name": "넬리 세탁세제",
    "cat": "세탁",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmJ7xi5cq",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=2769738&itemId=11961210411&vendorItemId=4582833310&traceid=V0-153-2c8387c72033b038&requestid=20261220084745119175916186&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     41280
-    ],
-    [
-     "2026-12-15",
-     41280
+     "2026-12-20",
+     22780
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/ba5bbde467778ad3458c097151a18fba@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/KW1P7jIPVrVz_U6XKfQkQuRd19qxmVujypm9bCmO4bAIElQyhxSwWBExYH-SUT53gOagAYlONz59FXy0kHSK_dW0CPM5zrvBHybXO6s6HIkVk7Z_Pcz0cTTCW4e9RQt840f7A9MIGNHGHC9NtArMz9LHOUzWCBpmpqVe8ftFGYD91S22jw4Zt-RRIe4hOEYnQ8pNlsnIPVKJLWEcDcVMR1hfBqd_5nufmeB7nW-vbbiIgr5ULw7rP0mhrNq_My4g-CSjcmPZAPBzR8xtHZdA5DuoZ53HZ_hXumHMKqMlAmsWuLM36UgvIswYvsTJeCYhZiUXWkdzUlq0jATYMCkMV5p2ADs_svlrd-JGORylU-n0PWDfKEM1AyMSRVzwdaXpYqqRhILCE8sdS7hWAN0UuQb6ErpYWzHndk56fKBwh8HAXpTkOQ9Q_WYoLGj5z9bhLzPqywLvpK1r__uUNi9d6PVbIOFtodhQS7jq0tZU5W_XdokICHXoDEi2ah6AlbEnhEonrQVJpSJ7sORAWYGgkMOTUN6-P_3K4F_gKjjJCZJXtyK6Nd5Vk8VfG236r58=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmJ7xi5cq",
+   "oldname": "넬리 세탁세제, 1.5kg, 2개",
+   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/ba5bbde467778ad3458c097151a18fba@2x.jpg",
+   "cpid": "2769738",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n24",
-   "name": "넬리 키친 수세미, 10개입, 1개",
+   "name": "넬리 키친 수세미",
    "cat": "주방",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmMAd44f6",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8422238690&itemId=24152599828&vendorItemId=91171300334&traceid=V0-153-7e3e4de49a1ecb15&requestid=20261220084746800179188227&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      9540
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/acdd46393615eda17dcd61ba4c33a4cc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/Y-pcFYFV-ks4zNpTY88EnluvFuJx0A99vXLpbU2MbjmmRVOyb2OPviBanIboj_iIddoNXX26J9ksv2HJ2sQcIZGSBkZPW_iDK4-Ul9pLXpI0Dj_s1vNlJQM0bGcGKr5XvJZWqU6Dsg5S-ygscsebp1kyNqAx0o6A0cgb501eVYy-coawL9k0MEWnPowO_2V00EFJC2bNVoPuBX0k0uMeeVNbJNd9VykHI_3t5bhPRhux6eSOwX7_oCPpNKqTzF8rU5uZLFLpkSMK-jAR9ifHzOBvvzZlIv4I9Ao1zzH5inTzzWNCWrE-BCQTxe_tTHxkNb4rrUNkY0lOaf7lcSPZogQCKfmp6pgBL98dnqtNxB78FjcRJLvCN7ay6g6BNqioUPOfinvDiyhrD9ZQOp09_8IUIZ8hft1PI1HxUoiij1w0qxatNisLQlDLAz7onR6r8hCxdy18iAEiJVGVWzc7H9EoemcEBlsUW8FdZeVetSutwEzXo_fKjQCVq5lR09vexS4d8SpSwPQblaCtKu0eHRXWXJgP_e-UJzu4znH4UI64SXWKd_P62C44VUgTEWTZ28hj",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmMAd44f6",
+   "oldname": "넬리 키친 수세미, 10개입, 1개",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/acdd46393615eda17dcd61ba4c33a4cc@2x.jpg",
+   "cpid": "8422238690",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n25",
-   "name": "넬리 베이비 세탁세제, 2개, 726g",
+   "name": "넬리 베이비 세탁세제",
    "cat": "세탁",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmNK3oWXJ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7510838446&itemId=19679514764&vendorItemId=85194182058&traceid=V0-153-add9fda58f4a05d3&requestid=20261220084748506179188962&token=31850C%7CMIXED&pt=0&slot=7",
    "hist": [
     [
-     "2026-12-13",
-     28300
+     "2026-12-20",
+     27230
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/73fab91adeb440e0c07803be1f072bdc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/XoVqgsM1F1Cltu2IXq4gZcDHKkQOzK4LZEbInqxNkNUvt9TJ9EouCwVitf_zk0bWwFqyGaG7_tMzIXRZcpS1ntzCfxO7HPyRXGTyLtkpBePna3aSfYFC99-tC4WxL27hhi6k87-GUjo34WNYRn2HPHmH0KSwUHN8mBfAms5DGQSXFwd49E5YzD-zJzvFO1w1yH2jswT2QXdx9VAg10H72r0BugEr3bXd6UiE8iXplRC4cT5s_lGC7X-WSgZ1Ev_IgW8bI8ob6DCAYvHJ8LL8-bnvEs4a4MpXIZE7L7HBdy2hFMEg8nopeUZPO6Z212hw18yhRjwEEI4BGD1I9gHY0QayYDecgGLha7AuP02qZ8juCXwOBu0k4PL-jo3727UhWKoOWXEfv6a-QA0rhJNGClyOqk7Jz0uBF7hCPnOWyvmLE1q_20hcZseeerLoyceRVmncdbbwXh0whY6KDOm-ffD61X8PshB1VvgQfUFSA0xe6wAlsvrDfGwkaHA-1haazCcf3CriGhe2XscK13lSgEcrzLqIIx8r58Y_s6Qr7DT3kKTUWMub7eA6CWJbOQsnuxpU",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmNK3oWXJ",
+   "oldname": "넬리 베이비 세탁세제, 2개, 726g",
+   "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/73fab91adeb440e0c07803be1f072bdc@2x.jpg",
+   "cpid": "7510838446",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n26",
-   "name": "넬리 소다 산소 표백제 블루, 1kg, 3개",
+   "name": "넬리 소다 산소 표백제 블루",
    "cat": "세탁",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmOQFLsrs",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9878098273&itemId=26418487141&vendorItemId=93394436808&traceid=V0-153-8b7c878abcc7a050&requestid=20261220084749682274829201&token=31850C%7CMIXED&pt=0&slot=9",
    "hist": [
     [
-     "2026-12-13",
-     58380
-    ],
-    [
-     "2026-12-15",
-     58380
+     "2026-12-20",
+     240990
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/52584c4750480b3bd59da2a5854cc235@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/P76ZE2W0lNu6gpTpP8x7o9iekSA8DPi11AV8zxRBYZ0ZmwyQX6VvGWY5QvICYo7pCovuSVcXi4d6KS_Kgkdw88gIGuvpVKubYafxf9tYOn5373GUG1H68iqRpiTdOGjtDrLXbrOTAm9P0Z54Bk4rfK3KvDwqLimRwhrnn-7pjjsl6BSwE4-Pq1VBXJe4q2baTdJiPds-5sZjsPMRfzu9VgOhnHzqk3FZpD-xe16zAQ-bG8JmSj758AH0x4sdGqlanqJrFsE4lHeJYAdH-3pGzHBrir-eKprbrGlYYAkw5e6paTGE_wRF-4nSTc7qCAqbrAqXknop9xm5H6CWVihpDD_6fyxMbxBA2aHWF2JNQLEZ9jFDVbdceFsac2KCU5pfOfu-wvuY1pdFlLUKav4qhc-TRObaYknc1XC4AY9_SAS3EY1smAii0gGxj-mzUPiKz4oXAA3RkGlb79LysANB6ExX2T4MtZavuXFCQh7YoKSTyiOrhX4O54y4tfjGNJg6WMLcgd0blQz1PnFocGNLtvlUsG3M-1JUALCxFXCoWsKrcZKdHEX-JCylAcOOVL1-TAxEXNf-LPdZdNB8tbUF8-9rjA==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmOQFLsrs",
+   "oldname": "넬리 소다 산소 표백제 블루, 1kg, 3개",
+   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/52584c4750480b3bd59da2a5854cc235@2x.jpg",
+   "cpid": "9878098273",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n29",
-   "name": "넬리 100회 쓰는 소다세제 리필, 1.5kg, 4개",
+   "name": "넬리 100회 쓰는 소다세제 리필",
    "cat": "세탁",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrmRCVRQ72",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7375918543&itemId=18167580942&vendorItemId=85317116820&traceid=V0-153-be4ecc51899a4e6d&requestid=20261220084750995056745469&token=31850C%7CGM&pt=0&slot=4",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      75600
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/d6295592ee84d2416f302c15b00c6d4e@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/1ATDx7S6-xHwEQsO1E1Ka554ZwvT_0yvupxgXlwnbvT-DEX38fLTxnTl8Q2gnLk-uDvBbqeNpnllx6f32FdbbHMgyeCrvC4rQ3ENQYwGKYdgrN62aLI3aSL_oFsn-L5qZLO3CkyehFNJ5AVikKaE8FFEAl0e7p3Lq7oihgDINZL2ZbzNTLMYglYbauh6tMnqzDj40t4QMPkHOaWTt2WpCQsnVUMb2P9eOsfr4QToOBQ9uRGBps4BiH4YJr4SYwylVha8LrlHKDOiIc5kOneYAZ4mdZI1GcUBw9f7jMC8p7xXQQV-6x06OasMCb4A-EUjI3CFoyAuh3PDd5d03I-1WajwGEvLlvo4bRhmppFoet9hUxtUCxI0nsAmVYVbfU1NbrHI8FR9b3RL5FJKqxLGnANR1RnMcV_yUgVfMHU2Yz0a8n8bOb7S0ets5_YAYiTwwgyp-zMcO5wYEIlAJpQpeo9XW1iBMMhvumyJ3iEHiBaqhGfj7WdLmMr05nVJ4WuGYxMd_3f5vW9TZg_vewfeTeawpK72yLiU49B7Obwt9hyg9OOtm4AHFUheJgrLSYSx",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jrmRCVRQ72",
+   "oldname": "넬리 100회 쓰는 소다세제 리필, 1.5kg, 4개",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/d6295592ee84d2416f302c15b00c6d4e@2x.jpg",
+   "cpid": "7375918543",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n31",
@@ -5124,11 +5149,12 @@
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/s1nxhl0fW7DhDNzRs_m6jb2Ori9Y6cglvIHk7iFAMxKpAIYaqWfO0CrVGDKSBw1ZMdq09ERWszItrYu9ygrYvia-FgyjWsjZmOsr4YzwbWy-GWLQcCyGaOorEqulwVweXVB1PJTQ1DHuYJoqlDTJR64Rtftly7NRCdcP79d3uCJiPSSC9XeUxVSSnZ5DQUhFlacNqSAJBYXL6ZyYLbcT-GMH6H9sSDm1ZExFp5rGqDk_jtTpsFYzTd9nEY_k_Stnd3UXbebfIJiAKJ7WLGOxZFiLy0nryGqxQ2olJFYm1PzHrT5iUNTbQ_F8udG9CYuYc1uA3pairWqIKGJchY4oDuos56BP4V9-XgjK9vwdrq7rqXoaIj_UVxtd-oIPBmHJjfYyrXbwwoc6FZCoY70JqntMNXTb-WRJTrqXfav8f5OBRL1ggeTJFpJBG60l-a2i2-UKhcPVGuh-5ktMtNyu3RljXzCn8423HUmf0btpGgUo3c16fXjiEsN5vrzZzFw38MA6ZCKPllgL0y99n6tFTTDBeK3HKRPrro9-SBCy6DUOqtR9MKyALfLapBmJ6eF15A==",
    "real": 1,
    "rv": 1117,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg"
   },
   {
    "id": "t5",
@@ -5457,14 +5483,15 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image8.coupangcdn.com/image/affiliate/banner/9d7b6803de7ecb90035f8153dd028746@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/YlKBdWLkiOdw284NYh49YupZhD3DLOXYebekqs194rhNSd-JYbMKeaGbcVcGYJDtQvu6RG1lHyftpAqmFcsgoXmXHXE21PR1h6qemKB2UeZibqB6gUoqLWHuKiAM_vOgb1b8RlnqgaVUhL3SXRRZOZj7hiZW7_EdpG-46d01ndmp2JbtbdXTavECMdQZaZCVrfkAAzadJxq7_RQm-YzqugeuxxdvbISJBPk_d_5a5hBA9aVw2GUtDszdVXIfmkWKDisJWcbZB-UCZnKwkyGx4JvHX4rRjcrg0d4pd3tnz7hN5vw_66zGcibKbcMgT-dpMkiz3W6w3frvZgxP8y5KPa0blbjVJk0wVLbZcOZSQ2Ga-hZ7g-OKpQvvZ0fQafKKm_oVdQ92Voaa4NyQLguJJae0dHo4E4cRKEkhRKYZjQ2IMzwPSI64QtPnYe_2Pof8kXMYTgcNDVo1YSsFzAev36D9hiTko99g2GZo7wH2mW3ZXLiJGqO3FdxnLc5qD3wjZyG20_ECAmJiZ-Tdr7BlJA53FMCaohf5wI8WYRjAmANUeIpwWBeKOv2qHn0Cn7hCpkLD4F7V39s=",
    "real": 1,
    "rv": 36629,
    "top": {
     "c": "세탁세제",
     "r": 6,
     "d": "2026-12-13"
-   }
+   },
+   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/9d7b6803de7ecb90035f8153dd028746@2x.jpg"
   },
   {
    "id": "rW7",
@@ -5695,14 +5722,15 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/6313686b176f8ef2ce402da69623810b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/el9RgUi9wZbta-EdevYd8a7WYWBRxu0vm4Ep9gaRAVzEHUWpRv6Ggym8q0w9KnVRo3Pc4wCUV-ogPSelsNE9nz6rIzuJqMoPcnKbeoULpApi0MhUK9JInuDCGE1zGWai8d7_aDvfYCxmohf5F2ILKkefFrdBoyZI5Zibyhfx2qXCyK4TTnYY0IVJPuqcQKJWA2E-1XXS-VEWnWlpERyZ1-4eV3Tf7MrtP2cJKD36pKDrH0FBRKhBUfVX6J7zBUNbLq5jPX47eZ1unc5ltNOz7w00mhr8Fvk5z2X1BZc7LVHr0bWvJNL43RXEa_oPbTs8tLdHeaszPfbVmXv8qBryPFrnPSb5teqJoHrkg0kcP1lBBnLkW5a1eU19YFiHtyrxZUuCWbuCgmnl0ZPeu-1pgerNabVWJN3fKINo5bUaZFCjYPAMouBgAaKd1tRGtJCaVYjVc-bnHQHJI5EHh7OrqTGz0l6ULtiAqYwVDPGWIiI5tH_3C8BaqBcDyTCETOc2mA5_kau1NN92YwqKDwK1cNwU_eOZMOPdFMGiwL_E_yKJHeYXgpiEr-hJlt13",
    "real": 1,
    "rv": 36629,
    "top": {
     "c": "세탁세제",
     "r": 16,
     "d": "2026-12-13"
-   }
+   },
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/6313686b176f8ef2ce402da69623810b@2x.jpg"
   },
   {
    "id": "rW17",
@@ -7715,7 +7743,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Yy7zcB6r4UbluRavY6Cce-y3MDwKPrJX4iuhlTP2Ws--te0XtcLlQ16ZkYnX5WQJ1ylssFhdhoih7dRnWx32bv58exzx77RNHb3AvTYq_Q6-J1k1_oml6eR_sxQrCdY6o6jVOo90hVauIevj9D9nGtyQMTc8mXNo030z5O4yH5phyvGddo1lsBbdhEvMqdvk3_0QLGuMZTOpgIi2vndcBrS5lpY8F37Jgt_Qxn4iZJSgA7z5WnkK-8qesi6y6Bs2XHPKWQUmuo1s4hFSkzVrwUtiPq7ITswnCNwHY2uCA4jaq_ty5wXLMJ21R0yejtwCTwRrHXu8JikUROH7iWLx2Jydd1nVaKgEbaLB3S32jbvU4UjVG_e9npBEmtc5ty9t6BmuzIudM2dMulcELZiGDBurW1tC2FIZFilDN3_FuZDoR8ZyexFT7KuNxKfcsq9BNaxEhCTJ8CRpK1FY_nWxA9c1ty9m87QGsLenq9MMn0ynwgL7lIWLLH3x1mDTZZaAzpcYU69o8KoBkT5w4T59thUglo4k3HCPV8xqNUSUafC-wwGB-uBSbZ0=",
+   "photo": "https://ads-partners.coupang.com/image1/x0ZO_SU8uVAGVIvXx5OCmLkQX7vm8VXczbHcwwt2waOdA0_HjQsGVurc0-32Cw4ssBlpHMAGWbk1ls0zFSf66RV5NwrorekeTcfQ96JLI7YF0LnVkQ0Iz6cqwrJTJalL09rVo2LLt2uWje7mHVIdRFsGgtSvMn3ULMtWl2dlOJnG3glAV7YqEGQftqlsic7s-jGY23khxNAIy1_fyTH-C1-IuepyR0SGDNdGiqwbRNUSUBK7y6pqohuUYdHdT92dJ9OPYhYY0vXtn4zDrhojHdag5pwgxjICaqWQJlpoVEX1fTrCWQC-ZY-y7y94zHlAYtBBDs6BGsywG055RR2bwvZ2NacpmODSLikBHrAiEu4nwXogeYkdTrFCVi5uGVqMG8rcN9SgxY6YIiXgsC1m_wNBYspo-6Aa8qX3QOvfOpGy2ExjV8U7ps2WoTdKeVKRAD9Br7hvymqQWEiTguE5LsU7C5zDRh72SK8bbyW-ZDE41E6i5QXSJoAgcdSiJ_MQPfbb_-ghs4bEAbRdATX4UBD0vzgxvya_qFkEsQNfg9bY",
    "real": 1,
    "rv": 2113,
    "pick": 1,
@@ -7763,7 +7791,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/x5FiWCfnfzz59HN8xwEOJMzdwzobswcz8YqLrYZVveHS_odDArTUvA0UG6jmkNDMLvIvNnxa-qgTCXjJJS9dSj_8ix04MeM7rvc9-ic3v3_oSZNOR-KvNAtkHSTICSxJUbUn9h4O4cFY7Zf3ON5u77ECkapLTMbf9QYBGVSUu4jr87_PJNMDv8BGKW8wZ6B2jJt4ShRhBvfsF50yQmOO1cqV9pHQ5_9DqQhzFbNLegF9TkakoiYUBQGQPvALEu7abJmhZlMXyV-xl_uo6jMTlu2ullrWPt0Tj0YZS47CCJ1K_MgRMFldmwTAwty5NhkO_G_BhyeXpPsWwTG7M5Oi453PH-HbcYpTXUtEATBg9lzsCxT3Mso8hpNmWlfr1EriXDNy3fDVO3ezO8lyiQKt7mouHNLf2a1u2wYY3Eq47kTp7QETigyUmKAgCpJaViDFq_X0tigSUnS1PAKYgzmt-KaU2L9iXBPY5TeIiCVk6SMWYXxdUEMwgCMYxNtYuakCoSVIAkJEZjUagV1Jn0Qit4JLjoH0r9qZph3ZJixyHKLXK76MRhgasDY=",
+   "photo": "https://ads-partners.coupang.com/image1/fxPl3anpZJinYLyJf1RY2yDbMWQwkjd-fxvOMX1LjWWK3iLH7XmvbN3BmOrPSU-SgFeLvEu1XM6-GzCbCjesuyK_-eW7x1AGbO60uGS3zhKf3KU0ocHhX21CZw7k-2V6qG91zClAfu5AIEawCBU5U0xC3uGkazd1avRYYplQbZtSTncBXxdCtowEk-go5qMIqd0O1IeJEQwkCLIwGKNy4gnuV9lQz1sbRXblz5Gm1qD6H5Z6oyYXT3QiowWvCfitZJ-gxtgDqf6MYiLsxCt91D1s9PqlvITcknyh19LAfBqJaAz_237NnZ48ngMlF_ewWLE5OwgE8aGkEZiBipJdUdJk-fxi3KNqitEN88qVCBc-UkE9R6o5X30dDLwO60vy67osS_baZ2bmHXzWrlFYl5FJIdlXPwQiRgNBFyFUitQGxAEDIlneLpgAHgd-WEK9Ob4E9C0bypfZF_7HM5c6YIb2Y4sKf3L3LHqME9Oh3bUci1g9yBOspmM7dbYVnjq2ejauCechIzonEuxFq8MVvsUMhylA7cKk2_pTSRhumeZz",
    "real": 1,
    "rv": 1713,
    "pick": 1,
@@ -9204,25 +9232,30 @@
   },
   {
    "id": "mintedsolid",
-   "name": "민티드 고체 중성 드라이세제 본품 60p, 240g, 1개",
+   "name": "민티드 고체 중성 드라이세제 본품 60p",
    "cat": "세탁",
    "eco": "플라스틱 통 없이 한 알씩 쓰는 고체 세제예요",
-   "url": "https://link.coupang.com/a/jta7iUotFc",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8560795295&itemId=29528282272&vendorItemId=96434702248&traceid=V0-153-bb1b5de1ff2af676&requestid=20261220084738565108268563&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-14",
-     14580
+     "2026-12-20",
+     27300
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/73cd6109bd26c2ccbf6bcd86ab731c1b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/tQZ2z7pyOJ3jFgMvtYth-ZVyqlqnIZRz4LQeRUs7_2rpxCd6Qd6MfsNZm4k4iGvWr6B12QOlKp9m4RLHgIQPdN_EndTghYD6LJz5dD5e0xc1NtEuclctFF0aoHcNQrYAw--meDxt2AOeSiSeRShDeeRXzwCQK4LlQjVr5Mpc0BN3IbbbfE-XJ52dqCPnpKNB13LJQs38Z4inoR3WL5CqBH20UucIZz4HdPSUUllRsRQ6sj-ilpoeSIJvR0tWU74VM__wVa7VmZBx350WDHc3OLB1uowvXeMARA6QfYzAfx-sbAVhKRYarJCO296PjBSeP54Ai29ahp9-wc0SKbNMKtHPt4a4pY4WWGB7X9-92_UzrXlkfeEbZJSQpUh9MEWH7Zuabc9fVAESBtREQOQNG1l4zH6YJF-dyk1WnYZcZz1wYzHQb2wNSL7omb_ryhBVdzB5F-g5gSbpA5jnAL-ioN2pyWNKXLy1RxT8mkGXTrO0tyU4q--AtTwtzaCCE4EstJpx0KXyr2EIqZn2kvlhLiviAMZf71ugFTRV2dfh2bNI6IYf1NdYpbVolxrJ5RSmR8dIJKJD",
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
    "pick": 1,
    "pw": "플라스틱 통 없이 한 알씩 쓰는 고체 세제예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jta7iUotFc",
+   "oldname": "민티드 고체 중성 드라이세제 본품 60p, 240g, 1개",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/73cd6109bd26c2ccbf6bcd86ab731c1b@2x.jpg",
+   "cpid": "8560795295",
+   "relinked": "2026-12-20"
   },
   {
    "id": "jalpul12",
@@ -9800,24 +9833,29 @@
   },
   {
    "id": "moshujar",
-   "name": "모슈 보온보냉 라떼 푸드자, 화이트, 480ml",
+   "name": "모슈 보온보냉 라떼 푸드자",
    "cat": "외출",
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온보냉 용기예요",
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온보냉 용기예요",
    "pick": 1,
-   "url": "https://link.coupang.com/a/jtcYnOySlg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8817002542&itemId=1025651051&vendorItemId=5468916028&traceid=V0-153-64684e7d6e591bb6&requestid=20261220084739787179185890&token=31850C%7CMIXED&pt=0&slot=8",
    "hist": [
     [
-     "2026-12-15",
-     38050
+     "2026-12-20",
+     34620
     ]
    ],
    "ico": "🥣",
    "bg": "#F1EFEA",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/eG-UAzye7hYxRgpXeHotw23eFMqMKhSwi5bwb84ts-AK8Wymt0Zn1zgW9tzUQwg_lfGS-NxHJsjFKYx5Ufm7rc5qumB5ScG1v3I76PQNSYo3ZS9PQtZsWWeQUVVgOFOecugB7h0qnnK_A8p2v3HE2BdN4_QJsfFg1uwP9nLX_ewNL-NAyaSFpS0PE2CgOPCLLBOL2iqTzEUBAeANB7TikV-Pc8TET7ND0cq-OktSGkvxMtVAav-hnauufB7HuFmOBpNPsc3s0AlEhch-tNvEaPTCLiX7YY4MR4joqkKYcZChWJKETtZhZvDnEmwPZeDbbbNa8kKLPsIzHISEbJn_L_q7_6c_p0-64Vjhy8wIs332qGAEiinn7RMcqDpYbfDfmKa2KwXjDxSnihMkB0hC3TvAYhlZgjPbMyN_MG7soWxQPARB6As9uWoHA5CM-oDQ8pgrv22OZZn3Ux_12DfhfGc4fMkq72MSdXeN-pzuD-9EFS_DQPUio5_ubYf0wHVdyMJ1pscjUdBdklt-48gemA-z00BE1gXb_wk-wdkHLpsojI6Wb6sTIvCPpA==",
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 08:47",
+   "oldurl": "https://link.coupang.com/a/jtcYnOySlg",
+   "oldname": "모슈 보온보냉 라떼 푸드자, 화이트, 480ml",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
+   "cpid": "8817002542",
+   "relinked": "2026-12-20"
   },
   {
    "id": "hnsmenthol",
@@ -10590,7 +10628,10 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/f69677c57e83057bd64dd05cefadad62@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 08:47",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "iphone18pro256bk",
