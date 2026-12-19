@@ -1665,7 +1665,8 @@
    "oldname": "아베다 샴퓨어 핸드 워시 240ml",
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/7af5836d93da491a8b06bab122da62f3@2x.jpg",
    "cpid": "9637075943",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-19 19:54"
   },
   {
    "id": "lushbar",
@@ -1811,7 +1812,8 @@
    "oldname": "아베다 라이트 엘리먼츠 스무딩 플루이드 헤어에센스 100ml",
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/a12739afe2a4b660219552c3ac0d7708@2x.jpg",
    "cpid": "5386965948",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-19 19:54"
   },
   {
    "id": "briochin",
@@ -2160,7 +2162,9 @@
    "bg": "#E8F0E6",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/bc90b29ffb885b58324db9895d1a44cd@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpchk": "2026-12-19 19:54",
+   "cpmiss": 1
   },
   {
    "id": "agavesponge",
@@ -2186,7 +2190,9 @@
    "bg": "#EFEBDD",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/8cf952e47851b63e2461c7506203a44e@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpchk": "2026-12-19 19:54",
+   "cpmiss": 1
   },
   {
    "id": "shampoo2x4",
@@ -4259,19 +4265,19 @@
   },
   {
    "id": "b1",
-   "name": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
+   "name": "닥터브로너스 오가닉 립밤",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqdccCud2",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=130666514&itemId=384626945&vendorItemId=95876030387&traceid=V0-153-7286c5c731e6adce&requestid=20261219195411439108262610&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     7920
+     "2026-12-19",
+     8900
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image2.coupangcdn.com/image/affiliate/banner/34be99797e912e1e17c3425d920c9bb1@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/g81Q0SAtty3qHAfKg135tW3yRKmfAL-bjcluHkTKn2akRSBig4N2PRRCVaS21HLulAGms1Pk42UkDunXgHtS7yvsWWqiBdMJDFWABpRN6XB4jAqtecnuealvlxEYpIcYq2y_aB_bL1gPD5aUN3ANcyP89uYmWcxuv42RRdN1O2-hNoCNcXy5q36Nm2hh9xVDonWDee2JVwpCaCjvxLAQLjXAVWNbo4JqT4pjr43FPejEOmazHxiji8penTDuHBgjs24aL6dpmEmvx6pR5erPUiiumm6lXi49Lf5GPzLFgjqL2ipdQ1LGXPYuCRTA5-hBB27TRqeuZQblJXFavSgR0EQaXYI2edReJG_G54rnCqP74ko0nKLxJfm-YDkdg89vbk4pYi0UVIufWmM7Zs1PyV5X4EeNAGYkRHpE43ppd6m00D2pnXkss3qUjTsrYDqe6oytCiAmI1-2kXykMevrlt0wiOBI7mB3BAU1iwK6JZTf1kxMlDDqug8yqBvNARDFjz8rrH872Y1i0GtcQoa57UdGUVVPA4eWoaDRGUBFS3YprQ0=",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4279,7 +4285,13 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpchk": "2026-12-19 19:54",
+   "oldurl": "https://link.coupang.com/a/jrqdccCud2",
+   "oldname": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
+   "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/34be99797e912e1e17c3425d920c9bb1@2x.jpg",
+   "cpid": "130666514",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b2",
@@ -4490,26 +4502,33 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/07fc86b363f3d4685f590bdab77fc44c@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54"
   },
   {
    "id": "b11",
-   "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 475ml, 2개",
+   "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqssz4ZeS",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6245048809&itemId=22846545296&vendorItemId=89881242723&traceid=V0-153-5d96e81b6c89735b&requestid=20261219195413955318661006&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     34200
+     "2026-12-19",
+     58890
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/0ecb213c25263cac55544933d7fbd4e6@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/cAtWh_q-EvL75tJmcKgNtCbBSu_YKBNVTVuofKpxkZuYcn_9BRzvy6zegk6bcH5maH3OTqtZvcWuU25hftFRBkSxa5W_dW8fxPLsIMfkq4zrHFL8yBUtyYym6-D5D9_hCYmvwMmZaS6wO0XKbQMmPpXa8Sjir-53vwsKNB-YDh5nl2KXWFB7VRxMdM59HR16coDUsb8KIna955VcltnVE79G9RZR5UvCZZExDAmSDUrh3690PZGjBvFVIBCqXZMRVgwk_Dzjn17vMiqmYuSArbSOwVvrOXLya_sy1hNGLOlldIhXD6JV63hESvl3xOoKOwEmJszdTtrZrhwH61CC08DPI8_fh8mUyrys8P6WAHRf1VKnvg5fXjox6koA16fViGzTGKMhE1xIcVH5EmOkEXjEBkFJdbMrU75FlHU7lOL_0Kw0T0jOQxtx9a_IEy83IBBs7qlGXCnq1d9yyOf0Unmcf8AIFwHgVBS2eTceSOEdx5G1N9nw0wbYuPxpJzP9pJmdRor94eBiqGyWupfAjRti",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54",
+   "oldurl": "https://link.coupang.com/a/jrqssz4ZeS",
+   "oldname": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 475ml, 2개",
+   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/0ecb213c25263cac55544933d7fbd4e6@2x.jpg",
+   "cpid": "6245048809",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b12",
@@ -4528,26 +4547,34 @@
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/c9a341bd3e89a1d43a09bfc1c7c5077f@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54",
+   "cpmiss": 1
   },
   {
    "id": "b13",
-   "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p, 475ml, 2개",
+   "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqkjo1dIG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9088018505&itemId=12628340364&vendorItemId=79896006380&traceid=V0-153-e93f5dbf3a0fd635&requestid=20261219195416357044460704&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     33500
+     "2026-12-19",
+     30600
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image12.coupangcdn.com/image/affiliate/banner/b17779520dba44b622e8fc04fde5112e@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/n_ZcxZ-NEVKXYppunzdSUDkZENOOqnju2S0KIzwZphBDl3H2Ww3kAORPq1SU_irz6ZYvqUB8flmQgihX3oLTxP3T0BV9Rn-JJZUueYkP37zNX2lDPLKTYz9Av9kyo_5MiwC_KwOhY17zDvH761a_aZ9j3j9zMeqlP5_uEC3nWzF117MpUIsrtusMISVZDUxkWePOXBPLi0aMFnI6sQi7zm4NYBVXPHa3MvS72tMErTfB7cCictfmiGZiYc7mL1_fbNEHGXEAM0397y-02hX9vTBQuqNfI8TpeJjRV0iD635a38MYKMCsD6hmbegkVWrUxhCDf-mcsaWSKgNtPuJ7qKPl6U-a28FDY5guCZ1phUz23Fe_oTb0cRJ0icFBvs-deHo1mB-2BPeDhWlsIL-g994-wI88kPfa6KHbdfDgx3fVcXLFcIJdHNsYn14NOVFmMGEH8lbW9Oa7wYcZKzTWFTJdj3q8Ha9K6xpxrmvHxJY4Rw-n3rjb6lqIScTcf2JW24q_lfihhC546AUPV_xZ1so=",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54",
+   "oldurl": "https://link.coupang.com/a/jrqkjo1dIG",
+   "oldname": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p, 475ml, 2개",
+   "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/b17779520dba44b622e8fc04fde5112e@2x.jpg",
+   "cpid": "9088018505",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b14",
@@ -4570,7 +4597,8 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b572598b78675dd540ffa0df4d00b86a@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54"
   },
   {
    "id": "b15",
@@ -4593,7 +4621,8 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/70c93cf50d351489a9a5946f19d4df61@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 19:54"
   },
   {
    "id": "b16",
@@ -9737,7 +9766,9 @@
    "added": "2026-12-16",
    "noprice": 1,
    "src": "",
-   "pick": 1
+   "pick": 1,
+   "cpchk": "2026-12-19 19:54",
+   "cpmiss": 1
   },
   {
    "id": "kaiyaslimm96",
