@@ -1746,13 +1746,14 @@
    ],
    "ico": "🧼",
    "bg": "#F4E6E0",
-   "photo": "https://ads-partners.coupang.com/image1/FNUZfVeGyAFcQQGhFEJNOgSr-4wL0DBm389kj_8H0wsOQMDsuvtMep-CdoW1x1YvIl1pJ9ltqa2TqN0KLEuWiNErs5LqZn22p82EzmLESjyjGTw3tsYs63i-vbJQT3cSN6SEx4mhGELUZAEN7yTSjULHEcLR5q5zs2LsRdgWzR-Tbu3AMYVwmIBlYjLe4a865aLjm9aYOPVQ3eCOzZyEi9-m1s6qX6ZH7rMU3tUVLsuTJFAdgRiJZKA6siyZlay96H_3x9MVe5hE6hxMwJvKZBqjWSzVTpXPm6E6uPKye-ExtpKd5jWHeNIzSD4Pp7yvHd8neUX1W2T9oL9g1mKeudpbnePI7jtV0DMpOYIxhAzPt9t2Z5Kzhsc06ip0ft-GG0vkdd0vp9a-A9pWXlXrxfv6S_oE7SS3t_IsB7b6-wq27nCB-v9E6XcbwRELM8Bd-ejdFrKfmSMcOHerXUUfPZrcSeEyH8y2S2kqRcVBcVY3CczZ6wn2jtIh6l39KgSejSffYwjKMw==",
+   "photo": "https://ads-partners.coupang.com/image1/zhBWScOGRRujyhJtzkkVQm-WNUOZJTeJ12g1fZbcCitTPliXW6y8hpsZMRBLlsQ6R5TJ7UN8L63BW6e_Z4SbPM8kFOSjocSVeBhUHv-dTcWd1j0do43BvUx0R4L-9z3x3gJZ0iABUlo6fX68_bPHVVzfSwaXN9tKstxxzcmz4msUNwrqWVsyIHMWmx6wkV8FGqAhsBJDFRDGZSwjldbc8qzGxR8ih6VLRUKBLhkTYtp0zk4sNJ1VAtub5gwNBNXX_kQA2YlWO0I4dpgUlrdAWzqN9xJrJiKAgcwBbD8DkyUqjvLOFZui71BFqIlp9vobs8TW0ZPV-HbcF3dFjZOGKU2kRG7OHjr_FrHmJ8zztXZNyvKvoBh0T8ghToM0rBGsppKBfYNOwuUKUlseVj8vRuZgCdJgqKGjOgs-Skmqk3sso8v4_T0S10RlierW6icMdxqoYBZy9Z9n7X9vVR97lgnW1S5aN0x7Vg6ONU29XqdC57CLGgynM4BgKCcYDrwf7LX0C2mBU-9mqQdhMu9sY87wwEyo-ASIt8e6FOfypI9dEp_9n4FArlJnbQ==",
    "oldurl": "https://link.coupang.com/a/jqohlA98ea",
    "oldname": "러쉬 이치 피치 마사지 바 70g",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/5048c455e563d153c5e243a596bc2cf3@2x.jpg",
    "cpid": "5815713167",
    "real": 1,
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-20 07:51"
   },
   {
    "id": "primera",
@@ -1790,7 +1791,10 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7ae9aa0c0dd98f94b2399602541d75ed@2x.jpg",
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 07:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "methoddish",
@@ -1813,7 +1817,10 @@
    "wow": 15130,
    "ship": "로켓프레시",
    "src": "https://www.officecrave.com/method-00735.html",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 07:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecodoodw",
@@ -9959,17 +9966,27 @@
   },
   {
    "id": "macpopstar",
-   "name": "맥 맥시멀 슬릭 새틴 립스틱, 1개, 팝스타 핑크",
+   "name": "맥 맥시멀 슬릭 새틴 립스틱",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jvePe1YbAW",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8314847166&itemId=23995283615&vendorItemId=91016206298&traceid=V0-153-861d0824a392c98a&requestid=20261220075127715108268708&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-20",
+     24570
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/182f87a64aedc5333d5f922b7b018e3b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/FAE9w_0meGPyTVCPFAjtL80uI_6h1YLPm77BWhhql7H2gCE726mk4eNlKU2vIwWcc4fnweVUgSCqBvDuEqlCaIrE82iIHcN4lm5LFDUq1FZsOFgILUFYcxT3XZ90MgjM3zqMM7XvaOxNGIk-z60ThHb6CCT_GuorksCaLvp278dk0ioLwHM-QYCIufOPiu-qEypcY2LKa3e5oja_uJbRNKhu4PWbR9HMY4O6qELDI1sHbVW7YtiWC0tXd8oB68_yTuMQlZxrxb-ucQMNGFeRneqJBw9tGP_NO8-36w81kkba8RQd2-hfLJ0tKu3kc0uxEWT7YRcowsLPzF-dAxzmvSvqwds41YSfAqu00lCQ5GYS7vSFThmEfwqYrd2u8wv_3SrNT97zwG6NYaF3jIHFzxAdO8kzVaTqf4r0sJAUl69YCY03vQhL73pRMG7bwqympl5Z6V8OE5_gkbBx0v7lk3PSGU6DKD68PkUcdtCwwczqNMNZQl4pdkjcV9-ScC2EPo0kJuR-U8HcJyBDKafeUDwSd8e46s6w3mETyXvSZf6x_0go5gtB9axdloKlnQ1pWCPZ8g==",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jvePe1YbAW",
+   "oldname": "맥 맥시멀 슬릭 새틴 립스틱, 1개, 팝스타 핑크",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/182f87a64aedc5333d5f922b7b018e3b@2x.jpg",
+   "cpid": "8314847166",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "samdasoo2l18",
@@ -10055,59 +10072,99 @@
   },
   {
    "id": "malicoco330",
-   "name": "말리 코코넛워터 330ml 12개",
+   "name": "말리 코코넛워터",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jvfwGvwnaS",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8338928069&itemId=24080783166&vendorItemId=87234437312&traceid=V0-153-97f91fb040e06ccc&requestid=20261220075130133221560320&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     15480
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/2c5625036aba64d0572804b54ba74423@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/PxWu9c_0XMPoicj3P7IevYNJA-4PSFuo9uPm_qSMlLzM7UkRDe0bvvqxj3NkdXcAMbpoGLA_0tFgAis4xj4CLzgK0vDA0FjuKZ-Hau2E6qJDHkUZc_VvfYO_NX5WIaD80JgzmbS1iRphuHvjxklF0RUPa93OIHK96VF-HMr3geOx_RJWfQY-YhEY3Zhacu00mI4H9yL9Ym7EHZqYWGhDaxKQMNakPG0MrHt0DE1KR6znZs7EuXjN32MW9o9uZAwggFVDW-fHvu0o7_Ad0lWIzLGAWWPnnr9590ZyT2jF7oa5EzxvmYGSvu3Fh-G3pK0kg-DpyKCG7AP2eCv5SjwvYQBP6dty4d9o5XwyeG1dP_bOhvebxE2OWjlIH_ijV8IAYqhdWHSRnXv9n4JU7l7craQH4WUaM_x5pANq9PTgH581RrKz8MWGN4dsu9iClKcEXle6Ygr7TZhTx_R09jM1XxB6P3reXF1pmYcZbSoXNfUaUUsCQ_4AfChDSaIWQg4Dt3rTlAgkpkGKp4Z6bTb7_JzcWqET1fbXROoLGEkHRD88IMJx6rZ4J3amTs6pJfydaGTWuzeC9ITnXNbPYy-DRMmlq1CRpC6j1Gj8IQXUK098zShZpliPFfI2y4o15U8=",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jvfwGvwnaS",
+   "oldname": "말리 코코넛워터 330ml 12개",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/2c5625036aba64d0572804b54ba74423@2x.jpg",
+   "cpid": "8338928069",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "meyershw500",
-   "name": "미세스마이어스클린데이 핸드워시 레몬버베나향 500ml",
+   "name": "[비건라이프] 미세스마이어스클린데이 핸드워시 레몬버베나향",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwptiEkKo8",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8075401042&itemId=23009435510&vendorItemId=90043284239&traceid=V0-153-2336b70c9fba0000&requestid=20261220075136220240119086&token=31850C%7CMIXED&pt=0&slot=3",
+   "hist": [
+    [
+     "2026-12-20",
+     15800
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/da894f9d4fca73e908c2a20f822c6749@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/Ly-TJXpWZ3IE611eL616isvzDoc1C6vN_JZbPuCSTWdPEA0qQN7znN4epcfGQiLkyzRz5Ab7pEeu0OxqpyAPtVks8eSspNKsZ7Vf_IrqFyYyUXcQESjqDL14PTCMPP_109sXUQ96ORWwA-lCvSksXH0KPTQTyV1jnkJz8DyZ7alLHKWAOXCg31fONJkIjwmgIHSNIEgqqc_T9HMY3VzFRyeqVYHwu8UBny-GboEAviya5YXpymNnIlJXz8HRgzoIE0G29J3z-Ryg5O8SyD1jpzEfQP3OqXWonBA1phiT8JmLgrtjQHkKaQMecywaajPGa_mN2Wu7VTz6NAsKwAq6s_u65J6kXniaysa82WAl0FeqKn0M8K5kGePHA3a_XXIdJPyRjE6seWG8ZO_wq3vDrlmcb2gvyOsvxNPkH9PA18RWyUPXT5L23b488BZfF820fcqWrTHyUFdLIHiviz7wuwLo97b2hs98amLMZBisFRR-dCRxsf5CWvR7DxxgiBZ7uuJv4rz2vJGLDzD4u5FHz3aQ2UjILe4L7drkbKf0O4B0HNpBY1dhtzfPUJcSXD8k0fZF",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jwptiEkKo8",
+   "oldname": "미세스마이어스클린데이 핸드워시 레몬버베나향 500ml",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/da894f9d4fca73e908c2a20f822c6749@2x.jpg",
+   "cpid": "8075401042",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "meyershwlav500",
-   "name": "미세스마이어스클린데이 핸드워시 라벤더향 500ml",
+   "name": "[비건라이프] 미세스마이어스클린데이 핸드워시 라벤더향",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwpul7qCrI",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8075401040&itemId=22746629578&vendorItemId=89781845072&traceid=V0-153-03fe97bffa44c866&requestid=20261220075137419084334799&token=31850C%7CMIXED&pt=0&slot=8",
+   "hist": [
+    [
+     "2026-12-20",
+     8900
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/f4c03d09f3245267fa153ae8d3268862@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/34gRMxHPF__ePCpa38W1e3iGqgVZze9GX_3ytlR4VHH3k7rKrHZifT31A2je2ULk2altWtd6zcUUfgreB_i4LZiDrYtSwYrqpiVSKWYUW0KMQcbvu8NEgDqEs4_fy2LbJP28jjqxXUG8eL-Ii330PKygQBDCDQQZT6XGUtz5I_ltGY3eJMVB6YYxsR6X36rq78qszYxS7e-5y2RyBeYgexv3lxkCB5_KXAHM6klXjKWqsyUP0ezXZWC2kf93oWsAtgYtJNMfwubBX99UFd3wvGGmev3hRljrJrBRTf0IWmH-48LZpWX4Hvu07t0O1qp7L3acqfuUAZaVu8UQaSnYwcwXoe9fpjIO4_bnU1iKENp8VmNtIzGIXGRZhS_8OCJFCMkWrc9n1kH91ai9htd_etn9tCADr12rcPRLia8k_5IZebRiHLWHxB9uJ_OFXJwNYRk3ESsbgz4H7yI_ZzNgHh3nxc1KE21JUxXfUH6HeREBx8godoYuAiJrzYasPI1VJDPqWkdcgZlmuyZMtu-NbYQkglnj-AeQmovm5wZQYJSHPoZhLUsyYefCgijzK86O69r1",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jwpul7qCrI",
+   "oldname": "미세스마이어스클린데이 핸드워시 라벤더향 500ml",
+   "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/f4c03d09f3245267fa153ae8d3268862@2x.jpg",
+   "cpid": "8075401040",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "meyersapclavref2",
-   "name": "미세스마이어스클린데이 다목적 세정제 라벤더향 리필 750ml 2개",
+   "name": "미세스마이어스클린데이 다목적 세정제 라벤더향 리필",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwpu811wmy",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9050000335&itemId=26570819277&vendorItemId=93544368456&traceid=V0-153-ff28a05015b5e423&requestid=20261220075133767179185032&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     13180
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/416d002704fa834e8cb1a9a46c46f69f@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/CeiMZ9cLuCGkCQuNCSQWIuQfzZ7KMrlFdqSRF4P9Jo1BuU_RB4-_hNrDiK5arM2rLYV-SDvBoec758J_cerJugoanFu659PwB3Q0dSjUJ9XGYtdquZgqnDbNiqQQ-4O_ZHL9bCCwfbuyiV-wVtir8_TYwIVcynkDKl2ipbKNuWHC3DoQf4a8Zb0kKy07nDR9RmyhPJRAK7TXU-sX4-A0RvgfpngIAKDJKv0pfTVGw79BQjAdFFRT-ozGJo4CirOqYBoVsUcrzECoBrUVvjWBt07KQoOf_PyMy1IOBtKU2uOaegPaPOCMj-LdTfQ4HUZcpqw5W77bpR-qXz2y1KcRqsLd3BaNEQfTUBGgs4dD02NuI2IRrzANOWL-dW6AHFr4SEJ_f0fo3HKsWnQhTdXqOCRXmj058AouyPCCeBVymfeKRLI-wc4yBoPVgBLx6LiTLjHqXTYhk7GgGM9y0z6MRuC0Qd4MWYgmd0jJMaUbQkeo9-EnZDDNb8gpk-t87tcaikmPjcI6n2FwNlZbDSOqmwEjNNcPL9nD5itBX_aE__Njw3kJ5wmIlCdiRuGutgY=",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jwpu811wmy",
+   "oldname": "미세스마이어스클린데이 다목적 세정제 라벤더향 리필 750ml 2개",
+   "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/416d002704fa834e8cb1a9a46c46f69f@2x.jpg",
+   "cpid": "9050000335",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "meyerslaundrybasil",
@@ -10121,35 +10178,58 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/9709848823786101559e7a31bb9e3262@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 07:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "meyershcream2",
-   "name": "미세스마이어스클린데이 아로마틱 모이스처 비건 핸드크림 레몬버베나향 50ml 2개",
+   "name": "미세스마이어스클린데이 아로마틱 모이스처 비건 핸드크림 레몬버베나향",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwpyKIbmKa",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8509214445&itemId=24634808036&vendorItemId=91645776039&traceid=V0-153-99be5f18e12225c7&requestid=20261220075134971041684197&token=31850C%7CMIXED&pt=0&slot=2",
+   "hist": [
+    [
+     "2026-12-20",
+     12360
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/dbafcad921d01998931ea0a40cbf7eb0@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/9-v2HGFnCDCh569E95sNS3JPNsJ7EX8e4XLhTjt4Q-mfQDVSSRsSZzkwA7V71AALXYQvEnfJsRifH8ZI-2HjbDXWS74H_OGSUIIK13-K8AgMufmt9-nd3j289LSBqly-t6SU1E0SRbZCZZQHZi5bugPTTUifNUg3DhK7twu5YoD5bpKl4DbB3Y2YcfyTU3rzNZKY2kiBL0HnNAIt1XPG9mpDM2U0aUfQOEAOZc69My5pdlcUbksr82sBxous9WEWml0baewI80S44E2CvzCBLcDiC3cuC_Xz_2GvnqMURCSfTPcJ4Rss4iDQyEOPZVMVZH7muKOshpMa7g9AywPmBHXYZfXW57fHrhTE_99ce5sj74xKIIOFZqaUPBtB-unorhuwuP8FdKWyecKmUTZUGEupA_6qibOZZjLP9WGObnEFr3QP2Znlv-VG4_OHHCrWlnwxM6hdL7W4v8Pd_bCRdSiUeEisOcAtvpby6Dk6ME8L5NbedxUycnbfYuPx6aaMmNlu2txvg4inoLDblCNSfKFDXQNKIZ9ZCtoJq31DSBlIJp3JSai8nd-U4dGN9MDa3yc=",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jwpyKIbmKa",
+   "oldname": "미세스마이어스클린데이 아로마틱 모이스처 비건 핸드크림 레몬버베나향 50ml 2개",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/dbafcad921d01998931ea0a40cbf7eb0@2x.jpg",
+   "cpid": "8509214445",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "meyerssoftbasil2",
-   "name": "미세스마이어스클린데이 섬유유연제 바질향 1L 2개",
+   "name": "미세스마이어스클린데이 섬유유연제 바질향",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwpzIRS5rU",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7502999951&itemId=26190465715&vendorItemId=93169851776&traceid=V0-153-fce3168d051f5022&requestid=20261220075139824228250720&token=31850C%7CMIXED&pt=0&slot=5",
+   "hist": [
+    [
+     "2026-12-20",
+     23800
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/bf763aab61551cd775e4e95710c857e5@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/kbwqlbz4vIOSHI37kZNKb6bJxZav2iCS-qUhbBw2F_i1BHBNkaEedMxNrmQw1wQ6I2ZibmQlYQJz5zDavq7aOAmgohxClPCFm5qgVACAJ9efTQbFClC0fY-Zjqj1_mdVYIWgiN1Mfgt0L4NrXTJQWmPSXJm5O2W1jb7vZCnTwcpVzClpHytZr1B4tR0o8nWrxABDuq9ipcwTZ6wSN5bvVOn1AR00ko0P-0RK0cfV01CamUNIlHtnLkxFHw9dI7rBPFO5U0yuDQt0X5K9cjs2o2U6xu0937WFaXEmr4CgrZJ-frh44_4BmoJ1u0ivr_id0VggDT7G1n0tTzumONmnbAEvRvw67iuERIfAoQBpnonpJ9IF1SNl_mytiWfkUg_yN1TXb-kOcbLnbmH3IEqXsudezjfGPZcOn6hOvAKKILlfqCR3TWw9ymPW3xtvlxkdqicAWxTm12SeWeKAsDW__s0_q-Y_JY5tdgqCG0oisWoCxz1JQnc7yLf06jaYYVtAylJfHjtlhgz3Qld4jzVhX9673HPIPoZ2-HqGjPSK5ZpJMHZo9IGpOnknCvjhlLVVkEjBct30",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 07:51",
+   "oldurl": "https://link.coupang.com/a/jwpzIRS5rU",
+   "oldname": "미세스마이어스클린데이 섬유유연제 바질향 1L 2개",
+   "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/bf763aab61551cd775e4e95710c857e5@2x.jpg",
+   "cpid": "7502999951",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "sugarglove100",
@@ -10493,7 +10573,10 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/3521f727682165dd959f1afe6b356c10@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 07:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "mhtofubin2",
