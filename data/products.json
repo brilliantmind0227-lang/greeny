@@ -4487,7 +4487,10 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 21:04",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b6",
@@ -4623,7 +4626,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/cAtWh_q-EvL75tJmcKgNtCbBSu_YKBNVTVuofKpxkZuYcn_9BRzvy6zegk6bcH5maH3OTqtZvcWuU25hftFRBkSxa5W_dW8fxPLsIMfkq4zrHFL8yBUtyYym6-D5D9_hCYmvwMmZaS6wO0XKbQMmPpXa8Sjir-53vwsKNB-YDh5nl2KXWFB7VRxMdM59HR16coDUsb8KIna955VcltnVE79G9RZR5UvCZZExDAmSDUrh3690PZGjBvFVIBCqXZMRVgwk_Dzjn17vMiqmYuSArbSOwVvrOXLya_sy1hNGLOlldIhXD6JV63hESvl3xOoKOwEmJszdTtrZrhwH61CC08DPI8_fh8mUyrys8P6WAHRf1VKnvg5fXjox6koA16fViGzTGKMhE1xIcVH5EmOkEXjEBkFJdbMrU75FlHU7lOL_0Kw0T0jOQxtx9a_IEy83IBBs7qlGXCnq1d9yyOf0Unmcf8AIFwHgVBS2eTceSOEdx5G1N9nw0wbYuPxpJzP9pJmdRor94eBiqGyWupfAjRti",
+   "photo": "https://ads-partners.coupang.com/image1/SMRlE6gkoGARgdoQSG-eQ9FoTsOsiG_ZADI7Z-ZM-oMo-3inAsIdLnyEKtprl3IdkY6aDqWHePnpdQEI1YNqG-3OwNvlRwbuaHeOL9YMHWFcVjyyeqblG9i6sZr19ep70WLc_KNJg3XPSOAPWKwCBJdjopf9fVjGClwqY9Cl1IOhlvHX_vTv59hDztBBoYxeTYkfExYhRZ9KTKdjPfXtWMHi9UZmXgIdAzP2V4SqoakcHac4Dw6COKNrtUXFlRc6T45hauUaiNKMvqQN1qjl_Rxx3jTz3btzqX-S5dKLUgfxwvWz1391Av63d2Hn3Bs6bOEjEq1rg8Uzp6sEaF7k5hdJwKNiFKrM9gIsj4ZTPWk0Zzs7tG0inoveAS6FQ7LAe5x1XDuFqBrut2XAe5mCdlZacBopxg2pvrwskAWebhfjj_ClHByMBkvitku6phLfvlebXBM8aKavcXQ2v2DGgxerFe7Io6wGKQwlrOqAHFZ4uQs6f4rODehNjwnXI36JCCtrPhxhG_qY5BL8haHbsK_uNvsfGmaecgQEMkh9CUJUV82ZTVOxXGAVVd_hFiU=",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
