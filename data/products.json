@@ -1088,7 +1088,10 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg",
    "real": true,
    "ship": "판매자로켓",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "shampoo2",
@@ -1617,7 +1620,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/yTlG8KS1Hm_Vv_1QyYGpkP9FtGiQfIWy9JreXH3Ei9TpXpWaCJxHQc8Ud_fHtBBmq8GPc8qY8lU7l86Sted14lgLkn2QbAo-nrz7nX0453FXGlzRE8fSRvvtN6cRNvYf4-dmqFNkY0fmS_4nwZqVn_5MAhQZjoO_bLFgHv1Mw6Hu2i4ZNpuwqUrgZ2i-GTXjBMexGCDtqKRM_9nBHYr18PemhVKRqE2qUmEalgQBEys5q4nOJSBDd-aJ6G749GSUvqCCxJ7B6mAtvfn39mBxpFIVB3SddKhII-rX1ZPWeJJrNrETV4w5oQb09a5-25IwuIOlAsMGJa0VdZHE924ILDGAN8k5vY45B3Nhl-e1QpJq8VjqYzX877dJ4xOwRFIAILRgIsKDUekIPSmbcmEvolN_6vk1yJe_A95qk53EzrR5E-OHaPQeQOolWqnvPM4GIBH2sU3HPgAxlv3-lw0F7AZeJgyiKqBbhfa5j33kJRD_ZqkjGQNBNGbhGcMMgST_2iJYsjhZnxclZP6JANt-6WIDtSVQPiVEU5asLunfkGg=",
+   "photo": "https://ads-partners.coupang.com/image1/RZ5yY121Pv1SR1k2RXi3Q826vbvUN4eBKukrDr8tWo53IRPCzaTSX4xbG5uThe_lYazSrO9tJV5U0rufkT9IJQBXT4yH0UMKayhdwmq2HrcN4lILo6Uq_OJmFxyYgURTpGqi7NmpDtZb9x65EP6OAhn-vufMUMc6eL3Ez2r9ZqbpUug9zvH8SN_rEcublEHQbYApvUddeFWJTQRw8INTs3vnlzoBKYLiYYCbpGIPUZi2XuhzU2373nNW7-UsjhFZ5IHpPVuzlmbZdsXUSuazJedVa7CYDyI8nul5spX1d1HUXquuKzBlkOjaEoHhqgeg66f1LfWBL4XZrTkPrtt6IQR9ufrJCI1vOMkh-elTZWmKTSuW2-tu3eWK4y94hFVC3qCnWeK4oc7mJtl7n1CtGeYRK51adlOxcUDPzjO72KmftQv475aUCkIR2fzGDqpCiVEAqcrfp-zgKXF1PGjG8d9IPO5r1uxLj9PevlDbnQosD3vufQar5hHRKiPkQbqCQ1XBCWZsI9T6ru0C_791zBlvr8ggZNXFMyJlUc0Zx13zg2wrTRDvR6rr2HYMtc2qKmUizXvSRJp-t_oWMch9Q0tgGQ==",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -2550,7 +2553,10 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "ecodootoilet",
@@ -2592,7 +2598,10 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "ecodoobath2",
@@ -2629,10 +2638,11 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/Xlc-EedF33TKMRVSXm9-ZXtmAtxhv7De4c7qNV3ifduFsCZDGenRfzNm-I_x3ZfAs-IXSqU5hsJD5L2I__szoytv-kmyQvW8CiMSJIgolrUbrglZnWt47KSx6bl_jmCmnkMz9dKNuX0gUlYbkQHc9rq2OHalF_cn6UjgFGfqD75X1RThYTKCsNQ1hPcVlM08iurJvtZVemKZXWlLU4Bq0qJRRDUpXvWq9lxoCXmxZElABY-LSNYUXhQNjYgN9s0zEDCBsKqPgynSWHA9otxkyJhFHnKhMSFBhHgw4OoS8gjHnumoN8gVyxoRiV6ipFLJ1NI9sMts44q8ESHlQuCQhim51uwqcoXi3LpJhKota9eC2DWpr3N-aXQ1o55Ao4UVAkqSq7VTE0YxVaD2LHasdCuN_NwaVsJFwXMPWyFXMCupKTsiTPwgdWhm9CRGARcUWTyxdg6ExZWdRbHM9C9yEqyt6E10PuxmLRlI6sKhABTFNk--gBHTMXaqgVxwQ7zIajDuxpKbsRpt2-YY2hc6cYlXoGhIEA8yJt3e1oqyOop4yHJCx6kkgA==",
    "pick": 1,
    "real": 1,
-   "cpid": "8202092412"
+   "cpid": "8202092412",
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg"
   },
   {
    "id": "ecodoorefill12",
@@ -2671,10 +2681,11 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/-P7Bw1UuYLC_Jnf8-Nu1VFxXDCP2iEn24O4c4IVR3crJ7W306gV57qa2tJqmTOzO8t_xah7_uZN19DSNKGQgfo7C6nTreWtKYjvkAV45noikjiNyhJ9_uYXdqxfmIAMgGL1gWYBJuzlYXnze5ObiDpp68rnsbNBdvWjNoimJQRP_v1mKUlUr6Jh0gvZyqDEDT-WBdV7QjHq46vr6ygCKsLoZ_d8MyFnCYmSqtPpODKABvdvq8SbOUfJ1xBa4C7Nl0dtK2wrJADv8p1SyaBAdQkRjdVTrSDV-ASZVZGsAoIHKEcdgmuHt0CLtgUfhwN6e5HciHtsA0Dd6AatU2KMuApVdrNpOknnuipemiZ4MjXXvBTchXLTd4LEx6ZgC0ZTKbBgdT2A4oJcnfSgGQDqwVZZQzSwD389KB8dI5FK18A6H1tT-HE_oo3EiV2ML4dSqkKV9_8II-OW7IAbN_3xQC0vK4yRepSE6UsEJtmlVt9pIya7C3nChoHoTAxW_8lFri9tZ9L5hlqfzUepskzrrzoETn_uht9nWzRSzVphHtr5e38yDfnJk8Z27og==",
    "pick": 1,
    "real": 1,
-   "cpid": "8202092412"
+   "cpid": "8202092412",
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg"
   },
   {
    "id": "ecodootoilet1",
@@ -2714,7 +2725,10 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/61883963f4dc1934be1628e699ccab83@2x.jpg",
    "real": true,
    "ship": "판매자배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "x3",
@@ -8933,23 +8947,28 @@
   },
   {
    "id": "drillpung",
-   "name": "피죤 드릴펑, 2L, 3개",
+   "name": "피죤 드릴펑",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jta520plRI",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8560881515&itemId=7150360&vendorItemId=3007778060&traceid=V0-153-df922e69249206aa&requestid=20261219235334067236133233&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-14",
-     13840
+     "2026-12-19",
+     9230
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/8lHGj-mdc5VoWgF08gqcRDcVVbTxwMMaS19iQo1wFj9ELd429t2XgnnGmfDp2Pb45eCS6piTHP-JLHZRXiCZNcNj5uceTgUPAtrNlnTVW5yHyU5qvpkY5Y9oETvvDtZIvhvFWR7wcFARSyfdXx7C8foUNEhEsz8CXistVKkI1sLgiF5V8phmEd1EazhJTjh7d5wbofGkLc0X4BBZG4EF_XDirj-Mt3x-1gVEG_OCyWcuNpxTsBVAExN1ZLnAHhKZPDwziJtqTZZlFc_o_2LBEMK3TMcJmiChaDJP8la7V0FW5O1iQcDYMyjbrj3lOzOVdDq3oN92iV1fGd4us49VgWCf9upVVwTRkgeBT9nlXIXNGqD1QAQx99UXTR10IR2Ulv0-8MjtkABgrn9UY4A0LpXnF9zg7-03wKAAtmnepPxJx-ysPLkPpeJx7c41nj-P_k4_aPCeAFL4Vjj1kVOpnhr3Us9g7U2rOP8qpEcxNWy8EISPiZUBTYuto6qeEMOTIjZnhXDcaNlCuDpiRmA0x76eDn7MVfQY5e00UWfm9x_PtASxvPJ3IGcBUSMvqW-OnEjU",
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpchk": "2026-12-19 23:53",
+   "oldurl": "https://link.coupang.com/a/jta520plRI",
+   "oldname": "피죤 드릴펑, 2L, 3개",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg",
+   "cpid": "8560881515",
+   "relinked": "2026-12-19"
   },
   {
    "id": "mintedsolid",
@@ -9094,17 +9113,27 @@
   },
   {
    "id": "downyspray",
-   "name": "다우니 호텔 컬렉션 섬유스프레이 미스티크 향 본품, 360ml, 3개",
+   "name": "다우니 호텔 컬렉션 섬유스프레이 미스티크 향 본품",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/jtbfXhallA",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9366358895&itemId=27869922205&vendorItemId=94829133431&traceid=V0-153-17786555e5d94ccb&requestid=20261219235332862309572843&token=31850C%7CGM&pt=0&slot=2",
+   "hist": [
+    [
+     "2026-12-19",
+     16440
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image11.coupangcdn.com/image/affiliate/banner/e4e14a5a344245c923a27f10a8cb47f9@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/hM7r2V7lKDY9y5UMhMV4pGN0H6TUd8L8la8P-Gm_jWxb3QaFCAKX3-89PlSIJ_8PGcNT298st9TNCyR3KfoFGlQ7w09da1YhOz_2UMDJ0hHNPhr7i6itf3cRVa8-4jUBPxlh6O7Ez-9XagQAZgeeQXidt0RM4asocyXaoh3LS_fw2o5B2JsIci5llv-o6qPioYYdhfOxH1GhXCu3Lz98dhO2uUDkcNKux_QPp5Uyib0sjM5ZagKoEYYLmuSEjD0yzLjqQGcnZj24ouJFnZmm34yK-fSxvyXwVi3Z9lfXkpc8J_Xwl2f9bHUd0f3YWaUHAbLZ2ds56UAcXzb4x3dZkxRiHe4JSTmsFk9aeR7ofYHWHvFcX_WE5su7j9QiKLuYuM3u_F6qeOdzGgCGEPpb-VN4seWXRMsNLEzVqVc--cjJP3y79M90Czv1AIZ-7VTktfMbeb5iCCWmhVonDEXARjJTZEQ9z94YR1oMa5fc3vjueTVfZGQ_rsX23L01kLjk2Rz4oBbochbITlTHb7UbNMJ3NWZUX7FAuy0aFYYsxGdUbTQttmpswYi_ezqy-VUPNgNR4SqZIlmtUSv34EFaPP7oiQk8u3H_IXncw4AYR0aD8SX5",
    "added": "2026-12-14",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-19 23:53",
+   "oldurl": "https://link.coupang.com/a/jtbfXhallA",
+   "oldname": "다우니 호텔 컬렉션 섬유스프레이 미스티크 향 본품, 360ml, 3개",
+   "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/e4e14a5a344245c923a27f10a8cb47f9@2x.jpg",
+   "cpid": "9366358895",
+   "real": 1,
+   "relinked": "2026-12-19"
   },
   {
    "id": "cetaphil3",
@@ -9132,23 +9161,28 @@
   },
   {
    "id": "dovewash",
-   "name": "도브 Miffy 뷰티너리싱 바디워시, 1kg, 2개",
+   "name": "도브 Miffy 뷰티너리싱 바디워시",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jtbjYcwCxo",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9392356527&itemId=28754397129&vendorItemId=95693214672&traceid=V0-153-befafc594ec5d8f8&requestid=20261219235331577030744321&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-14",
-     12090
+     "2026-12-19",
+     6500
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/c9ca627aa1b7d009d9d25aee39833bd0@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/rW7TeltujcJhhiG0rby_eFyPvQJY7fKyn5qFqviZzR1m98LcSKkLAt81B-jU3A-_t7wyTAhDXByVDQn2H9njM-7SvKtdKTEJf-Vp8UMLKpKa7ZN7BZEIfNqxVU7L1--87cqEwKxvnYJ8IeyGtDSMYBVEHNdYmaSIbjs1_79AL5tNAxx1ZfxPs6X-MHLjOQzgp91stOd-RJD0mO14e5O38nd8kLn6C_H7q_GUI784S1vmk5I1cUzr2D930v_LRAjQcqY6g-sF6nxL1dmnhx-pz8k3pmV_01PVYmkKzAQRT3WcQquauEn21ANgoLPJbcnsXtk83tNKL6P7K1srl7gMekemJtXKz47aLBFA-UeEfULzwu_NL896Cde2uH5_QAajLjtlC4ImJFDq-Cm_uCbnjB1XRg5xFI7CKjQOxd6ShrK2w5xBtTDw0YNMm8F0uET4zS6tjNDNXQhSFKITfhdzgSNhJmPwSPpsQHtp0Th1ZsdIPMeQjCQy3j2JKHylsU0D4cTU2tGRh3rcXF8LIlLiV8Qzyg4fJqKPP1VlRrQ2iUjTCvbrmQWwfAgl2HnOsy3T5eAP",
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpchk": "2026-12-19 23:53",
+   "oldurl": "https://link.coupang.com/a/jtbjYcwCxo",
+   "oldname": "도브 Miffy 뷰티너리싱 바디워시, 1kg, 2개",
+   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/c9ca627aa1b7d009d9d25aee39833bd0@2x.jpg",
+   "cpid": "9392356527",
+   "relinked": "2026-12-19"
   },
   {
    "id": "tumblerbk",
@@ -9332,7 +9366,10 @@
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/a8373a8f2687e6ec4f9790c90ad93bde@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dryrack2",
@@ -9347,7 +9384,10 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/a90e322648480dfe943d4e17459665cb@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dryrack3",
@@ -9367,7 +9407,10 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6bdcb59f55a9a5630624fd24f57a719b@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dryrack4",
@@ -9382,7 +9425,10 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/2fce0cbbe4b54114929ae0573602758d@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dryrackw",
@@ -9403,7 +9449,10 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 31030,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 23:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "thermosfood",
