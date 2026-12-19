@@ -89,7 +89,7 @@ def main():
     if not items:
         return 0
     try:
-        api = json.load(urllib.request.urlopen(SITE + "/api/prices", timeout=30))
+        api = json.load(urllib.request.urlopen(urllib.request.Request(SITE + "/api/prices", headers={"user-agent": "greeny-price-bot"}), timeout=30))
     except Exception as e:
         print("가격 기록을 못 읽어서 이번엔 검색만 해요:", e); api = None
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
