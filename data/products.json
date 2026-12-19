@@ -23,7 +23,10 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b29c9df5634bb59f2e73275c586e182c@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dishbar",
@@ -247,7 +250,10 @@
    "pw": "유기농 인증을 받은 바나나예요",
    "real": true,
    "ship": "로켓프레시",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "pasta",
@@ -1204,7 +1210,10 @@
    "bg": "#E6EEF4",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/8b506dbdf272bd1efe39c41296ce7169@2x.jpg",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "socang",
@@ -4506,7 +4515,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image6.coupangcdn.com/image/affiliate/banner/61d0e4c65f6211c50014e1e3c718ffe4@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/6DBIX4EG_oJ2E74D6LlXE9ISe8xcGsMptqpdfWjLVD7TEdAf5BnaCuyrt8w4495NK_oZffgNFTBa4ysQrbB2cq7XJTwidqH6IeV7rHMrfxy764YxDBzJFNiBPIglospGc56JX-bWHoCvMLUdIH6Ll-78drUQLqdtE9ROV3xTn-SRaVdiQ2wx2mFvdv0tSjsmrHekdB6feFmYoYoTaViVSocDktKoMmWrjEarHib2W6SbJc_BNcSv3JggY_6RUG0xluMx3DGdBP0YJXQssxsD0FuhsCmVY5l1_cEYgP55GWpQ4LsIqC8mXK8Jls1Zn7IjZH0ABNQq74AtxG1zs9co67U4J3GYpqPNINFJKKUFnXtQ92uZD8rBLeXriD8a7asHBpHJ_8Gaj4HEm8xuyHrMx2cDFFhXlEKx5I21KKThDsUEy1KlbIFRjtJLDc5ZhOZGBG40XzfC6JIIITzLpav_XV98X0tKPc8EMcuF6RMOtSpwe6hzOl7fjJ94BkkB-WLMa4q5d3aHIMpjyjl_7g9UnwV8bIidXVntcXzIlEYPDJEI962YIAEV0onACFm0QQbvZiujmdhw",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4515,23 +4524,24 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 1
+   "cpchk": "2026-12-19 22:12",
+   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/61d0e4c65f6211c50014e1e3c718ffe4@2x.jpg"
   },
   {
    "id": "b7",
-   "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 475ml, 1개",
+   "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqlyNtwXY",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=1026872&itemId=21401386495&vendorItemId=3004628144&traceid=V0-153-597548c3a9c0a54a&requestid=20261219221228023262977054&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     15470
+     "2026-12-19",
+     23310
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/7a5417d219910fe84fb3810e22159b47@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/K7Ia44SzMVj5O4YiK6HYGU6DFjs_qSXv1o5-uQPu5VCYbRcqX9wAcnxUDDdL1mzC71b7sDqzxfakJbq18W18zeDs1uM462NOpr_2HnA98eFfyh5xW5OHePIQblLVhPLbYpyfV8KnTrBr9jbKXxpfbtilJWSki6BV_Ia1ubVX0snjeR97Kbgi_vPSffPgztq4DJqD3BNAL5vAHttrg3UtBwmu3uWT3b6Tu4BxZGdngBp-ZD00uidveN3vQd05zSDIuC8LoTEnPFZP_BV-8CGRYCemwgzHH6JvyJuNm7H1QRRVrCKKBoX6F_Y_dbo3flp3G_5jW9f2Mfb9JWAM2jLqs8_cAaf11DkdVhc2MqYOHu2Asi04QzUTzE-U3Lu_D6yAKy0I5rL12lo6Bdn-QvMVDYiD4tjYHo7eJr8QHdv1e6lxVanCE5hB2XGEU2oIbY8PvsDqhCek_YSndcXHfmD-6lMmpho-_3vXoFJ1cKXCofwz_FnRF05N3nTFqiCf8tstfuAIatPEXA2iefDo3PST8AQ1Mo02_oLA-Hu3WBoQakcVhsxzuba5KqbIHA==",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4540,7 +4550,12 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 1
+   "cpchk": "2026-12-19 22:12",
+   "oldurl": "https://link.coupang.com/a/jrqlyNtwXY",
+   "oldname": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 475ml, 1개",
+   "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/7a5417d219910fe84fb3810e22159b47@2x.jpg",
+   "cpid": "1026872",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b8",
@@ -4565,7 +4580,10 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b9",
@@ -4590,7 +4608,10 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b10",
@@ -4626,7 +4647,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/SMRlE6gkoGARgdoQSG-eQ9FoTsOsiG_ZADI7Z-ZM-oMo-3inAsIdLnyEKtprl3IdkY6aDqWHePnpdQEI1YNqG-3OwNvlRwbuaHeOL9YMHWFcVjyyeqblG9i6sZr19ep70WLc_KNJg3XPSOAPWKwCBJdjopf9fVjGClwqY9Cl1IOhlvHX_vTv59hDztBBoYxeTYkfExYhRZ9KTKdjPfXtWMHi9UZmXgIdAzP2V4SqoakcHac4Dw6COKNrtUXFlRc6T45hauUaiNKMvqQN1qjl_Rxx3jTz3btzqX-S5dKLUgfxwvWz1391Av63d2Hn3Bs6bOEjEq1rg8Uzp6sEaF7k5hdJwKNiFKrM9gIsj4ZTPWk0Zzs7tG0inoveAS6FQ7LAe5x1XDuFqBrut2XAe5mCdlZacBopxg2pvrwskAWebhfjj_ClHByMBkvitku6phLfvlebXBM8aKavcXQ2v2DGgxerFe7Io6wGKQwlrOqAHFZ4uQs6f4rODehNjwnXI36JCCtrPhxhG_qY5BL8haHbsK_uNvsfGmaecgQEMkh9CUJUV82ZTVOxXGAVVd_hFiU=",
+   "photo": "https://ads-partners.coupang.com/image1/UiebUJXqsFr6sblQUopTQMCRHJfA0nje0sB2Ata39WMcj0MeifiybDvKRNLMJOendpRIdlppIcZaZ94RA155b-hrb9jkhYQ1XGc8ha5K0pUYnA62IBjrqdg3LcvCABZqQq2Ea34eWYRFQCmAzVDVYW5SDRY56yawHCmpT1riQPNPnEiEeh2e8I76ePa3JdQlGX4ZcWOthcNYATtmIa7beVmJUSqSUqoPs_ii3wAJGuIfcvv1go65AhPmRf1DezkpBR2owH017jBXlvGpAwWJaYVj4ZbaayyYaaoyQIKSw_ahl40J-yhuEB1vPGOPfvsfwCAj9jCUhvkyTSYioAC1jYta6KGIQqKpM6Dt3SG637QN4I6eZnKsuIDp3K8hVUAp9fCQE0_1-FVm0nxC-HdTszAm6KLqivp8ZiJJ8460MXt4XgX89X42mPoph3l_cUR18eYccYoWpS0NX78h4J3SBiWsfon_S-7nxetXoombfum3sCorUyw-32hhinnt4ywEMuUt3fv_1v942r66mxx8ZG6-ChGzpdF8zFtlzXeP4H1l1PTckj3FaQ==",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -4701,11 +4722,12 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b572598b78675dd540ffa0df4d00b86a@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/mmgJal49cocE80XVmuLaGfxb_PjAfuVkvDyTkI3NSgX5YeCUearlhoM4Is900I1qI1fkMQiRuQ2bfudmtn98uoQARubhh6OKAulg0GVMuyY6C1AlYpBNcvjEBSbLfyl7rXN8CyCQgY5Ef5vJrym_NmFjEo_wmtjdoRmngfT-j-06rJIUs1CINNDynZMn_ywAAdnAnmdxRdPaD4wW05pKnWOGUF_kY58H9zuMsP8PKR2Q43MaUg54Dyz31qITAodHoO4M1yvP16ohzV5CXjELZcAkpA51mDCpvrpexXtVq5pg3gA3QeH8SCExfYQh5zLzSNL11oVKF2Q9D-PXNRmO-h38td_zdx841V41bexP3BdnXwzZNALAR4JVNZ7pTumZ1g_gSCwtpzyBmVklc4CQUJgHrBpZ6ziVgHsivxRgfrc9Yw_lW1ZfXweAgt8NvWtFbVSu1uALyOFionYUx_mhnDUjoKLceq7Yra9YV_8UYNdTBEivsjE63RDZ6IPYd_4Gkr3RHQlBskoOj63ulTb_0R4CdqSsyEZMu8cq0-Pfo1ZaJnb01rA1UoVDizYEacQwqtp51SGVZGSg",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-19 19:54"
+   "cpchk": "2026-12-19 19:54",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/b572598b78675dd540ffa0df4d00b86a@2x.jpg"
   },
   {
    "id": "b15",
@@ -4725,11 +4747,12 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/70c93cf50d351489a9a5946f19d4df61@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/HMgFzHktkEELYAaiHPVusVju2VdIPKaIL7u1bIBR2vrpYOJ6GzvnSDm_3QLsoeEiKLMFKM8wZeQUKsqeXZacdrrLdpXO6cpBTOqM-jMCbz12fjXHzAEnzABdkQnF6v9o6K1Mmk5rLkLFAAGlh5QLGxCd77dlU068IaLInyYK7TP7mj4JchfR7-59v1f7tIH-YLf5qEqezB0XAy20X-VmUHCg9znSQCF2mU3w8nQHecXPsriW2nHWcY1CZbghoop8t1NeswO2YTdGWdAW7h767CNK_lRUn1I7FVHuu27P9ltqqPkG-pYvvncieCcrONzvkLlOd1Sd4bE07EWz-P34yR-Os8w519OMHR-IEUdBWPt9qDDFHN9Fxpe8RNxDna9CNbRTfcYl1g_PEOJntMSJT0X4bM2PJPFZoiZ_GUrKH1zNLUDqgk6ewzTQccpLuNZXt6yecp-g3xwVgjS9YWgSwRIsIcLmxizaZKo9Zxpijazf3kmM--ngeG7omOEhLjkM6yTYbnHv7EPsrym9rx6eWrYTu417tPvg992zFdgVh1KP8TzxVem12Hy1TCNA4ofNNeYt_KiWeH_4",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-19 19:54"
+   "cpchk": "2026-12-19 19:54",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/70c93cf50d351489a9a5946f19d4df61@2x.jpg"
   },
   {
    "id": "b16",
@@ -4745,7 +4768,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/6sL2z3s6xqGzIlX96oOGijYoVpV1AdK3yWDtJFUO2OLGfErjklVyAIWVp1AIYBBy3LraDL8QdRRRbpjeU4CIaOgB2vThmasTfXuV2P6dDYbDtk_kDBUJIpLxadcnVAsTZSjbJOcntzZEd4vLLXF7wQa1i0lQai2TUvu5ypCW3ZeNGCYOAJ2uA3k3FBQLKqEPiWARP5SwvnFK_gqBx0Qz6NwreWHE1LzIaG1oyHY5rb0u8iVZs_RjnR8gMql4xCTRzTUIvJGc5o4OQ4eTv-1FDyAjxi9HK0KVL0jhkhC1CajcSGXPbWzj08hmXGiHIZG1aw__PYRG6EHwKzN6TcbcPcJ_qsZNo4dOACAiNaBufMCQp2Gya2ozFTE6EbEtu0qq5DI1jsXNAa-SZX9ppCvSZZxb8cdR2M5UH6fe4qIbnSCp2z8dhcWGBRirzCVybpRTxjQeN7hiBnKd9sQY1m1cCBuM5-UN_cBp7LrpYb7CWGniVm1hqsDT2ZhwgiNffNPZbpfzCXQul7UioT4kY6Dxmpo=",
+   "photo": "https://ads-partners.coupang.com/image1/exEqNBSdQrqTfhKZe0Ncb-7-Xe_YSdUDeGMZy_R01lcxJabR8YXcTpC3VTBhtafbAyP6x66x4QAl8zGVv1Gjy6ps9vQw0HUts5W4PP3fkR3jAD65gsxhz-mWKujKK11XbVR-dpej7ShRy7Mg_CLPeIJaiIio7-rq-nXqZALt-u82gaQWHF2IZLeNQl2jB0zUR7fMmqqcEY1BbgEX10wLZAy0GNhKVp_sRcYi3tJ3S09s9O2STm8DPZfPKClxyDWRSK_vYdvO8qTU9W0dHtfzU1ir5L67_G8FijychnKpruLlbJn2mZKRPbNo0Pg3P4L-ST8A5vWVpP1MbT0x61l8iuNiSdVsVqIqkwV1-l-7El4W1H1-EYfXEmrmQWHsC7RQz5-LCSQUmx2yXF4Emd2Y3hTJW-HXYTaEXiOd5MIWScVyFAjUqtbQ2mB8VKXM2YMXH_zAvoBVDyeYIbzA0pWZ2JCJV8dfjZccid-bSb8f52bDhijhQLXr4tLOydtXmBT1_E_9uCo-PEcaTdxx7r_-0LJL4PqkjNCOV5U0PjmoBLSog1QkqtzUaA==",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -4922,7 +4945,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/BkRhSSxUklabuEnZBg-8AXSGTdslFNwGfxNUBKy0_ZWiHdRRvN-XKZaTSam_vKPFuOoemI3Cy54BX8zTp7rS-hvmRRVUMvUM0Bb5YrGrOwTTuoX3p2JMyq7TvEXpnOLNe1fAitPai28zasyVT-lelhRqIf3LsbeUl8JcqpzhbV1Q4iZJoIjIE7BpgJMhyogmAAjhcm86D2_-gsvTd05kbcj7PB2PLU1Qp682vFjCYDx6Mo_AcZvJzbQZZgUA-3zDR5R51nGKCPQ_lCTUfvXGw8oCJMtRjM2VTYKx3Y2jW6IfehJD1ojFp_F8rYatwoiDbPHvL2w7FrJ3rvFigZ4CJWSiuJCFrRvvZRyxtHZ_APkxB_I__v5TeNKAQ6FqWvc_WMDo_Lu5VkRrBFQNHkkIV5MCevIYzVyM4oGjXsgvu3jSaJehCDqSVterAg32sdUEwCXs82ebJbtWdKHFkQrH9lS3_bUKHqzjUKRdlUsHY_tp9awka_tUXcc-NWI8guc81WHa8Ote1QiPxSfTInCq01X3rKpBo8C5IHSUSODfTZ0u",
+   "photo": "https://ads-partners.coupang.com/image1/M8MbD7o5obB3Zo4RM7qiEJ7MrA0rESDyRANUDa6suaSQquhgOZ8LLvpkNxd5L77h0wlCU0s7b_TqFnYZDdGa1YvJ9HHsAPjR4aHBJQ8ZgYrNX9HWrrxQdKhDXgIwt9OdjSi-hXv_9r-lbDE3aGxfax7MB6RQxocTg__QMBWVOfBPc1ikWC1WU4acexS3HdCayQGsz08Ii_VelGjBDZbXgVSFpOaLltt9Iu7Gk8e93zpjRmHpUqpNUrHgWWicqHR2sK99ifm9HrIgEpNchen2S4YiHeFt5eWTf4sbWEQep7n-ztpgREWi3FCk5H-3i2FT1kRgyMQv9pd9EdM8213m-3ywQ3JKYj9bpd1dK2N7F-iMpleKAkLpkaQgXb0i8zEqa_ncBrcmrhME7OVbqXBxoe6ze8FzleZPCeW0AMPTKEMw3uImqI5wwakDzuiFsTlHiI973DoFzr1dlBKfBOYTm5FcOszse50NLkCxosyvo0GtG0i-8dZKpaUiYHaTY3YNVYGwnmv7uqPCFxCO_WPQ6TD55FWPEITIAOfljQfteCfQzQtNff4Mp3pzOg7_ul7H90XrQCyyLp3PU9YdrxWs",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -7225,7 +7248,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/deb7aaf08b2196ae486dd7b57d11f08b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/W6db-urBdS3TDluHW7bOOTcSKMrgERkCCiR1ZqfQ3xIb3snYAoslSOky22dMoYnZMsqUSTiRP_5mjXXGI7J00288gmtoeZnqhQaHeACLWDQXyqrKfxDYGPl1defdwfNeAcJMd3Kq2VeUl8s1LcfIdzajOemA0XJ-GKA2vBBsYz8ltxUh3Equ7hRiY24vrMDAqZo2OseCir6hkbqPsYYknz0hoPGk-WrXKBiiCc89wnrdO9u3n5FZtYLMxmlS75trcyxK85p1s1_8Ij2eUrCsJTBUa9q_7_Cjd--swQ9UFWBxm1pkcqUfnBOogBnBBE9rNMe_H6G8bGkLPTF3dG86mzLPNPNx14WpiVGdvvVG706e4GN7HPk3qKPd7aHVA2jf_VG_CsSqFkBI9_i9lCbWA3Yi7QgWRoISqSHJYPvzSJdqh2huSqDv-sbM2Il77dVyjyNiHA-MiWEknj-ZYW3-XsXMhSFqc8iSiywknbv2MBAmTgTEHN_85kaKUp5aIX_WTw9nKbBhGfY_VPABnDdjz8vkpRtpP5ezobNcuCY2gQwOu84hjkzSeVQYCbA9pmAOFQ==",
    "real": 1,
    "rv": 427622,
    "top": {
@@ -7233,7 +7256,7 @@
     "r": 4,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/deb7aaf08b2196ae486dd7b57d11f08b@2x.jpg"
   },
   {
    "id": "rT5",
@@ -8598,17 +8621,27 @@
   },
   {
    "id": "baeksan",
-   "name": "백산수 유라벨, 500ml, 40개",
+   "name": "백산수 유라벨",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jsU7QvOBae",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=4876313878&itemId=20069307104&vendorItemId=86470201374&traceid=V0-153-cdb04ffccb5ff56c&requestid=20261219221231629108650952&token=31850C%7CMIXED&pt=0&slot=9",
+   "hist": [
+    [
+     "2026-12-19",
+     22440
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/rC3FlI31QIsrEKl_rOhbVp3IqRG3R2lirM8fMBQe583dPon-SXXMWsW3NGAu3WCu-2B9q4QhM8fJ2XRLyyCatEWp9K0BlIXuub37Eqy6BcgqV8rGoOX5G9GdNsObOdb-4Q4Swssf8skRst3V6D9T8JymY_nteWtIoDNcl5Cg4y9ERcXKajEis3An9KOJPY2HQx8MUnzgQXs6C_3SejDCIc1V1M2LUFm2CaLyJtxkNQotXs5lHJQJMOQIYvaw5cxDIYLIGkJqNt1srQ9T8QtFhuDmRDr5TRe_BudWv_mpLlxlANCmg2ANWD26L_TeusyzWlwREOb6IOfnmQU3WBNuAbzTIq1WTaZiQvZZ9Ay9hlIkx3dbEZXq677Ex2ONd2xm3Q9Jv0VnthNquBGvHHs3TWntC_uxYjEwaZW59iIXPqeOHt7pHDuD7jWV4wbeSF3oI-nG6M7jzBBK7MfhztwP-vjTbmNe8TzjyCaGvU_tB-JziwhHs7-7lOxYj_gsrDMV8WGPF4ZFcOGfKb0RMcPcFTMzH60_M2Hru3WF7cvuhumD7ujoFJgruKI3wHdvghz8XIGNZv7CKG9boJ0_KLGfVRlj19sWE-PzjsG8eTgah3RJgbXJtE1lHA==",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-19 22:12",
+   "oldurl": "https://link.coupang.com/a/jsU7QvOBae",
+   "oldname": "백산수 유라벨, 500ml, 40개",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
+   "cpid": "4876313878",
+   "real": 1,
+   "relinked": "2026-12-19"
   },
   {
    "id": "estrasun",
@@ -9192,7 +9225,10 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓설치",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "bidet2",
@@ -9206,7 +9242,10 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/6ce394c7ed4b9ff6d6bff79de0c73a1c@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "bidet2s",
@@ -9225,7 +9264,10 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/b59ac3edd31d604e1ccbdfef031bf05f@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 22:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "dryrack",
@@ -9807,10 +9849,11 @@
    "hist": [],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/krKSG1qp9wgcs7SUkuXcVy3vecdkJgiwPy-17O9yR0acMzO42YO-Xvxg-Kvh79VHglx6ZPphSBNPx_LLOm5LDLWD327E7CG8pFsl8wcLYdxjdQaNYu9hZ3CQXaVUJDOFRzgGsMrqeQQphN1_mALEANfJfhj344u8nE356jCqo6qrHl0kBTg6Q6o8s4Ec1KUNDYyYbtO9YgU355ylQuLyVqClV_c-twcUN29RPwiuxKPIqir1Uud0Hw4VNZuHY1OnzlnbNVM5DJeM7AVN2gE7pnkKmzEaCiEzioq2zdk2j1rHWvntxBaH9mmIFxJKBpU2U23u997L_MxNrO0Ry4UDVKHmqkbLl4FdbOv1d1CfRSv6mUxio5HX2-NcoDC1i0mj3mO3cwHZy0HhzAZUBJnEYc0zmJPkY0mDHgjp-axWTSLN7TE7BN5ZBz4BxAtcpuEVSvrHoE2n7wpybrYc_yB_xd2zBo0_1yBbeaXH623MUUDJ-f37L1ISgcEcPPuxF7645bdcSUfsg2BsJsycg4qfdSEc4LHS1RQslwqTKc7e_W40",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-19 22:12",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg"
   },
   {
    "id": "dececcopure1lx2",
