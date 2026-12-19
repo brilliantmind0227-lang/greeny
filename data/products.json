@@ -1375,7 +1375,10 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 00:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecoverbath",
@@ -1391,13 +1394,15 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/7iyOWmqmd5ohzSt17naoWujE5_SripIhyvOtVLjFkMxATXmy-iNrlHjXVIb_PM8OIbfJEi29OaI0kaYJnlsbLmWToIWIg2oDmA6lJyuzgKcG4ey_8K7OTuBdQ1G3VcXEgcKxWQmCOGwVqKE8-LJvVG7OwQDFwwPfQoRXhP4TkaQGYNHE0tI-v6McQTeX0gukztIQVVrRIsuEyb_orji1cSl0lZ34IorhKX85sfCJHAsc6Tvryk7floiVP2DsG_jvKKG-Bwb9eJD0LoNI9FgRU7p1HHrvssIv5KRzJTIoKQJcX8UKA_lgoXV47c4gxnYRj-95LPUL3aIdppLMaxLP0FMdp-vmsOgxisoT9B1eapCdAPBvw6_YnZOa-zhUOrNDtUCccytHNUNS8lExFQoLkR4XJGMl1j1NIBXNE4IYnwjeuzrPu-901tJm-spZF4NWOTMwh3E9fv7oWm9xNU7nYRaKpOJatBAf9wrP4R_9Q4Bug9Vcjlh-OsAfeeLCJqurBGAHVmdUj8knhdLm3iCjb1LzRKhib0-AyrSnLpo8FhMBrZ5bORPEpetS5TWiy4sIXvcXsW3y",
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
    "ship": "판매자배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpid": "1235361471"
+   "cpid": "1235361471",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/fc5c72ec947f6d560c0c189d51013f9c@2x.jpg",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecoverrinse",
@@ -1672,7 +1677,7 @@
    ],
    "ico": "🧽",
    "bg": "#ECE8F2",
-   "photo": "https://ads-partners.coupang.com/image1/ccl6OE43zlrCh311cay3TApdEIbKWwKQApTF3xn5YJvM28tw2cRQm6UViKL19ks3_xZH2KTkuY4zCNNTwi58coVuI4KtKNWXF4rGeMc0AVWyoltfPwjfhaejd7Y5AP-BEGDRdMDG-nrIN9HJ7Oos3ODKe0QrLvbd87jzIEmgug6NR7IuyXTsnn9z-3sPknMO8w_pLVCg8qzsw7hediUNByKt5orx74SRiFJfG45Bigq8fBhgNQ11hHkagyWqKUhcWTK3j2p6hu_D2joeUZqt0sMRa6UxBe_HIvi1kJeaDuolP6wvNqkTgAAhGwVRORnWFw557uKqRJrPHRo3QEx86WK3Q8-3huHoMDW2SouSW80wpiZmS140lpMNW7b_ZI6huOqchYc3J77IhfD__jEe0No7j34tYT_GVq0QGOu8y0VrDQWDNaBmNY9661wH7uXtBsNCuxc5k7W5WPmhvttiPA10rRFXSRC1Yj9ekPbuWWZRZC5UjkHaApBCi0LY5_AUjh6Z1W-MIK3P4S-Rkoq9hMJz2m8TRAB00pUglu5dO5JYBq_yPDBy7rit4YiwTq4NAvLSi-Phz87YE8ljYH1Zomp4",
+   "photo": "https://ads-partners.coupang.com/image1/S0FDDyoljFvFev0AS-AMQ4g3QBq216FXvWggaO6t5evB7BDitRwNFRiRY1CIMb8T9vA-XN489wz96N56t_UQw0F3xZx417Po19l-yjz5kwa_TRvuq3TudUU0PeiuzDVdWq_4MUvHQLwziiEPHwhlsGXsV9l84PDFYaRy-SdLybDTgvY0muR8ruL6WyAsab99oTJJcKUVEXCJwqnm7x2vXz4_4A0spvCRUhmQJ5acSEiksjSfXxejzIkS0B4uTzjJObd9ChWIKZiBEp0YjTAuOEna4E7gyTBXtbAVi8_g1VbWGYxFxXR8cM2r2U6MxItoxMVHzL4gmGWFXrwsIaa6OqFc9AFE9AkoygbupibUT4jNMZ9Nmlsc5QH3Y9a6CoDgIIayYx0LfzGJL8ZSMZSD0xn0xF_4mQ82NJbT6634zKkfGQqdatKIOYmSvKyV6WMJrP8VtuhILfDJkh0la-CWjg_rmosZ65teoEEneca8eWwLsjelm2I4kv2BXLpjI6BslDsWx2aKLEkVydR5TERuR3Hcpysk0bsgfZDolotZ2VT392Rf96N3v8bYbQ7kyCsvXiixvD6DCpxf3_K14lKtvtzCLES9A1JtEliYriOT_nMYvaIqmiSF8Z89hoE=",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -1810,7 +1815,10 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 00:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "kishdish",
@@ -2572,12 +2580,14 @@
    ],
    "ico": "🚽",
    "bg": "#E4EEF2",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/b1e356322938fe5c829f5d497d4e9f5f@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/tE1PUDfZyXnQcRJatCh7w2eDRsznJA5gvbGXVdomAX_rQGzLZd6vTqud5OBfAa0se4Thn9i7j1t2RLeyHnBD52vUZmzNoPmyjDyHp7GHowByKfC9cOZlbSXjsWvp-JwaC9TZjsdjTHrN57u_oR1miOiJfSgsGBTLm9d4Jq_3IFi60wWhorfxhnHlh6bVr1czODUVni9OpTLT6vJ6PfeJYTfR_syjMblXNlewYZygWmuDmmyYvyvu1xohveF0HzITHygupE3WEd-065oWze3Myj2KmmJmv0Pbgq9oa9kG8WY47DkCo7W2XNlEYv8KpEmdQlX7TJJWiwtNrGXlid7N1VHcAYrjuDm0IrsUkJwm31zVGtzUWoqzqiNk--tJkDvh4IDaBlw7gA1Z-wq0PzbWXnymBsHTKICYg6qXOPZTG2skR898pQYpEW7NXIJ89soH6vcFmZujjTl9CSaJjh8sY2AbzTBbViACnM8g-rNSkFIZwleCy33wX286Np5CS1Z66Ahmut9pM_Ug6P8Mj24Bb-17NDsY-VJcEnzWWjFeQMxHhwLwgQ==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpid": "7800386291"
+   "cpid": "7800386291",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/b1e356322938fe5c829f5d497d4e9f5f@2x.jpg",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecodoobath1",
@@ -2622,7 +2632,10 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 00:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecodoorefill1",
@@ -2638,11 +2651,12 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/Xlc-EedF33TKMRVSXm9-ZXtmAtxhv7De4c7qNV3ifduFsCZDGenRfzNm-I_x3ZfAs-IXSqU5hsJD5L2I__szoytv-kmyQvW8CiMSJIgolrUbrglZnWt47KSx6bl_jmCmnkMz9dKNuX0gUlYbkQHc9rq2OHalF_cn6UjgFGfqD75X1RThYTKCsNQ1hPcVlM08iurJvtZVemKZXWlLU4Bq0qJRRDUpXvWq9lxoCXmxZElABY-LSNYUXhQNjYgN9s0zEDCBsKqPgynSWHA9otxkyJhFHnKhMSFBhHgw4OoS8gjHnumoN8gVyxoRiV6ipFLJ1NI9sMts44q8ESHlQuCQhim51uwqcoXi3LpJhKota9eC2DWpr3N-aXQ1o55Ao4UVAkqSq7VTE0YxVaD2LHasdCuN_NwaVsJFwXMPWyFXMCupKTsiTPwgdWhm9CRGARcUWTyxdg6ExZWdRbHM9C9yEqyt6E10PuxmLRlI6sKhABTFNk--gBHTMXaqgVxwQ7zIajDuxpKbsRpt2-YY2hc6cYlXoGhIEA8yJt3e1oqyOop4yHJCx6kkgA==",
+   "photo": "https://ads-partners.coupang.com/image1/O3NEdPxIXr5C1LuJOz0RBTJFnKs1sOS-Rg_BQ9lGFZPLrxt9RolOi8f6NQaJ8Vb9Gkl3JFZKhxxDl2TakhdEoADOVHezyWe1DngthdwHVVP5qN9Ai74C7ofcnZtkQanl7wD7VucCODKlqXrLMnNuJnEC34qN4SrZ0IvHevkrjx-0qHEKz7HBqIIuTFqDXjc24Oeo773_J6w8YF-PSOnnQ6u3e5c7RwUwdwHAdQRfFyWq3VcWVj51MCLCjDTsGzVmHbaNbuAdOyrTApDvtr6gbAf5FoViaN6vWLbKH0RtCeIedHuE1jyW4PFA0fJ27Qv-8_gFY9EC5h4K6FVw9wtEdEM-q5vQk7nuTUsZlFPOG-m56YUCrwv0W7VeKMUi52DsPkuGoGFF3uAwhpkWM4CX5MLcZhJ299C2Go_bEkE1Q3vF2hi5rRTIai3vd42Bjl0qDUMkhg1Y3UbCHVLc1FDPEW8kwfYurH8dSVeWvABqtIFBMYTr7feSG4icaTuRnkYRI_fDaIIPVrFyyVvrrJN94VfNSIvsYBXbwc5qaVA0-EhPLFiSN0zn",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
-   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg"
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/e000649097d0470d624fafe30a2e21fc@2x.jpg",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecodoorefill12",
@@ -2658,14 +2672,15 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/c1eYcfCHSgFLEVlic-GyYjfaIrf63jF5BiLxhKO-MS4lBqkphSHeJPC85t4lkZRTFcULl2sxaeLLvjLV1lxALb9s3IA190i8oP2RNqQGOJccodD_qiEGrQ7mdLJ72E443Grvl96aTkHpR_02PNunFmJF1y7oYARMV_cgyVC8uJ0V7fQ1fNEA1HdGUkFpi2GX5ybf5y-U3rRHtjbL2KOfUXO8fut-EB_QHYYNjcPGxDuO1Wca5K9e-9jA6I6wZz-abkvZmv6_Yr7wZEE9FzF3pU1N7MtrqdgNhOIJEjtOs7yUJ5WQ6aFOY7lgc08cQNWqOk0KN4BSmcFxd7VH2iBE7PU_7XyGDiIJ450b8VMgid5NjqRpddxVNwGvTaYQ_FnFO387F_SlKQ7sZyPpLMBJEVLsZPDpodUMGJR02ulNPqNi-sKxuUAD3E5KJZrQ1X7a-JfgqbnXKijEa0X8wQG6fZyDy0kPJZXtS20XofvBCx-vmhN9hL-Rtn7z79bK8t3brK4WAEfvgLghnwNLEes6iNZd7Ao=",
+   "photo": "https://ads-partners.coupang.com/image1/4ckgYRY3yPHUYSyw4RuRabWpD3rsVmov6_XArWojg5jVIocRydzuMOebUhfKQvAZ2ybcNGH3ZskxYnCN5Iezdw6q91DoTt4GYg6ZJlc_gunszDBohO8h_BC2ygs0CN2Hhnp07QnNTdO1hAW4q0en8-0XAkC8G8WcfAmLLFlsbSWZ2y4Z6yueGizLil9dRPOMew3PGJ77p_TeMAmrJ-2_jwfuOuFE3uOlTtmY03ZtFlTuuu3XYT29wadd6cNmeFYER-fMwr-zFyevYHjkhc8iP1rBjAwbWSVdzVsQwpRWABQQZ3U_fKE_ewlxIWy9W1u5SfFEFUCLAFipX2Lb7rgiud4GGdNZakQsxSsqYwAIwnxcfPixnwGjKtd1WvnsUXW2OXTu0Y_GPPCE5nTINTzi3xdrthThAScplS46xr9zZRKLlfJk47tCcIVC0EESF_4oywPP-OZZBOksXX8COmxbFJL02oF-Fnn2uTV2U9eVKxMPqpQhF1fqdvRTgdKxiHnCC-DvBgI683kCtq2Gk6xbGa0K66ZwXF2K-MTxY5izy8b1fl_qg6XFT3q84LKo0wgvy26ETQkE",
    "real": 1,
    "pick": 1,
    "oldurl": "https://link.coupang.com/a/jrkS94JJxA",
    "oldname": "에코두 욕실 청소세제 무향 리필 1L 12개",
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/42b695f521926068e52ac297680eafa2@2x.jpg",
    "cpid": "8202092412",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecodoorefill2",
@@ -2681,11 +2696,12 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/-P7Bw1UuYLC_Jnf8-Nu1VFxXDCP2iEn24O4c4IVR3crJ7W306gV57qa2tJqmTOzO8t_xah7_uZN19DSNKGQgfo7C6nTreWtKYjvkAV45noikjiNyhJ9_uYXdqxfmIAMgGL1gWYBJuzlYXnze5ObiDpp68rnsbNBdvWjNoimJQRP_v1mKUlUr6Jh0gvZyqDEDT-WBdV7QjHq46vr6ygCKsLoZ_d8MyFnCYmSqtPpODKABvdvq8SbOUfJ1xBa4C7Nl0dtK2wrJADv8p1SyaBAdQkRjdVTrSDV-ASZVZGsAoIHKEcdgmuHt0CLtgUfhwN6e5HciHtsA0Dd6AatU2KMuApVdrNpOknnuipemiZ4MjXXvBTchXLTd4LEx6ZgC0ZTKbBgdT2A4oJcnfSgGQDqwVZZQzSwD389KB8dI5FK18A6H1tT-HE_oo3EiV2ML4dSqkKV9_8II-OW7IAbN_3xQC0vK4yRepSE6UsEJtmlVt9pIya7C3nChoHoTAxW_8lFri9tZ9L5hlqfzUepskzrrzoETn_uht9nWzRSzVphHtr5e38yDfnJk8Z27og==",
+   "photo": "https://ads-partners.coupang.com/image1/kql_CuZvKK8AJz0mksVzBJ0VafYMqCbmgJRvDzwJuyyJLsscK_VnpuaA_oAnlixktor8XRbHjPk-H6es55lp8zKYJCpGlmg_fo7Kmb9myFzpe2dPFeI3EUXUBQ9tndTcb5ONPpvL3-YXvw1PjIkafXEkARcMdJV2syG9N9Iv2erjiFYl-ET1n_kyIdTwRVAnjRd3AsFoubCgsSo6nX5zfgeZHGulq7TQkVat6AiekELrTMOMRzrXdhViD7WUSNAQTJdsm-JBkeoo0vNtEQM00A5rH2MMdu0K5O9fp2HEqb-5AfFzYqo-dpyX8VMku_zrgWZmFRu8EW3pJQQpyJfZ7NTWUwMB-v003tz044lGlwPyBwgkxcGK2wLqHpmrYVhLEO8ZY08VCl73Pn0F0UAWORvAla_GUsCFl3m5BBBYQl462y4O5plAI4Mn3nsM5pv9UXwtcbXcfvf4RoiRA8O9HhAFO6GHHNRJMFZDKsWc-SC7ul8pDScOjktWqRPAJVAZTlEZjVh5ks4mEdMOVPjI5HL82xM7RUZ6raYdUSen2E2TfmBdG2J0btv7ZA==",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
-   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg"
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecodootoilet1",
@@ -2701,12 +2717,13 @@
    ],
    "ico": "🚽",
    "bg": "#E4EEF2",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/z-UZrptxFSz5RX6zzxHon2NE2xkmZxGlPHLE0Ahu5iYLiruGLNggXYvsg1s6WOxVoJlls50J7mS9DWIIFlKt_ZRU3mfXchtiVkyGZbGTF3_H9VVAWGktrgRcGU_GNPrGQvjdodWQEeoP9_7c57K_BoCpIxDCp6_zulWcq7XQMQnyadItpdo1Mif_wz7OtS7BU3XtXANMQgnvcTqsv0QazeGTkWHQlgayqhT4aThC-G9w4Rfex8H68-nGAqHxmAKzkiIgRV2xdaypYcwSrZnYW4bjk7BfC34ayVYmh1xHSdi16zstud72R_y-J_AzlXIFd4ME9mpPABlLpnAkjBAKveEJBN5fWrvgaenc2srQAg1xKRg1v4TqMIr-mOnrfrWovPDngRZF9CY4ltM7x55MmLhT1ZjqJcB8SNfTqUGCPp5QteR4q9UI-uGWSeYTOjlAosgodi4Bv0u21sHK5c2X8eoAMIqt_ZxKwvIQxVOrooSq2XZ7U3Y1pZP7lBGziuJ2EQy8U1sVC0agph17Rl-LsJxNEdNOVOkAy1o=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg",
+   "cpchk": "2026-12-20 00:53"
   },
   {
    "id": "ecoblanc",
@@ -2998,11 +3015,11 @@
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/c02rScMgtIZJp2_Dc0yFO7LsoGy64HzreDz3Qk3ZPwTB6wo5IlndYcjNtApWIr_auqKuCEtXl88nRFVnE4r2WM4W718swuf7UsB1wPV3_NDGiubc0FwmCpbHDI22KetrOvowDj3pkckUSWaWlwCRxMAyXbGqY4O44xybajVB0tP-4_pzbPyioL0Bn3q7EDbUnvUM_Xus1SEtIE08UDbTyaMEeB9TOnolAEGwpF0myoL6-4OKgl6XyE7QslZapeB0bHUEBEqvJura-OYGq3xUJpXuvtxndBUuh42cjbXkDAJ8Y72noR3q1jhY5ViGXHsnogzgRiH7XOj1y7q6mVh2aWji6cl9Hy8bYt8Zge0ZzrNcRIjdjUzWMDxB5fW19CLn6UVBKfpS2Xwk8w--Icm-00IVY1Wgb1IstX-zhW5reCdUIhr0xASMhVyjOlBCTqEEq5xAU27XSEtS-Vtq6RnB2PSJtKKynkHnF1cJm8OZZFu30KTgXsjlboHXBMcnhl8l0LcC9zSlgyPQBykb1RpFdHVdiSymB8F1L6j_Nc0y3Km1R6JHRGhuUg==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg"
   },
   {
    "id": "x28",
@@ -3273,10 +3290,11 @@
    "ico": "🫧",
    "bg": "#EAF0F7",
    "real": 1,
-   "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/16b6f6a07095ce1439e46a4b491e6653@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/yer_jjamC-4pu-7syTfFrwMcsbKyvP1WCyWF5musiy3qXKmY5GZSoI1bUfib5qoR5pHvPAJFYev5ZtyCZVIiVfiM9zT0gyk7SVGDOXUr8JnP_tDSrtgDM1uJqBs1jHsGIRaOGBbnsGxwFO5exrMG7MkSQsvz0QT1hiC7UbQcn7bZfffNKk_IpX-XCHlUsXxDVsd0bkjoyfJM3y4MmMpsCBNC5Pal7TmimyduofdxK437BSbmjGjdLMmEFuFBJlW8FWiIS7jErbtT8_3lGWNNQxyhYncqu3mEKK2U8gcMTXFwWeS6Xs-23fMrsi4pnnY9FxKDVo6d4WOTzSlR_qvZr7dZnLNAGz4vSA9ZyknyMA0pUG081TxXzrRsxGdsqquliZXR030l6wq03UolUUml7LOLskN3mMjXlJ-t5FVtTnTAPCK-IQ_CDUSWpvJPOT2zaoC6NAZqc5pxRaiJm2fOLK_lNsknPyEXKaMk96CKuBfz18nx7SLR5L8i-_cQmolx5nSogKeK5OvWyYVevqtkSRGvNz_sF3k7EP-Vf1YHiF4B",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/16b6f6a07095ce1439e46a4b491e6653@2x.jpg"
   },
   {
    "id": "x47",
@@ -3374,10 +3392,11 @@
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/70b7f2227e27efbd92204381ce87d647@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/9Fxh1XO8lEC5BLUq9BuXwX5cKaUT_WQIHSvf4Lv9TeG5ep6MC7I__WHsBIEkcs1065HI-4BzR-jCj_k6ZC4sOouOMqbsF1XChFUX_ZDH-ABxXGFieiYbVyt1Pqeoz45Pa1MB69k5FWAMp118gFCqs2ZQAn8ZPuHaGWnmdJBYVdOWaLH_THbKpzjYuOpKRF7u9LFjxvLoHdtD4ixIzyY1IBCHa5EnLESgFqHgctGYaX8SRPER3bfRAmllAItUXAUzDSzX3O_q2ng2D6YEpjpzHxT4IrsOgXaSToHFCsfARMs6R3PCQhBkrnGlvnJzkddMCQFt2kfqgIMKHk8Asrb5b64MtimP3lxg1qgVPCYpLu4rdKvZSGkA9-IBE6mSr24HpXOIWB7SU1Db1euX23y0IFrpA9xG-5cVF5IpvGNAQvd3UMRFhnEG9Xz9Ubjml2q10lHZQB3OOXXHdMLWZH0gHR7AyURaHheII1C777fjGvFVfpTvneiSV7tW1lQd2IWObtGO46OkVKCqJ92ZBL7uqfdc5qgnbizoWIPrPqY=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/70b7f2227e27efbd92204381ce87d647@2x.jpg"
   },
   {
    "id": "x53",
@@ -3394,10 +3413,11 @@
    "ico": "🧴",
    "bg": "#F1EEE6",
    "real": 1,
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/e442a2e24cfc023acdbba6847f566224@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/hCRUDp6Mdtt89XZHhHJ4_hpgn6LcBymEilgEKTDiFvo4_BfAl79UOnbjZW2yOKovWgzutx4i7sYv1XBdXsvGRhsqyab7YMPRhZUmjviBOOWFckziAxaiPMPUhTh1F-nOQpFOKNaLLjyWJRzmS5VfA0Zm-v-5o3ILVh79IIDicP7f4fxDQ0f3CZ8EMLvzZJzPxMhpf99SIPEsQnnEfj3diK38q4zvxQ6rnegmBOZyqqUuJtT3c84Be-VxONWdLjg5yeGkpBknNSZWX0sO86bpbJByiGH2MxYyg4I4FXoULGSEehlCcUL2oPcVtJ-9dyHx2ehAG-nFBa_yzgzB2-0IIYtGHNJNmH9oYB9kKWs7sH2xiyqqwIHUPsGAtpzOVGXT2Wx8tOMI9ABELnX3qsBidgdfHJ-synrvOtlUr28hKJQ0J5niZWRyZbOSX9wauBLtOgbxu0RWT2PMvYgxRm_nPr3WEBTuADHHqaaur-RKd-IaLs2vf6bHr8MgLg6rBCbRnpdi1oBdt7z_7owf2kgZN-ikLZJDcANqEqnxKBpoyJk=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/e442a2e24cfc023acdbba6847f566224@2x.jpg"
   },
   {
    "id": "x56",
@@ -9615,24 +9635,29 @@
   },
   {
    "id": "ecoverdw1",
-   "name": "에코버 올인원 식기세척기 세제 타블렛 440g 1개",
+   "name": "에코버 올인원 식기세척기세제 타블렛 68p",
    "cat": "주방",
    "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
-   "url": "https://link.coupang.com/a/jveKkA4mnk",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=229562606&itemId=20942682226&vendorItemId=91421745490&traceid=V0-153-5f827022609a04cd&requestid=20261220005358267179182546&token=31850C%7CMIXED&pt=0&slot=8",
    "hist": [
     [
-     "2026-12-15",
-     11550
+     "2026-12-20",
+     39900
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/b47eb5f7431dc8b12eb5f9fba1a25097@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/Z8ImyrLz_NeMTaPxZ_dNKF0VCT8J2Jd3roVzTHIPvY7k7t-Xl6XzjrK29nKA7o56Hr0OdQ1z26AjzHaVVp3Z2WniS0nPCV_JAQ80PvzeJWxeqM2y09E-paWPlTP-6pRSN1mi3znOQJ2SlOTvJimBhKDHyyX_pJ6nVSQDbcci0Uxu48RMwnaVhlfiOsQZrQJm4z9TtCQ5V3UV1jPenL4q91kQzHcuOcBD0ghbo0yMbUDAu_Pz6_Ov1JQ1O909b_XPzsmTHZC5mxhxQ1aMAU05R6jw18gl4iaIAeTJ8P4EJ-ih8AtXwD89Gpl7vn-3kihyJ6xLgJRPPKRix4hNGRHlXbGh8BlHCSGgWkONKgV2a_aba3Wmy56ajGUoZQCLVPIc91jvBrh1GQj-iPs47qGu20GP3m_bXJ3zCi7eJZzd-8NTu_rrHlBI9hxTVg7LlmYbmK1BgBjkIu3vKGbS9c5pX6XTv_BDPziRGGKephiEYrbPBI0U377DVG39qRQ0hF78-wEll1U6zqhQUjADycr8hi0_RSKj-mK4deS7JLfYw2PCW0zoCutM3lHMrelOcBEwhz-J7pi4h3KG7D6vocd90EXtwmW1Nyz8VOt56KQehgsLe05C4FiXh5TRUXEe",
    "added": "2026-12-15",
    "real": 1,
    "src": "https://ecover.com/en/int/our-mission",
    "pick": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 00:53",
+   "oldurl": "https://link.coupang.com/a/jveKkA4mnk",
+   "oldname": "에코버 올인원 식기세척기 세제 타블렛 440g 1개",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/b47eb5f7431dc8b12eb5f9fba1a25097@2x.jpg",
+   "cpid": "229562606",
+   "relinked": "2026-12-20"
   },
   {
    "id": "ecoverdw2",
@@ -9653,7 +9678,10 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
    "added": "2026-12-15",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 00:53",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecoversoft",
@@ -9673,19 +9701,29 @@
   },
   {
    "id": "ecoverapc",
-   "name": "에코버 다목적 세정제 레몬그라스 앤 오렌지 500ml",
+   "name": "에코버 다목적 세정제 레몬그라스 앤 오렌지",
    "cat": "생활",
    "eco": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "src": "https://ecover.com/en/int/our-mission",
    "pick": 1,
-   "url": "https://link.coupang.com/a/jveN44Pulo",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8461527380&itemId=24478429148&vendorItemId=93597233326&traceid=V0-153-3dca448bb1fbe7ef&requestid=20261220005354602179181446&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     13410
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/ccf24d0d90ddc3361c642bd6db858e0a@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/VbywaQE1qwO2thpnVTOMVpcJACNFHeku3X8nMGO9BccU-uQBBbM7gm4FDKhtkQrkcEU7dDlFxk0az5e34KH7mAR0JTSGZc49Fk4iCHd8XpjVOTFRd8SvokOJ2I7u1WcnzTYmo6uWW6vAqW8IbX-jtbw-OfeHVbtueCtwKymxIyzrCBh3K7L3NX8RjIWU9_AJ5Xeg2cEFsfOsJwUuoI8-U_tt6auTDLNooQ8FEOMCwlrXKkoSkFlcjmh_Pvz69bVp00YKgrBl5StaY-RExSrTB8g1MJ0JS3tOjEafrYMxLzC-UYv3NyHvdH7mxpWIM2XF-a1s8N3KKmDgbGDtYul0Rkw2vbrmM0PIdeZ9n5JupJ8bTUBJopDsV6xKtPfBr0xF5-YTn5uuZmw4UXaZaBneMzqtoLWopbLwB5N2P5c5T2aF1O3ipr-cpuXPn70NxQVQSxTy7FvnSCaMtqiEnYrqjXfmAC0Pj9wmJAAibGw1cQydhYVYg0XiwMkn4QNCRxLR15P31s8-GYhcS_UHYz293zw4WG0sjbNBdCfJGWSBxt_-0GSlHTtWkvdC0bcILwYb7Hnz",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 00:53",
+   "oldurl": "https://link.coupang.com/a/jveN44Pulo",
+   "oldname": "에코버 다목적 세정제 레몬그라스 앤 오렌지 500ml",
+   "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/ccf24d0d90ddc3361c642bd6db858e0a@2x.jpg",
+   "cpid": "8461527380",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "macpopstar",
