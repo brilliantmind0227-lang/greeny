@@ -22,7 +22,8 @@
    "bg": "#E7F3E1",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/b29c9df5634bb59f2e73275c586e182c@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "dishbar",
@@ -117,7 +118,8 @@
    "real": 1,
    "ship": "로켓배송",
    "oldurl": "https://link.coupang.com/a/jqie9UclR6",
-   "wow": 37300
+   "wow": 37300,
+   "cpmiss": 1
   },
   {
    "id": "tissue",
@@ -135,7 +137,8 @@
    "bg": "#F1EEF8",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d765399eecee97b31c758a053695ad70@2x.jpg",
    "pick": 1,
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "tissue2",
@@ -178,7 +181,8 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://www.vastlykorea.com",
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "tissue4",
@@ -197,7 +201,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/6b32cc2cca986132ad73d25922feacdd@2x.jpg",
    "pick": 1,
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "shampoo",
@@ -241,7 +246,8 @@
    "pick": 1,
    "pw": "유기농 인증을 받은 바나나예요",
    "real": true,
-   "ship": "로켓프레시"
+   "ship": "로켓프레시",
+   "cpmiss": 1
   },
   {
    "id": "pasta",
@@ -662,7 +668,8 @@
    ],
    "ico": "🎄",
    "bg": "#E9F0EA",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/0da196aa3957c6d77c032aa782a0d97d@2x.jpg"
+   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/0da196aa3957c6d77c032aa782a0d97d@2x.jpg",
+   "cpmiss": 1
   },
   {
    "id": "xcard2",
@@ -1034,7 +1041,8 @@
    ],
    "ico": "🎄",
    "bg": "#E9F0EA",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/6458115384e640aead89c434ea380012@2x.jpg"
+   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/6458115384e640aead89c434ea380012@2x.jpg",
+   "cpmiss": 1
   },
   {
    "id": "sugarstraw",
@@ -1053,7 +1061,8 @@
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/974950935d4c39c8bf3de63d8292e442@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "사탕수수 원료로 만든 빨대예요"
+   "pw": "사탕수수 원료로 만든 빨대예요",
+   "cpmiss": 1
   },
   {
    "id": "ecobag",
@@ -1071,7 +1080,8 @@
    "bg": "#EFE9DD",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg",
    "real": true,
-   "ship": "판매자로켓"
+   "ship": "판매자로켓",
+   "cpmiss": 1
   },
   {
    "id": "shampoo2",
@@ -1089,7 +1099,8 @@
    "bg": "#E6EEF2",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/b96269a75b94476c52ce75be828bf27d@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "plabag",
@@ -1109,7 +1120,8 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "pw": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요"
+   "pw": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요",
+   "cpmiss": 1
   },
   {
    "id": "gladwrap",
@@ -1154,7 +1166,8 @@
    "src": "https://www.costco.co.kr/HomeKitchen/p/654932",
    "cert": [
     "환경부 환경표지"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "calcium",
@@ -1190,7 +1203,8 @@
    "ico": "🫧",
    "bg": "#E6EEF4",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/8b506dbdf272bd1efe39c41296ce7169@2x.jpg",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "socang",
@@ -1209,7 +1223,8 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/cd7604a5eac2b4b4c5a0ad3d61c958c3@2x.jpg",
    "pick": 1,
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "hellogreen",
@@ -1228,7 +1243,8 @@
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/33a27484cf9af87c434a112cfdfb7b16@2x.jpg",
    "real": 1,
    "pick": 1,
-   "pw": "제품 사진에 환경부 환경표지가 보여요"
+   "pw": "제품 사진에 환경부 환경표지가 보여요",
+   "cpmiss": 1
   },
   {
    "id": "sosoeasy",
@@ -1245,7 +1261,8 @@
    "ico": "🫧",
    "bg": "#E6F0EE",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/421cc76d6b2d0e0549188f4528b73fbf@2x.jpg",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "sbwash",
@@ -1291,7 +1308,8 @@
    "pick": 1,
    "real": true,
    "wow": 7770,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "ecoverwool",
@@ -1315,7 +1333,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
-   "src": "https://ecover.com/en/int/our-mission"
+   "src": "https://ecover.com/en/int/our-mission",
+   "cpmiss": 1
   },
   {
    "id": "ecoverdw",
@@ -1340,7 +1359,8 @@
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": 1,
    "ship": "로켓배송",
-   "src": "https://ecover.com/en/int/our-mission"
+   "src": "https://ecover.com/en/int/our-mission",
+   "cpmiss": 1
   },
   {
    "id": "ecoverbath",
@@ -1409,7 +1429,8 @@
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": true,
    "ship": "로켓배송",
-   "src": "https://ecover.com/en/int/our-mission"
+   "src": "https://ecover.com/en/int/our-mission",
+   "cpmiss": 1
   },
   {
    "id": "nellie",
@@ -1437,7 +1458,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "nellie200",
@@ -1461,7 +1483,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "nellieoxy",
@@ -1489,7 +1512,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "nelliepaw",
@@ -1513,7 +1537,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "real": 1,
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "nelliebaby",
@@ -1725,7 +1750,8 @@
    "bg": "#F4E3DD",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/7ae9aa0c0dd98f94b2399602541d75ed@2x.jpg",
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "methoddish",
@@ -1747,7 +1773,8 @@
    "real": true,
    "wow": 15130,
    "ship": "로켓프레시",
-   "src": "https://www.officecrave.com/method-00735.html"
+   "src": "https://www.officecrave.com/method-00735.html",
+   "cpmiss": 1
   },
   {
    "id": "ecodoodw",
@@ -1767,7 +1794,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "kishdish",
@@ -1853,7 +1881,8 @@
    "bg": "#E8F0E6",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/96bcfd3126a1a1cb6ba571165c13c285@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "tone28rinse",
@@ -2125,7 +2154,8 @@
      19610
     ]
    ],
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "minted",
@@ -2144,7 +2174,8 @@
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/27d1408ff28c521581210c1afa824d2c@2x.jpg",
    "pick": 1,
    "real": true,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "aromatica",
@@ -2464,7 +2495,8 @@
      20990
     ]
    ],
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "woolball",
@@ -2482,7 +2514,8 @@
    "bg": "#EEEDE8",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/a9b351842a9e3bf1a6d41e3f7da78e07@2x.jpg",
    "real": 1,
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "ecodoobath",
@@ -2503,7 +2536,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": true,
    "ship": "로켓배송",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "ecodootoilet",
@@ -2544,7 +2578,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "ecodoobath2",
@@ -2564,7 +2599,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "ecodoorefill1",
@@ -2645,7 +2681,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "ecoblanc",
@@ -2663,7 +2700,8 @@
    "bg": "#E4EEF2",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/61883963f4dc1934be1628e699ccab83@2x.jpg",
    "real": true,
-   "ship": "판매자배송"
+   "ship": "판매자배송",
+   "cpmiss": 1
   },
   {
    "id": "x3",
@@ -2708,7 +2746,8 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/5cbf0ba5e070f466ed12a290ed2f9b78@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x7",
@@ -2746,7 +2785,8 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/634b1de76cb3e1303df3d6f431981ea4@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x14",
@@ -2787,7 +2827,8 @@
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/3507725758c09ec28a14d4ed2f750bde@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x17",
@@ -2807,7 +2848,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/767decdd6f0384e9f0f7c5740bf08e42@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x18",
@@ -2847,7 +2889,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/e60c4d06d54c4ac1496f24c7435481f9@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x23",
@@ -2889,7 +2932,8 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/0f76d5312f24948d3b6ed910d4b86e61@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x26",
@@ -2909,7 +2953,8 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/a92aec16efcf0e8eba95c65fe101751b@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x27",
@@ -2929,7 +2974,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x28",
@@ -2994,7 +3040,8 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/14ed9df40dd651367a6d1ea38c4de2d5@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x31",
@@ -3014,7 +3061,8 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/2f066f469a04b507938ca752d6513f86@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x32",
@@ -3034,7 +3082,8 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/fddfd9aadfedbdb8ffd36ac9cc6c39f0@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x33",
@@ -3054,7 +3103,8 @@
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/14aa5287ccba6e15c43f870e17f57dcf@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x34",
@@ -3074,7 +3124,8 @@
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/406bdc87c222112d7f23b6310edc0272@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x35",
@@ -3094,7 +3145,8 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bc4cf4ab99a369d8f005c20a02bb96d7@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x36",
@@ -3114,7 +3166,8 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/e074cd5efe145dc27b8f89557853b05c@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x40",
@@ -3134,7 +3187,8 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/7f1da624b0fec0c9e8890651274e789f@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x42",
@@ -3154,7 +3208,8 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/605d8963a717e305288bdb9859e52db1@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x43",
@@ -3214,7 +3269,8 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/71debe72108bbe359d596affbb2e6f64@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x49",
@@ -3354,7 +3410,8 @@
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/e31dc01c05c349b34c801c65161fea99@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x59",
@@ -3374,7 +3431,8 @@
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/43e15d1377c34b42a696152630198724@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x62",
@@ -3414,7 +3472,8 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/a19ed18b31a37ffb1836a7cfc6e74b1f@2x.jpg",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "src": "https://m.oasis.co.kr/product/detail/19075"
+   "src": "https://m.oasis.co.kr/product/detail/19075",
+   "cpmiss": 1
   },
   {
    "id": "x65",
@@ -3475,7 +3534,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n6",
@@ -3492,7 +3552,8 @@
    "ico": "🫧",
    "bg": "#EAF0F7",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/a95a1153429eaf69bcd1d26b4b3fae42@2x.jpg",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "n8",
@@ -3771,7 +3832,8 @@
      19040
     ]
    ],
-   "testSrc": "폴센트 가격 그래프 캡처(2026-12-16)를 눈으로 읽은 근사값"
+   "testSrc": "폴센트 가격 그래프 캡처(2026-12-16)를 눈으로 읽은 근사값",
+   "cpmiss": 1
   },
   {
    "id": "n9",
@@ -3795,7 +3857,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n14",
@@ -3819,7 +3882,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n17",
@@ -3843,7 +3907,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n18",
@@ -3867,7 +3932,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n22",
@@ -3891,7 +3957,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n24",
@@ -3911,7 +3978,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n25",
@@ -3931,7 +3999,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n26",
@@ -3955,7 +4024,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n29",
@@ -3975,7 +4045,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n31",
@@ -3995,7 +4066,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n32",
@@ -4015,7 +4087,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n34",
@@ -4039,7 +4112,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n35",
@@ -4059,7 +4133,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n36",
@@ -4083,7 +4158,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n39",
@@ -4107,7 +4183,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n41",
@@ -4127,7 +4204,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n43",
@@ -4144,7 +4222,8 @@
    "ico": "🫧",
    "bg": "#EAF0F7",
    "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/bb5c1e7c50d273c89685373df4fc589c@2x.jpg",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "n44",
@@ -4164,7 +4243,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n46",
@@ -4184,7 +4264,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n48",
@@ -4201,7 +4282,8 @@
    "ico": "🫧",
    "bg": "#EAF0F7",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/9ee5afe8d3112ab20189cf34f7e2fcf3@2x.jpg",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "n49",
@@ -4221,7 +4303,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n62",
@@ -4241,7 +4324,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "n65",
@@ -4261,7 +4345,8 @@
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030"
+   "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
+   "cpmiss": 1
   },
   {
    "id": "b1",
@@ -4315,7 +4400,11 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 20:52",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b3",
@@ -4339,23 +4428,27 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 20:52",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b4",
-   "name": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시, 60ml, 1개",
+   "name": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqzjlWloG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=12547893&itemId=2358400443&vendorItemId=3098847478&traceid=V0-153-5ce623599029135e&requestid=20261219205243968318666840&token=31850C%7CMIXED&pt=0&slot=10",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-19",
      4500
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ac0f726cb53df1b95741f54e5e5f03c2@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/V_Jkt1NKEJPhmj6pV-6wN3ijmKv6Tan8C_mQnGC--kZXoLeWD9Vi7zeK1mw6dUaO1kACaSTgnYXyRpEyj2_dIHTGY_G0e5M8nyt4F7wBPSWHQKXved3ndPTOBrwBVkYeNtn-Sf74f-Y3OyjerIT7cZeuREwM1D9xRLiVP0TAP1rXsSO7RxQtVR0zesISRXq2tGvzUra3MBIMPBy7sPM2DkRgZMzrYWm7DiyhYqkms70Ztx0g6XFMCSYpCDgN1O9PAKkyrvS8zDubS1q4QrhbHrFRIWGVs8wyN1-TWzCH0fSIK-kr35KBCVlpCZ2Rvcy75vSVfJt_E5rFaF6lXUbtQhKKOBMkgDdhAzoHtsivgGsKj1x_lmLUJlOEYxNH9sPM5WefQ38lr7dEDIsXvkVayeV9U5lT8T5rKVNNG-fAoVYlbxJPpw2KVGIDzP9GTDkPPnrNtk7Jm7xPUPoL6JWAIRKunjxpo29xs5WTLqrN0QkVlBXsvq5jV8DlhFP9CUJxbyMDDHVsciKOFwYee9hmpWRBx3PX6NTpabJ2CHuVkK9_",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4363,7 +4456,13 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqzjlWloG",
+   "oldname": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시, 60ml, 1개",
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/ac0f726cb53df1b95741f54e5e5f03c2@2x.jpg",
+   "cpid": "12547893",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b5",
@@ -4387,7 +4486,8 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "b6",
@@ -4411,7 +4511,8 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "b7",
@@ -4435,7 +4536,8 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "b8",
@@ -4459,7 +4561,8 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "b9",
@@ -4483,7 +4586,8 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "b10",
@@ -4626,22 +4730,28 @@
   },
   {
    "id": "b16",
-   "name": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p, 475ml, 1세트",
+   "name": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqmM0soGy",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9059767546&itemId=22845283567&vendorItemId=89879992672&traceid=V0-153-2813b6f9cef267fa&requestid=20261219205230234083814638&token=31850C%7CMIXED&pt=0&slot=8",
    "hist": [
     [
-     "2026-12-13",
-     35500
+     "2026-12-19",
+     31950
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image8.coupangcdn.com/image/affiliate/banner/95a543c424375d6ff1e2edb3013db972@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/6sL2z3s6xqGzIlX96oOGijYoVpV1AdK3yWDtJFUO2OLGfErjklVyAIWVp1AIYBBy3LraDL8QdRRRbpjeU4CIaOgB2vThmasTfXuV2P6dDYbDtk_kDBUJIpLxadcnVAsTZSjbJOcntzZEd4vLLXF7wQa1i0lQai2TUvu5ypCW3ZeNGCYOAJ2uA3k3FBQLKqEPiWARP5SwvnFK_gqBx0Qz6NwreWHE1LzIaG1oyHY5rb0u8iVZs_RjnR8gMql4xCTRzTUIvJGc5o4OQ4eTv-1FDyAjxi9HK0KVL0jhkhC1CajcSGXPbWzj08hmXGiHIZG1aw__PYRG6EHwKzN6TcbcPcJ_qsZNo4dOACAiNaBufMCQp2Gya2ozFTE6EbEtu0qq5DI1jsXNAa-SZX9ppCvSZZxb8cdR2M5UH6fe4qIbnSCp2z8dhcWGBRirzCVybpRTxjQeN7hiBnKd9sQY1m1cCBuM5-UN_cBp7LrpYb7CWGniVm1hqsDT2ZhwgiNffNPZbpfzCXQul7UioT4kY6Dxmpo=",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqmM0soGy",
+   "oldname": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p, 475ml, 1세트",
+   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/95a543c424375d6ff1e2edb3013db972@2x.jpg",
+   "cpid": "9059767546",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b17",
@@ -4660,26 +4770,33 @@
    "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/70b25be8bdeafd4e22f02d52cd971ee1@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 20:52"
   },
   {
    "id": "b18",
-   "name": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 2개, 950ml",
+   "name": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrp4yKTZGC",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=1156207575&itemId=22845283550&vendorItemId=89879992658&traceid=V0-153-c1b0fdae7680fb9e&requestid=20261219205232670015344684&token=31850C%7CMIXED&pt=0&slot=5",
    "hist": [
     [
-     "2026-12-13",
-     54850
+     "2026-12-19",
+     62480
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/e1026da92513331504f3d516c2aeb9cd@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/iu3kxXCUAtXr-YQNikhSf3M-KTGPkv_v0ftaf-t1RjzmL1YNJyMfY8WWy17wOzyATlTryYReN1Ac1shTzvNcP2OVBaCCVKr_IlCLQIEgAmwOfRzZxdrM_ECluftlTLOiFZyYO-acHa1wRX1Jv1IDvs9KWjzsKk_kslCVlsH1Pu8FyOvK15nFk06uWeprfZiQLnAUBcCdo2leZvHrz9_ArhA8R-vuHXimUxkF3o32I07f4FhYEaHFq17VuOK0dklcOQOhYXAuTNeL0aY_8akboozUa5dENrw1zZSvehBtZqSKrJGRm4ksNzZvECPvKKmz0QxdJne1nPQYPIz40VtHRd3bAACvaPSq2cjYPt6AUP-SFv5lctycXmZvDx56QzEB6SqwK7YYtkNGSibxZ2nki7MCN54EIPpigXGqIWnVDCjmxcxql7zvbUJz167BdJZvuscmqSIqK9kqEfvM3p0a_YomSM2L1NoGhzl7yL9DqhEsPNZBNeN57aAxk-027qSWtn4Ia65tEPdKDFBhvkMxtV7YZQ==",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrp4yKTZGC",
+   "oldname": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 2개, 950ml",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/e1026da92513331504f3d516c2aeb9cd@2x.jpg",
+   "cpid": "1156207575",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b19",
@@ -4698,23 +4815,27 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/bdf78d3e906f7118797fb17837930d9b@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 20:52",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "b20",
-   "name": "닥터브로너스 얼그레이 퓨어 캐스틸 솝, 1개입, 1개, 475ml",
+   "name": "닥터브로너스 얼그레이 퓨어 캐스틸 솝",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqqeEYIcS",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=193812182&itemId=22490255969&vendorItemId=3089591826&traceid=V0-153-7c78aa5652736a4e&requestid=20261219205236430179184380&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-19",
      24000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image6.coupangcdn.com/image/affiliate/banner/4fded2cdd353cd0c38cf578f9c189ff3@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/H4F1wtgxtW7Yw-W8H3rFEKF4NspRtUUTXxSKvgZQdxxkyvgnvjmV9fqT1tFjk60YO226K7whWSlMWkEkjqBpDw-253FkdB08Mi7WgR_mBldLwZgCXVbieOuroLO_LiTYKQA1vQvhj6pbhj4CmK-DvIWrCBYQKLY4G1mdj0JJTk6d6AyqjUhoIrUgexpPbhrGsbv1R6bIUv5ubAjdNL4liYZh_ovy0fNygBYr-CeEDolBogza9XBRljr8UiU7CfewKybAV4F-iKEufzSsNxkavydBI-Rhe4FU-NaX-lk9-yzDJNoS_kV6ghiiz6XXkzUPW47n_wqWtpBICrVvf3gRakfl1nJIh1IPT-2dokJGCWos4y3xNQMpfs4tehPjow17s2inhzRZnGQZ5UW1HQBuTijmbShFCFb8YJSkjMufbzUYG1C-YuJVqfWT2YHnBSuCVYfRV5bMSl0Pk3iWWUbpkn-PNJ-3LxMzfX4gtKKkZe287HGu650fbx9dGB6tOB5PEeiO_YTdcSug9501SONMkTKqsgaCy-401yAFJfqh8jFGNg==",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4722,23 +4843,29 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqqeEYIcS",
+   "oldname": "닥터브로너스 얼그레이 퓨어 캐스틸 솝, 1개입, 1개, 475ml",
+   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/4fded2cdd353cd0c38cf578f9c189ff3@2x.jpg",
+   "cpid": "193812182",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b21",
-   "name": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트, 1개, 1.01L",
+   "name": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqrjdWXVk",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=95551669&itemId=3587636595&vendorItemId=71573467858&traceid=V0-153-419d4a3c18ee1527&requestid=20261219205237663158853545&token=31850C%7CMIXED&pt=0&slot=4",
    "hist": [
     [
-     "2026-12-13",
-     42500
+     "2026-12-19",
+     30900
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/28faf029013febbf88ed8dc4e85d94ea@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/eiqeYr9wxAxlRzNdepV3R4Xpr9CkSMIq5DuNBMT_-nAM7mHboD9QhrQtJjcT0-rykSCREOi_r-peBI7zJOEdj_aVzPpOVHrHpvKLVdgF2WWI5r6_ESyOV-YqqzPQ7AZ3ZOYaWM_iDlROzT1b7CXDY8w5xjLBDTpLXnzlOqFrV3WIt0bfMbwUYqD5tKdkNXO2oA3Eg8IA9cCNY55p45DGndT7_pKG51UKl5Qor9yjqag1bV4-XbqiqB3Pd2NXqoOyWbvePE0Er_TYMCfCqi1di_2JQwoaw2sbktZmPaamQTvM1JXRSXGfLBHgGA3DXl0Jrdqib65n_HMNP1jS6ZpX2Xzh1yMtAa7FrROfZ5PtMg5bYILmj95rWIto75kJoGI2Ga5iREL8vjFznL6s2DBud9UL8jFC2GPE4vyC523slQst-lrOGt-Ico2CPx69_EFbVzwKyo9u-9QdiXiX3uTY6q5jOLA5YdLM5gNuhvdDL03_LHTG6xwNQJ7Msv5GAb4yp8KUM9IwLqkXO7IwjcI6Zz7uoXlZA9rUnTAzoc1fCKxksw==",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -4746,44 +4873,62 @@
    "cert": [
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
-   ]
+   ],
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqrjdWXVk",
+   "oldname": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트, 1개, 1.01L",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/28faf029013febbf88ed8dc4e85d94ea@2x.jpg",
+   "cpid": "95551669",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b22",
-   "name": "닥터브로너스 전용 펌프, 단품, 1개",
+   "name": "닥터브로너스 전용 펌프",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqAIkGiC4",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=327718979&itemId=1048478510&vendorItemId=5512969794&traceid=V0-153-c96077f995773ec8&requestid=20261219205238987179185286&token=31850C%7CMIXED&pt=0&slot=2",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-19",
      3000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/59a90c03536bcc2f512e84f6418b43e3@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/gCXturHMlI6tifvYgFZ73R5TMfYfSxmmvxipTMKur-YjUZ7VofytOOHCW8vka0qwrj20HRxlrI2m9FLRbtwcrKu75KBEhAdPqtuuKO_yacluJT5j8Cd8HgpHlz90TkbtRrKcrznL04p9epga3YkKxAvACD0h2tbBWHuaCHT18P4y6pvpAUF588wcEbxAHMrvz4ATzbIRMyZrZ5e3vM9pWvgr7PCkU2yfRrA0xL8i9ReBfD3zs6t4SQOMhWS8KUzI3Ar0MwjdVvNQMSeq3EqkH5XxPEYXr9wweSZtYo6NrdY-zPQ9lBtW3_A0cwrlYhcK5ulipv3qdgJh_ro6vwzpMJXqRw7NZT5Dmd4DxGvWtGrSj18T8CTZwXBeLXGdE-1_oZLz50bLZ0y1Xwo4GUJf3WYprJ1Ylg1HP5x0NtXlXs5cGr_jhOX9JmFFDER8BP0r7q95a-BYdokcoyWmthDfMzFyaWXULSbzWgNgqSq3WRlanEKby-Lvx_NtfDjAOy8PmeQAPFkz1NKgn5MHjdEVqy4vEiFr0j5c_7BmfcHhuAs=",
    "real": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqAIkGiC4",
+   "oldname": "닥터브로너스 전용 펌프, 단품, 1개",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/59a90c03536bcc2f512e84f6418b43e3@2x.jpg",
+   "cpid": "327718979",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b23",
-   "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
+   "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1",
    "cat": "욕실",
    "eco": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
-   "url": "https://link.coupang.com/a/jrqtBM7Qom",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=95551681&itemId=3587677913&vendorItemId=71573467893&traceid=V0-153-966466f92c7c373f&requestid=20261219205240292236133883&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     42500
+     "2026-12-19",
+     30900
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/909bd92c418c301fe437f60c3e8b6e34@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/BkRhSSxUklabuEnZBg-8AXSGTdslFNwGfxNUBKy0_ZWiHdRRvN-XKZaTSam_vKPFuOoemI3Cy54BX8zTp7rS-hvmRRVUMvUM0Bb5YrGrOwTTuoX3p2JMyq7TvEXpnOLNe1fAitPai28zasyVT-lelhRqIf3LsbeUl8JcqpzhbV1Q4iZJoIjIE7BpgJMhyogmAAjhcm86D2_-gsvTd05kbcj7PB2PLU1Qp682vFjCYDx6Mo_AcZvJzbQZZgUA-3zDR5R51nGKCPQ_lCTUfvXGw8oCJMtRjM2VTYKx3Y2jW6IfehJD1ojFp_F8rYatwoiDbPHvL2w7FrJ3rvFigZ4CJWSiuJCFrRvvZRyxtHZ_APkxB_I__v5TeNKAQ6FqWvc_WMDo_Lu5VkRrBFQNHkkIV5MCevIYzVyM4oGjXsgvu3jSaJehCDqSVterAg32sdUEwCXs82ebJbtWdKHFkQrH9lS3_bUKHqzjUKRdlUsHY_tp9awka_tUXcc-NWI8guc81WHa8Ote1QiPxSfTInCq01X3rKpBo8C5IHSUSODfTZ0u",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpchk": "2026-12-19 20:52",
+   "oldurl": "https://link.coupang.com/a/jrqtBM7Qom",
+   "oldname": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
+   "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/909bd92c418c301fe437f60c3e8b6e34@2x.jpg",
+   "cpid": "95551681",
+   "relinked": "2026-12-19"
   },
   {
    "id": "b24",
@@ -4802,7 +4947,11 @@
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/5de4ecc8986aed9c1fcd1b80df36d910@2x.jpg",
    "real": 1,
    "pick": 1,
-   "src": "https://drbronner.com/about/our-customers/product-certifications"
+   "src": "https://drbronner.com/about/our-customers/product-certifications",
+   "cpmiss": 2,
+   "cpchk": "2026-12-19 20:52",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
    "id": "t1",
@@ -4823,7 +4972,8 @@
    "rv": 17839,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t2",
@@ -4844,7 +4994,8 @@
    "rv": 17839,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t3",
@@ -4865,7 +5016,8 @@
    "rv": 17839,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t4",
@@ -4905,7 +5057,8 @@
    "real": 1,
    "rv": 1117,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "cpmiss": 1
   },
   {
    "id": "t6",
@@ -4926,7 +5079,8 @@
    "rv": 645,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t7",
@@ -4947,7 +5101,8 @@
    "rv": 645,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t8",
@@ -4967,7 +5122,8 @@
    "real": 1,
    "rv": 505,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "cpmiss": 1
   },
   {
    "id": "t9",
@@ -4987,7 +5143,8 @@
    "real": 1,
    "rv": 458,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "cpmiss": 1
   },
   {
    "id": "t10",
@@ -5008,7 +5165,8 @@
    "rv": 401,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t11",
@@ -5029,7 +5187,8 @@
    "rv": 401,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "src": "https://the-edit.co.kr/67998"
+   "src": "https://the-edit.co.kr/67998",
+   "cpmiss": 1
   },
   {
    "id": "t12",
@@ -5049,7 +5208,8 @@
    "real": 1,
    "rv": 390,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "cpmiss": 1
   },
   {
    "id": "t13",
@@ -5069,7 +5229,8 @@
    "real": 1,
    "rv": 349,
    "pick": 1,
-   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요"
+   "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
+   "cpmiss": 1
   },
   {
    "id": "rW1",
@@ -5092,7 +5253,8 @@
     "c": "세탁세제",
     "r": 1,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW2",
@@ -5115,7 +5277,8 @@
     "c": "세탁세제",
     "r": 2,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW3",
@@ -5138,7 +5301,8 @@
     "c": "세탁세제",
     "r": 3,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW4",
@@ -5161,7 +5325,8 @@
     "c": "세탁세제",
     "r": 4,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW5",
@@ -5184,7 +5349,8 @@
     "c": "세탁세제",
     "r": 5,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW6",
@@ -5230,7 +5396,8 @@
     "c": "세탁세제",
     "r": 7,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW8",
@@ -5253,7 +5420,8 @@
     "c": "세탁세제",
     "r": 8,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW9",
@@ -5276,7 +5444,8 @@
     "c": "세탁세제",
     "r": 9,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW10",
@@ -5299,7 +5468,8 @@
     "c": "세탁세제",
     "r": 10,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW11",
@@ -5322,7 +5492,8 @@
     "c": "세탁세제",
     "r": 11,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW12",
@@ -5345,7 +5516,8 @@
     "c": "세탁세제",
     "r": 12,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW13",
@@ -5391,7 +5563,8 @@
     "c": "세탁세제",
     "r": 14,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW15",
@@ -5414,7 +5587,8 @@
     "c": "세탁세제",
     "r": 15,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW16",
@@ -5460,7 +5634,8 @@
     "c": "세탁세제",
     "r": 17,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW18",
@@ -5483,7 +5658,8 @@
     "c": "세탁세제",
     "r": 18,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW19",
@@ -5506,7 +5682,8 @@
     "c": "세탁세제",
     "r": 19,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rW20",
@@ -5529,7 +5706,8 @@
     "c": "세탁세제",
     "r": 20,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF1",
@@ -5552,7 +5730,8 @@
     "c": "섬유유연제",
     "r": 1,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF2",
@@ -5621,7 +5800,8 @@
     "c": "섬유유연제",
     "r": 4,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF5",
@@ -5667,7 +5847,8 @@
     "c": "섬유유연제",
     "r": 6,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF7",
@@ -5690,7 +5871,8 @@
     "c": "섬유유연제",
     "r": 7,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF8",
@@ -5713,7 +5895,8 @@
     "c": "섬유유연제",
     "r": 8,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF9",
@@ -5736,7 +5919,8 @@
     "c": "섬유유연제",
     "r": 9,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF10",
@@ -5759,7 +5943,8 @@
     "c": "섬유유연제",
     "r": 10,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF11",
@@ -5782,7 +5967,8 @@
     "c": "섬유유연제",
     "r": 11,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF12",
@@ -5805,7 +5991,8 @@
     "c": "섬유유연제",
     "r": 12,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF13",
@@ -5828,7 +6015,8 @@
     "c": "섬유유연제",
     "r": 13,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF14",
@@ -5851,7 +6039,8 @@
     "c": "섬유유연제",
     "r": 14,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF15",
@@ -5874,7 +6063,8 @@
     "c": "섬유유연제",
     "r": 15,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF16",
@@ -5897,7 +6087,8 @@
     "c": "섬유유연제",
     "r": 16,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF17",
@@ -5920,7 +6111,8 @@
     "c": "섬유유연제",
     "r": 17,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF18",
@@ -5943,7 +6135,8 @@
     "c": "섬유유연제",
     "r": 18,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF19",
@@ -5966,7 +6159,8 @@
     "c": "섬유유연제",
     "r": 19,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rF20",
@@ -5989,7 +6183,8 @@
     "c": "섬유유연제",
     "r": 20,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK1",
@@ -6035,7 +6230,8 @@
     "c": "주방세제",
     "r": 2,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK3",
@@ -6058,7 +6254,8 @@
     "c": "주방세제",
     "r": 3,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK4",
@@ -6081,7 +6278,8 @@
     "c": "주방세제",
     "r": 4,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK5",
@@ -6104,7 +6302,8 @@
     "c": "주방세제",
     "r": 5,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK6",
@@ -6127,7 +6326,8 @@
     "c": "주방세제",
     "r": 6,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK7",
@@ -6150,7 +6350,8 @@
     "c": "주방세제",
     "r": 7,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK8",
@@ -6242,7 +6443,8 @@
     "c": "주방세제",
     "r": 11,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK12",
@@ -6265,7 +6467,8 @@
     "c": "주방세제",
     "r": 12,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK13",
@@ -6288,7 +6491,8 @@
     "c": "주방세제",
     "r": 13,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK14",
@@ -6311,7 +6515,8 @@
     "c": "주방세제",
     "r": 14,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK15",
@@ -6334,7 +6539,8 @@
     "c": "주방세제",
     "r": 15,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK16",
@@ -6357,7 +6563,8 @@
     "c": "주방세제",
     "r": 16,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK17",
@@ -6380,7 +6587,8 @@
     "c": "주방세제",
     "r": 17,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK18",
@@ -6403,7 +6611,8 @@
     "c": "주방세제",
     "r": 18,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rK19",
@@ -6449,7 +6658,8 @@
     "c": "주방세제",
     "r": 20,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB1",
@@ -6495,7 +6705,8 @@
     "c": "욕실세정제",
     "r": 2,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB3",
@@ -6518,7 +6729,8 @@
     "c": "욕실세정제",
     "r": 3,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB4",
@@ -6541,7 +6753,8 @@
     "c": "욕실세정제",
     "r": 4,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB5",
@@ -6564,7 +6777,8 @@
     "c": "욕실세정제",
     "r": 5,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB6",
@@ -6587,7 +6801,8 @@
     "c": "욕실세정제",
     "r": 6,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB7",
@@ -6633,7 +6848,8 @@
     "c": "욕실세정제",
     "r": 8,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB9",
@@ -6656,7 +6872,8 @@
     "c": "욕실세정제",
     "r": 9,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB10",
@@ -6679,7 +6896,8 @@
     "c": "욕실세정제",
     "r": 10,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB11",
@@ -6702,7 +6920,8 @@
     "c": "욕실세정제",
     "r": 11,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB12",
@@ -6748,7 +6967,8 @@
     "c": "욕실세정제",
     "r": 13,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB14",
@@ -6771,7 +6991,8 @@
     "c": "욕실세정제",
     "r": 14,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB15",
@@ -6794,7 +7015,8 @@
     "c": "욕실세정제",
     "r": 15,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB16",
@@ -6840,7 +7062,8 @@
     "c": "욕실세정제",
     "r": 17,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB18",
@@ -6863,7 +7086,8 @@
     "c": "욕실세정제",
     "r": 18,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rB19",
@@ -6909,7 +7133,8 @@
     "c": "욕실세정제",
     "r": 20,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT1",
@@ -6932,7 +7157,8 @@
     "c": "화장지",
     "r": 1,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT2",
@@ -6955,7 +7181,8 @@
     "c": "화장지",
     "r": 2,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT3",
@@ -6978,7 +7205,8 @@
     "c": "화장지",
     "r": 3,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT4",
@@ -7001,7 +7229,8 @@
     "c": "화장지",
     "r": 4,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT5",
@@ -7024,7 +7253,8 @@
     "c": "화장지",
     "r": 5,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT6",
@@ -7047,7 +7277,8 @@
     "c": "화장지",
     "r": 6,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT7",
@@ -7070,7 +7301,8 @@
     "c": "화장지",
     "r": 7,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT8",
@@ -7093,7 +7325,8 @@
     "c": "화장지",
     "r": 8,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT9",
@@ -7116,7 +7349,8 @@
     "c": "화장지",
     "r": 9,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT10",
@@ -7139,7 +7373,8 @@
     "c": "화장지",
     "r": 10,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT11",
@@ -7162,7 +7397,8 @@
     "c": "화장지",
     "r": 11,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT12",
@@ -7185,7 +7421,8 @@
     "c": "화장지",
     "r": 12,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "rT13",
@@ -7208,7 +7445,8 @@
     "c": "화장지",
     "r": 13,
     "d": "2026-12-13"
-   }
+   },
+   "cpmiss": 1
   },
   {
    "id": "l1",
@@ -7232,7 +7470,8 @@
    "real": 1,
    "rv": 7509,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l2",
@@ -7252,7 +7491,8 @@
    "real": 1,
    "rv": 7509,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l3",
@@ -7277,7 +7517,8 @@
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "wow": 100300
+   "wow": 100300,
+   "cpmiss": 1
   },
   {
    "id": "l4",
@@ -7297,7 +7538,8 @@
    "real": 1,
    "rv": 6208,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l5",
@@ -7317,7 +7559,8 @@
    "real": 1,
    "rv": 3342,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l6",
@@ -7337,7 +7580,8 @@
    "real": 1,
    "rv": 2509,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l7",
@@ -7377,7 +7621,8 @@
    "real": 1,
    "rv": 1840,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l9",
@@ -7415,7 +7660,8 @@
    "bg": "#E8F0EA",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/29f674ce607f04836a8d1dbe0d4bbccf@2x.jpg",
    "real": 1,
-   "rv": 1141
+   "rv": 1141,
+   "cpmiss": 1
   },
   {
    "id": "l11",
@@ -7433,7 +7679,8 @@
    "bg": "#E8F0EA",
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/deba9f06b047bb5b1a6720b12f035544@2x.jpg",
    "real": 1,
-   "rv": 1141
+   "rv": 1141,
+   "cpmiss": 1
   },
   {
    "id": "l12",
@@ -7451,7 +7698,8 @@
    "bg": "#E8F0EA",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/23fce131268b03bc33ea1267ba152a12@2x.jpg",
    "real": 1,
-   "rv": 1028
+   "rv": 1028,
+   "cpmiss": 1
   },
   {
    "id": "l13",
@@ -7471,7 +7719,8 @@
    "real": 1,
    "rv": 1028,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l14",
@@ -7491,7 +7740,8 @@
    "real": 1,
    "rv": 905,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l15",
@@ -7511,7 +7761,8 @@
    "real": 1,
    "rv": 704,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l16",
@@ -7531,7 +7782,8 @@
    "real": 1,
    "rv": 640,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l17",
@@ -7551,7 +7803,8 @@
    "real": 1,
    "rv": 575,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l18",
@@ -7571,7 +7824,8 @@
    "real": 1,
    "rv": 575,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l19",
@@ -7591,7 +7845,8 @@
    "real": 1,
    "rv": 575,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l20",
@@ -7611,7 +7866,8 @@
    "real": 1,
    "rv": 352,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l21",
@@ -7631,7 +7887,8 @@
    "real": 1,
    "rv": 352,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l22",
@@ -7651,7 +7908,8 @@
    "real": 1,
    "rv": 352,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l23",
@@ -7671,7 +7929,8 @@
    "real": 1,
    "rv": 352,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l24",
@@ -7691,7 +7950,8 @@
    "real": 1,
    "rv": 325,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "l25",
@@ -7711,7 +7971,8 @@
    "real": 1,
    "rv": 309,
    "pick": 1,
-   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요"
+   "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
+   "cpmiss": 1
   },
   {
    "id": "g1",
@@ -7730,7 +7991,8 @@
    "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/1ce74f4bfc7b2e12c08eb3914f9af673@2x.jpg",
    "real": 1,
    "rv": 1418,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g2",
@@ -7749,7 +8011,8 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/aeeafdf3a6c69d3cc110b4fc2851d957@2x.jpg",
    "real": 1,
    "rv": 1754,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g3",
@@ -7768,7 +8031,8 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/4422a41467efa392bbb5c41e95136b4a@2x.jpg",
    "real": 1,
    "rv": 621,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g4",
@@ -7787,7 +8051,8 @@
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/cd6a43d8240cd2d55199447d550f2841@2x.jpg",
    "real": 1,
    "rv": 338,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g5",
@@ -7806,7 +8071,8 @@
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/b96115c2a8cd7546c6da6c0c71025398@2x.jpg",
    "real": 1,
    "rv": 1692,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g6",
@@ -7825,7 +8091,8 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/58d61969aaa302491e154554a69322fc@2x.jpg",
    "real": 1,
    "rv": 498,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g7",
@@ -7844,7 +8111,8 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/f8d8b2628b65a15d673f5dafff4023b0@2x.jpg",
    "real": 1,
    "rv": 442,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "g8",
@@ -7864,7 +8132,8 @@
    "real": 1,
    "rv": 1867,
    "pick": 1,
-   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요"
+   "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
+   "cpmiss": 1
   },
   {
    "id": "p1",
@@ -7884,7 +8153,8 @@
    "real": 1,
    "rv": 22950,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p2",
@@ -7904,7 +8174,8 @@
    "real": 1,
    "rv": 22950,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p4",
@@ -7924,7 +8195,8 @@
    "real": 1,
    "rv": 12752,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p5",
@@ -7944,7 +8216,8 @@
    "real": 1,
    "rv": 12752,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p6",
@@ -7964,7 +8237,8 @@
    "real": 1,
    "rv": 5562,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p7",
@@ -8024,7 +8298,8 @@
    "real": 1,
    "rv": 3053,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p10",
@@ -8044,7 +8319,8 @@
    "real": 1,
    "rv": 3053,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p11",
@@ -8064,7 +8340,8 @@
    "real": 1,
    "rv": 1670,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p12",
@@ -8084,7 +8361,8 @@
    "real": 1,
    "rv": 1670,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p13",
@@ -8144,7 +8422,8 @@
    "real": 1,
    "rv": 770,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p18",
@@ -8184,7 +8463,8 @@
    "real": 1,
    "rv": 657,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p20",
@@ -8204,7 +8484,8 @@
    "real": 1,
    "rv": 537,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "cpmiss": 1
   },
   {
    "id": "p22",
@@ -8222,7 +8503,8 @@
    "bg": "#F1EEE6",
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/519f17139ff96f5da7658f30a2dee9de@2x.jpg",
    "real": 1,
-   "rv": 427619
+   "rv": 427619,
+   "cpmiss": 1
   },
   {
    "id": "p23",
@@ -8240,7 +8522,8 @@
    "bg": "#F1EEE6",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/2ef79a2e3205ec23efa876fb892da325@2x.jpg",
    "real": 1,
-   "rv": 427619
+   "rv": 427619,
+   "cpmiss": 1
   },
   {
    "id": "p24",
@@ -8258,7 +8541,8 @@
    "bg": "#F1EEE6",
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/8abc9d6d048189473e10b149597eb3bc@2x.jpg",
    "real": 1,
-   "rv": 272584
+   "rv": 272584,
+   "cpmiss": 1
   },
   {
    "id": "airpodsmax2",
@@ -8293,7 +8577,8 @@
    "noprice": 1,
    "added": "2026-12-14",
    "pick": 1,
-   "pw": "플라스틱 병 대신 종이팩에 담은 생수예요"
+   "pw": "플라스틱 병 대신 종이팩에 담은 생수예요",
+   "cpmiss": 1
   },
   {
    "id": "soymilk",
@@ -8319,7 +8604,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "estrasun",
@@ -8332,7 +8618,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/f873bc0df1824cabb2a41243129a41c0@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "estramoist",
@@ -8352,7 +8639,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 20190,
-   "ship": "로켓프레시"
+   "ship": "로켓프레시",
+   "cpmiss": 1
   },
   {
    "id": "estrafoam",
@@ -8372,7 +8660,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 15570,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "cotner",
@@ -8411,7 +8700,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 16730,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "xcard2p",
@@ -8424,7 +8714,8 @@
    "bg": "#E9F0EA",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/a23e7f0e758b04eb71f90e6d518e700f@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "xcard2p2",
@@ -8437,7 +8728,8 @@
    "bg": "#E9F0EA",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/56c912e432fa346b1b722ae773d273c1@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "xcard3d2",
@@ -8450,7 +8742,8 @@
    "bg": "#E9F0EA",
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/6458115384e640aead89c434ea380012@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "pumapad",
@@ -8463,7 +8756,8 @@
    "bg": "#EEF0F3",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/5840adb7310f423989452c33761c82ac@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "lgsbath",
@@ -8476,7 +8770,8 @@
    "bg": "#EAF2F4",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/98a59b005766c1515aa2c3993fe7e09c@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "lgstub",
@@ -8489,7 +8784,8 @@
    "bg": "#EAF2F4",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/95ce6444eace5333d50751f5b0604b34@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "cocodor",
@@ -8502,7 +8798,8 @@
    "bg": "#F6EEF0",
    "photo": "https://image2.coupangcdn.com/image/affiliate/banner/7e2e47599571acba7c9bc7a6e9a08359@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "stshaker",
@@ -8515,7 +8812,8 @@
    "bg": "#F3E8DD",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/daf2118c31cd092fb685a8e0f99529e5@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "stquencher",
@@ -8528,7 +8826,8 @@
    "bg": "#F3E8DD",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/af8faefc64520b71b0c1db14935000bb@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "sth2rose",
@@ -8541,7 +8840,8 @@
    "bg": "#F3E8DD",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "stprorose",
@@ -8554,7 +8854,8 @@
    "bg": "#F3E8DD",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ef232850178937d53d80cb2e0d9cf2bb@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "diary",
@@ -8567,7 +8868,8 @@
    "bg": "#ECEEF3",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/5ce9eae872656d5eed30c974345e0bf8@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "drillpung",
@@ -8586,7 +8888,8 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "mintedsolid",
@@ -8607,7 +8910,8 @@
    "real": 1,
    "ship": "로켓배송",
    "pick": 1,
-   "pw": "플라스틱 통 없이 한 알씩 쓰는 고체 세제예요"
+   "pw": "플라스틱 통 없이 한 알씩 쓰는 고체 세제예요",
+   "cpmiss": 1
   },
   {
    "id": "jalpul12",
@@ -8627,7 +8931,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 6970,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "salimdish",
@@ -8640,7 +8945,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/8f1735b42f88597758b3b05f49dd13fa@2x.jpg",
    "added": "2026-12-14",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "dentimate",
@@ -8659,7 +8965,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/8ee069e259e39840bb336577ac170704@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "dovebar",
@@ -8678,7 +8985,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/1c8dad572b6a8377e18c49af2a458f4e@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "jalpul6",
@@ -8698,7 +9006,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 4220,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "hugglysoft",
@@ -8724,7 +9033,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/e4e14a5a344245c923a27f10a8cb47f9@2x.jpg",
    "added": "2026-12-14",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "cetaphil3",
@@ -8737,7 +9047,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/3dd69c63ddce7720160abc6be6443bef@2x.jpg",
    "added": "2026-12-14",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "dovewash",
@@ -8756,7 +9067,8 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/c9ca627aa1b7d009d9d25aee39833bd0@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "ship": "로켓배송"
+   "ship": "로켓배송",
+   "cpmiss": 1
   },
   {
    "id": "tumblerbk",
@@ -8775,7 +9087,8 @@
     ]
    ],
    "added": "2026-12-14",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "tumbler354",
@@ -8795,7 +9108,8 @@
    ],
    "added": "2026-12-14",
    "real": 1,
-   "wow": 31490
+   "wow": 31490,
+   "cpmiss": 1
   },
   {
    "id": "tumblerfw",
@@ -8809,7 +9123,8 @@
    "ship": "로켓배송",
    "hist": [],
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "tumblertw",
@@ -8823,7 +9138,8 @@
    "ship": "로켓배송",
    "hist": [],
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "iceflow473",
@@ -8837,7 +9153,8 @@
    "ship": "로켓배송",
    "hist": [],
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "iceflow11",
@@ -8851,7 +9168,8 @@
    "ship": "로켓배송",
    "hist": [],
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "bidet",
@@ -8870,7 +9188,8 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/bbec1fd980e0b20f4acd69f1ecad965a@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "ship": "로켓설치"
+   "ship": "로켓설치",
+   "cpmiss": 1
   },
   {
    "id": "bidet2",
@@ -8883,7 +9202,8 @@
    "bg": "#EEF2F5",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/6ce394c7ed4b9ff6d6bff79de0c73a1c@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "bidet2s",
@@ -8901,7 +9221,8 @@
    "bg": "#EEF2F5",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/b59ac3edd31d604e1ccbdfef031bf05f@2x.jpg",
    "added": "2026-12-14",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "dryrack",
@@ -8921,7 +9242,8 @@
    "bg": "#F1F1EE",
    "photo": "https://img4a.coupangcdn.com/image/affiliate/banner/a8373a8f2687e6ec4f9790c90ad93bde@2x.jpg",
    "added": "2026-12-14",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "dryrack2",
@@ -8935,7 +9257,8 @@
    "bg": "#F1F1EE",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/a90e322648480dfe943d4e17459665cb@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "dryrack3",
@@ -8954,7 +9277,8 @@
    "bg": "#F1F1EE",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6bdcb59f55a9a5630624fd24f57a719b@2x.jpg",
    "added": "2026-12-14",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "dryrack4",
@@ -8968,7 +9292,8 @@
    "bg": "#F1F1EE",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/2fce0cbbe4b54114929ae0573602758d@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "dryrackw",
@@ -8988,7 +9313,8 @@
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/577c3bbc08ceb8328ec7d0ee7307e83a@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "wow": 31030
+   "wow": 31030,
+   "cpmiss": 1
   },
   {
    "id": "thermosfood",
@@ -9003,7 +9329,8 @@
    "bg": "#F1EFEA",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/b9807e6a8d85df94b7ccc27fc2bf97ff@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "thermoslunch",
@@ -9024,7 +9351,8 @@
    "added": "2026-12-14",
    "pick": 1,
    "wow": 57990,
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "thermoslunchbk",
@@ -9045,7 +9373,8 @@
    "added": "2026-12-14",
    "wow": 57990,
    "ship": "로켓배송",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "thermoslunchcb",
@@ -9059,7 +9388,8 @@
    "bg": "#F1EFEA",
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/de23573a8395117bc79c6924505a52ec@2x.jpg",
    "noprice": 1,
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "cpmiss": 1
   },
   {
    "id": "thermoscompact",
@@ -9079,7 +9409,8 @@
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
    "added": "2026-12-14",
    "wow": 54040,
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "moshujar",
@@ -9099,7 +9430,8 @@
    "bg": "#F1EFEA",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
    "added": "2026-12-14",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "hnsmenthol",
@@ -9112,7 +9444,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/c7668ca78f37005efa594da926d693fd@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "strawberry",
@@ -9125,7 +9458,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/760bdd262f0d5d24f071f3e432e99e02@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "pepero",
@@ -9138,7 +9472,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/e4da87d3d7df802c19d897c8ffaffdc1@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "ecoverdw1",
@@ -9158,7 +9493,8 @@
    "added": "2026-12-15",
    "real": 1,
    "src": "https://ecover.com/en/int/our-mission",
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "ecoverdw2",
@@ -9178,7 +9514,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
    "added": "2026-12-15",
-   "real": 1
+   "real": 1,
+   "cpmiss": 1
   },
   {
    "id": "ecoversoft",
@@ -9193,7 +9530,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "ecoverapc",
@@ -9208,7 +9546,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/ccf24d0d90ddc3361c642bd6db858e0a@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "macpopstar",
@@ -9221,7 +9560,8 @@
    "bg": "#F3EEE6",
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/182f87a64aedc5333d5f922b7b018e3b@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "samdasoo2l18",
@@ -9234,7 +9574,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/fc1d826945b9f4c8c96ee5891fda6186@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "sanghamilk750x2",
@@ -9249,7 +9590,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/7c58f9ecc493d44deb6a245922df91b5@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "ottoorgchoco",
@@ -9264,7 +9606,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/1590ae3093fe25b07fba7718050c7457@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "grooorgsugar",
@@ -9279,7 +9622,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/c63316f342afb1767a7da2331a54fc38@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "cocoseem1l12",
@@ -9294,7 +9638,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/4ad5a1ae65705b3c9b65861c249a50ec@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "malicoco330",
@@ -9307,7 +9652,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/2c5625036aba64d0572804b54ba74423@2x.jpg",
    "added": "2026-12-15",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyershw500",
@@ -9320,7 +9666,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/da894f9d4fca73e908c2a20f822c6749@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyershwlav500",
@@ -9333,7 +9680,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/f4c03d09f3245267fa153ae8d3268862@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyersapclavref2",
@@ -9346,7 +9694,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/416d002704fa834e8cb1a9a46c46f69f@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyerslaundrybasil",
@@ -9359,7 +9708,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/9709848823786101559e7a31bb9e3262@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyershcream2",
@@ -9372,7 +9722,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/dbafcad921d01998931ea0a40cbf7eb0@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "meyerssoftbasil2",
@@ -9385,7 +9736,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/bf763aab61551cd775e4e95710c857e5@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "sugarglove100",
@@ -9398,7 +9750,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/9b0b0b17b934a93175e86dae6e9e2e3e@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "gravitywater270",
@@ -9411,7 +9764,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/75b6505c010459c3dd9a3e2c29aab9e1@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "froggloves50",
@@ -9424,7 +9778,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/67b5cbbfeac5efec5a60d7abbdf2da06@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "frognitrile6",
@@ -9437,7 +9792,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/61fd005089f0850a7e911c651ea19e80@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "bassopomace1l",
@@ -9450,7 +9806,8 @@
    "bg": "#F3EEE6",
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "dececcopure1lx2",
@@ -9463,7 +9820,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/38832a6a3267b4ffd0cef5a931200706@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "lcumug320x2",
@@ -9476,7 +9834,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/9548bcfa06fcb88ce00ccaa63fe485c2@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "lcmarshmug380x2",
@@ -9489,7 +9848,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/d6f5d8854c32ec2439569a3a6160abaa@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "snuggle4l",
@@ -9502,7 +9862,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/d408cd702ae043f7a40d5c3ba780d652@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "persillav18x2",
@@ -9515,7 +9876,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/250d3b9408f06d351474f9436c416e08@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "correljust6",
@@ -9528,7 +9890,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/adc74f5a2bbe544bfff3121e8d75c7fc@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "wwfestdinner2",
@@ -9541,7 +9904,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/a206d31505dcdf358ca2fb26ef3af03c@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "wwfestbowl2",
@@ -9554,7 +9918,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/9253440cd39e8370a04d67f72e74e256@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "wwfestmug2",
@@ -9567,7 +9932,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/348a22cb9c6fc29141447406e0b19141@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "frogpulp6",
@@ -9580,7 +9946,8 @@
    "bg": "#F3EEE6",
    "photo": "https://static.coupangcdn.com/image/affiliate/banner/46de468aaa75070ae3dd5f9e45ac9ff6@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "joarttreegray",
@@ -9606,7 +9973,8 @@
    "bg": "#F3EEE6",
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/a146569031c8d5638b50e2f2b3526e53@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "flahavanquick500",
@@ -9619,7 +9987,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image3.coupangcdn.com/image/affiliate/banner/0647e81f5150611ce767f5dde3ca9252@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "vividchili280",
@@ -9632,7 +10001,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/196faafc5009069246ea9b7d2298006f@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "vividcrazyhot315",
@@ -9645,7 +10015,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/a3551ae2d14e5bf2106fca6aea16e3fc@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "magiccanstella21",
@@ -9658,7 +10029,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/3521f727682165dd959f1afe6b356c10@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "mhtofubin2",
@@ -9671,7 +10043,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/f69677c57e83057bd64dd05cefadad62@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "iphone18pro256bk",
@@ -9684,7 +10057,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/df88b4712e7cb55c5da04210ad56d76d@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "iphone18pro256sv",
@@ -9697,7 +10071,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/bb1183212de203e8e4827fcd146a200a@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "yumdropspouch2",
@@ -9710,7 +10085,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/ef6b6a398813a307c7b8def043ea6b22@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "yumdrops369",
@@ -9723,7 +10099,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image5.coupangcdn.com/image/affiliate/banner/58e895832023925c309bb0edaa3e6688@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "yumorgwild2",
@@ -9738,7 +10115,8 @@
    "added": "2026-12-16",
    "noprice": 1,
    "src": "",
-   "pick": 1
+   "pick": 1,
+   "cpmiss": 1
   },
   {
    "id": "rascaldiaper3",
@@ -9751,7 +10129,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/c92e7edb7332f808fdf304239a188a94@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "agajjangcloth5",
@@ -9781,7 +10160,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/348d8d10424e596f232d73e95ced9e08@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "greekdaysig450",
@@ -9794,7 +10174,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bbe7dc8063769606d9b8f33f7a122eeb@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "greekdaylight450",
@@ -9807,7 +10188,8 @@
    "bg": "#F3EEE6",
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6dea4a06e363dbd3af9fe0446ebd5797@2x.jpg",
    "added": "2026-12-16",
-   "noprice": 1
+   "noprice": 1,
+   "cpmiss": 1
   },
   {
    "id": "k1001171838",
