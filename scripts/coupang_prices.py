@@ -51,7 +51,7 @@ def sign(method, path, query):
 
 
 def search(keyword):
-    q = urllib.parse.urlencode({"keyword": keyword, "limit": 10})
+    q = urllib.parse.urlencode({"keyword": keyword, "limit": 10, "imageSize": "512x512"})  # 큰 상품 사진
     req = urllib.request.Request(API + PATH + "?" + q, headers={
         "Authorization": sign("GET", PATH, q), "Content-Type": "application/json;charset=UTF-8"})
     with urllib.request.urlopen(req, timeout=20) as r:
@@ -104,7 +104,7 @@ def main():
     used = {str(x.get("cpid")) for x in d["items"] if x.get("cpid")}
     # 오래 확인 안 한 상품부터
     batch = sorted(items, key=lambda it: (it.get("cpchk", ""), it["id"]))[:MAX_CALLS]
-    found, calls, relinked, hidden = {}, 0, [], []
+    found, calls, relinked, hidden, photos = {}, 0, [], [], []
     clear = []
     for it in batch:
         kw = re.sub(r"\[[^\]]*\]", "", it["name"]).split(",")[0].strip()[:50]  # 옵션(쉼표 뒤)은 빼고 검색
@@ -121,6 +121,9 @@ def main():
                 for x in by_name.get(key(p.get("productName")), []):
                     if x["id"] not in found:
                         found[x["id"]] = int(price); x.pop("cpmiss", None)
+                        img = p.get("productImage") or ""
+                        if img.startswith("http") and x.get("photo") != img:  # 배너(240px) 대신 쿠팡 상품 사진(512px)
+                            x.setdefault("oldphoto", x.get("photo", "")); x["photo"] = img; photos.append(x["id"])
         if it["id"] in found:
             continue
         # 같은 옵션이 없으면: 옵션 표기 없는 쿠팡 대표 상품으로 다시 연결
@@ -154,8 +157,8 @@ def main():
     open(P, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
     for r in relinked: print("다시 연결:", r)
     for h in hidden: print("숨김:", h)
-    print(f"검색 {calls}회 · 가격 기록 {len(found)}개 · 다시 연결 {len(relinked)}개 · 숨김 {len(hidden)}개")
-    open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write(f"changed_site={1 if (relinked or hidden) else 0}\n")
+    print(f"검색 {calls}회 · 가격 기록 {len(found)}개 · 사진 교체 {len(photos)}개 · 다시 연결 {len(relinked)}개 · 숨김 {len(hidden)}개")
+    open(os.environ.get("GITHUB_OUTPUT", "/dev/null"), "a").write(f"changed_site={1 if (relinked or hidden or photos) else 0}\n")
     return 0
 
 
