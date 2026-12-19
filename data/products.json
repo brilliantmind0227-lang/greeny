@@ -1328,7 +1328,10 @@
    "real": true,
    "wow": 7770,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 06:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecoverwool",
@@ -6760,14 +6763,15 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/6bdb771ca524db847f79f1eb15be46cb@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/WZUJaLHVZUzt9xvoWeRkpeTC2Q0P171OMztenb9Gw_7dh7TRhHZKemObnnsdKfKWXtlX8JeqSk61RE4wae3P1C8bkxZk2QXmhPzyCH_CuC6TnX5X3dxCFelrxdFst6DOfHJmZAbBhFDObTyUuOAnTgiNE-CO7sbPLvNvo3Z3dAdSgApMl4eTm0pWzaXO_XhpIMWXOnACyDr92xGaGlDn-bvl8X7ec5Q2qzpXn8hWI3YgNOsG1Y3WTmno5QG20kBVwAgdhXDQRN5Rw8-Poj15hluXKmvGgyvZfBK3KXP5duYss6mhP5O7Wajk6tt5E6YHOatccvBdBkU9Jeu6wTnhp_S_SQykmxHx-pc9ATx5ZSnMA29XnYhWwG4pWcp5KVuHE0d7ok5cg_GlDIr_QzeLtTr5Jof8XyrrmlLgq-Q5puKkYkwOuzngm3hut7bmGgnlshcB9L-JhQrwFY7l9GglD9lxtvpsZQZuTdzjOfYl3Ok8GpJU5fAN0QXi2ZgO1vbhkAUkdU6lJ0N4LEPoXCIp8PePObTr95F2aE_l3orBffdQkXKejQjU",
    "real": 1,
    "rv": 1457,
    "top": {
     "c": "욕실세정제",
     "r": 1,
     "d": "2026-12-13"
-   }
+   },
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/6bdb771ca524db847f79f1eb15be46cb@2x.jpg"
   },
   {
    "id": "rB2",
@@ -7548,7 +7552,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/8OONB8SC2PIPZNnn8P94ieEJxNf25Li3Z88g6wYIiNLBNzz7OZv_Js_e7QAbc7qcP_6XEmU2gdUX3c70G4YetSPPolx0od3b3zP-NrLPGKjNbg3HnpM_TkuCVdF_lpNI7h6mskNEC5e7nWbH6anqE4PqJaHdf5s5VOYtLfQH8PEubtFj4huxe96Va4_pzQ8QZCs_85z-a-4xY-MvsFphvfVHuDFBE9i3nSTBLjyEvPrAdqs1A0fphUx6vHFyJbE6BCAxim_m4Od8azmDozqfwgkXdYsY9AOmy299v3RGqV5iD1cHL3xkJyY6Fl0SIpxvsl4kTy--Fs1NtgEqExTCHl_uf5Qn-_lQzT6gDj5veJRIMWEbSPsnz2WzbuJh2_NagkuDiY6k6_2SZefYBP-QfkZ1FA485_Hgp2Kst_PjdCLW_RE7DhzgRSi64UhsoxYzGmrzNx3QFI-hK_82AUWjwzhiwi5vKht7xR26WLPCCwbDEicJFMp8tJ2fHEjRa_QNgOEHGqnMwPZjKHfqqIYADjOkMcI5oa2j4lAXhgXTy6YPpdTKR6H6SBF0oQg=",
+   "photo": "https://ads-partners.coupang.com/image1/ZfhclSBCMrA4EM3fZTeQJeve2W5LaswUiWPQjd3mXLIe9b84tEppbtptpO_klwaS6nHhn6030o7Fs3M0DekmOFCzqJWyR47LyxEyx__vY2o4YvbJ45VweXLabAl0jvcpSchbRPKe6z3OgCCJcSFW7cWCzMWHrJ6ljjsR9fE82j230GwJ5qM_RK28AmZGDZVmkKLRf_1Rz0eUIqQNT3YXQwIgxVYBsOKvrZgXfpGSbasZTo_Kjv9X0yj5qqq_qT5WnyMa2HWWPPkZ63jcfRb7c-ORzZz9Qpxq0QiIezGoAm86OYvBykOH3oGqrzXvgcoKhU6F8ApJjEUO2IWiKpJkhXcxj8iaPhp_ZjSJh1T2evCpZvh4JVtj8fiomVoJpole1g1WU7g5JeNnLHJ0QF-IDxFiimYY4WctyXfQVUC5sBW2EmJXYTw_hAzi3bO1Ai27bxymNzKfVT-oO1L6Jn3ZG_YoNp9RAAjCj2NpKs_qg-q6HRjN8ETMyQHy8B2LScRqKJGb2ykDcgQqZFuYyr65KMf8Cw3tYGQDppsQNSnrn61BOOSE4x1QNGqecqI6MFOrDUPQ",
    "real": 1,
    "rv": 7509,
    "pick": 1,
@@ -7574,7 +7578,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/xgzydN_HfsQHTO7OxqbfuEyiZ49W3aWxmQvjY4zNBEZ6FHi1tHOOE5DUp8SwilYlMisvmckpatYILNi9rBuS3iKBN3hYyhyyJb1KlwCh4c9b7xGS5-yMqg_jCJqUdyjNkH8NKuDwFe8MDLMHX7u3VwL4LACWrfKqn5woXpCVQ59vkrH7Rypq995GyD3UDWZbN71bGkjN3gI7SsBHdniL0e1-zLbSEhjsD5wvtv4yQ2uw174CH_pIbuRQperTZ6WTbcAkIAdu1T-0Ry0_Usm7EOo6FkLxxi4gLsZXfcwvuMqM5LicuKNZRpp3q-OpKKtoi9zvcyqpX-2rJQfWIlYGqN07O_DJzUfV9I6IOkFD26-TXvO9kG6G3B7AS9Ad4eDog5IaRLchY0uKBRrw4PGvlNT4_PXhJvgReECN73h6H3vS0n8Pbi9oEUclG5q6VneXZ4FdJ1fp3xjkKgiJknsFPOBlo392H_IQhF1SudrAJORF27cwM5G1ZG3Cj4GVv5PfRkL1-BuEYV-PZ3qILtalCcoFoN-sfEjMfWQxag00zRSihCaBDpgAZ8r_LRNcDztLwqVDjv8O1_XpGQSQrVIqHdpsig==",
+   "photo": "https://ads-partners.coupang.com/image1/fR3iPSgtiLO1W_k8faEa146O7HCX3pV1y89oX_CI9RGfJN1CYYLK16wUls8_qb73TwRY9MKRsOEcvHN4bgLzc6-ZC8TbJ_V4993TYU4lHkXTMZ0M6vKUjjmtob7jEzcTpUNk9T7_6Lda_uQfoJYMURGwW1ggnPs8I_kL9dPxN09N8o_cyBaOd5CjJMSvimyucKSZDUJ8MXgPFFx_gyZIdnACcpkKG4djtWvaE842WJtYImjOZoz9w11oOfv2a3iItRPHaHF2-RFZk4xLLn9_P7is0wCAk-O6MfQ92WMGBTUJZO1rpcikQBrAC5eF69Q36V95wAXfAQLOMjcc3AtU6KFZJL8hc-S7SzO64y68LA6PRoT6MYshMerXwIQAaHHPCeDOjbN6gXeE7MUWydTNhg7C9FpncpvJ51xncoD66Ssuv_ajJZVNvxgR2CyeLxe6kZhb8qw5bc_FScs_-KLhljTUaIlOJUQ1iphrBbKOP7zvx7CMeRY7By1sPmgXOGN3iGPQfSwZkfeeSxOBO_gzitCnLAhXgBwCaEfVxoqsOzivkaJaM7GAdIbkRHIls4XNbBT3lQJC65ZdbpkJmpXwfM_KPg==",
    "real": 1,
    "rv": 7509,
    "pick": 1,
@@ -7588,92 +7592,107 @@
   },
   {
    "id": "l3",
-   "name": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 20개",
+   "name": "프로그 무흠집 아가베 천연펄프 수세미",
    "cat": "주방",
    "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "url": "https://link.coupang.com/a/jrrhBMdxRs",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9870234879&itemId=29567512684&vendorItemId=96472355024&traceid=V0-153-0a420aeb3d887f70&requestid=20261220065145078256958259&token=31850C%7CMIXED&pt=0&slot=10",
    "hist": [
     [
-     "2026-12-13",
-     118000
-    ],
-    [
-     "2026-12-15",
-     118000
+     "2026-12-20",
+     22800
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/b177a987a8fff531c3e08ceca7552bed@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/KULGExI_uWxZWiTHKUgUdigWldFIWMPLw-bkYBWlAv-SFAUUItBGvvWiHBxkqVf3rr-H5p74XiP92Adoqr32nW0taugLZE-NUn1dzszSLzt4OB16deOEHxtB9-TpnkE4sPB3-F1X-7GwpMvP16blM5Bm3kHPBIknu856v6I-o4tF-NXbjrQtYAn2mBXMB1MwSz_7OepaifG4Nr19ONsfCuQ2OUvxTQGZ4f2Kq8Q7gzOZAiPdfTgjl0anG6QXjadPfpqTryz1ZrvQvVIZ3CO5bEw9v29ZYX3M4fdQlu1qFZp1n1awXCnllT6qT2EE2OjzpTQKd_eVAFBUzNAhPkYcdyh7mHJSZp2Z7AJKH6Cudc5Z_F-UwrIyFBiNW0dEHQAXXTQPQrbf4CA8Y5NmcgkBKbczAmLw3tm_9tZHhv0B40OCeIvEarjKqu2ULDL0YR7LN6XT7_-2g6uslh9Lvdz-KJwCXamfjoKW2Y6sICJZXK1AjB39-XyEmb-ZJf8ok9WpcvkEYzh5xbVX2D3iNZijBAJl5Q-LT2VRtG_FfnOat6TP5V3O3XtykJIzF_ARmJ-Jh1tmjDh48UwsfG141WAWSE6n-yuT",
    "real": 1,
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "wow": 100300,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/jrrhBMdxRs",
+   "oldname": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 20개",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/b177a987a8fff531c3e08ceca7552bed@2x.jpg",
+   "cpid": "9870234879",
+   "relinked": "2026-12-20"
   },
   {
    "id": "l4",
-   "name": "페스트세븐 천연수세미, 1개입, 1개",
+   "name": "페스트세븐 천연수세미",
    "cat": "주방",
    "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "url": "https://link.coupang.com/a/jrriZm1tAW",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=165007780&itemId=473281956&vendorItemId=87028485010&traceid=V0-153-31a8393d25a2ca29&requestid=20261220065146510277705708&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      4300
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/3f6038074045e25ff755644542da1dd8@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/xM-EGTNJSJ8IuZkJxMgBrOM05_btTXVhcDQkmttSj-Ooeaq8GmNzBp2_5zqv_KdtsrV6oDrzv0ezgRi6X3I53NG-IcCUh15jB9bDUnCUWE6ECjuufP8E6gafdbRuQzO-1UC7_H2QZlT-6zwBD74_QRUzFrG7HJ_fX9yTPJPQnBKuuCh7inhhgB8FghBIwoD9ls3nwQwoFDy1YnQw8YrSuKZLhuMRG5znMeNF7_X_l3XG6IFNUA4sKSzkXOXcq25OOeFjyV5I3IKW-ewsZ7kMkZhjKBHwkcjtC8e73li1lsz39nMUeihbUemoJa3PDZqF_RdNwvhNf7KMI2S5eiyYjGbbh5kq2YccsYIcZO1ZzfgW6kN1Ip-yBIpl6JQTH3vgoJJUg4x1OJiU1esHur9Pmj_703vhmB-rDzg_BqTz9pQvC6HcdzaiWVNdfL0HKJbCslXGRGHFTqK3ImxwrRNwSpcl6AN7luYdhg03LOKZ5_QIo8QTvg4VYVsyv0rhg1Znt_DZUi88XJx20FqWP1Lre0fR0tGqTCu2M4QoN3VU8AlX9hHHrz2HKKCG2R7la005YRfyvTjwcYCrjiXfIQFR5MWH1Bc=",
    "real": 1,
    "rv": 6208,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/jrriZm1tAW",
+   "oldname": "페스트세븐 천연수세미, 1개입, 1개",
+   "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/3f6038074045e25ff755644542da1dd8@2x.jpg",
+   "cpid": "165007780",
+   "relinked": "2026-12-20"
   },
   {
    "id": "l5",
-   "name": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는, 1세트, R99571A(5개 세트",
+   "name": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는",
    "cat": "주방",
    "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "url": "https://link.coupang.com/a/jrrjXaqltA",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8338353588&itemId=24078595573&vendorItemId=86982854157&traceid=V0-153-fb295d47629a547c&requestid=20261220065147994030745023&token=31850C%7CMIXED&pt=0&slot=4",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      9410
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/ec6c9b8774b2f8cab4517180f14b83df@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/YCMQ9UcrtLUV0oNVYHShDwiY7izrJEvu2AlQXHzMfRXq71fDUNqAgElASpFV5yP3moCo97MnB55znx_c2Kq--eFtCm34s8GWIPy_9p7edjnjw_-XeFTP_GRcyIdL99j_rwViH6GjI17Na4fzIBBvWK5IbV8cgVaai6BMJCCvshFHBRR7RLu0zLhwM3cuUbMDXGQvpTtEaIPAaqEO1mm-R1Bv1Nbi9mTTk5DT7UI8pZ-I9qIWA8_ZD6v5SzRjkHx1Jg6_BRXfff5PAijdcf50FuOZvcqZ1LJVSUmKSdNKe2fumPDR-nC9ILWGmd6Dmb6MGWHX9hlXZs9EbZF69dKyFKa1VnFUyXYuf22vZiYpRPx6ROeqxwSWqyh967_DhB2ATidaXk-qMFmUSe4lIRCaNCLbPjoFA1auINM69p1rG4sT0vC6tSos7BLZ0MxQrL_m96j5S6BMNKqV57vhrmrg-BIksiKinoZ7G_njFa_9Bsg_K60ihB04fX9VrS9iAWSTi8nzjqwd6q80_v3NeSUXXQHr5FaGZnFNwPiLHmmyY79NxSeOu6bxvWOIXTX6locS-mbVEtwWKXSXyCikBFCRbe_JAKE=",
    "real": 1,
    "rv": 3342,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/jrrjXaqltA",
+   "oldname": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는, 1세트, R99571A(5개 세트",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/ec6c9b8774b2f8cab4517180f14b83df@2x.jpg",
+   "cpid": "8338353588",
+   "relinked": "2026-12-20"
   },
   {
    "id": "l6",
-   "name": "달빛풍선 제로웨이스트 주방 천연수세미 25cm, 1세트, 4개",
+   "name": "달빛풍선 제로웨이스트 주방 천연수세미 25cm",
    "cat": "주방",
    "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "url": "https://link.coupang.com/a/jrrkPNDGDs",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8322486363&itemId=24022851159&vendorItemId=90791082428&traceid=V0-153-baeec0db0585ad04&requestid=20261220065149162062804148&token=31850C%7CMIXED&pt=0&slot=2",
    "hist": [
     [
-     "2026-12-13",
-     7900
+     "2026-12-20",
+     7600
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/aff3a95675f56f50583c2e74fc9ed885@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/iKBXIsJCgQ5Pnp7WiOXUJaN11Lb0FVg-TgMd6HB_uzBK6C1yEoaw0B9vUYmGo8KX4DIWiL4jGolFt7yAvut8gb8G6CBG5HBmuTqHe999-_bteYybOMh-JPPK7UfPVBte63i3kbbNuIW6hb7sTmTzUOP6mLGH5y-R_7ZI_724SOXwJyz3kLbL8gIL1EVEDezjathr3guuJm_EggZtqD4kLnvAI7vfsrM4e1iGJatp2XmG0leky5nxTdDcaV9mobq79uMtnkR-_8wDBXy7AhgZbUDII-jK_dDEDjhcENWBEKVYqJUevaiyluh7g4j4_lbMRhCE7o_RDUFo9YdrfhtufaAkq7ggil6nMLGNSQs-plSckmxghkePpTkGskSSZk0tT3l8PG6kMV26tVR6tfsjP0b4i-ISqs8icRt2_rqklCkO0Zp7Y0pAobgSie8nJ_ug0AmogGHzmsl5EHVxxPaTmxxB8GUJMOnLQkqD2gm5bPtRNTsAo8YJYCvA_IFsFjPyCjvDlj5NZwR6MbnPIl3Z2ZScPVSZhsz5cJfosxvf361dbXCW0DkvIHJlqLeVD97RzMEN_dYQyVv2TeTI",
    "real": 1,
    "rv": 2509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/jrrkPNDGDs",
+   "oldname": "달빛풍선 제로웨이스트 주방 천연수세미 25cm, 1세트, 4개",
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/aff3a95675f56f50583c2e74fc9ed885@2x.jpg",
+   "cpid": "8322486363",
+   "relinked": "2026-12-20"
   },
   {
    "id": "l7",
@@ -7689,33 +7708,39 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/uf9XMWZDzLS9Q1sVuSw1k-BfA7BrYA0UNxmJWVUT19A8pS8E9xKr_9nj0A1QILh4-qI3DpMEckrZrjlbm0PtPojdtH2LvgAI3IdXvIgv2VqZ4rFg1Glg4CQwagJXP8aA0eaRykne3v6CnKXf1o0Yhz31RvHCbuxA_K8jq9nxkHd5nHM5Rt7CkF5B9U0X8BO2Niq5Un7rpWHWyKbDUossHYc_iWqPncuGsuChuPxpUxyJ2se1yhrdEnLeHdqy_t1ghmbekO8Ea4KmvcV1KM_aQtkeJTnAPUNNLOZy0xr-BwoguNXn9feIip72l-EFkxx1hch5A12FYSIbeefH6M5krrGJ0S049kx_VsQ_pltER3vAHkOiIlNMu70zMMf27akHuF98fHVJruF8zTUf53xKBLEWdakGYW5BjRGewEsh3K0EcRI_CyIzz0tAH2R-DHpjs8onEnAfxp0THqoOkrBS5bTEZAS84KOFVvXbinkFtFgZ7TDAdrDVr8WJ_uio0Lue9qLm8yxdSQp9x2VCdF1a11uE6bih2Ht3xrLMj2sUAsI2bUSkN3wV3w==",
+   "photo": "https://ads-partners.coupang.com/image1/Yy7zcB6r4UbluRavY6Cce-y3MDwKPrJX4iuhlTP2Ws--te0XtcLlQ16ZkYnX5WQJ1ylssFhdhoih7dRnWx32bv58exzx77RNHb3AvTYq_Q6-J1k1_oml6eR_sxQrCdY6o6jVOo90hVauIevj9D9nGtyQMTc8mXNo030z5O4yH5phyvGddo1lsBbdhEvMqdvk3_0QLGuMZTOpgIi2vndcBrS5lpY8F37Jgt_Qxn4iZJSgA7z5WnkK-8qesi6y6Bs2XHPKWQUmuo1s4hFSkzVrwUtiPq7ITswnCNwHY2uCA4jaq_ty5wXLMJ21R0yejtwCTwRrHXu8JikUROH7iWLx2Jydd1nVaKgEbaLB3S32jbvU4UjVG_e9npBEmtc5ty9t6BmuzIudM2dMulcELZiGDBurW1tC2FIZFilDN3_FuZDoR8ZyexFT7KuNxKfcsq9BNaxEhCTJ8CRpK1FY_nWxA9c1ty9m87QGsLenq9MMn0ynwgL7lIWLLH3x1mDTZZaAzpcYU69o8KoBkT5w4T59thUglo4k3HCPV8xqNUSUafC-wwGB-uBSbZ0=",
    "real": 1,
    "rv": 2113,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/0d0315c2ff95d855187b9df0382e1285@2x.jpg"
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/0d0315c2ff95d855187b9df0382e1285@2x.jpg",
+   "cpchk": "2026-12-20 06:51"
   },
   {
    "id": "l8",
-   "name": "코멧 건강한 천연 수세미, 5개입, 1개",
+   "name": "코멧 건강한 천연 수세미",
    "cat": "주방",
    "eco": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "url": "https://link.coupang.com/a/jrrmHmCalw",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8401186076&itemId=24284988978&vendorItemId=91301279137&traceid=V0-153-1bce6fb62a8a6c60&requestid=20261220065152269044466522&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      9710
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://image12.coupangcdn.com/image/affiliate/banner/95399b9f39e88d7732a58f4c1eae416a@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/KWd-Oule23IDhe-vKUlYEY1SHNLoKHUmV33vfoABpgXP_2Rjg0WG0rytSo3nSucUvN7K0L1FE0P4oOVnpFLj4qIk_AuCl7rxpr1o-Q-t8WA2YyK_jlzmoyvgRAOKrhCB4CbZzGWOuvlFiGmYg5NMUUk7oBElrRNi6G2UjK6bsNQx9ou_9u2waHtlqLzSCe5z6ewy3G71IaZXGj9UV_wuQkVZ4huGY325OrlIWmLK2mLcSDzbMC1qXKEY6n54udeHXL76F4I4hSCcbZ69gyJyJSBVKBWs6jfHLSBmWaZM2pybc4dpjLPwiicGrD2HuyFJouGPnHCFLgi5aecmcsdVn1SHeZ8JrUzzSRKunM5N0Ya7e_O0fAgcvfMBuMAsksxxQhrrNwrKw7-9sqP7Pclog8FMAiLSeoH3gZT11rR0UfzaJs1JtmWBkmplaqPRHpCZ_ZlplG8SzO5xIkm11sE-cN3EeCrxFFLfaXAI6RuGUHyLlpvA4oh_1S-XDshc5kPF9bGCBUu23VE610RUw8Tuu2x2v94mH-RVg5_207-5RKbK8_f3jzzs8wBuPsw=",
    "real": 1,
    "rv": 1840,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/jrrmHmCalw",
+   "oldname": "코멧 건강한 천연 수세미, 5개입, 1개",
+   "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/95399b9f39e88d7732a58f4c1eae416a@2x.jpg",
+   "cpid": "8401186076",
+   "relinked": "2026-12-20"
   },
   {
    "id": "l9",
@@ -7731,12 +7756,13 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/idaM6CROKaLjWzbciUkcjH9kswuPFDsXnyWEfZCnbCwN9J_P5zwMGpLHQCwTO_gD3-wb3esc0QRbyqJNv7anz7mGIQwYlaFsvJDqQNazWaBBgXDI3Lc9V74z-Py_crOXimdnpHZgkNvM50JO8Ijtl7_qQLgDJ2rF9iWrFpx8sfeJ2ZbssPBqhE7rhit8TQI6zHRMtVHFVYJE7N6cukJ09RRW9ALp1KegbbTkVnzvXwzfG0O27qp87yfcnVrRGUWpjPRvdIpV98MPeaUGAaZDh_E8UyMpFih-TzmFmuhHWa9yj0XA5W3-KHlQug41EnWFlMoMGtP4MpAOwTxrYZBSk1WybNuQ34_y-CpZiCu9im5cNVRyV0iH1s_K4WkwE4Dv1QNsl9SESCF8hojO8OhMl6VS3_5qO35XMscSKKYDH_pXXPBcQV4DDcz4MIRcGaFgLZXbCn6Z-sfFFramHL_XayvCjAqiYCrT7IURgzQkUEcg43A_7mS0pZJkyQkI_ZH-a1Cgrzd1-k3Kny4eqd00WyER4uzE9siCLSqcmqKuPBn1YaIkyHHDkA==",
+   "photo": "https://ads-partners.coupang.com/image1/x5FiWCfnfzz59HN8xwEOJMzdwzobswcz8YqLrYZVveHS_odDArTUvA0UG6jmkNDMLvIvNnxa-qgTCXjJJS9dSj_8ix04MeM7rvc9-ic3v3_oSZNOR-KvNAtkHSTICSxJUbUn9h4O4cFY7Zf3ON5u77ECkapLTMbf9QYBGVSUu4jr87_PJNMDv8BGKW8wZ6B2jJt4ShRhBvfsF50yQmOO1cqV9pHQ5_9DqQhzFbNLegF9TkakoiYUBQGQPvALEu7abJmhZlMXyV-xl_uo6jMTlu2ullrWPt0Tj0YZS47CCJ1K_MgRMFldmwTAwty5NhkO_G_BhyeXpPsWwTG7M5Oi453PH-HbcYpTXUtEATBg9lzsCxT3Mso8hpNmWlfr1EriXDNy3fDVO3ezO8lyiQKt7mouHNLf2a1u2wYY3Eq47kTp7QETigyUmKAgCpJaViDFq_X0tigSUnS1PAKYgzmt-KaU2L9iXBPY5TeIiCVk6SMWYXxdUEMwgCMYxNtYuakCoSVIAkJEZjUagV1Jn0Qit4JLjoH0r9qZph3ZJixyHKLXK76MRhgasDY=",
    "real": 1,
    "rv": 1713,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/6bbfedf85ee8700f6b7b7492ba33a281@2x.jpg"
+   "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/6bbfedf85ee8700f6b7b7492ba33a281@2x.jpg",
+   "cpchk": "2026-12-20 06:51"
   },
   {
    "id": "l10",
@@ -9017,24 +9043,35 @@
    "hist": [],
    "ico": "🧴",
    "bg": "#EAF2F4",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/98a59b005766c1515aa2c3993fe7e09c@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/5Nq6OHxxROoNgsyU5PGbwjMTNBr4QPUSHtBNyIZ8jOVabHZ2YJsVsweksPT22t4t5BZWObynGF_83xPCKE4ZF1zfYgr3GtXlixXF-hShOc0eo-r9g0l0D9zVmqyMTRzALO95aKayZ7UsynPtFPUx3cfUPP6gv3cSj-JQcjQ1B_Dyv5KQb8NCrTdKPws2xmv1z_S5CdlLOZ91KJpyItbBDaDyXmSIVVQMxPkp9aDnTWrL3sE_Qfl54ML6SnaUzdenAXWDA2s0z3lJoFyn1ha0YlrzeOYdq9KoD1AaL9BiC-oH1sVwaMtvBcRR7IAJOQBW8ow5OXHFt7DVHGgEpqVsaTQBAQGPV564WS1gOTKinlxEXGQf6BDtdF86UuXCzmC-RfeLvtDjLG4q69K1ng2DKGke1Z5gIUxpp_fpYd9cfg5r6lRXu7DVttTWo9grOGOnS5y6tgVb6d-t1aWxO8tXDqwGE7U42w-ot1hugGCiIio-hdSgBWw4-Sn6ugZl-qx3fqMJtxOktOsBYEVAkKrIEA_P5o5FFoKwY2Isc6KdaoP2pYg3oOitxjxTNZvCetsZZeENhzGrif2E1Y-Rtqh0939foRcj",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/98a59b005766c1515aa2c3993fe7e09c@2x.jpg"
   },
   {
    "id": "lgstub",
-   "name": "생활공작소 세탁조 크리너, 450g, 5개",
+   "name": "생활공작소 세탁조 크리너",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/js0C4OO3CC",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=5110086166&itemId=17794779831&vendorItemId=5396021225&traceid=V0-153-de03dabcd0aa428b&requestid=20261220065159641128283983&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-20",
+     11760
+    ]
+   ],
    "ico": "🫧",
    "bg": "#EAF2F4",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/95ce6444eace5333d50751f5b0604b34@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/ddC8vglTnCCm2EZHdYzSRQH6f5ORpqbET1ijSEOSidie6PMmydfpmoODX58D4U4xrdZWMmO4Pfh0jr3W8YwPOxHCwRwJZvhh4XGPN_Tu-FbgrxLWElMdxVobksciDXDARjRgUW7PFqgUDCI-ocuSeLyxx_FRHVqqTGvTahOBHzFqDRPfzOR6JBpHuCioFtjh_fJgEtn0kOta7kK_8qmdMIZGD5_4FNlYXgah5Wd880CiC-coa7bvYP1OAozmphCn9_KNR18mfkm28MAkgoBnXA0lmzwTHVjW065PL99dL5l8g0FqFUL11mfOr6KuYrqKF7kNWVDS6R21CQyV_VN8GTsMrRH5d7tcS19lmU68GWM1x5PYVaOjaMrhTYAGS702AV5o5zBi4L4T5EF220hr4cZFg9x6ZbWy7_-XXOb4e1WWy6o4rYEOMf99CMeO5VwyCGWJWxzhq5zoaOsla0pzsN7wvEzypbc9uvU-GG-IV3tQBkYuc7K2c2Yd0aC8CYwnBIAr3BzWTh4EgPZ_BY96JxGT2yfbA3WBBqTSH0fU3vsIlM5R25w-Vp4LSVhFn-n67Q==",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 06:51",
+   "oldurl": "https://link.coupang.com/a/js0C4OO3CC",
+   "oldname": "생활공작소 세탁조 크리너, 450g, 5개",
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/95ce6444eace5333d50751f5b0604b34@2x.jpg",
+   "cpid": "5110086166",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "cocodor",
@@ -10237,7 +10274,10 @@
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/9548bcfa06fcb88ce00ccaa63fe485c2@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 06:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "lcmarshmug380x2",
@@ -10251,7 +10291,10 @@
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/d6f5d8854c32ec2439569a3a6160abaa@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 06:51",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "snuggle4l",
