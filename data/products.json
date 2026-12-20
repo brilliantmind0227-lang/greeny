@@ -1654,7 +1654,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "nellieoxy",
@@ -1683,7 +1686,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "nelliepaw",
@@ -1708,7 +1714,10 @@
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "real": 1,
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "nelliebaby",
@@ -1728,7 +1737,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0EC",
-   "photo": "https://ads-partners.coupang.com/image1/qvySLtxd0Nij14RjqmPI0HCDoBkiExX_FCgIgHl4Y38IzrybflT-DyTcxW6rN5W16cDzWRkgg16co67BnAqcp9oCrVdaLD0O1KH9ICQ3EGO26JCZ5PBCoz3bHFSEthieptWIRK7u_Eo3xr0Qc_3jnqEXbd2glQcbbitQbKh0dI7WW1g8rL3yQpQf5oFeAQcpYULbHtXl7OLmeaLYWL598ViKXIUVeVfAVIeccPgDecgqnDlAAy5fauLw6azh6J2EmrUjcTJQFQsTMRgw-H8Z9DhxywmCn8T8Us3hqTtEI7hbbO5jvxCCO-QU2c0NzuVpO4yc6MJs3ayiEQS-eix5gLFSmgdnih6WqerBex1CJoHmkMNmj7XCDH8lR6e1CcuqihRJxcJyp6sOi4WAykjowRm76Rm0UqKYVNbTDeWOUhY2seFhl2ECad1aDiyj1BwPbgVOFO3bUbBtP9lB5iAph5qGb_QU1mwKpfpU6auUA2BKI3COBP9OB0PQ4wUvSmH9GUh3AK1-7hEvLWXB87coyGb5X4XH4Vb-pTslj6BsbMcTLKwC0iEUeMslsItTuWXqMNe4gH74uEOrkYzE2ccMOidKH_b1FSUn-12nEUSYo4AjgNxy",
+   "photo": "https://ads-partners.coupang.com/image1/gJ-d11Ou6KpCNYk6gMt6Y2qWl7YDQjt0jwGwl06WXSFayEYYxO50DixbTQgrFmj5koBfqL1M8L1dy2UW_G5K-TRdOWNLFG9Wjmjcr3rvzcnZvwi1NJ-ZFxhbt-FiemK_CbX6dDPCGB4z2kvYVKp6mQ74ln0NnezE3MnjKQod_CdKZUrLzTdEXL8wcnvaL7479sh0_gF5IuTmCTvuAeJhj1A_lxW6REBmDz7S5SDsOzQU2N0zBe2I_CW72O3R_d7WRqOJ1CEAA_nddbD3mPN71mGBSJM6h5ZeEgPlc10vdjj5lGhBHutLOIu14uJxlIAXkg26_3aAOP3KB4wsmDWuPHpdEo8P7oXHN5pj-Gf5rSDwhkWH3vLv9qUZMeaUhNoYP3yEkgKzrTfl1HiBx_qsralSzey4wBJvh7kbElNOiU7tmEhbrAoN0FzgCEHIvDLjiXp8rFzIxmuPuORUAq_kpkU6hrpZEKZpRUw3IWfuVOKvzRhZOs8UNd4wAYMKkISgIuB-1sspImTKhvAb-jSYurC0ZzoNuoFSE1hH1oq5csUs7OiVAtt6wCGyOtBk1BCEPt-Yug==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -1759,7 +1768,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 11:59"
   },
   {
    "id": "froschdw",
@@ -1877,7 +1887,7 @@
    ],
    "ico": "🍋",
    "bg": "#F3F2DC",
-   "photo": "https://ads-partners.coupang.com/image1/KAEa8g0pgfsddWylKLQaPqTeZgs2JXJhU5Hje9hQgEa8AYpuo9bE1ylTZ7YT0cdO5R3Z35LD4K_BUN4Y6z3MR6CUHbf1_PNwHlzdg_mTSgWkKPu5_pXP3iVn4zfwtVS_SqHPWvE7bA-BEAsUgOXGnF-aLzkVS-Gm49a7PAa5pleQEeiuu4Nr5_Q7ZF3YkeVtbosEgZ4shB0-bd7u7HU7SH5C7y9AbEhrowleMOWe5p1-WCId9BO9l_ccbaw5mM_45iRqPWFOkPkfArTGN5PNRExpL3gsjcZ6uFPqUrT0JscqTe-vbscHmiSIa9ps6OYfFPNI3vZ-AvuYHENaVyt57ts8zXngN7zFRYkhi9w1RUyp2GWM0C3uu0Tvnsg7dvzVs4_dwO5qBYpkrUNz-M1hkG407ejTKhy191iY1c5bsJFvuu6nT5NJsxR9oEf4-v5OzkRbiZkdlkC4fyWn9Psneqbggu1K_2J7VxJTlr1dJI-I3jFp7Ushdeo8wtkrkF7WmNTy33bhuYrQ4S8kyMUJmcf5X1kHAKb2GQj5016E9D8f6s_npon7DEMELqAicLhmGvMt-UglMb39IDZrcH0gFm-_qucIVRMnxJHG30fW3EozcQ25km8zcTzMw0U=",
+   "photo": "https://ads-partners.coupang.com/image1/qvlcBT0smuXMLfoCqugdW4Ori_dtMpo0CVxSzdktl0qWf3xxbd7vaw0_RnUFJdRHRqU6F4nD1b8Cm-pHy0sUFrYOn39MPeGwoJXLNKa1mLTQVlhmeMC5L6SV1AE2PxfAtGl22tWMFhVzkD1PlgHyG9uRIZJZP-tDKs0sAM8gEhl9By-Q0lBr8h5FAmvp_92wO4fdq4SLZ5CreverfBdAmXkPmlq8UXvTdn9vm1tb_I0lCfHk5dPcS3HPYI8zxMwOT32gkcqxJaK7oGlFoNzq878BB-gOSkc6WmZzX5trHDtWwFUc6kIXSu9KWLDEeK7YlQpIs2BAxdrz5ptiTTxNKI0WYAc-fez-RBz8iTSoAQN8zqLZQwsAYbUKtTDT8Y7YZILxCBwLwsT0Bc40D8Q8jvtHXuAreZpv3nv7Gh5751snx487Ndw1qiW7uN_tEOHbFXpdhEB_iRKuT0sFrmZqqs6O2gw1O7coHe_5l4HVviNsj4xP60usYkccc0QxxU3DcwwRMN_5xWFWOAsj92Pkvzol4yFm6g6PtfnCfzPRNPGY2WLpBBkPwa_Sf-qo1EHWdlrk",
    "pick": 1,
    "pw": "세제 병을 100% 재활용 플라스틱으로 만드는 독일 친환경 세제 브랜드예요",
    "real": 1,
@@ -4313,12 +4323,12 @@
    "hist": [
     [
      "2026-12-20",
-     20940
+     14420
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/lqPUzKlYGl-TcpCdljG1rXBHQA6DYgSypvNuVhYHzn9dcusaZpayMa-u_mVrqVDF0RwOcFQiP3I5fDrRQFCdT2x7BWY6RkYb1s2vSNAQhhI243sOHuMBhBCczzLAhDcWifuhUB-2JSvnKO2z8pgIQ_CEPGo8fyOjtj5IVCGV4vCKdvoIUUy-WrsxWmiaXQI-DqA5R9YEQYUFhiAV73BSbrndfiIpJQZlT6gYT587ulkJ8IpdgI51rmKBZ3a7lNp8hwIVwZXTJ87n8U132Q4mXx5AgLEmh8aYQNf_2tZm-viwr_SCsQpLQOdITgcm_o-1kh1Ek8ASVL3Ao8nG8RshtT85anp2hKkp6f6DJp2egumlszj9kndTAGrGNm_YDA3tHdPX0wbzsDWaCpU8UzXduNel5NoStk3noBODPtnXbms70lGbxeMFFuUx8-h9zR_QwesfcMCifshyRoppFQ85UtFR47aUlQXYQSQ6e5V3snOnxoIC0-fAneHPBLlVQ1q4UydzoE46-sVeH_Nihrw_oI9QHEEXLTPGkXsH6vHtitLE85dkYCWsYoXMAVIKjQOa",
+   "photo": "https://ads-partners.coupang.com/image1/TyOLZnfznRwm_3uHT25nfQjmOTryP1S7Hof8unYFBgCUXhy7MhU3szSZ7Md1zPw3CerM4xXG9-qVVdpXn2-ZqGvaZRgCaJZJnAbQzdAKHAwnuqvgddFVD6SE6jcSOVMIaghHcavp4Er6yUDfYSbRP2gXJZM-JEEcLE7Mq76TOzPfulymILKLnaYeJxyvtDxE9uyC1nrENQF_ZqUE8rq_Z3nsqQ8pPcHEMtBCG2V7aexKLi8xvd37x6l4rhGx1gyr4wLg1EY8XwdSjH9qx9vWgucAUuiTc0f--t2wpV-EQuzBl3dWJOB4_-0-yKS-F7oaJWLoG-uAJRL8CvBkGVk8yhCQcv7AhSUhAUDfvM8npzVrGL02ZgY0UVnAKW9Mo1g_-JSO8NsHfWsaMJUrx0Vhny4pg8zPoyqUMiL1OloaVkkVDnWv2pt02exWr1iDB-ofshRsOzYM7v_dZvvreOdU-H1BvYPecICsXNNl1ZNxE-SZ4jabY6qKU-tjpRpi65PWXrnXXYo3eNivQOGaNwFVjUVvLMzhUCwXJRTSvkQWMSkWY0YjHjf37JocA2XutFt8PHW_MwlpZa4r6eYh",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4392,7 +4402,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/FcLG0bUkVtVNr2riFeTGfmOJGHwZ8rwUnKzyASLf2IDF_AAhOt-pXVww3KS-4DZucbDMfAWDN8UNZJFP4TGi_O5mB-uuiCIZwNmx_z1zjXJL8Pz2MELvoZ2knChd3SmBtMwQ-irMWiDAzThBhkuXxwORYs1L1NGV1mNDXMW8MXVtmeG6ZI116WUmKHMum1y0z2TOvM4rVB8bCO3wNGAzzu4vu9j1gVO0Z9WfRdg1dXZ50BiAuZBZHywwsAwuOXby4ammyousH_0lwvN9tMiBtRQvDwk86W18b053o9-8l_0m3xLRmTul0xobdQDEfgutwPrmosmk_8WSwFQZgnAYwCvoWJTd3jqZe3BMSJ3j91eqdg68AumP3UaJwdraGtWgKGR4mUInUXjpoHsaVyd5AW0f8hoqWYZN05VouneHMyJKYMNzjHQ2Y1FI5uZiPS730RDveeXVLz1uYOFegU_ipU1wYhqE6SkUA_MctaGjoKyJzB4LnWSvpuj_KnwVaW47dkeQ9fSgAiQdBaUpjXw-CH0q7NZ8pZzx2KYB-uyrNKsuPEcr4ksh1sav_gZ9ohC-kHmTbhZkLOWKEUvwecXY",
+   "photo": "https://ads-partners.coupang.com/image1/wCkNEOm6pw-4PhNpwETGBAunaAgns6Ql_bEk4yrjTzEwyUlV_XIUkUZqztG7n8Tc1YfreGm7jjFyGQt3YwAkGjfIEmQJOYj2OUjOswngUHVzq9apccNB0zsOPIG6F1Zk2x1zGkZ-TnCV81_tOOcRQ01MJGNxt_H6wwm3sxOSmxQp1SFABE_mRle6wKqNgRPdLeX3mNIh49KiK_NMH3RmtM-iSWRb8y7lsplJkSoWEz-fRZxxFX5jfXjpT_ZM_KxXfp0abDt0mXcS2i1SXB8Nz1O65VTJQtHuIIaMqtd9NzKzq-wpc2_uU3smc2VtNxC3Cz4w-xGjAGHTYpSeQPkuqbvM0bJqtMdX4rbNKM6qM5WE883FX-JKW8JuISt5wukFi7g2xcY1ujNlYpIkIBfAQ1j19bLAeK_qIs0YsbKzrurFyUmAft0Nj79FH6TVI6x3Ff9lqiYSxWTY7sRCWgrtoDL0dcQy9QlC-zi2hOGLd0EyOe3JGylwHJiPnlDOM3ZgjKdhg_fcph2840DQWgVvYkCKfJ2O47d-OUh1PtrQFOhaK6RHt6f0TKxW0j1rs8feib-5te0XfiCB",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4674,7 +4684,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "n14",
@@ -4690,7 +4703,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/HfDDd7vgIAHB0yFSHTOji17ltV-VF83VLOGLMdAolxHCgwM8YfowWqFqTs-8RqnrK230LtUB2hwCai5VgJyCWoqHK5oAR3FSmh48dSgLWLgaoJnBN1uA8KW6me7DGIhgP8C5VSh6x6xgfiKmzhRY7t2_4gtZaTAQfM2QPhnlGD1uEOhaJRwkEClZaTgrSxA3HUd-8E3pPHrZRQoz9ZUKKrVDd3-rvER2CJZJQ4fyL5_G6bJkS65qMmPgSYPW-AM8JKNrFPB_FQw-thP3LUEtqdUqYGrzu5cK31VESPxh633QcThI-5KHov-Qb2viCjzkDGXCi4PWZPNfNM5Dj6dEJfllIuoiX-RjULqeSNMQR7MNcl5-lp4GAd6b8gVFgMTrsPRS7KBcxoNDJcXbzGxrnE7wPsnXNjLcvTzmWx74PDMo0gU_r4eYpgsrjSzscD6dZwyji2qbyrWkp7fqSpkEMyZcA4x3t7H3yvS3cSE8swrbInUJqojsIhXfSEYOiA3o0sLcAvP4pqSXhkYQ_EVcjtvco8wITiXPj3X6p9nlmvHA76sr15aaGscZqA5Q",
+   "photo": "https://ads-partners.coupang.com/image1/PXbeVlCzRvSW9MzNPUiAAH3zs7TxpYQUl4-y4afhmcNcgm8sl7Po6acOPvg8kFJ6o67k4ppzRWgHxwbvFKd8Wt6Wc9FOfZN6VetCdto4f4NkuJF3t6gK9aU6fra1CcwAacj3OBypjdgIGR9w7yekj7wjwkR7DzPidyRuT7gKc_4o5IeDV4xbst12myKKBfAzZYGUyXSc_DiX-8Uo0mDBiNeBtxkKzzuXNeWF9cKvPXjgfltNgcpMNO74wndANwhhxiAN11-9HX-PhArraW3L2WRko9thI2LjAeuBpQ25Q94kyeuMigsdJy6B0rWeoc96giI8kqQQyu3rVin11MxOIEmMOrS5OgNN8CDMjOjwo_Temup6PCHMRrHjl_uaPbe-cbaVqzwZAomvQ2By60JwuFxn8F8nvOACEWfPZHVAr5cEz0DwzVUxqZG_WmUMBZt8LM6E3JoD_ZlkFovQxSTkMYipU5xH3ntXsJnPGGsiPDn_DhvjJIB5ijV9gKgwzCN_CstDAGFaeDLpMRupI3PhTlximQh_2UbEvinKdT09-cbuFbvO7P8nNYSaLJPJUnDnUQllQtg=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4742,7 +4755,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/KCaVgn0Nt5cszhACKBUwjrKk7SzqqwOFcCN-Mz3NeL655d1f_3tZDn-LBjoYTM8nmnDTvIntHY0NtYZ2X_7M1JW5VnqRWZLRe8No5hJ4gDNtH8HqtalnkTCHeSdJrC7ghG21LxjBHAcesv_uHm-3gGRgj4iHs5YGMmmeFTb-cDofDnT--RE8rpqfDfbOT1hLArpoYx84Rnmh4dD5k3HtZCvMXWWlNOjgSLgnHMdnkuhrQxIFR9jSYNTbBCWm4eIWYRv4SRoIeu0rPjT-WVspAhyrHSFpcJq1kRCZgXJNdtjaY3-jmmdCJWHJpMD4Cbca2YUN4SNwNmjLKbRMuz_1xiNaqOYBteVuOQ7Eb8ZZcI79gWmPkiI8Ihm-bHapWvmwTDTKY0H63ykib7L4zL3LLPtlYv2goZSQLUpXejjK1IP39xXyotlN0VEiD4l5NUEuGdMhl3bxUys8b_7skZJSNsCgmAROUUs_7NC8JypVopyiFGo-AAvqMILEeZV-PkcOkaWT3Xr4b9GhTg2lIJh33Q3g8tfBSNwPwagcM7YUsA==",
+   "photo": "https://ads-partners.coupang.com/image1/PXYpUENNIqBBmSUWPdZ186poH5MJ5RS8RZQQRIxOgss-cs-6DfCDeMo5JpuxhxRcm7V7CyIm7M7lhwZhyFx5L3jDy9eLGlW1IDqLalwzIcbDa5cVGdaYR8NBsPqwMYTh9A9ZsrPqXAfXUJWqbSEa2XoneuJ-QFTxznvE8bnoU6vQ5FRrZeY3WOWSg4KNzKz2lso8dRqoUVZJHD_I0AplA6JN3Zj0w5pEMHVfpWFpFDIYdGmideUGrKygOx2vL6kW91ivBNYAPpm4DB2I0aEU9EmnARcp5oRISQRrO-aVMqi5Wz5FcYRokr0VFDoX4y2UXvvUCBOr0n4EqhchMxjcoyo2PwmmfGFeMXLjodqORT39zhbhiaZ3xJrXYSCf-36rcWKpwf5g8VRTPk2uUvnrOWlzRWVgy28Gn5pDf5R7z-Eo_76yERA-fzQAx_qr6OKsChLW62yqgXQ0AdDz92gS3rE9kvdEeyhFz2l5yjLKWfoEH2ptkscWpTi3wp8LaAjnQFVzlCMP_jrSGzr79k8c_5ElfQ2ejnfEGsRxeh7IeOdcSyvA_Ns=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4792,7 +4805,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/M23NCDxlEyBgw-NpM1clM-jLXRZGPsYlyflQ8JWL6LMOnnWmFufZBVU697QBzjmR4eMfgecM-vqiQ-CdJa5DLgfbeenHFbx_WxsUnAY42mOhPH0PDUQ0v8pcWBFhl2pv-Wu_GhTE1rHhtdrx3EweliGZCXKZ3FwmKjNOQo3V3pVVajOLKoEKpUvX9Vzo3bPbaDolguD46jSltCwXMYpta3lNMLalQ5SxdM2t2fRXptrpNrt1zrSd1JonAEF0jHn3YussC84uELn174GXU2Gm_GQYEHhjghJ-oKNXDgIiQOKd2JX7h0bcs9X_B2rDDWepCdYmdH51dIxiWcvzlaMSWRK-ZwRXxCPAussVEG8K7Va1WldnYffDCpMF8dcy6tvQ41OgNrWMLFymBLexekarBypM094WeEwCqOjASc3exIf6qNdH95u6cprTE9LSSXn2fMpVH5R9kplUC1NZOmta-Mwx6ZGclEfNn0bEqWV-f12rGdeszDSHmquz_H88vZHoZZJzezPpktLQHGdrpKTEeRhkd2qZd4YZekYGa1lrwAr31ymbrcdb-pYnSei_VIRF",
+   "photo": "https://ads-partners.coupang.com/image1/VyABcQmfHg2GixUhVxEfwTI1q-XDacnbEoFP6Ple4xaa5pxBt1Yv0e3_fZ32qDlEcZxbVCVcOOxrNvn9f4Uz2HdYnc20uF2vnBYGXFFdhd8ewSJ76DIDKvlTptIaMixwIStpIx7BKnQiENEOSZoCWJ0PjfEFKCuQGURs4yp54iyvI7eaC4AvjeqmoHr6KGVp3FIhwAFIWtW0n2V9_cx4kyLkIZ9xzG-wYN2utJaEOkh6lLBkOqzAXN5CNA6Cbw0T-e0Y2xyowdCDNPD9FCtLipl_ATiyakURL4DwewxK6VafqKYqzBPvmdRyH9eijONSDOKJ9h5JnQ-X5YjiqjXOc5o1hz5IX-L-yV9uoWdZ_rG_PKCASGmfaxivBI9KN-WYa2m2Pu7Pk___zqh04NwIYcr4FTp3XjKFsc5dLv15hXLQlUWxqbh2t3EmNKZwA_mIdR4nGjkMEUpSLGffTMHPbbzjnOPFV8k05UpwkPvuu2j0gD1vASuXujyKsvSfC2JHuZRppyFceJOhaAceDIriPy2weG3JmGhvDKiaSKZ3FzHLZ1BCrukMdKIYIDL-FAo=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4836,7 +4849,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Y-pcFYFV-ks4zNpTY88EnluvFuJx0A99vXLpbU2MbjmmRVOyb2OPviBanIboj_iIddoNXX26J9ksv2HJ2sQcIZGSBkZPW_iDK4-Ul9pLXpI0Dj_s1vNlJQM0bGcGKr5XvJZWqU6Dsg5S-ygscsebp1kyNqAx0o6A0cgb501eVYy-coawL9k0MEWnPowO_2V00EFJC2bNVoPuBX0k0uMeeVNbJNd9VykHI_3t5bhPRhux6eSOwX7_oCPpNKqTzF8rU5uZLFLpkSMK-jAR9ifHzOBvvzZlIv4I9Ao1zzH5inTzzWNCWrE-BCQTxe_tTHxkNb4rrUNkY0lOaf7lcSPZogQCKfmp6pgBL98dnqtNxB78FjcRJLvCN7ay6g6BNqioUPOfinvDiyhrD9ZQOp09_8IUIZ8hft1PI1HxUoiij1w0qxatNisLQlDLAz7onR6r8hCxdy18iAEiJVGVWzc7H9EoemcEBlsUW8FdZeVetSutwEzXo_fKjQCVq5lR09vexS4d8SpSwPQblaCtKu0eHRXWXJgP_e-UJzu4znH4UI64SXWKd_P62C44VUgTEWTZ28hj",
+   "photo": "https://ads-partners.coupang.com/image1/QOaKMU0SWyXxrM_rQAnNSGureIPlMe05_dj6_NUsPtw2sqAHlwToMWGxqRfGKeFMKvFskAuS6PUH6SWG5tFgL8ewM-JyoRd2QIGpM4-6CNo0Bkd6eyW8t5JI8VcGjtW_p60qz1ImN4-biYvHsVpUZjfnBScTKVxV6Z8k3UvkSrPv648u71ofF6MZasKuEduT8QuQ8bpQezL2j2WD8Yifr7z9qGVXq1UZgZhTZTGW6JnF2P65eYZyw-BXiy8whhgaURwABBB8Pd4pSVKr_Z9fKnXQusHkisfra4SVUZp6WbSvsxlLxGlKoVKm2Eyyw0kwUXkYohL4MgT-uVJ8D7dyRMgIeEt3ZeaivAtchXvizfwFk_2QMIhYYL20d13IVOgITdbffd1W7qPbCmo5bfWAvQN69k5tgJ-zAKFmGxOxf7amry3PDg8Ci0qjxADoleElxMlvzZ2Brey3G3FotfKPROxxbqhhTGXY0HAwjONCIjWGGHH-pndm-EnWoI4NulRZEbtiksfWGL_hkzxwr7tz9TWlieZfTcC-r155Bm0x1y8rXpEe-VwNeeo3WTlO7SLqHBZJ",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4960,7 +4973,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/7tVXCcZa9P0yBQ9V7paLj-LOaflQVq_KqclrVteKDF2_p1fkjC4pBMzg3NN5b_pFOmzl1BhfsV5olmN3h46QEIASJwHwTAi-pmDz4WKKgl8A1W-2fdoK1i6qgCG-Yq5J_VK0dvQsJMEcKYXr2XyKZoxhb9O6Nvy4EAI-Hm7Tb77h13eO6hJMDHbQl2IMG63JLuBaF0gjH2MsI5Pnd986gnCPQQ6JUyTdYnIn5Dfea1J1WitYNbJ-pTVfE40Yxq38I4oUozYMkU0ORCA6qVngm8bev6s9MBAl4Fr7CZlhySWjz-54E7GcTc4V7Sbu2xgTT3AJxy3brbuYQblUHgghis29EVb0v8cIudQLz9H_ma9V-8duPZjx87sR3Ccfz9COUoAlacFpbl5ZzVP7n0vt2mXXiNm52VtNFj0WYkBgsmzJzwaMfE9e06Qni4W-0kHfgdEOwkwvisQLQLPa4tT-ILGIxrMbwm259UmYrCsQzOegaeXJ4qCQrkKr-YhYKKsgCOsnPirMcI_Lcmhrd04myLBbEeMEXotPFmPuLly6vNvw6Uv5Aun91Xc=",
+   "photo": "https://ads-partners.coupang.com/image1/kkOQvG384V7rnNhwkgb5vzHFNemIotYJNoHV95e0O8MZq9oSSzag5i8Gz_m1HjjwaNMMrLqIzVmDh2QPJzB1KmtPJPw67KIwXnGTSceP4lOXjP0aEJLabCbOhRWEZbgiH8AarUAy9WvOZk3L7Ag1lwiTtWQeNJlSI1EP_GygRP25ZeFeqm8A9EKiRpuFwx7KjfF5KdIKysY57CfMcR6lwN57uJuGsweZpm6hFOmMi2lLCk229i3j-jEJLF29q8MykAGt02HffSm5_0IZqa6KfrO83iAC-R8L6EZvquv0zHHz6F1XYlryTq7fYtyglooMWOqjVAlE-jcmF8XarGGeKs20oKUOGA7uJdXEn9NBB0a392t0a3RqGKDG8HyHMPaqPuCvVPP4Stpgs_aB9IHPS3pjb1Pdn7RzWy7vmK7v_O2gXGqCTb8s9fZk4D41RBU352mTiSR4RhzqL7NZtTMfsQCXyo1Kkmx1bWeWkwH_GbS87CP29SN8wG73dJaVY9jgIQohNGdA-pBs1OHCj7cMGYzEyNErI5Wf3wycuDqCqk8xerrUJLF6Eq8LuqZT8fG-43rA",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -5378,7 +5391,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "n65",
@@ -5399,7 +5415,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "b1",
@@ -9117,7 +9136,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/x0ZO_SU8uVAGVIvXx5OCmLkQX7vm8VXczbHcwwt2waOdA0_HjQsGVurc0-32Cw4ssBlpHMAGWbk1ls0zFSf66RV5NwrorekeTcfQ96JLI7YF0LnVkQ0Iz6cqwrJTJalL09rVo2LLt2uWje7mHVIdRFsGgtSvMn3ULMtWl2dlOJnG3glAV7YqEGQftqlsic7s-jGY23khxNAIy1_fyTH-C1-IuepyR0SGDNdGiqwbRNUSUBK7y6pqohuUYdHdT92dJ9OPYhYY0vXtn4zDrhojHdag5pwgxjICaqWQJlpoVEX1fTrCWQC-ZY-y7y94zHlAYtBBDs6BGsywG055RR2bwvZ2NacpmODSLikBHrAiEu4nwXogeYkdTrFCVi5uGVqMG8rcN9SgxY6YIiXgsC1m_wNBYspo-6Aa8qX3QOvfOpGy2ExjV8U7ps2WoTdKeVKRAD9Br7hvymqQWEiTguE5LsU7C5zDRh72SK8bbyW-ZDE41E6i5QXSJoAgcdSiJ_MQPfbb_-ghs4bEAbRdATX4UBD0vzgxvya_qFkEsQNfg9bY",
+   "photo": "https://ads-partners.coupang.com/image1/OxOvoxaBUil2kOYpO_pE4jVM3c-rUZtwFbKUvMrWJuOixLeuTuduCtCYamEiHFttswGlPyNczikjcan8-hXt_9Y5iBV-evhwZSbu-LUdJ5VpYa0MzF5iy4NO2ODOg1BWsEEuO_zb1nVuOl1GPv61Zf1V-m5RwG8UVYmQcpmIGKgRiS70nNs32IbNsWAFe7zP0K7FqCTWuOTHf3W3shwoP-z1EuPqU7v80pQ2fP_KGehZqCCWx_e86C4MOJiysV9Am3SM071qr0ckuwPYi7GbIOZdQWNlB8-PjxFU7VI9cOK1C5FLZkSJXAPqLDl542SZRVLtpkchu27lgxkkRoNXhDtM5u7EzZ-9gOrOZahEJhE9jEfdXgHc8droc_PGHU11rllF5YVVZM7KzlDiwTcBaxCNTOnYv4nJCyUQfMz-uAIkvpUrComVXDBKKxFGX9Rn0fszJ5Y72Uon-y-rjFdJsojb0OpS6w7K4d5FhFCtLoVpxcqm9Qs0sTDLPZTeJUYMmbkRvOsvDysqTez0bHELvDT6VIkK09_3oam81R6BI-q1",
    "real": 1,
    "rv": 2113,
    "pick": 1,
@@ -9187,7 +9206,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/fxPl3anpZJinYLyJf1RY2yDbMWQwkjd-fxvOMX1LjWWK3iLH7XmvbN3BmOrPSU-SgFeLvEu1XM6-GzCbCjesuyK_-eW7x1AGbO60uGS3zhKf3KU0ocHhX21CZw7k-2V6qG91zClAfu5AIEawCBU5U0xC3uGkazd1avRYYplQbZtSTncBXxdCtowEk-go5qMIqd0O1IeJEQwkCLIwGKNy4gnuV9lQz1sbRXblz5Gm1qD6H5Z6oyYXT3QiowWvCfitZJ-gxtgDqf6MYiLsxCt91D1s9PqlvITcknyh19LAfBqJaAz_237NnZ48ngMlF_ewWLE5OwgE8aGkEZiBipJdUdJk-fxi3KNqitEN88qVCBc-UkE9R6o5X30dDLwO60vy67osS_baZ2bmHXzWrlFYl5FJIdlXPwQiRgNBFyFUitQGxAEDIlneLpgAHgd-WEK9Ob4E9C0bypfZF_7HM5c6YIb2Y4sKf3L3LHqME9Oh3bUci1g9yBOspmM7dbYVnjq2ejauCechIzonEuxFq8MVvsUMhylA7cKk2_pTSRhumeZz",
+   "photo": "https://ads-partners.coupang.com/image1/AZBb8t5Xp6Jei8enAVpqNLKt0zNdzK0JhGriqQoFt6WuAQ3DO376AgJSXvKUbdN7hrB8tvlqmrUlYbiE_zAw046_Mo-heEwFivCH4VeOoGamhfFUddCPnDCPUQ3Xgf9z3dnPNSVW4wC98ineZ-0DEWFkYy8fRwjZVGXEN4i6jMDE6ytHfYyeiOcHrAMagRL03WLagQfBukChJellbu74gxzWWqaMYVxIJzLEB2Y-YzgwdQNunBKxinShUyPQ6cuk36VA9il0IN0e2jfOYTuqOirmust2u8NfyZehK4UU_AP-BcJybGv4TgZXwKKz46l-2Y6FENMWMU3YChkM-J80kczrbEl12JyD43f_4V_Eusxc65rU71ByyISukL7TTSdwEH1y2MlPvuRHHle7R8yNTXeBpAsPuqR9qD3XubAC8kGoqQCYU9Ha-rKI7SVkqXBU7XEp3E3sXHzuJSywF48skJEfFvYewSyLQx5TWFa5brrRj3F7IzXuEAPVacEAwiZwQlw0Zr5iWoavZYE5uBJka6kHrZrLrc8h2wwgjqZ4_acmE2BNTIDuGgU=",
    "real": 1,
    "rv": 1713,
    "pick": 1,
@@ -10050,24 +10069,42 @@
   },
   {
    "id": "p1",
-   "name": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지, 30m, 30개입, 1개",
+   "name": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지",
    "cat": "생활",
    "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "url": "https://link.coupang.com/a/jrqYXVbske",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7014484793&itemId=17250896916&vendorItemId=85158643623&traceid=V0-153-d359557cc31873bf&requestid=20261220115959985228258410&token=31850C%7CMIXED&pt=0&slot=3",
    "hist": [
     [
-     "2026-12-13",
-     17830
+     "2026-12-20",
+     17290
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/7b8cc4ed9c8568710932c9e28962a9b1@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/xifFZ12lLrh2kY6GxuLPNULODS-AkCmHC0ml7ilwFFY38XtOV-yRxGGwkrltuUfcFQb9KKfEB9TchIcIeMcWWWuXMNJYHMOYREz5Y-LexHiyAZEuVd0oOUQoRBoz0OXd8z2zWBn66AiLWdVWsMk4e4BEBiyLWlno_k-F6L8pFmtJ8zdoKLaPzMHiXfDcVh5V7qeMX9TXrOAU8HnvcVSncV-g75Bk4DHkIoWHJ4dCaRNmsG8VPAORVNDjOAMOZfN_kU5iYL2xmXyO8DhrZycej-O_yA8O0J8ZWqmmr4TvX7hwJxrnk6xbogHHHKeZh1oAlGiJAHy1mmjJ2TKoEM4kSuWH-TFT8CISkWzil0nZttLVF8a6m2eWkwzkyKKXWPiLWg0eZp-PwiYX88Ka5aGWQiQkHqYXVXcPfD_ByS18BJw5hDD7ZSUAZOJ87ylWmu3lOsLsKJALqxJYtNbjLnLovBUTkSxZdNJXJNfTUhnUbIQmDWKaIm2F6lNxYliFc-Yj0CPXj1kz9TURjmHDKjcpzJQYjXIJaXV3Mn9HKcV6-978PX2u8y5Zs8OhM7ARZ9VL0hzOn2FkqKVY9sfD",
    "real": 1,
    "rv": 22950,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 11:59",
+   "oldurl": "https://link.coupang.com/a/jrqYXVbske",
+   "oldname": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지, 30m, 30개입, 1개",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/7b8cc4ed9c8568710932c9e28962a9b1@2x.jpg",
+   "oldhist": [
+    {
+     "name": "자연쓰임 프리미엄 3겹 대나무 펄프 화장지, 30m, 30개입, 1개",
+     "url": "https://link.coupang.com/a/jrqYXVbske",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       17830
+      ]
+     ]
+    }
+   ],
+   "cpid": "7014484793",
+   "relinked": "2026-12-20"
   },
   {
    "id": "p2",
@@ -10212,7 +10249,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/t7ilfF3gCdeMW5dntyI8Qs2SbltoYRxllpS-ly0oJF9zF0IScUdcul776E7N-FWeWKuFoa07efZqftTAQHCSBZGSSV-Dz6ctoextGcZAKiW2wQbTo5UtqtFxlq-vfNhdycDUdcfRyuyO23Q6NT6jZM0QcuKhJiRZsCLAVMtOnArR6adPxPsvu1ivflN4Gh4GRbCL0l_5ZMKr5YBeQnwaAmXpxx4wRylImAaI7BRR6NZib5782B7SWEPZMPuT848WQx1rRmfCbSESDD-ivZM5RoQNxXGg0sC7NOHgsFJD67H8GtUvq7FMv-Pv-l7cnruGHaJTMkQilpPB6xVdbpCEUEa8eJ7zU-sgDfwkA2Szg4d54jAt0_rEVSa38ZifwuFKC06QAYJPrBplzzD0Roi9p4is1kvxmC71DuH1MJ7eCg_QrdYodmBSSbNyLAi-zYNsrv2sEf6bIcjaApriikoeu6VTzHtK3-4kFy_Ut_RraCloXQkQ3mv2mvJnF_qxlDSj4p7_jC0Q5wKdq48yPocSWscyG7muHlOdO_CaN-4nXFTXnfW2HiPVgdhxuvCYMK_WpE1FG01sbuU=",
+   "photo": "https://ads-partners.coupang.com/image1/Va5dPjefCAddRq5jVYMsj0alEQUIfdOzH3ZALvq6OjPp7heHtQuvtIkAo27JFxokdUrVWf7DVf2-HcZ9zI9djoE0sQ34hLMQDgx91i0nmSVVy9F7_3ZMXPYV20kn14YBHR6fOnUYCzAbgrOyV5GRpdYDTsySZa-gnm7Nsg7Zyu-TxAZF6slKam7FNM4dJ1hY1mWRaGfua-TIkkjg9qW0sdMGAwxrLLtrwS4s6V-yecTLAQNV1JZL7AnPmg0cF_iPITKikxM2pUOm-JROhN2WFfOzQejLldmfVvRt9Y6YrLs3pTjmCavL2bwE2wY3KoeoUi_VRZMF_AkaqRWBxtpElsGCRdT3gSmFKFCn_GbP5YC3UYK7tOwJYAljWlkTCyHtsZKcVj7NINEn055UIrotVDZyFqdDHv6VZj1OsoTpEvpEpIeImx29eZB4FYGA_yfUN_A1lFwwdo4C-g8em4wysXJmJTPKWYpUPR9sBVqCsSaqZ2mm5eEzqJBIjlLOlEXvrGa_Rz0OdpQQfUld3MpCDUXnitHLwUGTUblQxDIhNVvO2qs0QQ34tAwXKTsSyQRhNg==",
    "real": 1,
    "rv": 3920,
    "pick": 1,
@@ -10242,45 +10279,81 @@
   },
   {
    "id": "p10",
-   "name": "크리넥스 3겹 밤부케어 화장지, 25m, 12개입, 1개",
+   "name": "크리넥스 3겹 밤부케어 화장지",
    "cat": "생활",
    "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "url": "https://link.coupang.com/a/jrrq5vFVgy",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7134676356&itemId=21610804277&vendorItemId=95092182499&traceid=V0-153-464f77369a285c0d&requestid=20261220120001596283196357&token=31850C%7CMIXED&pt=0&slot=5",
    "hist": [
     [
-     "2026-12-13",
-     9900
+     "2026-12-20",
+     17820
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/df71521ded9844b01d2a11a75ae85f5a@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/WRZJVec6Y-6UWSlOWQlUaS9SI5rpO7FAkyvrRCeo2IWP3H1-J0w6zD6pkgUr94thWSOoSrsaz_s6ocZWu0yVSrfo-YqP_EF1TY2H8m4bhf09A5zcM921TpUpELfnL2y_UZstK_2lAhjBtHE513LgTse1_e3sqaxHJQXjQ27iwtiDErdMP6I66GrOhLNspBs1DpWeRrL5zxXA_0qihvh8CUGZPO-2S1T0hKGmGiJ8gSzucLuuxCHYPjeFlh-80LrrC8r2TcAa0my_7PpcSY3dwRo10rijJsApC2alqSRl-qeJVC-H0JHmOurU6u08kCCIaMj5k_obgwAzzvN2VI9n75X86y0bmpTPld4hSgSzczlTHEVZbEjRcWqetxtDkul2ZDaBBFCFGimvA_yCFmfe5KVjovkUxqb22u17_J7kk24p-mLO2_urj7pKjsPyCSSwAkKCwTFxHgwDya3l-qx0HyH138_CmzAVF63bHBFhjfavSbOClihdRVwDEHSPVV4bN78caB9fbgOkmX-U8syO4cJYMC7NFxmhaYsz3bJk0JTeGTFhT0yloux6jQmE_7fRWtuwpg==",
    "real": 1,
    "rv": 3053,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 11:59",
+   "oldurl": "https://link.coupang.com/a/jrrq5vFVgy",
+   "oldname": "크리넥스 3겹 밤부케어 화장지, 25m, 12개입, 1개",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/df71521ded9844b01d2a11a75ae85f5a@2x.jpg",
+   "oldhist": [
+    {
+     "name": "크리넥스 3겹 밤부케어 화장지, 25m, 12개입, 1개",
+     "url": "https://link.coupang.com/a/jrrq5vFVgy",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9900
+      ]
+     ]
+    }
+   ],
+   "cpid": "7134676356",
+   "relinked": "2026-12-20"
   },
   {
    "id": "p11",
-   "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지, 27m, 6개입, 1개",
+   "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지",
    "cat": "생활",
    "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "url": "https://link.coupang.com/a/jrrr9nMKlg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8397750359&itemId=23741278472&vendorItemId=90541046579&traceid=V0-153-ca3617dcac544c69&requestid=20261220120003125041685063&token=31850C%7CMIXED&pt=0&slot=2",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      8900
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/ceac8b0ac87f8bdb113d50f4b8f4257e@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/_yxGBGSDOJn573Jl_7zMbbgoKC766WVw4RnKfTMrx4zD0LUV9850X8jsBATJF6pk-cWdgwY3RyfPtWahZA_KsRbFv8NXapjWVz383T5OVJW8V7dt5iWzGBTdH3QwrhmxbbWzngLAYllzdEA0l8wdKVz1YNsycdkv3L1tpa2J-4_cQbU5ODMYv8HZWyYkqQoCeIFS3ma7wWSoWKVTF7fh-fldE13D41g3Pq0oIoqHzjPPWp7YO1BKYnIeEQ4TErCY9Ft-G992RrfWyeTPrA3DOt2Y5qMVY6XSsWXdRaCGaPVITaBxAUZlM-K7KtfFd0R_SmzlYROunJkp3pdNp018dYA8Eccbqpc6R2bcKWV6oss0apYSp82mEfDkS5jbAEy_OhJq5or8WjmPEVTlTSitwSX9SjyUvQLuuPLLzqD8RJVsDpOuVYcf4S7P-C19EYxfEallJ6zs4HOPIgRfv4jJikD3a5VIMek0Rk2MDIDaQPIUfWpyyGDlKjfAef9lmhEvOToOupCOgfvi1cInIS9kRBhbrwFPEs9U4RmFHQE0osmQHxP102zjoP1BZw==",
    "real": 1,
    "rv": 1670,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 11:59",
+   "oldurl": "https://link.coupang.com/a/jrrr9nMKlg",
+   "oldname": "생활공작소 대나무 천연펄프 3겹 고급롤화장지, 27m, 6개입, 1개",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/ceac8b0ac87f8bdb113d50f4b8f4257e@2x.jpg",
+   "oldhist": [
+    {
+     "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지, 27m, 6개입, 1개",
+     "url": "https://link.coupang.com/a/jrrr9nMKlg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       8900
+      ]
+     ]
+    }
+   ],
+   "cpid": "8397750359",
+   "relinked": "2026-12-20"
   },
   {
    "id": "p12",
@@ -10301,7 +10374,10 @@
    "rv": 1670,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "p13",
@@ -10321,15 +10397,20 @@
     [
      "2026-12-19",
      20600
+    ],
+    [
+     "2026-12-20",
+     20600
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/6ca52f68a602da33d442024ffe9bef80@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/xv7aANdNY22O99qdxpb5KQAyi4f7lHyD6ym6pxB53NZ09t6cN4-44G6maPXZs6x7haduTD0-eATKKR3ijp-0UVxqIWNAb-i0St4px19TL9Uht-gKFZfwOe1xr8frrj2pD94WVXAUg6ARnbW061K2VY1_rEGwBIQgX3G-dfROlOBfQW9HKA6laigjlI1pQ22ubRWyxc9wGaAhuu6ULaVcbmyAgcU7WEm1QVXYZQtRkqLM_tFxL1NypniG2mY4tLkCz4X1XBVEtD-vsNTIdjz9DEnsmtQJ83ecfXgC_EGqK8bB_dIS7k16HvHJHP3q_uxl3ZiPQ5cn2KWyCSb9JyuwPdLf36SG_zUUmKCjPijK19hVaClTxLZEwJ03VuAn5bIdOrRVlzlSzrsAvafvVAcLiUgqbRzsUOb0PORWGKPrpV6LB7kN7WvmHDG_9yEqzXX9xCYfxOB6UeR6jIhEEFUsyZbIwXtCyv4SqLqLtpiC5lfWspIKm7ITVUTkw8QJVrVNd5oq9fSo6oiUS5M89vVLeomSi5xWcU7tLITlyqdc_ngsK2XWTNltzdMZ4DGCtrxzTQ==",
    "real": 1,
    "rv": 1122,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/6ca52f68a602da33d442024ffe9bef80@2x.jpg"
   },
   {
    "id": "p15",
@@ -12004,19 +12085,29 @@
   },
   {
    "id": "ottoorgchoco",
-   "name": "오뚜 유기농 밀크 초콜릿 100g",
+   "name": "오뚜 유기농 밀크 초콜릿",
    "cat": "먹거리",
    "eco": "유기농 원료로 만든 밀크 초콜릿이에요",
    "src": "",
    "pick": 1,
-   "url": "https://link.coupang.com/a/jvfqYqDctg",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=1566786598&itemId=2679036996&vendorItemId=70669553606&traceid=V0-153-59c8f46dda017c82&requestid=20261220115958655256953152&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     7840
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/1590ae3093fe25b07fba7718050c7457@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/9pep0rTn5toSr81z9ptLJhcDq1XtzGXt78XhJlVdpHX52KecWTpSU-eiyV--4Rr3HwyeuRplXVnR7orLu_kEfHYwzMFO52ZqqD0EYU18XzNNxY-SwLtV9Yz0NIt4GEQ2kL9QlZXU0j8WT83IfduLCI87ttyE8xYGPuUDAqny5-Hp9XhwCx0GTbaekyidwl3IfBjwKuqFBsJHJF6ysAlY5qT431yv2y4NCHl-qy0gBlZ6YNmEpKFc05Y-fKy65EYIKTNZz_1s8_iYs5Jq5MJIDmfOFGXXd3-TS3QhgBz_u_S5F5UdAdcjp2vvvJOWrI1B36KsNGylS1MNUyu3iOLsjfrUpMYL4MaEmbY4o2zxT5grlf3wy1z0ngJ5hsKJTXyx-ot-f7eGk-4B3RByI4PDcJXYN3hNltOJ0UEILxZj7OtktzB_jkTuog7O6QgpD9aK7gLmMqojSYBVKVd8lGRmOAlp9vV26l0LdqEY0n1cYnHrsPIgaAFzhBu3bvs9x59lrIIElU-wU1uRN6Cb9oaj1jNevRMVa6-jcAQnMRRlTolRlek8BF3DZ-WJj77JnuYeRDyVwA==",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 11:59",
+   "oldurl": "https://link.coupang.com/a/jvfqYqDctg",
+   "oldname": "오뚜 유기농 밀크 초콜릿 100g",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/1590ae3093fe25b07fba7718050c7457@2x.jpg",
+   "cpid": "1566786598",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "grooorgsugar",
