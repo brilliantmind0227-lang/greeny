@@ -88,11 +88,15 @@
     [
      "2026-12-19",
      107600
+    ],
+    [
+     "2026-12-20",
+     107600
     ]
    ],
    "ico": "🧼",
    "bg": "#FDF1DC",
-   "photo": "https://ads-partners.coupang.com/image1/ShkxBVkebCVDFPsVSjrx0KXBrJTNdbETwZ6Mbu_rDGlySZMREe_afBzp9Tn6M8xoirjLKFCIqXjLkEdpmn2Xyg-bcqrak09ZlvGjbwBzTxYeTpRq68oK39yMNkPqo7yVnkfyQ9QYVu_AGR0vXo9iMCnKAqZys1qq-sQphfTJ8Ho4GVhm6vIgm6iwSirT9SYK_zFtMjRYVxmdIOD4GjhcYSiKCz5JzO-OsPDbhQYY1NMASbeyd1VpdZ0sAyCLhH0D2usP24ybCCUXqjYacMNN4D9jk66OozogipIobPeClhRVq0ES6JuUNo3XeksMm-8t-Hp5SL6GhLWXcVsyT4m67evVWWHzOwKb8alIQaDclFttMq_t-U4VnMJF79WtjxZ5TjFQ6fgEOUj3zT8pI-B8F3QHszgjL9b0noMBOYhkvnu9SvYxYyVs0xGO1NP_zwfxoxqQp1H2vrUgCDajlYkNS1AvkcjXvSSmeE-x7z5XWVnsfgk3A6T0OxJ_EaG4YzYkliJCzJe0TpN7UxS3Q_Q=",
+   "photo": "https://ads-partners.coupang.com/image1/I5BliU8iQM1aKzswIx-jRZHP5zrqSn2ZPqjo5wGrTiIqZ43mT6_wYRm0NPDK234Rzll4MUYvjFprxo4vVJ3xJOcC6CCuXs4jaU_1WN4--_CVuttMJhyLd_s9msNaH_Z1TKRnxBpbpClSE656o8QcjVjClW8VX4Mf2F5JNzWQbiwfej9Hfp5f2SxcVMMj9MJTmKd9cPxNyaInhfYWdCiUiXxs7kFcSkx33uYLL_ujx8iuj2HT310hWCgsrPQtFg4n308bStWRqznl4btvxjclN-ZwP3J6rW_2KsWVOAbdkORjzeePmiwNAq_FmYvUZx1xN9yceYRe-QpTR9q62ZAFH24-K-nDZTppOzwMtmHTbYiDtI_hcQW6Lt6zsqAIo4lvLb2FHdpy8KaaN2pSzGfw-UOt62HGFndP7qSuETSZ8OdKNBsN4nnAmcjCNLg9JzKSu5grudh04DspJE5bTL9BSr4wSbzzDXJbILRXwuxTxSUNpwjterr4myyLnsmPMfjlEiFwz1S2gQHZfNID8pKIsgjSNVj_ouvj7dQygRKUeMsFThmZDeEcvW_BRiTHPzzPkBo2",
    "pick": 1,
    "real": 1,
    "ship": "로켓배송",
@@ -114,7 +118,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 16:23"
   },
   {
    "id": "sugarwrap",
@@ -204,7 +209,10 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d765399eecee97b31c758a053695ad70@2x.jpg",
    "pick": 1,
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tissue2",
@@ -228,7 +236,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEF8",
-   "photo": "https://ads-partners.coupang.com/image1/xRzHLfvHbvZprAqsxVGDwqldvRyRKwCv0iBao-furYXUewCviBs3X2eICy8VM9kJOizVIiIA_RkW9hHKbqORYrG2qmGaGL5FcXyclmGk5rsgsahqJ_DIH6CxuXpI-sWHSa47vVIdmaz5PecjoXdy2joZoMOjvLscEHgfoa6ce1SrqIaIuGw4w91dXd2-w0bm3tMvY3sKt4OvO0h5QrpR1cnOofgqK2r_jdaeDVkHjEnQnJza-z7Lb8Ldn6T_TKb1XoCMBMJTXcnLHRcwJkILEpvVB-Uira51lx8iSN3uXOgX0AqXkVwf9zd4D1BojOV6yjaG2eQ_Ss0gwa_SvE2GUzOwCWNnBiHeW0mGjGLSdd-sXd2-Y_IrBOMkl-elPA-53-rKE5WjZmxfpaTwm4AKxnR2vVcbKTt_45_7o2PN1FpdqM3Uhc9DQarV7DnvLwusgJC8a-nq1zXSzx0iTi8racq1zghpvTcjRefsWY-nBiqGIHIKWHZuFtBHTfbW2aVJ4rtoFD0y2ra7X8dfxugYcIz3x0zy9uftLERjKPMe1IaGaMaQxZTcyRD1KU23oRYiuLwg",
+   "photo": "https://ads-partners.coupang.com/image1/3PKA25WgLM4vKXE73J3Inn_WsfcCPMmC3tpzrkPuaNuBobtom0OR6a48Wi6v7irs_CVP2J9N0inkX1rufZfhRLk6i-DJpicncUiy4iKVCa67HAXKPg41yPP59HCmdwkWdOlhLJJ-AXHYbk-Zgs4E4dTpJCU_Km3fdvIKz3G18v4z_PIEic_fOLHbI_sTtqTdw_t05AgPbyHr64rPUCsLVAqCyE3-jQm8gS1lIGDkVhy0-SoyYWvUuUPPm0Tn2r0qbepMykhpgzs3hVWwqnrhmw1loDRFEvA0izh7jHfYmxrYxiSUKPSp0zduCkNSM-y3ic3KYnFolK_swklpFwnap2d07jX59-ChmHJu5w2EBz7X-LeZbp3C-6SEZtfx6KZOREUjVXr3mjGZTwMTNqmA2p_umLBGWg8pQutQeeT78gTXttFIPyC2o776_HqLyqlM6vrlTmLrHuqggd6uC4qQ23dQ-Miz5pyN0rME7d2nUdBmh9grPNj705XxMkQLvnZqLZ7AfwgOOlH0DogwKYryJkrVfWLu1vVnurd-p58SQwrewNEt1OqYHSDAu7SpQAQVdhjG",
    "pick": 1,
    "real": 1,
    "oldurl": "https://link.coupang.com/a/jrq8BTxXky",
@@ -249,7 +257,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 16:23"
   },
   {
    "id": "tissue3",
@@ -293,7 +302,10 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "shampoo",
@@ -2317,7 +2329,10 @@
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/96bcfd3126a1a1cb6ba571165c13c285@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tone28rinse",
@@ -2590,7 +2605,10 @@
     ]
    ],
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "minted",
@@ -6520,16 +6538,21 @@
     [
      "2026-12-13",
      9500
+    ],
+    [
+     "2026-12-20",
+     9500
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/41da4961740227f5207e901c7e874100@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/44CFa-n-e__O7o5s46w71icHeA3mIC2ZK_Pqz8_BGIXvr27QJ9NrZeO08X8R_wBgXgaCcxw_TqSk_VpwX4xvheW6OWv7lpBu586cAhEt99rkllhRAOIQtbrn5EXN9aU4f_vhgVQlN_VthdvEkeWWG2F9jR_CgtDrs9uNlqJEUUcb9WEKYqOiVJCv9d6N4XHZ_aiqwnjA1Wg9VHwL20EKfvmCJCz55hXUb2tJv2aDrrDzIUudR3PY4ycn8cCY-CbTv1O6Uc_GnL9W6mfN2YIYbKCwoWA5QKbdoaHItrp87FuxNylDHTUsr2MX-WheCyIWUPB9qrSrSHiSL1P_wM2nN6cXhk8hN9Ey6zH02ERg3V-HJdhgT67wkrWehvJRMPSw9nrVdg0CpxG3j5hm-x8CZ3kQjco5sK8nweFoxn6ob5DnEqa5a4IYrKy1LAI-HTyW318XvzzsdKPL-XRfiNMDTKI8TQQXPqsf_M4Syumo6r8H1RP09PA0IxpIt679bMP0f25vHm-F_qI_2kfEwrrzPARVh0jSZr5Eq37N42HXldgby8aY6E-gkzaex88AvmIgDkNR",
    "real": 1,
    "rv": 458,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 16:23",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/41da4961740227f5207e901c7e874100@2x.jpg"
   },
   {
    "id": "t10",
@@ -10206,7 +10229,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/OMJdvtmuGJ8mUfJeOLQieyEGxXeZD-2bXRT-R3RtHKjymRuRgZbK5J6BIdcaqh5-6Y4lDl0BFkvmf1a8z6_JbzZWJ-EjBr7KjuUKbKjYvaRNERAzgQhWvapNT_VrpocZwqWfMf3_kZIfK_hsTF3XWpj0IPPxHYZtV5FMHcqCUVA6tNZrJGY73LYw_Mjxi-sC9jjXleA4cnNH22gzfvXIAMwKjkwTvFPYcw3PTURUwqFGo9FBffqAoJ8JaFvsQl9F_-qLEiWKgfzsSA96YhLXianF6iRg82mdM7LvZ_8z1sUfJW7UpDQVEiqgdctTCUKC_-SC6ql7INuZgDvbWb2QrR14T0rcnr6EJVG3tO3e45SiH3oUsXjcO33hmDHFsBacY8o1cdaHebZNpV31jBAnNYw3l_tWtuS9qNdZ9YYsC4VXxG0PIsn6G6m4QEtnh6O_QYExZxYfFP4a4kiJyg402VRE-2cYusPOhDlMloxV5sbds4Iw1dcQgEHYbquZm5sFifykMzGO4UyzS5aeQuw4D-BT_oSZgLMOspb6cGT7sHYTp4DJ82PlsctEgUmgvvfGFiLWEwNMsdn00K_lrqsRuARhwvQ=",
+   "photo": "https://ads-partners.coupang.com/image1/APNRYeLq8YnCScUzAIrXPINGSigCd6fXVD2FXPA4iEPW-LA209QPK2zQoNpWWFcKDF8HWkI1rj-vrVXx-EmfsXZ1aWB77kkYQxQor66EVJ_Fdb_ajCbZ15PP0Ordo9AXZYcwVB0NpNbzxbtWIw7u2F7zr71od7j5JUC2bBoXuqt8WnsaPLRoaW_nBkuncVct06r64wFebRupThxJUTSTKTRvn4gZdW5msLTcoQ4co-vdP4Vmfknt8wse-v7AGGS-AAoCSm7LVSUERTwsN02ymPnIlsfC1xNMyNzJpRKCuSvDqFfBeNtJgeVdTNpaS3X1fJJxdoeETI8lIKU5MxO2BTCzuBIq-2L4bwDaBqNrryRLWkexqRLoD5uzPi7RIolSOp4q27afRwaY88rLSGI_BwRT2seGAaGOebBghSa19Qp0TiJK9-cj298zitA3jzijQkXeNxOfzYBHh3d5YlOTXJ0BnDcRo3ewLNQg_wrRM8gCYTScI2Jpy9k58XLJt-CXf8FB2ghGuux8KwBH5FpFC6fP7wQFtTvtfQogafYt5avml_x7-Ky7j8Nbmx2gSjR6OtVvmVeYK846R5yV",
    "real": 1,
    "rv": 22950,
    "pick": 1,
@@ -10317,7 +10340,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/zchZUH0NRxpN5OOOzVOSK9h-PE3224RlLfcf6ieBhum8ff3GWuTr2syby3mac5MVO6n-WXFvMR9d5s2xZwvxF4afOlugyqyXDwG32d007TuA-THaiscuuxdR1x8jMo0LKx_8wasm3suU0EbKR4U1ZDlSOfYOMKbQ6XpBMbmYGLa0LVFb5seloYrCDQ9bczMnhxMRqvHOdfR3K8hRH1jRq5ud6Nf1kXBAJ_b_Q8yWKk8KoAYrAYivXuBnMS3wtUvqteqT0BiF-QBtwJrMOC2DCpAJ26gHF0t98bbb7MX8Bih12VQsU_AxMUtsW6TgET3JwbCBl_7gqzhg6yGCPfCTHCFPjAy143fADtVlnFWVBEVrelpB2nyhnP9zTq8UcR300SisAWeVntKddA3sxp4aZUefHsTpYUNjAHVSJTQvD6M4R2sB2kL5vmYZLy0X8ler1K3bL0Ft_uCxkEHUj4DX4jApxbCw_O6N8ukWWOCJCrffcVOaPjXGWwBur20PIP8RYVWUHKvgWBVAd-2qguGtDs0mR1daWNDbyKpwVfLUB1Bi_SHAa_OUYYG7Psk=",
+   "photo": "https://ads-partners.coupang.com/image1/b6jLGyxxeMtt0fF_b8C2AO7eQ7rE534kH9qKwh1vi31gCMQ2rFPyffBHd4ojPE4N2HqykHgNIxmgfRokG1oi0aHgFgTjiObKDtRIIc6kf3079vCr6zuAmNtAu39IrNxoWETvwSw1lnWikyWYqudqegGts2Q9iujHv6NJyDHxKoY2GDtF3aOBcgrZC6vVbq51zZc6eFoPHi8dzpgy-uk6Wmo6VltQSq759kt1DOEiZ4BG0fkBIT9Lh3OSGLjwfOhIAxkATrZjwjaZ1wHaoznx0NyalTHZZ1Hml8mcz7r_rve4ZhJNKsRP0uP501aQh7ioejQI2WGhVUkYetf0ANnzZVebkeqJMrgbznSkMGTh0i8JZzCxbhSHpWkQsiDK8RZe3QfzmFloJCws0NAIObvcOhSy3oo7jvLjZjPNVmkjBBEiM8Wbf54VXhox4Xy14Kqx-1GHRfGBjcgE8qrP5i0YZSLg5bgDDj9ML-3A6iL9gX_2grw4rAvG4HFrkDmJyg5QHZwEhrDNmYc8_3SZjsLT_NCcvQJKE-srfbnIVBKQzfa6owFfl4juR9Ke7Hg=",
    "real": 1,
    "rv": 5562,
    "pick": 1,
@@ -10368,7 +10391,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/Wyb9HHWefRbH0JpNWzBrJfMIAq1VmdhGw0Ih-LiTehsXnymORWdmp5VK1eal2x_XkxRUoOYtuY-31Yqdh-EIS1NaM-xk7SKtaqVQm7Azycn8p-HWOjflXrgfKilz9ejZyI7kkcFZp7TAkM5qMaqqM-q32BVNSmwcsL-uz3tVOX-QXPDcDgt9It0EjQx7b8GRoFfDXHWGq38SSx3J-53IQGM6u7cSyank2-Q0p6yuEYoQMgH4JSlTCPNKFNVvXjSxLg1-AHvVUQG9gh4jEFE_opCTtFJPjNffB8TFv46FPsAFJKmDaLVYXjHOaQV__YXjOlihGDZwo6GHNt_lsFIdTfiEAAoB_VVWyGxmUrefKCCkMZLHZvy5Zv3hoo-JVUBNdywUdw_HYfBsK-z6usQKU53HB7Zfe2YVU3mUgIze5vokui7tZQqeLIgXvHcJWoOAdf9pmN8Z9MTX70XpJeWF4ZlZzBnko_YFvWcMdEb7YGDVXBzTt8w_1xO55yWio4AJKv-xCOsEFv7dAWQTHoBrFhSygAObNihn5vIlbf-JXrSE",
+   "photo": "https://ads-partners.coupang.com/image1/hiWDm0joL4Ir7JEghqFAR4mZUSHRZ5z4QgNXbc6nHZbIjq-9-LwsQeBuXJe4Bav_OlqanWlth51e2Q99hw8vq0E7G1oZ7P2VMjiV1hQb5UTW8b688su_3SRuo4RgByQyeU1sGFtcWjBwtPaktaZDkarCxWBM1jgz7tN79C8TP5sAdb21HG8xjDk00My3bSsaLhxH_DLcZ0mDlhmZeB-RGL8pHDP94HaZyqMzQ9hmmwqOS_39LjYWA1gpunwsHtV_o9DWbpFJeYTTMxY10Ehrff7tPwHUG4eg6CHzsuZrsifdIxCMFyOtohCIsnuFOXkKn-MaB4xbF8nGnKoJJm91IJLra8VT6CT2AAh8dDqVWf7RK1r7WAKaDotdlZNIFSP5m2HLGYbfQWiw3W_pr3cc_M2u48YZUMCgd8kmjhiwwaQeZHfO5uek-DWkvU9gQA3CzDaa_bqMg9eFpN-_OIvOlhkCheO6C9xkm6SPlFh3-fcTCWwzXTh6HVkalt4_5fU2Nhj8Modl2wyoGkHzvrXkL7h7V-JR-73ovL0BJuQ4DVyU_DRHwkaTWg==",
    "real": 1,
    "rv": 4435,
    "pick": 1,
@@ -10402,7 +10425,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/WXBV2kX0v_nkA1YNWXT7YXGFDIFhDpt4QRNqdDJd2gznOTOh1Zmv5B0C8J_hgEPjjMQTo7mjgLEUbwDwjhjDyzvJkkDQwvQ2OQpV0w_FIqc1qXwnXyp82nVLTeYLQU79YBUZpNWCjJF0YwiET4IR6DR4Nq78onFlEP9-nk1NOdG_I5Eb2lWvlwkY1LhshAzgXBxRm_A90z65vziT9XLJNtaxnHI7MyGnOdkl7tICIVgrnwFXRGQpdYUuCYrQVGeGg1mPLWBBs6YUv8yQVkpxF_HmsBzMkEHCWmMPOitySzt4b4U1alIkewvxzaQO4MF5vRkZFSjrs6hTO13FcnpkzajX2qGdFHldIeWU3BKJ4cQV3hnBGmOZN7dfYin4GO6XtSQtkMQYUj7gpl7Ygl3GJYWDwg0eae7pVZ8rfoZx9tD-v1oWVfiGX34NYdGr4gYjP_0r5iyaQNASLzrJoW24MGw0mjJPlOwOsX5ABRD0EtQWzyk4Ho7qk47QxCgQ9Sp1JCWt4G2PQth9QqNRIB7CcEbe9RebK9RG_ujPUl6zcsA0cyjbc5ZtiyRXTj09t9ybtw==",
+   "photo": "https://ads-partners.coupang.com/image1/4s23E638jc1Gk0pZ4phgYI8fB7BBXgbokeIIWY7qxCIu3pD7ekw_kMFQ2zftQalMCfFXLz8tDR8Fz7kPv3LnGYjEM_lJG4Ah6RqFUz4p07AtAgkjF6Xb6s992HVkXxlwWyMEbj7TOTHoZ0tMDigo6Z2lQRfB15G-dHNZi0Qjh6idD490dS-oHpORhs9gFSiIlucG56acg7KYWhYgLo0wNd84avyxY0G_as1wheotA_kHRCJpwG8ySxFfDWYI2pUq8h2YhCyqk9iBvVL803gMjjCl1sw1O2Yvb0ZLIkMs57ed_SNVmXbfodNDZ_9xfywmtQWbtx-du1ED2hsXluizU-xIqMlpWY0Pkfvw6QBpSG5VDGdaEz4Wrn-OIi4LGDTILC8kUTINXeNJUJpwsRDHtSoqcFVDy7ZKt7BALV8EqS39GWKUNm4bDGpbqHoXNDYsDtv2UifCn7NBfGQZhJHuwvfBXl3-lTdrQJvc0ErOvaFLyfT6DCIH9qt_1WX-EJOqmgLOkngBbzbNODPhvSuh_vLBBYHYFZsQSxWFgphskioPCijHscnR48GZcRuHvVIUeYhv7WBDOLo=",
    "real": 1,
    "rv": 3920,
    "pick": 1,
@@ -10550,7 +10573,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/VPTvF7HF_B_QLAkpVGvOJ_HK9UcWjHQVNmairH8OKqCG7HU34-a46fT-E9ml6KeCsAEA66Ks3N9aLHtuUTGBMH8qu99l2a-Hdnnrf5FnpBXTmWqcB2TYHaEa_Wca8d7P_pjtgTpBSs_11CxDMzWyzwO3c2ykqZr1yxeGo55V-P4Xv_rurqDzfz8avaOf6M6p-WUn7o7TCmfA6oNz0XkgIWEbkr7PLX4QDHmFdotGK4HLeYpEK4b58fFIzndW38vYmn1GgY4WiS_2m8FKLegI4udXe5May1yYmqFgPDKUgZBsAjm7D1pH_CRux_2eOSdMJt--W_aVFL4WnKMT0KpungIHRRwu1HjxEA9VYI7f4VsWkGtd07hwqODsCVkuU3-ZKuHWpuBUS82ZHvrP86DseFXwEso-1YRnq7c-4-Gm8oC4iq9c9RmC1Jp_egPcbzzb6GgN1f24XdGGyrGhDWqujfj7CulwWy0fHVpx9SggjQbyCIJgCETP-s-bIyaJWFuDW4xYy5HAhoh1HhuCeOS0pU4l2GLCoL76Fk6BiUYM0pSmicr3cREyboTLCN0HNrQvV25hoO5e76yu",
+   "photo": "https://ads-partners.coupang.com/image1/3P032oEJRr_IuLro3HHRSDRnI2t2SwxDKJK53v00-kbLY1C8nlu6RpPlF29_6dElbfauZd2BtqVle-f3hA_byjaUmIefMF2099X2KrRaP8i_-NOnzxFIK_fYyBrOx8RhlG1fcZq1VMnURS83Pyoxws2X5dNjTHNyNON1WOVk6d9Uama5WLLLcbnWYCH2cSb-A6-z-ikmVRGILzfxZNfia6ZUxmeNy8UbEDMp3r_gq-jxCxYwTuOEpY609igjxvwW9sBj677fdMdX_Vn4O_FODonVEez-Yyi3MvV6ti0u_MFFY9kH3NiVbz2S57V_S0bT71XvP5RopkPnzGgCFvRX4w1OpCPAjlo-gYc1mTz2mvKdbk4eTl2YYBtF9HsvC2Xd4noApVI3-PNQq7sJlnawC6McrxfeYeRwUQ47NulvHyCDTN0nZg5YA-q79ZEYZdAm3ZY5Hj2Dqx0v_cCxWtzB26C-uMmsmXsOb-8WBZIMF8hFgEBpJgIFimWMdMbnnXqaxvUeiCHuTJjKO6wy7C60XnVZD5Qy00qJBM8kWlFBC7AtdgHqWczDo_TH8r5ZYT38SDwyMZD2wNnDH6lB7bMz8P_u0Q==",
    "real": 1,
    "rv": 1122,
    "pick": 1,
@@ -10609,7 +10632,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/xi6J7w8Bo-N0SiHuxkwuXecxwja3TRYqj1fqyBAAIVQmcUHIPZ_Me3_-qD6fgTGAJLEy_Kn_pz8IVVEnLgK3_ZBgyp-0_fECCQw716ulIc2c7VyFug8Z15bGh-dRzOpw-FK1DtHjGmIuIZoghMyo9cRkCEV32g2bntMEBYAxc_71eLP-fRxHQduKfpFtXjqcUM3KC7fMvpoLAgpzqyCFRP2mc3Vl9Xg6X-Uz6VJoNzzt1yUs_Ub8cYxLylIr1J4-zeEUKQCGybl_RdWEv8QWiTe2NL2T0mdGZ9fQEYGaF27fZclGIrEPcrK3MmLu3FBYUuBBo5ILv2SfqPL47XE9Ct8N60zQIa7AzVflH1_z_0c7PwY9N4VUCQGzIkzOu2AvVbi-4f20lWiJQJBKLxBbLi7efIc1X-DXjIq8uVcFTzxlj9XHWzXITlpycnBVhmrjwJ0rfOVutSy13tYrO0GI20YRFOKtF0lbDsn0oU1YbiprCmSk5VEp_G5H_eIStCqt2LZ0S815gyd7Rg-qjqOKoIUjrQ776Nd1B1D6QnHBQUWmE-9_ID40_c_0_ndS0tImjaRcX5LFCyyCbqJ8rWz2_uCahril4ddHj8lePOnt5W-6oE0ozvg1JPfpY-s0QA==",
+   "photo": "https://ads-partners.coupang.com/image1/E95XZhN7FkGM76xAE4eYGCn9Jg7ebPt-WxgXf-pxF5LrgrepFRh0lbqXcXE9sndOVgOrNrc0mWoZxeoKuLTvfq4-x9ch1630kRwun7cPZq5RxA0ft2EgbCYdna8zVulcsWJb2DIBtT9aKZV5DBN93OxNfpCfCVr2rjMisJ5h9YXA3vUWyNXHMCFXtW9n64RlpMPV_LcNSsphOq3_b6qlmpY_UJLzlnTpdMnR6lQDflEIUHLhugy_7gyeYddjlupnp0VGZDHMeyyyA8Vik5JLEqLeteda6cyVbbLglBX5PM9hiHVwNVRmaCS9rg8PH6hhdGasSHtqGOwNN_PE8JMqbtqQQJpe8xmq2oSP-nUVFmH_nXbEQIguE5YoQ0XLsjbHdyee_EJzJgSWabpd7aSTStGXNpbVm56NmRqqMvRrV7XtzUqbvd0dyDLoZTFFr_antV260YLioVf-UBJ5QiaTdK6TNZiFSvrQ-CKxTCdheiPkLCVo7W0gWXIS7xrAnmd6Q3nXIfeVF80OaRVKO3Cib2uXkR0PCSjTabDZkMbdn_YhWXLDlcVgB84oyiX5J5ZR98c2ih5Jp8oW2ltN_pdD0IaW-8odOiMKMcX8F4Qw7U3_Gg4EZxYasvrjEZLZB6LVnNiAsRE=",
    "real": 1,
    "rv": 929,
    "pick": 1,
@@ -10626,12 +10649,12 @@
    "hist": [
     [
      "2026-12-20",
-     19990
+     36900
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/sxVnuTc1pNY28f4ys9ivB3tSikKY8PXCufej24edn61DqIPdFNyx_UzgKW0l-GV-0nO6NIxjlcNml4kFP_lmZvCvVdxdwUoLeQxVyquwQTmiIM0Nyd7BW-mxzhGyLwtj-bvhOLwCOHoRmpNqtgB_JIcPHfX0RYrA8dx9rSZmg9Hmq8hUljlOYtnAag0XkKXPATaJwfw_c4hARVjbMvCUUn_WOaxmwp31nR-t0gF3bXaoAtOX6N66x52meGsyekVOo4g3bzrCBF-LnESIsNnFnslqJApXLHbPnIqRYqruM0r1jUKfCasBTv6YRBQy-xUWD5z2jzQpdkU9eCKxiFghL_yLXVZG50YY0AiGFwjKIi7Lxn5Z3slISPJ2eezrezgTwHh7G3QFcfjGUIbRaVOaOocWO8UtbMWWt46EXSaVJP9d9NXb1R95UVfzaskQPI9U-BiAztSsc5vrVEHtIXN6AVtTmMNqVBvXTkAi404uujFiLxqFkBKRslx7o8eJvxvuBYm4cMEMwtDHTXwALXaJGx5CXWEff6-rQK107OLVyHV0IYjSg-zCTIPmk_UZa8CE-R0W5lV7FsnrdJ9QTVXd9ne8z5CiexMI2hhLXXrH",
+   "photo": "https://ads-partners.coupang.com/image1/gdRg3Q1mGjvxDTyMgXyHDLL0j1-A4gP-sQbBQ2Rfz8IhYo3IfQzOMO0NkEr0viHnFYIeA6qYfciBt1UAPCNGK5oEWkg1HopIKWyQCmO9l5KFZvf9eeA8j-dSdE0MRc8pNCRnBHCf7YkpC6u8ROrAyqKpfQP1qfI4q2UPhlUZvRuET0fWxACyUyaa_mIhhDeyCgc7TNyg22WWEdSy0NcK1fAbgLfs4ewdCqmFMpGIJZ16WmtH2dehBrjqSHz-HqsqjxqQESIAf71ndA6y8NuQ4lR66d4PcB7oml1Q2334EBBp5cDoFCPkJcJ8ixMAJL3QSAZM-4CGgN3yHbMbWqcUfxJ9_Hd7dEXZJXxBcFTcznyEUFv_kskPspj1fOs6qR2OKV7l0K2MD0BKsH13SnbXu13ZYQm3Bhc1NM1lue2L6kdkqd3g8hfTlQ6BWmLNW7hkxNL90t231nML1tKFbrgjTOxahjhrLFwd30xNSjaC2x2XviywFqpoe_Zjneuty6qp6Jw5ugsJp1gorSHEMuCzHg3H4lJamWc_MkwIaFweRueodhl5k756LzssF6QCKM4UXAgd_HVIXB1XdogZaHYrRGbW",
    "real": 1,
    "rv": 770,
    "pick": 1,
@@ -11745,7 +11768,10 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 31490,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tumblerfw",
@@ -11984,19 +12010,29 @@
   },
   {
    "id": "thermosfood",
-   "name": "써모스 보온보냉 푸드컨테이너 JBT-500K, 오트밀그레이, 500ml",
+   "name": "써모스 보온보냉 푸드컨테이너 JBT-500K",
    "cat": "외출",
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온보냉 용기예요",
    "pick": 1,
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온보냉 용기예요",
-   "url": "https://link.coupang.com/a/jtcPWaCg8a",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8816920440&itemId=14411605911&vendorItemId=88634238149&traceid=V0-153-e0479cf9fdcbe33b&requestid=20261220162337026096599241&token=31850C%7CMIXED&pt=0&slot=5",
+   "hist": [
+    [
+     "2026-12-20",
+     30400
+    ]
+   ],
    "ico": "🥣",
    "bg": "#F1EFEA",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/b9807e6a8d85df94b7ccc27fc2bf97ff@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/A7i0FFJOEaT-2KvwA5oUb7S9QxosnbFN9c9b9uQ6hPh4CuZZu9YBftbTDSyNk72AZLmlQVuPU2LZ1yZ2PuUi9nYOhwQBsFjpz3uIYsdFFoBE0FmpP5aOYtJYkBH19MB9APbuPr2UrkLrAlqF4-8wfWy05nWdbLG-S13dNR53NvySF_ZN9ayNmOyLKYpFUr-Jx0cZcNO5f2Wfa-Oxxqd6q3VJLPOWE2m5Sziy1vdsqfKAYr9o5D7iXJUTXLslaZhXAnwMapPmdBsZFDkM9U4TUORecMFSMzJvCJiUPuk3LOmsbYBqBy1CbZoLoP16wfC67EETHFrBROF3gq55aoD_ZtIJPDHBTAMRnYqyMKasQKxffXVdIPxOrlpWTj3mdv-dl_6-z_Obc4z89qkdPTspeQvCQRlTfdxSXvpX_-E97z7vl4lH4e94eDX-T6AcPeDuXVFSR9gMBs9a4BN4JaTtiGstF0sPr7jAk7FNwFJkhCAuYKCpVSdADdfO3I-XDC-V429IUHPQWu6GVVhu9QDFS64h98XZgI35jWMDqIDYQxbGWDFtk50rnx1qw1ksEgROecUw8w==",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 16:23",
+   "oldurl": "https://link.coupang.com/a/jtcPWaCg8a",
+   "oldname": "써모스 보온보냉 푸드컨테이너 JBT-500K, 오트밀그레이, 500ml",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/b9807e6a8d85df94b7ccc27fc2bf97ff@2x.jpg",
+   "cpid": "8816920440",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "thermoslunch",
@@ -12043,7 +12079,10 @@
    "wow": 57990,
    "ship": "로켓배송",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "thermoslunchcb",
@@ -12058,28 +12097,48 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/de23573a8395117bc79c6924505a52ec@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 16:23",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "thermoscompact",
-   "name": "써모스 일체형 콤팩트 보온 도시락세트, 브라우니블랙",
+   "name": "써모스 일체형 콤팩트 보온 도시락세트",
    "cat": "외출",
    "eco": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
    "pw": "일회용 도시락·배달 용기 대신 쓰는 보온 도시락이에요",
-   "url": "https://link.coupang.com/a/jtcVVAuC0y",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6108064414&itemId=11493563701&vendorItemId=78768834982&traceid=V0-153-6ac11c26cc528cdd&requestid=20261220162335855010869662&token=31850C%7CMIXED&pt=0&slot=7",
    "hist": [
     [
-     "2026-12-15",
-     132030
+     "2026-12-20",
+     57960
     ]
    ],
    "ico": "🍱",
    "bg": "#F1EFEA",
-   "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/uXsqnGiBVuqh_cc4uSzNt7IsPLMaf65-3aDyx95yqLW3bq0BQq2KhCpbvC03-ewYjUdjFX3TSgq1Man6GSzQbq3ZsQTHeTT9Y1A0zYyppQmFZJ6JDH3se0pjBkxWyaziU_2agkd5G-gtT2PtSkE4Gfqr07IIdBfGO7dBlf_47Yoq3kJv3x2-Mu_uqJ2j2ygV3-B0asuRF25g6V6Jb_rHfNFq_1iNYStfBXEALz7hV11gmNDYLtu8_nydH_gP1zKA3bRrGUSW1Aw-CRqefJyF9oG_At3MZpcepHPHhyzQqq3mTTAYrEpd-dTdjq1AeJ62DwNZ2ZUUItuUEghUmHFjEZjG7icJkDDeLfqMYR3sheaYj86JIWCqccHYOqWySE0zzoBilBVspJDShpOrpO7pVcqGrMBjcNoLtjqF9I32Zy469Z8tikzoZBXzoyubgG9oBMg1dTm6TV-01Fhq-5KZ3VIEPeOXgN5c4EFvluSZHzqa9qInVeHuLD47PfiHcwcIA6ZCuH0wAK9NHgtwjPmMWpuy6n3Ot_qmUSHML_hyyWogV0xePCn-v01cvX8QI5XBvSIUp6ZSi9qAMWrnmOpV80YBGhU=",
    "added": "2026-12-14",
-   "wow": 54040,
    "real": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 16:23",
+   "oldurl": "https://link.coupang.com/a/jtcVVAuC0y",
+   "oldname": "써모스 일체형 콤팩트 보온 도시락세트, 브라우니블랙",
+   "oldphoto": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
+   "oldhist": [
+    {
+     "name": "써모스 일체형 콤팩트 보온 도시락세트, 브라우니블랙",
+     "url": "https://link.coupang.com/a/jtcVVAuC0y",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-15",
+       132030
+      ]
+     ]
+    }
+   ],
+   "cpid": "6108064414",
+   "relinked": "2026-12-20"
   },
   {
    "id": "moshujar",
