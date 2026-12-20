@@ -136,7 +136,23 @@ def main():
         by_name.setdefault(key(it["name"]), []).append(it)
     used = {str(x.get("cpid")) for x in d["items"] if x.get("cpid")}
     # 오래 확인 안 한 상품부터
-    batch = sorted(items, key=lambda it: (it.get("cpchk", ""), it["id"]))[:MAX_CALLS]
+    # 우선순위: ① 그린픽·친환경 상품, 최근 7일 관심·구매 클릭이 있었던 상품 중 오늘 아직 확인 안 한 것 (많이 찾은 순)
+    #           ② 나머지는 오래 확인 안 한 것부터. 하루 검색 한도(약 288번) 안에서 ①은 매일 확인돼요.
+    try:
+        pop = json.load(urllib.request.urlopen(urllib.request.Request(SITE + "/api/pop?days=7", headers={"user-agent": "greeny-price-bot"}), timeout=20)).get("items") or {}
+    except Exception:
+        pop = {}
+    def score(it):
+        r = pop.get(it["id"]) or {}
+        return r.get("fav", 0) * 5 + r.get("go", 0) * 3 + r.get("view", 0)
+    def important(it):
+        return bool(it.get("pick") or (it.get("eco") or "").strip() or score(it) > 0)
+    def order(it):
+        checked_today = (it.get("cpchk") or "")[:10] == today
+        if important(it) and not checked_today:
+            return (0, -score(it), it.get("cpchk", ""), it["id"])
+        return (1, it.get("cpchk", ""), 0, it["id"])
+    batch = sorted(items, key=order)[:MAX_CALLS]
     found, calls, relinked, hidden, photos = {}, 0, [], [], []
     clear = []
     for it in batch:
