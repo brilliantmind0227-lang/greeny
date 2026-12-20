@@ -73,6 +73,39 @@ def base(name):
     return key(first).split("|")[0]
 
 
+def archive(it, api_hist, today):
+    """다시 연결할 때 예전 가격 기록을 지우지 않고 oldhist 에 보관해요 (다른 옵션이라 그래프에는 안 섞어요)."""
+    h = {}
+    for dt, v in list(it.get("hist") or []) + list(api_hist or []):
+        if v and v > 0: h[dt] = int(v)
+    if h:
+        it.setdefault("oldhist", []).append({"name": it.get("oldname") or it.get("name"), "url": it.get("oldurl") or it.get("url"),
+                                             "until": today, "hist": sorted([k, v] for k, v in h.items())})
+
+
+LOG = "data/price_log.csv"
+
+
+def log_rows(rows, src):
+    """가격 기록을 지우지 않는 로그 파일에 한 줄씩 덧붙여요: 날짜시각,상품id,가격,출처"""
+    if not rows: return
+    new = not os.path.exists(LOG)
+    stamp = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 9 * 3600))
+    with open(LOG, "a", encoding="utf-8") as f:
+        if new: f.write("시각,상품id,가격,출처\n")
+        for r in rows: f.write(f"{r.get('date') or stamp},{r['id']},{r['price']},{src}\n")
+
+
+def backup():
+    """서버(/api/prices)에 쌓인 가격 기록 전체를 저장소에도 백업해요."""
+    try:
+        api = json.load(urllib.request.urlopen(urllib.request.Request(SITE + "/api/prices", headers={"user-agent": "greeny-price-bot"}), timeout=30))
+        if isinstance(api, dict) and api:
+            open("data/price_backup.json", "w", encoding="utf-8").write(json.dumps(api, ensure_ascii=False, sort_keys=True) + "\n")
+    except Exception as e:
+        print("가격 기록 백업 실패:", e)
+
+
 MISS_LIMIT = 2  # 이만큼 연속으로 못 찾으면 사이트에서 숨겨요 (hold=1, 지우지 않고 보관)
 
 
@@ -133,6 +166,7 @@ def main():
         if cand:
             used.add(str(cand.get("productId")))
             it["oldurl"], it["oldname"], it["oldphoto"] = it["url"], it["name"], it.get("photo", "")
+            archive(it, (api or {}).get(it["id"]), today)
             it["url"], it["name"], it["photo"] = cand["productUrl"], cand["productName"].strip(), cand["productImage"]
             it["cpid"] = str(cand.get("productId")); it["hist"] = [[today, int(cand["productPrice"])]]
             it["real"] = 1; it["relinked"] = today
@@ -154,6 +188,8 @@ def main():
         rows = [{"id": k, "price": v} for k, v in found.items()]
         for i in range(0, len(rows), 100):
             post_prices(rows[i:i + 100])
+        log_rows(rows, "쿠팡API")
+    backup()
     open(P, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
     for r in relinked: print("다시 연결:", r)
     for h in hidden: print("숨김:", h)

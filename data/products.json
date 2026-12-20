@@ -50,7 +50,21 @@
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/d01bbcd2b86fb39d49d50971891bb183@2x.jpg",
    "cpid": "1357729447",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 22:55"
+   "cpchk": "2026-12-19 22:55",
+   "oldhist": [
+    {
+     "name": "동구밭 설거지 워싱바 100g",
+     "url": "https://link.coupang.com/a/jqkfCnrCNw",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       6250
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "tone28",
@@ -74,7 +88,21 @@
    "oldname": "톤28 고체 주방세제 S30 150g",
    "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/0258ddd3046cf2a06826c91e2167ff83@2x.jpg",
    "cpid": "6497734782",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "톤28 고체 주방세제 S30 150g",
+     "url": "https://link.coupang.com/a/jqkiqCHcvQ",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       6300
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "sugarwrap",
@@ -97,7 +125,21 @@
    "oldname": "슈가랩 사탕수수랩 100m",
    "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/dfd9cb2b6d46d5c1cbea4045518798fb@2x.jpg",
    "cpid": "8925967709",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "슈가랩 사탕수수랩 100m",
+     "url": "https://link.coupang.com/a/jqihrBrrCS",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       8900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "tumbler",
@@ -165,7 +207,21 @@
    "oldname": "디어커스 뱀부500 천연펄프 3겹 롤화장지 30롤",
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/23b5e4ee8dcc3f653710fde37a522ca1@2x.jpg",
    "cpid": "5222013678",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "디어커스 뱀부500 천연펄프 3겹 롤화장지 30롤",
+     "url": "https://link.coupang.com/a/jrq8BTxXky",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       40190
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "tissue3",
@@ -230,7 +286,21 @@
    "oldname": "동구밭 올바른 샴푸바 중건성용 120g 2개",
    "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/c5bd81ab4f9f632b7d2ae36c44ec0403@2x.jpg",
    "cpid": "1357825004",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "동구밭 올바른 샴푸바 중건성용 120g 2개",
+     "url": "https://link.coupang.com/a/jqmU9g9K6m",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       13300
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "banana",
@@ -1220,7 +1290,21 @@
    "cpmiss": 2,
    "cpchk": "2026-12-19 22:12",
    "hold": 1,
-   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-19)",
+   "oldhist": [
+    {
+     "name": "라비킷 쏙터블 캡슐 표백제, 30개입, 13g, 2개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7798071494&itemId=21566459643&vendorItemId=88618400163&traceid=V0-153-4ac9399a8c06e9f8&clickBeacon=3bff2430-fab4-11f1-a497-709bf98aaa81%7E3&requestid=20261218162543211030746973&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       37750
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "socang",
@@ -1598,7 +1682,29 @@
    "oldname": "넬리 베이비 세탁세제 틴 1kg",
    "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/55b7b867b63ae04881772f3ae97295ee@2x.jpg",
    "cpid": "9483378106",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "넬리 베이비 세탁세제 틴 1kg",
+     "url": "https://link.coupang.com/a/jrmBRY06vI",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-12",
+       18670
+      ],
+      [
+       "2026-12-13",
+       18720
+      ],
+      [
+       "2026-12-15",
+       18780
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "froschdw",
@@ -1625,7 +1731,21 @@
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/fb12c0f8499f38853ced58c9bba04fdd@2x.jpg",
    "cpid": "9782793447",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 02:49"
+   "cpchk": "2026-12-20 02:49",
+   "oldhist": [
+    {
+     "name": "프로쉬 올인원 베이킹소다 식기세척기 세제 30p 3개",
+     "url": "https://link.coupang.com/a/jqnOFEVklM",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       25650
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "froschkc",
@@ -1652,7 +1772,25 @@
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/7bbad916b83f389562d56a948db1fc09@2x.jpg",
    "cpid": "8230435072",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 02:49"
+   "cpchk": "2026-12-20 02:49",
+   "oldhist": [
+    {
+     "name": "프로쉬 다목적 키친클리너 300ml",
+     "url": "https://link.coupang.com/a/jqnP5qu4Ye",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       8900
+      ],
+      [
+       "2026-12-15",
+       8010
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "froschmini",
@@ -1679,7 +1817,25 @@
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/941d286fb22effd7a64c9e5f709c5235@2x.jpg",
    "cpid": "8591416884",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 02:49"
+   "cpchk": "2026-12-20 02:49",
+   "oldhist": [
+    {
+     "name": "프로쉬 그린레몬 식기세척기 세제 미니 450g",
+     "url": "https://link.coupang.com/a/jqnRi9i3fF",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       15690
+      ],
+      [
+       "2026-12-15",
+       14740
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "froschbath",
@@ -1706,7 +1862,25 @@
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/55b3ab13126e89ee68c8b51dd9b5ebb1@2x.jpg",
    "cpid": "9265055430",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 01:57"
+   "cpchk": "2026-12-20 01:57",
+   "oldhist": [
+    {
+     "name": "프로쉬 라벤더 욕실 클리너 500ml 2개",
+     "url": "https://link.coupang.com/a/jqnS4ADRDw",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       17090
+      ],
+      [
+       "2026-12-15",
+       17090
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "avedahw",
@@ -1730,7 +1904,21 @@
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/7af5836d93da491a8b06bab122da62f3@2x.jpg",
    "cpid": "9637075943",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 19:54"
+   "cpchk": "2026-12-19 19:54",
+   "oldhist": [
+    {
+     "name": "아베다 샴퓨어 핸드 워시 240ml",
+     "url": "https://link.coupang.com/a/jqofzwkdSC",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       29690
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "lushbar",
@@ -1844,7 +2032,21 @@
    "cpmiss": 2,
    "cpchk": "2026-12-20 00:53",
    "hold": 1,
-   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)",
+   "oldhist": [
+    {
+     "name": "에코두 식기세척기 타블렛 세제 450g, 2개, 30정",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9693407988&itemId=29008924190&vendorItemId=95937110863&traceid=V0-153-fff4c04f4462c5ee&clickBeacon=4d535440-fab4-11f1-9514-fea07db65d0b%7E3&requestid=20261218162612251098455883&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       35900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "kishdish",
@@ -1867,7 +2069,21 @@
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/9c6bf179f3178b16c5803517ee4f5d90@2x.jpg",
    "cpid": "1910832435",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 04:51"
+   "cpchk": "2026-12-20 04:51",
+   "oldhist": [
+    {
+     "name": "키쉬 주방 앤 젖병세제 500ml 3개",
+     "url": "https://link.coupang.com/a/jqoCKsQjgy",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       27210
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "avedahair",
@@ -1891,7 +2107,21 @@
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/a12739afe2a4b660219552c3ac0d7708@2x.jpg",
    "cpid": "5386965948",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 19:54"
+   "cpchk": "2026-12-19 19:54",
+   "oldhist": [
+    {
+     "name": "아베다 라이트 엘리먼츠 스무딩 플루이드 헤어에센스 100ml",
+     "url": "https://link.coupang.com/a/jqoFLWpD9E",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       42880
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "briochin",
@@ -1914,7 +2144,21 @@
    "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/78f141166206e25d1e8fe752facdf3b9@2x.jpg",
    "cpid": "629938",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 22:55"
+   "cpchk": "2026-12-19 22:55",
+   "oldhist": [
+    {
+     "name": "브리오신 사봉 느와르 다목적 세정제 750ml",
+     "url": "https://link.coupang.com/a/jqoIhXKum4",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       15000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "tone28face",
@@ -2710,7 +2954,21 @@
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/42b695f521926068e52ac297680eafa2@2x.jpg",
    "cpid": "8202092412",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-20 00:53"
+   "cpchk": "2026-12-20 00:53",
+   "oldhist": [
+    {
+     "name": "에코두 욕실 청소세제 무향 리필 1L 12개",
+     "url": "https://link.coupang.com/a/jrkS94JJxA",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       129550
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "ecodoorefill2",
@@ -2753,7 +3011,21 @@
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
    "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/9eeb4314b4c75391eb5c7da2d36672f4@2x.jpg",
-   "cpchk": "2026-12-20 00:53"
+   "cpchk": "2026-12-20 00:53",
+   "oldhist": [
+    {
+     "name": "에코두 변기세정제 민트, 10개, 750ml",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7800386291&itemId=29200263224&vendorItemId=96120689051&traceid=V0-153-0cf510e418d4c383&clickBeacon=59b7a1a0-fab4-11f1-b67f-dbce89b7c380%7E3&requestid=20261218162633097055873225&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       78600
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "ecoblanc",
@@ -2800,7 +3072,25 @@
    "oldname": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 2개",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/31d2e2b0c6cd5dda3b2313d5c2453aec@2x.jpg",
    "cpid": "110543645",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "에코두 자동식기세척기용 세제 젤 액상형, 1L, 2개",
+     "url": "https://link.coupang.com/a/jrk7qjsJ4K",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       27900
+      ],
+      [
+       "2026-12-15",
+       27900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x5",
@@ -2860,7 +3150,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 주방세제 버베나, 1L, 3개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7360371176&itemId=27803788728&vendorItemId=94763741534&traceid=V0-153-644639d3196b0cec&clickBeacon=5d2e51d0-fab4-11f1-ade7-310450c2e22e%7E3&requestid=20261218162638873109524413&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       28050
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x14",
@@ -2902,7 +3206,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 네토안트 후르츠잇 레검즈 과일세척제, 12개, 750ml",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8051916642&itemId=29237374972&vendorItemId=96156069504&traceid=V0-153-070b3dbda4af236a&clickBeacon=5e89ea30-fab4-11f1-9ed4-9ab83012579d%7E3&requestid=20261218162641183316816914&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       126000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x17",
@@ -2923,7 +3241,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 세탁세제 센서티브 무향, 6개, 2L",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8323284869&itemId=29306339962&vendorItemId=96221664041&traceid=V0-153-dcb2533e03810ed8&clickBeacon=5f3fa5a0-fab4-11f1-8a7d-fe2da0e38862%7E3&requestid=20261218162642359096447631&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       118990
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x18",
@@ -2964,7 +3296,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 울세제 본품, 10개, 750ml",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7619132275&itemId=29198008577&vendorItemId=96118508520&traceid=V0-153-7fca3f2d57f9b2fe&clickBeacon=609f83c0-fab4-11f1-b48d-5f698c1aed07%7E3&requestid=20261218162644649280933017&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       135710
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x23",
@@ -2986,7 +3332,21 @@
    "oldname": "암앤해머 프리지앤프리저 베이킹소다, 396.8g, 2개",
    "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/4f9dff9e7597bb8009dc91933c77552b@2x.jpg",
    "cpid": "3159726",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "암앤해머 프리지앤프리저 베이킹소다, 396.8g, 2개",
+     "url": "https://link.coupang.com/a/jrkuxRdUgC",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       5260
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x24",
@@ -3007,7 +3367,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 액상세탁세제 라벤다 본품, 2L, 6개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6299430048&itemId=29197765698&vendorItemId=96118277964&traceid=V0-153-01f0f7d329a4245d&clickBeacon=6209c220-fab4-11f1-97e2-cbe100502cc3%7E3&requestid=20261218162647051259365857&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       117180
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x26",
@@ -3028,7 +3402,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 중성 세탁세제 피치, 2L, 6개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6305816266&itemId=29199554904&vendorItemId=96120010351&traceid=V0-153-3f4a008d69dfa905&clickBeacon=62c019d0-fab4-11f1-8fb0-1a96846e3777%7E3&requestid=20261218162648248070998546&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       117980
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x27",
@@ -3049,7 +3437,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg"
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/29197c71b91e479c54bb136311b5a5f9@2x.jpg",
+   "oldhist": [
+    {
+     "name": "에코두 주방세제 무향, 1L, 3개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9853428110&itemId=26861230859&vendorItemId=93830910968&traceid=V0-153-1edb8dedcb353897&clickBeacon=6372a0f0-fab4-11f1-b7ba-b0e870a6d9ca%7E3&requestid=20261218162649395282986137&token=31850C%7CMIXED&pt=1&slot=2",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       29700
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x28",
@@ -3074,7 +3476,21 @@
    "oldname": "에코두 식기세척기 린스, 500ml, 1개",
    "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/3dec74f997fed966930099407458c4b9@2x.jpg",
    "cpid": "52694638",
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "oldhist": [
+    {
+     "name": "에코두 식기세척기 린스, 500ml, 1개",
+     "url": "https://link.coupang.com/a/jrkynlApA4",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-13",
+       8450
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x29",
@@ -3115,7 +3531,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 젠틀 주방용 세제 리퀴드 버베나, 500ml, 20개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=264792777&itemId=29202676468&vendorItemId=96122953582&traceid=V0-153-a31452986bfe0719&clickBeacon=65863eb0-fab4-11f1-9678-b8c776a9734f%7E3&requestid=20261218162652897010509389&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       141610
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x31",
@@ -3157,7 +3587,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 주방세제 민트, 1L, 6개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9853415173&itemId=20648952330&vendorItemId=94587549987&traceid=V0-153-72d0fe34a5efb1e4&clickBeacon=66f8e180-fab4-11f1-a05f-6d89b9214434%7E3&requestid=20261218162655269010500100&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       57630
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x33",
@@ -3178,7 +3622,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 섬유유연제 피치, 1L, 5개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6297983723&itemId=26876964906&vendorItemId=93846521753&traceid=V0-153-f17cea8dc9a569b4&clickBeacon=67f14b40-fab4-11f1-b8de-4965e1dcde4b%7E3&requestid=20261218162656940211384458&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       53660
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x34",
@@ -3220,7 +3678,21 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1
+   "cpmiss": 1,
+   "oldhist": [
+    {
+     "name": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 15개",
+     "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=92529105&itemId=29202212057&vendorItemId=96122505150&traceid=V0-153-46b7070a63bc9afb&clickBeacon=6966ad30-fab4-11f1-8fa1-1360a03f4730%7E3&requestid=20261218162659400055870933&token=31850C%7CMIXED&pt=1&slot=1",
+     "until": "2026-12-18",
+     "hist": [
+      [
+       "2026-12-18",
+       127500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "x36",
@@ -3613,7 +4085,25 @@
    "oldname": "넬리 100회 쓰는 소다 분말세제 리필, 1.5kg, 1개",
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/914927367b842976cdc5053c5fffe4d2@2x.jpg",
    "cpid": "4549483344",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 100회 쓰는 소다 분말세제 리필, 1.5kg, 1개",
+     "url": "https://link.coupang.com/a/jrl6RA9FL2",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       20940
+      ],
+      [
+       "2026-12-15",
+       20940
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n6",
@@ -3962,7 +4452,25 @@
    "oldname": "넬리 200회 쓰는 소다 분말세제 본품, 3.29kg, 1개입, 2개",
    "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/140c3e29b62228c952efcd3b7422232d@2x.jpg",
    "cpid": "6671620210",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 200회 쓰는 소다 분말세제 본품, 3.29kg, 1개입, 2개",
+     "url": "https://link.coupang.com/a/jrmAFC2rDg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       74640
+      ],
+      [
+       "2026-12-15",
+       71800
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n17",
@@ -4042,7 +4550,25 @@
    "oldname": "넬리 세탁세제, 1.5kg, 2개",
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/ba5bbde467778ad3458c097151a18fba@2x.jpg",
    "cpid": "2769738",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 세탁세제, 1.5kg, 2개",
+     "url": "https://link.coupang.com/a/jrmJ7xi5cq",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       41280
+      ],
+      [
+       "2026-12-15",
+       41280
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n24",
@@ -4068,7 +4594,21 @@
    "oldname": "넬리 키친 수세미, 10개입, 1개",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/acdd46393615eda17dcd61ba4c33a4cc@2x.jpg",
    "cpid": "8422238690",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 키친 수세미, 10개입, 1개",
+     "url": "https://link.coupang.com/a/jrmMAd44f6",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9540
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n25",
@@ -4094,7 +4634,21 @@
    "oldname": "넬리 베이비 세탁세제, 2개, 726g",
    "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/73fab91adeb440e0c07803be1f072bdc@2x.jpg",
    "cpid": "7510838446",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 베이비 세탁세제, 2개, 726g",
+     "url": "https://link.coupang.com/a/jrmNK3oWXJ",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       28300
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n26",
@@ -4120,7 +4674,25 @@
    "oldname": "넬리 소다 산소 표백제 블루, 1kg, 3개",
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/52584c4750480b3bd59da2a5854cc235@2x.jpg",
    "cpid": "9878098273",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 소다 산소 표백제 블루, 1kg, 3개",
+     "url": "https://link.coupang.com/a/jrmOQFLsrs",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       58380
+      ],
+      [
+       "2026-12-15",
+       58380
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n29",
@@ -4146,7 +4718,21 @@
    "oldname": "넬리 100회 쓰는 소다세제 리필, 1.5kg, 4개",
    "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/d6295592ee84d2416f302c15b00c6d4e@2x.jpg",
    "cpid": "7375918543",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 100회 쓰는 소다세제 리필, 1.5kg, 4개",
+     "url": "https://link.coupang.com/a/jrmRCVRQ72",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       75600
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n31",
@@ -4196,7 +4782,21 @@
    "oldname": "넬리 식기세척기세제, 1kg, 3개",
    "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/0c36ee6f7ac41c1b3e5694ecd623aa31@2x.jpg",
    "cpid": "296583712",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 식기세척기세제, 1kg, 3개",
+     "url": "https://link.coupang.com/a/jrmUZvQftY",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       57120
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n34",
@@ -4222,7 +4822,25 @@
    "oldname": "넬리 소다 산소표백 유아세제, 2개, 900g",
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/e0562d6b452ca5743e72f234a5bb74b9@2x.jpg",
    "cpid": "9877999378",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "넬리 소다 산소표백 유아세제, 2개, 900g",
+     "url": "https://link.coupang.com/a/jrmXgE1tC0",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       41610
+      ],
+      [
+       "2026-12-15",
+       41610
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n35",
@@ -4349,7 +4967,21 @@
    "oldname": "엄마의선택 스냅이지 과탄산 캡슐 표백제, 1개, 30개입",
    "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/bb5c1e7c50d273c89685373df4fc589c@2x.jpg",
    "cpid": "9769601802",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "엄마의선택 스냅이지 과탄산 캡슐 표백제, 1개, 30개입",
+     "url": "https://link.coupang.com/a/jrm4gp5p7s",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       11660
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n44",
@@ -4420,7 +5052,21 @@
    "oldname": "피죤 초고농축 실내건조 섬유유연제 릴랙싱 라벤더 리필, 1.3L, 2개",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/9ee5afe8d3112ab20189cf34f7e2fcf3@2x.jpg",
    "cpid": "9407842164",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "피죤 초고농축 실내건조 섬유유연제 릴랙싱 라벤더 리필, 1.3L, 2개",
+     "url": "https://link.coupang.com/a/jrm9bbOwSq",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       10620
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "n49",
@@ -4513,7 +5159,21 @@
    "oldname": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
    "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/34be99797e912e1e17c3425d920c9bb1@2x.jpg",
    "cpid": "130666514",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
+     "url": "https://link.coupang.com/a/jrqdccCud2",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       7920
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -4599,7 +5259,21 @@
    "oldname": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시, 60ml, 1개",
    "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/ac0f726cb53df1b95741f54e5e5f03c2@2x.jpg",
    "cpid": "12547893",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 티트리 퓨어 캐스틸 솝 바디워시, 60ml, 1개",
+     "url": "https://link.coupang.com/a/jrqzjlWloG",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       4500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -4683,7 +5357,21 @@
    "oldname": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 475ml, 1개",
    "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/7a5417d219910fe84fb3810e22159b47@2x.jpg",
    "cpid": "1026872",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트, 475ml, 1개",
+     "url": "https://link.coupang.com/a/jrqlyNtwXY",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       15470
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b8",
@@ -4784,7 +5472,21 @@
    "oldname": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 475ml, 2개",
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/0ecb213c25263cac55544933d7fbd4e6@2x.jpg",
    "cpid": "6245048809",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 티트리 2p + 펌프 1p, 475ml, 2개",
+     "url": "https://link.coupang.com/a/jrqssz4ZeS",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       34200
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b12",
@@ -4830,7 +5532,21 @@
    "oldname": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p, 475ml, 2개",
    "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/b17779520dba44b622e8fc04fde5112e@2x.jpg",
    "cpid": "9088018505",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p, 475ml, 2개",
+     "url": "https://link.coupang.com/a/jrqkjo1dIG",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       33500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b14",
@@ -4905,7 +5621,21 @@
    "oldname": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p, 475ml, 1세트",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/95a543c424375d6ff1e2edb3013db972@2x.jpg",
    "cpid": "9059767546",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p, 475ml, 1세트",
+     "url": "https://link.coupang.com/a/jrqmM0soGy",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       35500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b17",
@@ -4950,7 +5680,21 @@
    "oldname": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 2개, 950ml",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/e1026da92513331504f3d516c2aeb9cd@2x.jpg",
    "cpid": "1156207575",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 베이비 마일드 페이스 앤 바디 퓨어 캐스틸 솝 바디워시 2p +펌프1개, 2개, 950ml",
+     "url": "https://link.coupang.com/a/jrp4yKTZGC",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       54850
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b19",
@@ -5003,7 +5747,21 @@
    "oldname": "닥터브로너스 얼그레이 퓨어 캐스틸 솝, 1개입, 1개, 475ml",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/4fded2cdd353cd0c38cf578f9c189ff3@2x.jpg",
    "cpid": "193812182",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 얼그레이 퓨어 캐스틸 솝, 1개입, 1개, 475ml",
+     "url": "https://link.coupang.com/a/jrqqeEYIcS",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       24000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b21",
@@ -5033,7 +5791,21 @@
    "oldname": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트, 1개, 1.01L",
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/28faf029013febbf88ed8dc4e85d94ea@2x.jpg",
    "cpid": "95551669",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트, 1개, 1.01L",
+     "url": "https://link.coupang.com/a/jrqrjdWXVk",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       42500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b22",
@@ -5057,7 +5829,21 @@
    "oldname": "닥터브로너스 전용 펌프, 단품, 1개",
    "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/59a90c03536bcc2f512e84f6418b43e3@2x.jpg",
    "cpid": "327718979",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 전용 펌프, 단품, 1개",
+     "url": "https://link.coupang.com/a/jrqAIkGiC4",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       3000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b23",
@@ -5082,7 +5868,21 @@
    "oldname": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/909bd92c418c301fe437f60c3e8b6e34@2x.jpg",
    "cpid": "95551681",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
+     "url": "https://link.coupang.com/a/jrqtBM7Qom",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-13",
+       42500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "b24",
@@ -7635,7 +8435,25 @@
    "oldname": "프로그 고운 아가베 천연펄프 수세미, 6개입, 1개",
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/0831072032dc1f81e5ffa0a94b0bc7ed@2x.jpg",
    "cpid": "6185521778",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "프로그 고운 아가베 천연펄프 수세미, 6개입, 1개",
+     "url": "https://link.coupang.com/a/jrrfV8drzM",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       7660
+      ],
+      [
+       "2026-12-15",
+       6550
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l2",
@@ -7661,7 +8479,21 @@
    "oldname": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 2개",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/dd8c88083e0fc4a98d2ec7dbada9d804@2x.jpg",
    "cpid": "8989817576",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 2개",
+     "url": "https://link.coupang.com/a/jrrgOLh1iK",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       11900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l3",
@@ -7687,7 +8519,25 @@
    "oldname": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 20개",
    "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/b177a987a8fff531c3e08ceca7552bed@2x.jpg",
    "cpid": "9870234879",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "프로그 무흠집 아가베 천연펄프 수세미, 6개입, 20개",
+     "url": "https://link.coupang.com/a/jrrhBMdxRs",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       118000
+      ],
+      [
+       "2026-12-15",
+       118000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l4",
@@ -7713,7 +8563,21 @@
    "oldname": "페스트세븐 천연수세미, 1개입, 1개",
    "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/3f6038074045e25ff755644542da1dd8@2x.jpg",
    "cpid": "165007780",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "페스트세븐 천연수세미, 1개입, 1개",
+     "url": "https://link.coupang.com/a/jrriZm1tAW",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       4300
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l5",
@@ -7739,7 +8603,21 @@
    "oldname": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는, 1세트, R99571A(5개 세트",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/ec6c9b8774b2f8cab4517180f14b83df@2x.jpg",
    "cpid": "8338353588",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "투데이리빙 5개 세트 천연 식물 수세미 주방 설거지 잘라쓰는, 1세트, R99571A(5개 세트",
+     "url": "https://link.coupang.com/a/jrrjXaqltA",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9410
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l6",
@@ -7765,7 +8643,21 @@
    "oldname": "달빛풍선 제로웨이스트 주방 천연수세미 25cm, 1세트, 4개",
    "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/aff3a95675f56f50583c2e74fc9ed885@2x.jpg",
    "cpid": "8322486363",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "달빛풍선 제로웨이스트 주방 천연수세미 25cm, 1세트, 4개",
+     "url": "https://link.coupang.com/a/jrrkPNDGDs",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       7900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l7",
@@ -7813,7 +8705,21 @@
    "oldname": "코멧 건강한 천연 수세미, 5개입, 1개",
    "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/95399b9f39e88d7732a58f4c1eae416a@2x.jpg",
    "cpid": "8401186076",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "코멧 건강한 천연 수세미, 5개입, 1개",
+     "url": "https://link.coupang.com/a/jrrmHmCalw",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9710
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l9",
@@ -7859,7 +8765,21 @@
    "oldname": "컨티뉴어스 양면 수세미, 3개입, 15개",
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/29f674ce607f04836a8d1dbe0d4bbccf@2x.jpg",
    "cpid": "6109679710",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "컨티뉴어스 양면 수세미, 3개입, 15개",
+     "url": "https://link.coupang.com/a/jrroB5NX64",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       132150
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l11",
@@ -7905,7 +8825,21 @@
    "oldname": "동구밭 수세미 대형, 1개입, 2개",
    "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/23fce131268b03bc33ea1267ba152a12@2x.jpg",
    "cpid": "5568964052",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "동구밭 수세미 대형, 1개입, 2개",
+     "url": "https://link.coupang.com/a/jrrrcCxdRc",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       10540
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l13",
@@ -7955,7 +8889,21 @@
    "oldname": "클린인 그린 천연 수세미, 6개입, 1세트",
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/be99a66fcd17755f83d66c221037571f@2x.jpg",
    "cpid": "8519631602",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "클린인 그린 천연 수세미, 6개입, 1세트",
+     "url": "https://link.coupang.com/a/jrrshUQNc4",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       6900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l15",
@@ -7981,7 +8929,21 @@
    "oldname": "천연 수세미 걸이 형 대용량 진짜 자연 루파 주방 설거지 스펀지 고리 다용도 세척용, 1세트, 12개, R99793A",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/fe0232abab562f4021bdf199b02c755b@2x.jpg",
    "cpid": "8323247077",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "천연 수세미 걸이 형 대용량 진짜 자연 루파 주방 설거지 스펀지 고리 다용도 세척용, 1세트, 12개, R99793A",
+     "url": "https://link.coupang.com/a/jrrs9sxQZ2",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9810
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l16",
@@ -8007,7 +8969,21 @@
    "oldname": "이지앤 옥수수 수세미, 1개, 10개입",
    "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/e6834261a72143d293c0cf3c761ae143@2x.jpg",
    "cpid": "9339859872",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "이지앤 옥수수 수세미, 1개, 10개입",
+     "url": "https://link.coupang.com/a/jrrt0jnb2a",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       10400
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l17",
@@ -8033,7 +9009,21 @@
    "oldname": "클라체 친환경 천연 수세미, 4개, 1세트, 일반형(20~25cm)",
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/3d9c45b670880838483e2bad65ec140d@2x.jpg",
    "cpid": "7659090481",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "클라체 친환경 천연 수세미, 4개, 1세트, 일반형(20~25cm)",
+     "url": "https://link.coupang.com/a/jrru7ScuS4",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       8800
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l18",
@@ -8059,7 +9049,21 @@
    "oldname": "하이제이디 루파 천연 수세미 주방 제로웨이스트, 5개, 1개",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/53bd88007b8c30b448fffb62d2bf25e7@2x.jpg",
    "cpid": "8358904439",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "하이제이디 루파 천연 수세미 주방 제로웨이스트, 5개, 1개",
+     "url": "https://link.coupang.com/a/jrrw2OYNjg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9460
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l19",
@@ -8131,7 +9135,21 @@
    "oldname": "생활미소 강화 소창 행주 5p, 6개",
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/0e45b9d1505af6a5b9174ac0560c7f4d@2x.jpg",
    "cpid": "7387896368",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "생활미소 강화 소창 행주 5p, 6개",
+     "url": "https://link.coupang.com/a/jrq9zQOzHE",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       51000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l22",
@@ -8205,7 +9223,21 @@
    "oldname": "지구오필리아 주방 천연수세미 10개 (10~15cm), 1세트",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/11dd502d11175e71963b901e4bd7725c@2x.jpg",
    "cpid": "8345007429",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "지구오필리아 주방 천연수세미 10개 (10~15cm), 1세트",
+     "url": "https://link.coupang.com/a/jrrxNHJPmC",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       10800
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "l25",
@@ -8231,7 +9263,21 @@
    "oldname": "모던하우스 잘말라 위생적인 대나무사 수세미, 3개입, 1세트",
    "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/017a055eb9095fd724d46fa1d8d70a06@2x.jpg",
    "cpid": "8721904089",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "모던하우스 잘말라 위생적인 대나무사 수세미, 3개입, 1세트",
+     "url": "https://link.coupang.com/a/jrryHlik1Y",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       2960
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g1",
@@ -8256,7 +9302,21 @@
    "oldname": "원이네 포켓 휴대용 장바구니, 블랙, 1개",
    "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/1ce74f4bfc7b2e12c08eb3914f9af673@2x.jpg",
    "cpid": "6429285554",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "원이네 포켓 휴대용 장바구니, 블랙, 1개",
+     "url": "https://link.coupang.com/a/jrrnZY2URo",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       2750
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g2",
@@ -8281,7 +9341,21 @@
    "oldname": "휴대용 접이식 3초 장바구니, 캐럿, 2개",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/aeeafdf3a6c69d3cc110b4fc2851d957@2x.jpg",
    "cpid": "8528342018",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "휴대용 접이식 3초 장바구니, 캐럿, 2개",
+     "url": "https://link.coupang.com/a/jrrpwR9bhc",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       4500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g3",
@@ -8306,7 +9380,21 @@
    "oldname": "벨리안 휴대용 접이식 장바구니 46 x 66 cm 2종 세트, 다이아, 별과닻, 1세트",
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/4422a41467efa392bbb5c41e95136b4a@2x.jpg",
    "cpid": "9262757607",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "벨리안 휴대용 접이식 장바구니 46 x 66 cm 2종 세트, 다이아, 별과닻, 1세트",
+     "url": "https://link.coupang.com/a/jrrqAy686u",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       5120
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g4",
@@ -8331,7 +9419,21 @@
    "oldname": "[개별OPP포장] 대용량 접이식 장바구니 대형 포켓형 휴대용 시장/마트 바구니 보조가방 쇼핑백 에코백, 1개, gwd2.도트",
    "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/cd6a43d8240cd2d55199447d550f2841@2x.jpg",
    "cpid": "9608152366",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "[개별OPP포장] 대용량 접이식 장바구니 대형 포켓형 휴대용 시장/마트 바구니 보조가방 쇼핑백 에코백, 1개, gwd2.도트",
+     "url": "https://link.coupang.com/a/jrrsdoYiXs",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       650
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g5",
@@ -8356,7 +9458,21 @@
    "oldname": "휴대용 접이식 정사각 장바구니, 플라밍고, 1개",
    "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/b96115c2a8cd7546c6da6c0c71025398@2x.jpg",
    "cpid": "7551061103",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "휴대용 접이식 정사각 장바구니, 플라밍고, 1개",
+     "url": "https://link.coupang.com/a/jrrvePWnJc",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       3010
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g6",
@@ -8381,7 +9497,21 @@
    "oldname": "큽니다 46cm X 40cm 휴대용 접이식장바구니, 1개, XC63",
    "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/58d61969aaa302491e154554a69322fc@2x.jpg",
    "cpid": "8266428192",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "큽니다 46cm X 40cm 휴대용 접이식장바구니, 1개, XC63",
+     "url": "https://link.coupang.com/a/jrrwkCFhAq",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       1280
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g7",
@@ -8406,7 +9536,21 @@
    "oldname": "휴대용 접이식 장바구니 에코백 라지 대형 빅사이즈 쇼퍼백, 혼합 미키, 1개",
    "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/f8d8b2628b65a15d673f5dafff4023b0@2x.jpg",
    "cpid": "8722599605",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "휴대용 접이식 장바구니 에코백 라지 대형 빅사이즈 쇼퍼백, 혼합 미키, 1개",
+     "url": "https://link.coupang.com/a/jrrxq16de8",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       6200
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "g8",
@@ -8432,7 +9576,21 @@
    "oldname": "노마드 리유저블 쇼퍼백 캠핑가방 52L, 블랙, 1단, 2개",
    "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/122f07abc43a63d0b1b4db91d2af0059@2x.jpg",
    "cpid": "8771552105",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "노마드 리유저블 쇼퍼백 캠핑가방 52L, 블랙, 1단, 2개",
+     "url": "https://link.coupang.com/a/jrrBK8YMsC",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       6000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "p1",
@@ -8974,7 +10132,21 @@
    "oldname": "에스트라 테라크네 365 수딩 액티브 모이스처라이저, 60ml, 1개",
    "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/9af28d502624b23cf8442fd5f8369628@2x.jpg",
    "cpid": "7346766500",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "에스트라 테라크네 365 수딩 액티브 모이스처라이저, 60ml, 1개",
+     "url": "https://link.coupang.com/a/jsVaw7agZE",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       33000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "estrafoam",
@@ -8999,7 +10171,21 @@
    "oldname": "에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 1개",
    "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/1ba2acdaea45c512156349b4cd5b0337@2x.jpg",
    "cpid": "6248879245",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "에스트라 테라크네365 클리어 딥 클렌징 폼, 200g, 1개",
+     "url": "https://link.coupang.com/a/jsVbojOLzo",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       23000
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "cotner",
@@ -9024,7 +10210,21 @@
    "oldname": "라비킷 코트너 건조기시트 섬유유연제 비누향 본품, 40개입, 1개",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/19961925b1d580a5ce2bcfdb2912553e@2x.jpg",
    "cpid": "6101296191",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "라비킷 코트너 건조기시트 섬유유연제 비누향 본품, 40개입, 1개",
+     "url": "https://link.coupang.com/a/jsVj3HxZqC",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-14",
+       18500
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "hanulbori",
@@ -9049,7 +10249,21 @@
    "oldname": "하늘보리 유기농 차 음료, 500ml, 24개",
    "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/b475c238dcbd7c8c068f89db14f9f0f3@2x.jpg",
    "cpid": "9334797301",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "하늘보리 유기농 차 음료, 500ml, 24개",
+     "url": "https://link.coupang.com/a/jsW2p1Q9sq",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       18800
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "xcard2p",
@@ -9266,7 +10480,21 @@
    "oldname": "피죤 드릴펑, 2L, 3개",
    "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg",
    "cpid": "8560881515",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "피죤 드릴펑, 2L, 3개",
+     "url": "https://link.coupang.com/a/jta520plRI",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-14",
+       13840
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "mintedsolid",
@@ -9293,7 +10521,21 @@
    "oldname": "민티드 고체 중성 드라이세제 본품 60p, 240g, 1개",
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/73cd6109bd26c2ccbf6bcd86ab731c1b@2x.jpg",
    "cpid": "8560795295",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "민티드 고체 중성 드라이세제 본품 60p, 240g, 1개",
+     "url": "https://link.coupang.com/a/jta7iUotFc",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       14580
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "jalpul12",
@@ -9318,7 +10560,21 @@
    "oldname": "잘풀리는집 3겹 클래식 화장지, 27m, 12개입, 1개",
    "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/1f9d3e5108679b4e2a28aa163d527f46@2x.jpg",
    "cpid": "7751139469",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "잘풀리는집 3겹 클래식 화장지, 27m, 12개입, 1개",
+     "url": "https://link.coupang.com/a/jta8BqjMey",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       8900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "salimdish",
@@ -9357,7 +10613,21 @@
    "oldname": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/8ee069e259e39840bb336577ac170704@2x.jpg",
    "cpid": "295455246",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "크리오 덴티메이트 시즌2 초극세모 칫솔, 10개입, 1개",
+     "url": "https://link.coupang.com/a/jtbbwDDcXY",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-14",
+       5270
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "dovebar",
@@ -9382,7 +10652,21 @@
    "oldname": "도브 뷰티 크림 바 비누, 90g, 4개입",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/1c8dad572b6a8377e18c49af2a458f4e@2x.jpg",
    "cpid": "8059755411",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "도브 뷰티 크림 바 비누, 90g, 4개입",
+     "url": "https://link.coupang.com/a/jtbcHzNInA",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-14",
+       5140
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "jalpul6",
@@ -9407,7 +10691,21 @@
    "oldname": "잘풀리는집 뉴 오리진 클래식 화장지, 25m, 6개입, 1개",
    "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/6a1ed083f6af4e057c9fb8f8c68fe76f@2x.jpg",
    "cpid": "9381402902",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "잘풀리는집 뉴 오리진 클래식 화장지, 25m, 6개입, 1개",
+     "url": "https://link.coupang.com/a/jtbd2K9Sge",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-14",
+       4900
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "hugglysoft",
@@ -9495,7 +10793,21 @@
    "oldname": "도브 Miffy 뷰티너리싱 바디워시, 1kg, 2개",
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/c9ca627aa1b7d009d9d25aee39833bd0@2x.jpg",
    "cpid": "9392356527",
-   "relinked": "2026-12-19"
+   "relinked": "2026-12-19",
+   "oldhist": [
+    {
+     "name": "도브 Miffy 뷰티너리싱 바디워시, 1kg, 2개",
+     "url": "https://link.coupang.com/a/jtbjYcwCxo",
+     "until": "2026-12-19",
+     "hist": [
+      [
+       "2026-12-14",
+       12090
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "tumblerbk",
@@ -9893,7 +11205,21 @@
    "oldname": "모슈 보온보냉 라떼 푸드자, 화이트, 480ml",
    "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
    "cpid": "8817002542",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "모슈 보온보냉 라떼 푸드자, 화이트, 480ml",
+     "url": "https://link.coupang.com/a/jtcYnOySlg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-15",
+       38050
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "hnsmenthol",
@@ -9971,7 +11297,21 @@
    "oldname": "에코버 올인원 식기세척기 세제 타블렛 440g 1개",
    "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/b47eb5f7431dc8b12eb5f9fba1a25097@2x.jpg",
    "cpid": "229562606",
-   "relinked": "2026-12-20"
+   "relinked": "2026-12-20",
+   "oldhist": [
+    {
+     "name": "에코버 올인원 식기세척기 세제 타블렛 440g 1개",
+     "url": "https://link.coupang.com/a/jveKkA4mnk",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-15",
+       11550
+      ]
+     ],
+     "note": "git 기록에서 복구"
+    }
+   ]
   },
   {
    "id": "ecoverdw2",

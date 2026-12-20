@@ -45,6 +45,7 @@ def main():
             if cand:
                 used.add(str(cand.get("productId")))
                 it["oldurl"], it["oldname"], it["oldphoto"] = it["url"], it["name"], it.get("photo", "")
+                cp.archive(it, old.get(it["id"]), TODAY)
                 it["url"], it["name"], it["photo"] = cand["productUrl"], cand["productName"].strip(), cand["productImage"]
                 it["cpid"] = str(cand.get("productId"))
                 it["hist"] = [[TODAY, int(cand["productPrice"])]]
@@ -62,6 +63,8 @@ def main():
         rows = clear + new
         for i in range(0, len(rows), 100):
             cp.post_prices(rows[i:i + 100])
+        cp.log_rows(new, "쿠팡API·다시연결")
+        cp.backup()
     print(f"검색 {calls}회 · 이름까지 같은 상품 {exact}개 · 대표 상품으로 다시 연결 {relink}개 · 못 찾음 {miss}개")
     return 0
 
