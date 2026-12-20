@@ -2102,14 +2102,20 @@
     [
      "2026-12-18",
      38800
+    ],
+    [
+     "2026-12-20",
+     38800
     ]
    ],
    "ico": "🧴",
    "bg": "#EEF0E6",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/8781a64694fac218327df5f92d94cc45@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/ZEnhR-NUm7M35GrnZLC4shLmLYs4LBG67VQBJz53lAQtseuEmWGSVw9fbrF8LMzgWUS2J_pWuP3MWeA-KsthkDtXz8oznQnnsZGJnxk-qBOI_ajWbtqMdrIqnNKk_AA7CLCQ4lVoHz-4MdEE8FCTd7Zmowdofsqd2TJa6H4Hj-3tZucQh4NgjaLv_dzolfvrlv-mjYw_bbWfJxqRZlLMtCyM3JmdvizUsvtkcOh9Af94ESbPrXimlYZF_Ei-84gp-R9SGvVx6fT6rRFZ1dCzgudcILnUGYEXQKsSDBbF_nVE78tni-XHWVjnzIIv4eshRcRpXh_TRp8TXr63UHCBrk6GgPbs79qziOVS3mtTcSOfIEDJWNAfcBID2Al14-u5DPO-L4QiQczGVLC_AukBsfDlDDT8qNCBwuKil8T0ku5o6HkFyEBDQtA0X-nc6cmAuILKBixURBKA9c0JWmUAMceeX4JMLnCwZu3qCrg3NvwTBoVv4ietjSDE53XOdBpRh9v6ppbS0_7CXu5VSXcRbeq4WMjjEtlIn0XdkOPBIn1saqdKvwGE5PiXrHGxRXGf4CPn",
    "real": 1,
    "ship": "로켓배송",
-   "cpid": "7591534361"
+   "cpid": "7591534361",
+   "cpchk": "2026-12-20 23:18",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/8781a64694fac218327df5f92d94cc45@2x.jpg"
   },
   {
    "id": "melixir",
@@ -3114,7 +3120,7 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/AJzhCsrSn1evdK23ABHT_8HeH0F24GnVZnWBdyNvkj5fqamXezwV2A1vy3itzq7HEaqzc1WrVBpYJLOjE4_xnkzuEbKP64_BIvrOEKxMW8T9CDNSlGZHNWbJjUffoV8S2b5NKVS6bCl5dC6qCOehfzLITd7DKsmcr8lNVSkpGwwjY-cCxklcUEQuqPKxy3hZsCN-_H4Xmul7Djl98M3-Z1g6boXl5qwpoYsDYebIq6saMH0REe_yXaTkQWc8NkQl6cds8FHpIByUlV-N3dZ30pnG8bvem5tYvq5O_1OFdJqkkuDS5AUsL9Y2iZsaq6vZyrqu-DLulxj31RJ_9AkeUYnK0rHrCu9MByLeyLj4QWvvO-5jjUhWsgeQ8ZqhehgOvyonDisYsiPnY65s-JvIiqDEWWmYbvGlNWUhz9tCUatRkc2OE9O33g6o8WAIDP0Q4pucQ5xT6QAeMKEYLZ5jUTCXjnzCydMGcMg0m9D21Er6vlpOY7ZAnidFh6r315jXbwb6b1x0CFI_9i2WzxzQZ0bhNqiQpWcT7lOsLidd4bHc7YuwjnqjK6Z6l4Gki51MEQIgy1vFfFOnD2QElsqz9urWpGZGmtbMj2TN5g==",
+   "photo": "https://ads-partners.coupang.com/image1/j3fzU1bkHykeGS9uj5vypafo7gcfb153Z3zI6_nxd5PlwAFtlKejM_IpsNtF07ciYb6wbMX96amqYWbKByitRbGdGk8zT_yi3heDwwUk-pi6hzMgbV0GWrd-pM2C6m1dFV7srv3xOuqhWRIQZMr2_vO3rqdbr0iXn-jFlu57awQV9CoEe_8QWkpLyBw6EtygrSzFyMG4OMFZkKGnPGNkp7T-xExANZ3RpjleV4TmXSIFVAz9asQF-LnsJqBnWAPCMOawVeJnOvoXM345pafneWIK79R6x2VbJzevd-HLYdFFmPiq8yCM8DljtfnVwlB2RITcpJzn5kk7_bVIkMKNGR4BQ0ijSNtbLQw4BdtLu2L23T-Q2tdV1F_EqgfcO0jRCtMCCkJHB4HecnXYpEWV1JwphveqaoS4Cq-DDff12vSV17tbjnv-AMGmEFcB9ZSvRL53ibqWO82Lrxa4uW_E7eGfBNI2iaNU0hbPruBvyU7qwyNu3BtgJUmkzynPOv98_B1Fk8quHGKfGVisN0ASEOdNPnfnbMH4CqGzWVugh02b82myMLbIlQo8XMmvBWZ5VshwCu--zqCNsNl9nJoAEWiL9gtzR3z5qpnGNA==",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
@@ -8516,27 +8522,19 @@
   },
   {
    "id": "rB1",
-   "name": "클라 무향 욕실 청소용 세정제, 3개, 500ml",
+   "name": "클라 무향 욕실 청소용 세정제",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrry63nlVQ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7556163533&itemId=20059540312&vendorItemId=93802014853&traceid=V0-153-b13ee3cd971f5b4f&requestid=20261220231807063164730753&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     35000
-    ],
-    [
-     "2026-12-18",
-     36900
-    ],
-    [
      "2026-12-20",
-     36900
+     14290
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/C-AS22RXQBYUunKBCyO3s-PAllPxVoxBEKrExaRDnejpy38_Q2leZ02i-6-dfGuyAFxBijFbPXX-1u6WJOhlS-UUY5KVi_bbfIHKVZxDHaXK7xrcGIIPvTtTpUGSDf_kYG_3Ugzfg9HiZq9B5yySS3qjGx34YFCREycDtYl93Hh3gw_gLLkgkysNMwp21W978PcuwbPiE9RpehRLPAh4pdTHdv7y1HGWpuMbQCBiQ7LgjlV11Bgf4gI3zOwfAJy3uFRbFnMoP9IL1PGsoM2gd2vSHjxGluP_sfc-Oeoudl0BmudSgKcnbu-fgkxyDlNhpeBOlwXy8Vql6F1ogyf76u5c7Jn5sUQ3IBPNGAoifWCP7tgE5wevCCzI67U7kt2Zmj53FCVoGOKFoHLt0_thRVLTY6ZWFCuwM4jhpDfQ7zA69KnSN5j-glZ_u4l4rzc6OWe0ifnhitNLfvjeSeIlBINPW5yLiaEb-8IJotLQUrz7xy04E_IocwwU2VovzeZXD321coPTpQ-1LYwERkqhkfizJrmB2spAIvxB0bqzkHAJpIYLB25Vog==",
+   "photo": "https://ads-partners.coupang.com/image1/joWHFrovu4GCLzyjjlnRh4NL1c-5plxs1s6GWRh2ats8TT7q-aarSeOPViK_96pi6NMfrRmRdT6sr0yBlXC_3rchVEL01iC7e57jFqxfTVghEdHrrfHIFQgaYyOTRptTEEFM5fpfpC534XU2D5cmxUxNq4d4BgkGzBSEp5UpYFeUa_WOKi0B4QuvFKF6nDz5adW_yFCVrIKbYsl7WV_OhVQHg8mH0Xmea2PBcrmFo-_9bTj9AW-I_Iu7sd7NJ_VAeSQ2IDxK7KKQNCn7GPZVx8Ky4eeEV_ZBYzj75xYsLmcijrOrvLha2UbbZ8k8r_HD4vinRen3Ei_mThx7-G5-n1Crszlr4HGxAqbb4ri4mzPpY2n8f09kBN7u5ndqMhDs88sZyAbWqibAu6mYvMR1fUW-8ri_tIUWwLpVZtZBn0W7eEBBsOm4tUNPgd8qa0hjFTS6hs0zjQrXEe9DIBn3GyVIgP4w1rxOBZPHipFpVog77alkui6KaTxSefehY1Ml_BnKv7JugKKmEzcPa73zlWtdi-h0yL_QpoUd4QMVGndsYv3OXZ2auF4wv5RAsD5bVOetuiYMGSRShhl8MgekglHB92vdwoeH9KAaq7T35k2SA1JVrafuPihiACJUubY=",
    "real": 1,
    "rv": 1457,
    "top": {
@@ -8544,7 +8542,33 @@
     "r": 1,
     "d": "2026-12-13"
    },
-   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/6bdb771ca524db847f79f1eb15be46cb@2x.jpg"
+   "oldphoto": "https://ads-partners.coupang.com/image1/C-AS22RXQBYUunKBCyO3s-PAllPxVoxBEKrExaRDnejpy38_Q2leZ02i-6-dfGuyAFxBijFbPXX-1u6WJOhlS-UUY5KVi_bbfIHKVZxDHaXK7xrcGIIPvTtTpUGSDf_kYG_3Ugzfg9HiZq9B5yySS3qjGx34YFCREycDtYl93Hh3gw_gLLkgkysNMwp21W978PcuwbPiE9RpehRLPAh4pdTHdv7y1HGWpuMbQCBiQ7LgjlV11Bgf4gI3zOwfAJy3uFRbFnMoP9IL1PGsoM2gd2vSHjxGluP_sfc-Oeoudl0BmudSgKcnbu-fgkxyDlNhpeBOlwXy8Vql6F1ogyf76u5c7Jn5sUQ3IBPNGAoifWCP7tgE5wevCCzI67U7kt2Zmj53FCVoGOKFoHLt0_thRVLTY6ZWFCuwM4jhpDfQ7zA69KnSN5j-glZ_u4l4rzc6OWe0ifnhitNLfvjeSeIlBINPW5yLiaEb-8IJotLQUrz7xy04E_IocwwU2VovzeZXD321coPTpQ-1LYwERkqhkfizJrmB2spAIvxB0bqzkHAJpIYLB25Vog==",
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrry63nlVQ",
+   "oldname": "클라 무향 욕실 청소용 세정제, 3개, 500ml",
+   "oldhist": [
+    {
+     "name": "클라 무향 욕실 청소용 세정제, 3개, 500ml",
+     "url": "https://link.coupang.com/a/jrry63nlVQ",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       35000
+      ],
+      [
+       "2026-12-18",
+       36900
+      ],
+      [
+       "2026-12-20",
+       36900
+      ]
+     ]
+    }
+   ],
+   "cpid": "7556163533",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB2",
@@ -8743,19 +8767,19 @@
   },
   {
    "id": "rB10",
-   "name": "홈스타 락스와 세제 후로랄파인, 750ml, 2개",
+   "name": "홈스타 락스와 세제 후로랄파인",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrz4DvhLg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=1257264889&itemId=95931653&vendorItemId=95436559421&traceid=V0-153-2a313ee29e3c7ebe&requestid=20261220231808208315124155&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     5720
+     "2026-12-20",
+     15720
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/d3bcf1acc3678671369df660dee0f2ff@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/bdBVpIRtvBtU0mL-bWbggqHs_y3eyZGfxHq6rLBDjGhhGJy8MYj0M-XFIZ7zryupCBJxYFCSY15HGdiMsgMu57HDpdyUokl2r5Jh_DLxgw5_e56nbi1AjJsy0dHqzYBtyP6u_KDglDnkictJ3unVjveKp2ONWCv8SRwM1EqjvOS1nWBfJP84csY5j0HnZIMxSZ7M9Er1Rin9DrppCdo9dSN1K7YXaVw-mzDeWkZw2Sj4nQ2dnPuR5ND2VUprnUTrsUvS1hfZ5mLxynk7NwRm6xVD2pTb7Y6n9yBBX471gfBmxiBlivvm8_8--KgwvprDfTN6unAgc-Da1x6Ujux51yGGUwk06n_phuIwG4GpVklgJBVWgMsocGNQXQ0HoNademkSevcqtfPQw2Tg2Y3aTD35ovXcGmBybmvbW901lXMEBbHGoL-iUYuyGvKmjUEq1-tpLvM7IANrQ6OOK2C-2YT7BGTKeSzsfcZZDZbwf2gU-6bhsgjZ4__fObJEMEx_a9Lp2syAl997_LS5QZKOk4mdfuaOD95A80IwHhr0jtuDJm7QHdx7pPOpYbDQfqBzMr0P",
    "real": 1,
    "rv": 69107,
    "top": {
@@ -8763,23 +8787,41 @@
     "r": 10,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrrz4DvhLg",
+   "oldname": "홈스타 락스와 세제 후로랄파인, 750ml, 2개",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/d3bcf1acc3678671369df660dee0f2ff@2x.jpg",
+   "oldhist": [
+    {
+     "name": "홈스타 락스와 세제 후로랄파인, 750ml, 2개",
+     "url": "https://link.coupang.com/a/jrrz4DvhLg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       5720
+      ]
+     ]
+    }
+   ],
+   "cpid": "1257264889",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB11",
-   "name": "유한클로락스 제로앤클리어 멀티액션 폼스프레이 욕실용 세정제, 920ml, 1개",
+   "name": "유한클로락스 제로앤클리어 멀티액션 폼스프레이 욕실용 세정제",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrAavb31g",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9742772919&itemId=26857696195&vendorItemId=93752422397&traceid=V0-153-82218ac6f5d9545d&requestid=20261220231809517101554509&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     6480
+     "2026-12-20",
+     6830
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/2d8ba9a331f8498b02cc8c35c5b7b976@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/8VkhBKSksJP8Em_d8WhccfF5GteDUU3b61xefvcTPsjeQcmtzGx63EFThUyjMdNkZkI7nW6KWp7wkYMuFnj8rLYCCcyDpbXnxMARmVdAhXTg21nqkD14FE7EIIFeYrEZSzazUKWwGyBhpkfu5J_yvLYTmMFCsPWXTsM35Yi5u2W_6c3XUTcBocOumpRAO8I66tu9paxy8HXV0-ItXzY_viTwYc0ftr2E4hC6s4kvwATtpyTHZpmIg1J3DmcwxpIdiBOQTWuHgj3-3s0cqxd0N4KLj04IxoteHM3H4NtzP_f_YXa1TwJuWvfI1vmqHH-LCn5d1rxfQzD3cVasFferdhHk2ceAHE9re9g20etph28lyY8zzQLpfYIwHn0zOCj16i7RBXIt-2fZmrbHiY8fRyWCCLi9ZYqcAnX1ha1M0s24PlwnTRCpDjQvsrv_LF1Pj2kBzolxvlF4Y7g_YqnwogjuQU-jSdCbE7h934pkinQq2BI9qhdbqN1sigqnl-wZhv1AYuXYSp84STXN4v2M5PT58dmtadwtCKimWMg4EaaQ_hP5sPVdtRH8dYpyz87n",
    "real": 1,
    "rv": 2025,
    "top": {
@@ -8787,7 +8829,25 @@
     "r": 11,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrrAavb31g",
+   "oldname": "유한클로락스 제로앤클리어 멀티액션 폼스프레이 욕실용 세정제, 920ml, 1개",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/2d8ba9a331f8498b02cc8c35c5b7b976@2x.jpg",
+   "oldhist": [
+    {
+     "name": "유한클로락스 제로앤클리어 멀티액션 폼스프레이 욕실용 세정제, 920ml, 1개",
+     "url": "https://link.coupang.com/a/jrrAavb31g",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       6480
+      ]
+     ]
+    }
+   ],
+   "cpid": "9742772919",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB12",
@@ -8803,34 +8863,40 @@
     [
      "2026-12-18",
      33300
+    ],
+    [
+     "2026-12-20",
+     33160
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/f59cc652aa40cb1fc6867979ac6dbff6@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/fCWlQQMCCq9mpwrtfLchKouOdxcuuIRR8v4NI3CZeVzASE3pa8t-ZLIGENR1_3sQXc0IInze_vYFQAE2fF73umJ6bipopU7-FISGaPhfZJbBiSfom0XBByoSx4c3l0uGArZCe98ez7pb2FqiiDPFsyf9ddyy4FiIVWJr_d3jF_2cR3WsGvH98bT4X9L9pMjNsL6ONWgSqgYYnMyWwmXaYTELiZWFHnTpppGLQ3wE7gZjrtmOV0m4zrl53DphiUy_szmMA1PcQ4gTwXLSWBXvVoRVVAWwEoNwNwmj8jDo0B6CsDVX70L0Jvwbmvnuv2sEC0WSdK8DxXGqPdZ0iDiI3VaCq0rQaPIXsmssFTdPon5yg3gohQjUqs_jaq9BjOK3OXpPTVqQQtv39Zo6MR3D3qpaUIQEiHGI7-QNLDbOXVzvMvURs4LJlQUia7sUFxiybZYR60nO3LVAQmIHn4IpAui_HjvRndSl0O2c10QOQB4sJe8OdUHKlKjW8yDN_T2mi4p218Jp196xfhx9_fZ2KyrfzBkNPtjXq22YC_7kdSoMswKCWdk=",
    "real": 1,
    "rv": 4361,
    "top": {
     "c": "욕실세정제",
     "r": 12,
     "d": "2026-12-13"
-   }
+   },
+   "cpchk": "2026-12-20 23:18",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/f59cc652aa40cb1fc6867979ac6dbff6@2x.jpg"
   },
   {
    "id": "rB13",
-   "name": "청소연구소 다목적 클리너 리필, 1.5L, 2개",
+   "name": "청소연구소 다목적 클리너 리필",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrAn19Kpg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7313011694&itemId=18738988747&vendorItemId=85871308111&traceid=V0-153-1a8dcdea8661ca90&requestid=20261220231811948317082546&token=31850C%7CMIXED&pt=0&slot=5",
    "hist": [
     [
-     "2026-12-13",
-     16800
+     "2026-12-20",
+     8900
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/6e855a58940be8b747b8c042f2c4d72a@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/3tgaON0urxETIgH13qSzQ934pDilH8E9v7uMIwwx_gYe9ejavaUB3kQPnWW3Rw-SpKnDDNW8p9AiylZXW8hajhOLUDCSwnXTWeKe_-XSKiVgf2-9PhKO7zfidNhdCXRb8jV7I26adJAc9uydZ6Y0HNEVXVdkN-BwLt60wTSDK-l6jjlccpmJNHoFnlSNA2fcrTp46wJv4_9M24U2FbW4jVZSB6USHKu_0CL7SmZvxSnyu0rT2xLwxUtvD49hhSL39MnLp8ZWZNbJ1CNiEkkwMuDfhJIk-ziJFKMWLK_4m3GKfTimByO0eZiXAxqYBTlyAJ_5WP2a-CrLh_62yzn0WElA3xRdVhrtADPLtQmjBrzlEgr4PGZUjaVAvnzp_pAyDZkZwuIvfpcDBlJj-mO2vwygR_TipnH4JOs_himKS1rxM6zoHq4O1uhl3Fz7D0YEDnJgflOFLZUyWFbKdY7TURznffYfWRPLzpJVAiWFLHyM3LKBnbxC5WUbGY-1rYbtZrYN0NP7ovbsEeuULpVLmx3pd5st7nhYZVdNSTQCEOHmXLI4dZ_wmDdmZj8Ltx05BDbm4g==",
    "real": 1,
    "rv": 610,
    "top": {
@@ -8838,23 +8904,41 @@
     "r": 13,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrrAn19Kpg",
+   "oldname": "청소연구소 다목적 클리너 리필, 1.5L, 2개",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/6e855a58940be8b747b8c042f2c4d72a@2x.jpg",
+   "oldhist": [
+    {
+     "name": "청소연구소 다목적 클리너 리필, 1.5L, 2개",
+     "url": "https://link.coupang.com/a/jrrAn19Kpg",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       16800
+      ]
+     ]
+    }
+   ],
+   "cpid": "7313011694",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB14",
-   "name": "유한락스 멀티액션 세정제 곰팡이 제거제, 510ml, 3개",
+   "name": "유한락스 멀티액션 세정제 곰팡이 제거제",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrAvi1k4q",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8449987505&itemId=20099449175&vendorItemId=87194694574&traceid=V0-153-a7c17e4ffa9dd210&requestid=20261220231813110002229605&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     9540
+     "2026-12-20",
+     17240
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/79882aa70df43f80de47e479a0fa8298@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/wQm4mjJQHte8OjEVwbxW_vGQDrQqSfrd2tzHsgdspO1FxgqmeiSvM_6wnFSKA2YxjZkdajGuC3ZuzgaaZIFbK7KZRHoBanU_iWWLYmXo24RV1kjsieSkltUOcywEF3LTsiOjkkj9RIDnwLTbcKmugHOmFu8cjCMwEbwOH_ZNHKCol5nxxbxrjyUuCJ_HnKE_SwLMo4uSFs46xDxHvCQwNLdAKucWOPQG6r5XA0u904pt717cxsiwONmhGMIpcvV5nfp2xDFBF2XiFm2YATX2Tz0dK6017MY6G4Bd4uYO76sXG7qBtn2Kb5DRDs448csyemXrgYoqbLoSGXW8LERmnIve-JapoN-s3k4D-CusCv8R-nR8Q3hvYiFhafoBS5ZoXqvcNYxANNyT4XXanaPx6utjW1tshCfYpDMUlLsp2MiQyk0uEui6c6S3ioQ8HU7DGxsg37j_ZMZ-89Z-i3hp1oTvHV5hfuRQmvMLN4EVlrgMbr1vWtOE2n43CAqcneZo2DYgQQOHDKvbdZ2RditXMCUJ6ntZDiCSwrev8O7EsU8CNc2U1g2jjkYncs8h6_tbCiOdxyako5-V",
    "real": 1,
    "rv": 106579,
    "top": {
@@ -8862,23 +8946,41 @@
     "r": 14,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrrAvi1k4q",
+   "oldname": "유한락스 멀티액션 세정제 곰팡이 제거제, 510ml, 3개",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/79882aa70df43f80de47e479a0fa8298@2x.jpg",
+   "oldhist": [
+    {
+     "name": "유한락스 멀티액션 세정제 곰팡이 제거제, 510ml, 3개",
+     "url": "https://link.coupang.com/a/jrrAvi1k4q",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9540
+      ]
+     ]
+    }
+   ],
+   "cpid": "8449987505",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB15",
-   "name": "홈스타 핑크파워 욕실 찌든때 클리너, 510ml, 1개",
+   "name": "홈스타 핑크파워 욕실 찌든때 클리너",
    "cat": "욕실",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrABg1qZo",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8165713116&itemId=21881116792&vendorItemId=88929206097&traceid=V0-153-ecc2efd71f9c4460&requestid=20261220231814236141980621&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     5170
+     "2026-12-20",
+     6450
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/1e98ca4603868ae6f2a0ddb0fda734ba@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/OPvi2boyND1t6FOvOPXD5f6e3rGaDWDS-XwRMmKm6w8yd1-8GfN35DPlTzLcCSnzU6HJNchrF_C50HLnXGh56KFlx_5KGKDU1xixTNlcmBj4jDDI2A9ABFyyr3RkmxA7TaoyS-Jpjngf9oJmpbVEZRammIBH2x6coFgN_BtOkKxtZa6wcAVEZhaDhslaGrZBjG9a1Z57ntMyEbeMXeqzQUNp17kDPcnLBk4o_vzaS0Jq_LtEbsbCvYH9Zm9NNS-agH97E8tlVJwHGf1LMTD-MUDSfImbtFeK6VFOaIq8ItbBx7wolk3xGimzDclvCbBFyqYMuBIICDX0W9zrTFwXBUggtpHBVvcow6UAwrwcf2-QYgynzgzPCNzDQYSeFzLMvWPyA7ckMpb9lfL489VCwsqGRtvZgjeY3hVrY5Xy4RwgXmuhohD72XD7qHo7EFNW8EOryNQhI7HqosxubtRGwmbaiPu0ykEyACgTwgq-Tx1E1FjFyVzvHGDRQXSomzsILIFqPQa0YTnjsWiYcjV44de5jRepjInoxem-GIsIFz_dyF_kI_s3tpbgM1OiPeMUZuanNg==",
    "real": 1,
    "rv": 24970,
    "top": {
@@ -8886,7 +8988,25 @@
     "r": 15,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jrrABg1qZo",
+   "oldname": "홈스타 핑크파워 욕실 찌든때 클리너, 510ml, 1개",
+   "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/1e98ca4603868ae6f2a0ddb0fda734ba@2x.jpg",
+   "oldhist": [
+    {
+     "name": "홈스타 핑크파워 욕실 찌든때 클리너, 510ml, 1개",
+     "url": "https://link.coupang.com/a/jrrABg1qZo",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       5170
+      ]
+     ]
+    }
+   ],
+   "cpid": "8165713116",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rB16",
@@ -8913,7 +9033,9 @@
     "c": "욕실세정제",
     "r": 16,
     "d": "2026-12-13"
-   }
+   },
+   "cpchk": "2026-12-20 23:18",
+   "cpmiss": 1
   },
   {
    "id": "rB17",
@@ -11549,7 +11671,10 @@
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/5840adb7310f423989452c33761c82ac@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 23:18",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "lgsbath",
@@ -12586,17 +12711,27 @@
   },
   {
    "id": "pepero",
-   "name": "롯데웰푸드 빼빼로 초코, 55g, 3개",
+   "name": "롯데웰푸드 빼빼로 초코",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jveIOcHDyK",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7138286338&itemId=17917047197&vendorItemId=85079702773&traceid=V0-153-bc7b039a364c10e0&requestid=20261220231802431311487884&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-20",
+     13060
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/e4da87d3d7df802c19d897c8ffaffdc1@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/dv-UvbEea0aADg3udm5jDzISDDPvKFJ0Hj0fvgZa8tIP0uPe1aowrtLP-qYvPuzVGqca-KPk-JdPglCFQozyPNZ_QDXHqe0XJILGTw9Rslim5BGI1eUjPNOVo_fQyA_ZV5_5a4wbK1B9LvqjtwOdQDe2Vjlg1mkxl28HW4-kHE3LskaQsP5iCuQ0sMCCRmYYDsGghv-E-DFneD75HXGT4LDtFClx1aWZfOEmF3owGajXm8XamrwTBfUXo73CxWje6aN0CQ-bqhck7LqLLntVuPWJ23C2VoAHGI7ZUTUSo3H8LPdQ8K5QN8f9bT3CGYcTiRDOoQ_qhBwUH7C_wDiZ68LzTv541CGgMKssX0T7FF7vZnBmptc4yMqXuB9MZpvD1jLU5cz9bMUT9weGkLmf9KqckEVzeZ1iD6nfN7J9ZoTMvAb1tmjU5yY5F9iFtxaT9Ubs4q4VvQRv5kUptsXapIkFfp3xAnLCcuFKwN5LmJaJVnjnpInAqvBZDdzlSCq_1L194Rk9c_qEVY5gU3_YCqwnyPgHIWZXB00hMnOhUjiW19yUfyouklkqjC89HGFP5dE=",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 23:18",
+   "oldurl": "https://link.coupang.com/a/jveIOcHDyK",
+   "oldname": "롯데웰푸드 빼빼로 초코, 55g, 3개",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/e4da87d3d7df802c19d897c8ffaffdc1@2x.jpg",
+   "cpid": "7138286338",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "ecoverdw1",
@@ -13181,7 +13316,10 @@
    "photo": "https://image7.coupangcdn.com/image/affiliate/banner/250d3b9408f06d351474f9436c416e08@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 23:18",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "correljust6",
