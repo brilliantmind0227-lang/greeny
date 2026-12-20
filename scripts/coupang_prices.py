@@ -126,6 +126,13 @@ def main():
     except Exception as e:
         print("가격 기록을 못 읽어서 이번엔 검색만 해요:", e); api = None
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
+    # 서버에 쌓인 자동 기록을 상품 목록의 가격 기록에도 합쳐 둬요 (날짜별, 같은 날은 서버 기록)
+    for x in (d["items"] if api else []):
+        sh = [r for r in api.get(x["id"], []) if r[1] > 0]
+        if not sh: continue
+        m = {r[0]: r[1] for r in (x.get("hist") or [])} if x.get("real") else {}
+        m.update({r[0]: int(r[1]) for r in sh})
+        x["hist"] = sorted([k, v] for k, v in m.items())[-400:]; x["real"] = 1; x.pop("noprice", None)
     stamp = time.strftime("%Y-%m-%d %H:%M", time.gmtime(time.time() + 9 * 3600))
     # 처음 한 번: 12/18 전체 확인 때 가격을 못 찾은 상품은 「1번 못 찾음」으로 시작
     for it in (items if api is not None else []):
@@ -205,6 +212,15 @@ def main():
         for i in range(0, len(rows), 100):
             post_prices(rows[i:i + 100])
         log_rows(rows, "쿠팡API")
+        # 상품 목록(products.json)의 가격 기록에도 덧붙여요 → 서버에 못 닿는 미리보기 화면에서도 그래프가 보여요
+        byid = {x["id"]: x for x in d["items"]}
+        for k, v in found.items():
+            x = byid.get(k)
+            if not x: continue
+            h = [r for r in (x.get("hist") or []) if r[0] != today] if x.get("real") else []
+            h.append([today, int(v)]); h.sort()
+            x["hist"] = h[-400:]; x["real"] = 1; x.pop("noprice", None)
+        open(P, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
     backup()
     open(P, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
     for r in relinked: print("다시 연결:", r)
