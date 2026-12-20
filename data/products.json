@@ -38,6 +38,10 @@
     [
      "2026-12-18",
      37200
+    ],
+    [
+     "2026-12-19",
+     37200
     ]
    ],
    "ico": "🧼",
@@ -76,6 +80,10 @@
     [
      "2026-12-18",
      4900
+    ],
+    [
+     "2026-12-19",
+     107600
     ]
    ],
    "ico": "🧼",
@@ -165,7 +173,10 @@
    "ship": "로켓배송",
    "oldurl": "https://link.coupang.com/a/jqie9UclR6",
    "wow": 37300,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tissue",
@@ -195,6 +206,10 @@
    "hist": [
     [
      "2026-12-18",
+     23660
+    ],
+    [
+     "2026-12-19",
      23660
     ]
    ],
@@ -242,7 +257,10 @@
    "ship": "로켓배송",
    "src": "https://www.vastlykorea.com",
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tissue4",
@@ -1180,7 +1198,10 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/b96269a75b94476c52ce75be828bf27d@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "plabag",
@@ -1213,6 +1234,10 @@
     [
      "2026-12-18",
      29800
+    ],
+    [
+     "2026-12-20",
+     8290
     ]
    ],
    "ico": "🧻",
@@ -1260,12 +1285,20 @@
     [
      "2026-12-13",
      24800
+    ],
+    [
+     "2026-12-18",
+     24800
+    ],
+    [
+     "2026-12-19",
+     24800
     ]
    ],
    "ico": "🥬",
    "bg": "#EAF3E3",
    "photo": "https://ads-partners.coupang.com/image1/ZUKe1w3Sky5Y2UPvZbDd28WRulBO_rUzSplr8bXl61vK9ZCm3q-SJfMIACM9GFQ66IxSQT9WrZe1VjztQ4t1e8myBDw4LyNqJwEbAy9rVxTpntFZJWhDJ98gK9q8v3a_x4NzAmGWWm3utAAOs32W_XwKebtqDUr72HirXcQkhr8_6JTOIU_ed-2lh-zvzCU8yEA2tliqeXRueJVTw-qFoso6UngC4xc4aBB125fCW5a5JuZpOrJg6cgskMiZiaI1YiG9rJo2E-ggOroZpuChroGc40hGJnBo2_1ky0Fo8McENG9azUi2T0OcX8bayfM-FRL9DCiEdGLSLUJtLWmXswLn24852gN4Fkvk0M4HLCD4HdsMGQUQUe8FXYMEsOCJqqrKJ1fqCDJY-P5gQy5wLyueVRJK8U3CQwUeg0fY0KZSkh5VHtPKZd_7nRvZwD3Gx8IevN0ifyJtXbs2ebKXOFFCcY4IM8zYZbf8YVFABrSMOM77K8iHxIc_KXmTJB3NIF7D2sIU5Uu6EvYTguN86JMU4gnMMmcP1mTa063tRazAVK5GJZNiUQKI1BAzOREtZTFvU5lfnn_ExCVoQ43y1KZljNTEMBT67nuhoJE8OLrT_w56exg=",
-   "real": true,
+   "real": 1,
    "ship": "로켓배송",
    "cpid": "4386970802",
    "cpchk": "2026-12-19 22:55",
@@ -1484,6 +1517,14 @@
     [
      "2026-12-13",
      26780
+    ],
+    [
+     "2026-12-18",
+     27900
+    ],
+    [
+     "2026-12-20",
+     27900
     ]
    ],
    "ico": "🧽",
@@ -1491,7 +1532,7 @@
    "photo": "https://ads-partners.coupang.com/image1/7iyOWmqmd5ohzSt17naoWujE5_SripIhyvOtVLjFkMxATXmy-iNrlHjXVIb_PM8OIbfJEi29OaI0kaYJnlsbLmWToIWIg2oDmA6lJyuzgKcG4ey_8K7OTuBdQ1G3VcXEgcKxWQmCOGwVqKE8-LJvVG7OwQDFwwPfQoRXhP4TkaQGYNHE0tI-v6McQTeX0gukztIQVVrRIsuEyb_orji1cSl0lZ34IorhKX85sfCJHAsc6Tvryk7floiVP2DsG_jvKKG-Bwb9eJD0LoNI9FgRU7p1HHrvssIv5KRzJTIoKQJcX8UKA_lgoXV47c4gxnYRj-95LPUL3aIdppLMaxLP0FMdp-vmsOgxisoT9B1eapCdAPBvw6_YnZOa-zhUOrNDtUCccytHNUNS8lExFQoLkR4XJGMl1j1NIBXNE4IYnwjeuzrPu-901tJm-spZF4NWOTMwh3E9fv7oWm9xNU7nYRaKpOJatBAf9wrP4R_9Q4Bug9Vcjlh-OsAfeeLCJqurBGAHVmdUj8knhdLm3iCjb1LzRKhib0-AyrSnLpo8FhMBrZ5bORPEpetS5TWiy4sIXvcXsW3y",
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
-   "real": true,
+   "real": 1,
    "ship": "판매자배송",
    "src": "https://ecover.com/en/int/our-mission",
    "cpid": "1235361471",
@@ -1578,7 +1619,10 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "nellie200",
@@ -1669,6 +1713,10 @@
     [
      "2026-12-18",
      18840
+    ],
+    [
+     "2026-12-20",
+     18840
     ]
    ],
    "ico": "🫧",
@@ -1716,6 +1764,10 @@
     [
      "2026-12-18",
      26000
+    ],
+    [
+     "2026-12-20",
+     25840
     ]
    ],
    "ico": "🍽️",
@@ -1757,6 +1809,14 @@
     [
      "2026-12-18",
      15630
+    ],
+    [
+     "2026-12-19",
+     19890
+    ],
+    [
+     "2026-12-20",
+     19890
     ]
    ],
    "ico": "🧽",
@@ -1802,6 +1862,10 @@
     [
      "2026-12-18",
      27170
+    ],
+    [
+     "2026-12-20",
+     14740
     ]
    ],
    "ico": "🍋",
@@ -1847,6 +1911,10 @@
     [
      "2026-12-18",
      21050
+    ],
+    [
+     "2026-12-20",
+     12020
     ]
    ],
    "ico": "🧽",
@@ -1892,6 +1960,10 @@
     [
      "2026-12-18",
      25290
+    ],
+    [
+     "2026-12-19",
+     29070
     ]
    ],
    "ico": "🧴",
@@ -1930,6 +2002,10 @@
     [
      "2026-12-18",
      22000
+    ],
+    [
+     "2026-12-20",
+     22000
     ]
    ],
    "ico": "🧼",
@@ -1953,12 +2029,16 @@
     [
      "2026-12-13",
      38800
+    ],
+    [
+     "2026-12-18",
+     38800
     ]
    ],
    "ico": "🧴",
    "bg": "#EEF0E6",
    "photo": "https://image1.coupangcdn.com/image/affiliate/banner/8781a64694fac218327df5f92d94cc45@2x.jpg",
-   "real": true,
+   "real": 1,
    "ship": "로켓배송",
    "cpid": "7591534361"
   },
@@ -2058,6 +2138,10 @@
     [
      "2026-12-18",
      27210
+    ],
+    [
+     "2026-12-20",
+     27210
     ]
    ],
    "ico": "🍼",
@@ -2095,6 +2179,10 @@
     [
      "2026-12-18",
      36530
+    ],
+    [
+     "2026-12-19",
+     38450
     ]
    ],
    "ico": "💧",
@@ -2132,6 +2220,10 @@
    "hist": [
     [
      "2026-12-18",
+     15000
+    ],
+    [
+     "2026-12-19",
      15000
     ]
    ],
@@ -2850,6 +2942,10 @@
     [
      "2026-12-13",
      23550
+    ],
+    [
+     "2026-12-20",
+     23580
     ]
    ],
    "ico": "🚽",
@@ -2921,6 +3017,14 @@
     [
      "2026-12-13",
      13900
+    ],
+    [
+     "2026-12-19",
+     13900
+    ],
+    [
+     "2026-12-20",
+     13900
     ]
    ],
    "ico": "🧽",
@@ -2942,6 +3046,10 @@
     [
      "2026-12-18",
      116580
+    ],
+    [
+     "2026-12-20",
+     24990
     ]
    ],
    "ico": "🧽",
@@ -2980,6 +3088,14 @@
     [
      "2026-12-13",
      24800
+    ],
+    [
+     "2026-12-19",
+     24990
+    ],
+    [
+     "2026-12-20",
+     24990
     ]
    ],
    "ico": "🧽",
@@ -3000,6 +3116,10 @@
    "hist": [
     [
      "2026-12-13",
+     9200
+    ],
+    [
+     "2026-12-20",
      9200
     ]
    ],
@@ -3123,6 +3243,10 @@
     [
      "2026-12-13",
      23160
+    ],
+    [
+     "2026-12-18",
+     23160
     ]
    ],
    "ico": "🍽️",
@@ -3176,6 +3300,10 @@
     [
      "2026-12-13",
      18600
+    ],
+    [
+     "2026-12-18",
+     18700
     ]
    ],
    "ico": "🍽️",
@@ -3267,6 +3395,10 @@
     [
      "2026-12-13",
      42690
+    ],
+    [
+     "2026-12-18",
+     39890
     ]
    ],
    "ico": "🫧",
@@ -3428,6 +3560,10 @@
     [
      "2026-12-13",
      9900
+    ],
+    [
+     "2026-12-20",
+     9900
     ]
    ],
    "ico": "🍽️",
@@ -3501,6 +3637,10 @@
    "hist": [
     [
      "2026-12-13",
+     22000
+    ],
+    [
+     "2026-12-18",
      22000
     ]
    ],
@@ -3767,6 +3907,10 @@
     [
      "2026-12-13",
      41310
+    ],
+    [
+     "2026-12-18",
+     39890
     ]
    ],
    "ico": "🫧",
@@ -3787,6 +3931,14 @@
     [
      "2026-12-13",
      64030
+    ],
+    [
+     "2026-12-18",
+     59500
+    ],
+    [
+     "2026-12-20",
+     59500
     ]
    ],
    "ico": "🫧",
@@ -3829,6 +3981,14 @@
     [
      "2026-12-13",
      37200
+    ],
+    [
+     "2026-12-18",
+     37400
+    ],
+    [
+     "2026-12-19",
+     37400
     ]
    ],
    "ico": "🍽️",
@@ -3849,6 +4009,10 @@
     [
      "2026-12-13",
      57760
+    ],
+    [
+     "2026-12-18",
+     58590
     ]
    ],
    "ico": "🫧",
@@ -3869,6 +4033,10 @@
     [
      "2026-12-13",
      64000
+    ],
+    [
+     "2026-12-18",
+     64000
     ]
    ],
    "ico": "🍽️",
@@ -3888,6 +4056,14 @@
    "hist": [
     [
      "2026-12-13",
+     48000
+    ],
+    [
+     "2026-12-18",
+     48000
+    ],
+    [
+     "2026-12-20",
      48000
     ]
    ],
@@ -3910,6 +4086,14 @@
     [
      "2026-12-13",
      9900
+    ],
+    [
+     "2026-12-18",
+     9900
+    ],
+    [
+     "2026-12-20",
+     9900
     ]
    ],
    "ico": "🧴",
@@ -3931,6 +4115,10 @@
     [
      "2026-12-13",
      88000
+    ],
+    [
+     "2026-12-18",
+     84970
     ]
    ],
    "ico": "🍽️",
@@ -3993,6 +4181,10 @@
     [
      "2026-12-13",
      55800
+    ],
+    [
+     "2026-12-18",
+     57630
     ]
    ],
    "ico": "🍽️",
@@ -4034,6 +4226,14 @@
     [
      "2026-12-13",
      144000
+    ],
+    [
+     "2026-12-18",
+     135710
+    ],
+    [
+     "2026-12-19",
+     135910
     ]
    ],
    "ico": "🫧",
@@ -4053,6 +4253,10 @@
    "hist": [
     [
      "2026-12-13",
+     53700
+    ],
+    [
+     "2026-12-18",
      53700
     ]
    ],
@@ -4140,6 +4344,10 @@
     ],
     [
      "2026-12-16",
+     19040
+    ],
+    [
+     "2026-12-20",
      19040
     ]
    ],
@@ -4437,7 +4645,7 @@
    "hist": [
     [
      "2026-12-20",
-     71800
+     37900
     ]
    ],
    "ico": "🫧",
@@ -4486,11 +4694,15 @@
     [
      "2026-12-15",
      38080
+    ],
+    [
+     "2026-12-20",
+     38080
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/SWP0VpX4oxH9uEBGSbSOwxMkBNnLyj6HxeFitHWBOxMPdUwRs0lkpnibnpBPaFoi22xWUEcxI8ChzEyxS-QDCgDUQjZfymLfnqNc4nLyCTqaJcjGNhEOF8KmfG_YD1JbWyCM-ObNlEJegC4fVFG-9YpAoinnkcWsMN6mTMETxULZQdyyej6m5QFNIDqhgzzXAzM3VZOb0NS89Y4dBqJWUzB0ltmDgcEf9UlIJWdmlKy1SW9LOHJMcCrqs0PNmq2UQcHn11Q_Pw0oDE-rX8aT2NDyaoyXu5BWNzFD0u4Uh2PfSwN5a780sloXay-lZBrbr3z4dIjGFpAzXx72CE_mNHev0rN-2H_7PYtj5Wqs3UW4GEWLxS33TeXcSuzw3R-NlWHQZ63pNQn3cqdC6Gxd8BXO-c-haXHH0UFugDZwkO1aW0WL6UcGAP85iY3_g48v1c8EB7lXlWQ8DA9YkFBXkBgwcE9DvOjqbzMh-qn9XBaPX7Hd_i420TDuGE3khZ3wCGzU4CkSIWFqjMxhih9R0e1DlGpecZMa__BfQeBj-A==",
+   "photo": "https://ads-partners.coupang.com/image1/7Z2Z8rLtPFcs9Jzh7fItFrj59mkex0n9sTJnxjFBNGVILzvHGe3yudl8tO8AZWfdKIS2Uh0giVizWEmdh2S0_k7WYnUpcl-HHCTKtlw-RzZ4vFAgS-MmOImBybROeF8ntvzLbM70mtXv1XAkbBK0APi6JCgbPtM-FRs1MrqN9RYqtM0ByZfHehvy3PZvAX-7BD6zQ8IQ-dueYljrda5-vy3xE2yURkgqS92ayVxKaemvVdTt6oQn43Ddjn7ul0AD46GI9JPpBAiD0kGxlq1nHuWkcJeqyolf0-GgcqE_QxMRkLzCXw7lk1iYFyNoStBvP34g7iWI3ihKbPgaumBc3DbeeqfgAjQFU0rNDUpq2QujMAENrENF-XsBeg1XasHfDbzas0iAqRRq0zIZyxdZbfeRbZUYRD0qUljBCmxVa9Te9k_rRmsTYrEiCXwNIsjS9lxPdhqYAbMerqfdkCfEGyKBwTlhBZy12frLb8OGai0jXHUDKBMz5ddOdxER9aJD3sEh4MsNZgVUkcXyAtUae26pOdWmA5xncfo8Fkc3m8BI0mQbv8g=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -5070,24 +5282,42 @@
   },
   {
    "id": "n49",
-   "name": "넬리 스웨디스 주방행주 3종 세트, 1세트",
+   "name": "넬리 스웨디스 주방행주 3종 세트",
    "cat": "주방",
    "eco": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
-   "url": "https://link.coupang.com/a/jrnaPlqabY",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8192785016&itemId=23858211480&vendorItemId=90881479560&traceid=V0-153-6327d10647fc32e2&requestid=20261220104153566084338306&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     13230
+     "2026-12-20",
+     11900
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/4414f5d6e69fb58a20693876f23b80bd@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/eq-U4VbSiJqCG7AhekiouBDFHdc1hnQbjapyXzao2EW35h6pxOjqeB2bvcGJi8jdUtnP8d0WkXyTASKGCL-9ZiznYnSayj0vBC5obBdwHXxX2UXQkrR8cUUbfvGHHufNO1fvrpuAUObNoKZgJJ_FdRZXneQbn1cQZ5RijxRWKl6PncepTBWCmVu9Rb8grEHtV4q-e8ib_fQ2-dz6sNcZPBLQm6C-pGLISqT4-RZ0lZ5swrTExn0fOGyT2ZDOW_aGID1rJdL3hO7ZdUyi3IoD8aIqq_EHbH098_k6vKyq1YCaZi3vJUfMKfvM790jTcTO2DY8H_Os1xYE5zKyN_0pspuoDzsuFpGTgvpulk4oqE63ylmjjg4q-dYkY5NX85ZVPEr3yj1m-wh8odJZWH_J9122lv6Th2RjgOmHrk2kM-iRVPetyaqQAcx_KMLjeFGp9LlSJvEt7bAcnglhsmidXULj42bBQu9yM6k4joEpDMB6_Hzt23zkgJK-1NWSBxs-bxqjMSeJWVkASCUAB6dw0PXOPjXDVCJo2714U4gqH-rukYPPml6QZOrFO1M_DE-NuyQ=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 10:41",
+   "oldurl": "https://link.coupang.com/a/jrnaPlqabY",
+   "oldname": "넬리 스웨디스 주방행주 3종 세트, 1세트",
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/4414f5d6e69fb58a20693876f23b80bd@2x.jpg",
+   "oldhist": [
+    {
+     "name": "넬리 스웨디스 주방행주 3종 세트, 1세트",
+     "url": "https://link.coupang.com/a/jrnaPlqabY",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       13230
+      ]
+     ]
+    }
+   ],
+   "cpid": "8192785016",
+   "relinked": "2026-12-20"
   },
   {
    "id": "n62",
@@ -5313,6 +5543,10 @@
     [
      "2026-12-13",
      30000
+    ],
+    [
+     "2026-12-19",
+     30000
     ]
    ],
    "ico": "🧴",
@@ -5439,6 +5673,10 @@
     [
      "2026-12-13",
      34000
+    ],
+    [
+     "2026-12-19",
+     30000
     ]
    ],
    "ico": "🧴",
@@ -5518,7 +5756,7 @@
    "hist": [
     [
      "2026-12-19",
-     30600
+     32830
     ]
    ],
    "ico": "🧴",
@@ -5562,15 +5800,23 @@
     [
      "2026-12-15",
      30000
+    ],
+    [
+     "2026-12-19",
+     30000
+    ],
+    [
+     "2026-12-20",
+     30000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/mmgJal49cocE80XVmuLaGfxb_PjAfuVkvDyTkI3NSgX5YeCUearlhoM4Is900I1qI1fkMQiRuQ2bfudmtn98uoQARubhh6OKAulg0GVMuyY6C1AlYpBNcvjEBSbLfyl7rXN8CyCQgY5Ef5vJrym_NmFjEo_wmtjdoRmngfT-j-06rJIUs1CINNDynZMn_ywAAdnAnmdxRdPaD4wW05pKnWOGUF_kY58H9zuMsP8PKR2Q43MaUg54Dyz31qITAodHoO4M1yvP16ohzV5CXjELZcAkpA51mDCpvrpexXtVq5pg3gA3QeH8SCExfYQh5zLzSNL11oVKF2Q9D-PXNRmO-h38td_zdx841V41bexP3BdnXwzZNALAR4JVNZ7pTumZ1g_gSCwtpzyBmVklc4CQUJgHrBpZ6ziVgHsivxRgfrc9Yw_lW1ZfXweAgt8NvWtFbVSu1uALyOFionYUx_mhnDUjoKLceq7Yra9YV_8UYNdTBEivsjE63RDZ6IPYd_4Gkr3RHQlBskoOj63ulTb_0R4CdqSsyEZMu8cq0-Pfo1ZaJnb01rA1UoVDizYEacQwqtp51SGVZGSg",
+   "photo": "https://ads-partners.coupang.com/image1/jVfL2bg4tnd-X4KWjXVPjhwD2g60m2qK-9hbYgwb5uhAowF-5xVsjGMvN_pgymzbVOqsSYGZ4vW1Mobbq5yF98GMgRgKMP5M4yfM0QGnF3OWSe6drBdPMurPXPAEuQLHVHGS2_uFZ9COh5YxqLvskcrXbsZM70CrOH4_DQje2a7qVTTFmuIpB3eL_dsT0jWmIGnLGUSAL976ThowQ-GZs3hcG_af2pQAQqCmCoMWJyAnfirBtmollbn6cNAcEC1-AD0tVEsJ8g60U65BEGKQQrs8crliTWMwDyBq_agBbKfJjWCdK4_NgKIpZIsoi-zoqcfMXjU6XzXOGJfnQCdebANe2CjG7OwCuntJoc9d9m1y42DFW89lw0NkAEstrIfMEJtVMYyej38mFQPKRJqqmQWn8R3RS5G3I7enMrlvpbdIZB1KyzhuGO4l5rXuPQrkL_585IjW3xoTyN_2EML3XX4jbQbK1IwW_bMqTrwazZqazGX7weIATtdlKyRJ0Wd0zmavOE_keXfC7ocGMqvoFptL3x5Da1s7uVt7UKSKepydTd8JuoQ7fngFdvNaEY-ADs10_4YmQr01ERMqSKDsjlXmDw==",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-19 19:54",
+   "cpchk": "2026-12-20 10:41",
    "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/b572598b78675dd540ffa0df4d00b86a@2x.jpg"
   },
   {
@@ -5586,6 +5832,10 @@
     ],
     [
      "2026-12-15",
+     30000
+    ],
+    [
+     "2026-12-19",
      30000
     ]
    ],
@@ -5607,7 +5857,7 @@
    "hist": [
     [
      "2026-12-19",
-     31950
+     34500
     ]
    ],
    "ico": "🧴",
@@ -5647,6 +5897,10 @@
     [
      "2026-12-13",
      34000
+    ],
+    [
+     "2026-12-19",
+     30000
     ]
    ],
    "ico": "🧴",
@@ -5953,25 +6207,43 @@
   },
   {
    "id": "t3",
-   "name": "민티드 프리미엄 고체치약 + 미니케이스, 63g, 90정",
+   "name": "민티드 프리미엄 고체치약 + 미니케이스",
    "cat": "욕실",
    "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "url": "https://link.coupang.com/a/jrqOWH7vb2",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7214836504&itemId=28542693590&vendorItemId=96363403302&traceid=V0-153-34cf98456d9a71fb&requestid=20261220104201051283195765&token=31850C%7CMIXED&pt=0&slot=5",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      21700
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://image11.coupangcdn.com/image/affiliate/banner/dcd67b7586c5fb564b020eb89ee97e4d@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/P0_y0Xd0_874g4VmPw4bs3rZ_JN4pYYwI4tD2noK65afh4G0_MDZYhs9LzY1Fsr7Lw14cIqpwIDcpmWpQ_BWVjo7f8Jd9KwvPx1Q7raT-i9ghSC9fNnWKipLszWix4ILLPoRWGKoUGv9PqQDiauRMvry7dB3apucyGY5r3Yw_nhH3cA8mQq4OKcYDwl5vPLnt8eRiYjq0zXqf0gbM25BOdQIOJMxabVtq7Ey9oh-EZ9kTz033YSSJOovapRP2skxuFe97_IxKc3duC35xS1glLJtIeTRJCCEjgeNpiNLVammbVFXnJp4Tk_Tv0PfaYxgjFHu4zBejJajYd5R0wu2-sYZIHvLS1PpPItDstIusw4R944ny5-eKIWO91xKSYScj2WAJs-1mcxMRyhrr4HpCEdT9FZxMnpvTNcHn6zFc7ggXl_vJIQ8359wiDIKZP72nl0PC9JuFbGNH5IMOWBW_X5LHg7FH9tmSER4N-tOcX_wpgezLT2fGjauGKZ76HRqfn6znkKC2usnA6GE0H7N47RDxcTpOzNLRvt2isDRp4aC2iJuLpLNle3kyy1BVYwQ-LqTRJgeE5xAKUks5Gr8rRagyrs=",
    "real": 1,
    "rv": 17839,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 10:41",
+   "oldurl": "https://link.coupang.com/a/jrqOWH7vb2",
+   "oldname": "민티드 프리미엄 고체치약 + 미니케이스, 63g, 90정",
+   "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/dcd67b7586c5fb564b020eb89ee97e4d@2x.jpg",
+   "oldhist": [
+    {
+     "name": "민티드 프리미엄 고체치약 + 미니케이스, 63g, 90정",
+     "url": "https://link.coupang.com/a/jrqOWH7vb2",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       21700
+      ]
+     ]
+    }
+   ],
+   "cpid": "7214836504",
+   "relinked": "2026-12-20"
   },
   {
    "id": "t4",
@@ -5983,11 +6255,19 @@
     [
      "2026-12-13",
      14900
+    ],
+    [
+     "2026-12-18",
+     14900
+    ],
+    [
+     "2026-12-20",
+     14900
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/s1nxhl0fW7DhDNzRs_m6jb2Ori9Y6cglvIHk7iFAMxKpAIYaqWfO0CrVGDKSBw1ZMdq09ERWszItrYu9ygrYvia-FgyjWsjZmOsr4YzwbWy-GWLQcCyGaOorEqulwVweXVB1PJTQ1DHuYJoqlDTJR64Rtftly7NRCdcP79d3uCJiPSSC9XeUxVSSnZ5DQUhFlacNqSAJBYXL6ZyYLbcT-GMH6H9sSDm1ZExFp5rGqDk_jtTpsFYzTd9nEY_k_Stnd3UXbebfIJiAKJ7WLGOxZFiLy0nryGqxQ2olJFYm1PzHrT5iUNTbQ_F8udG9CYuYc1uA3pairWqIKGJchY4oDuos56BP4V9-XgjK9vwdrq7rqXoaIj_UVxtd-oIPBmHJjfYyrXbwwoc6FZCoY70JqntMNXTb-WRJTrqXfav8f5OBRL1ggeTJFpJBG60l-a2i2-UKhcPVGuh-5ktMtNyu3RljXzCn8423HUmf0btpGgUo3c16fXjiEsN5vrzZzFw38MA6ZCKPllgL0y99n6tFTTDBeK3HKRPrro9-SBCy6DUOqtR9MKyALfLapBmJ6eF15A==",
+   "photo": "https://ads-partners.coupang.com/image1/V5zRjP_40q-FHU3iV7ycn4BehHemTF_7v7YA2mTuHu1ybLBwd_ik9A_rKWsGa47VDzwysfgpdgXD_9fU3uvWCOCI50U27OkXzbpsdIiD8FpTLwd_vDE_dz_dGLiJQfntNlGmPTGmTz3y2j4ZDA5F5UpH_rx5RDLyw1UZkxqcBc37JRg8tDTbo7ffsN7IZxD2M2_we6ZRjVdbva0JKWZsSen174fpY2E2ma0TW7nSyS9JrVXCT4iwRMVi6Rva8FXm_ccmjuACdnzn27dUE5vibp5ppR7uxN82IVgM0oxZIZL1LCRVmrPCXsPEVISCHxpyN0wn0RbEgi1aHMqO1h1f1CWSI1IpQj8YB0fj6Qz1lLmPeBfZRRwgPaAsbgrcAp_4dfRfKJ6c26hSymkKJpcShjmiNuxBr6KXykDu9V5MYvvbpwta7Vw8f9CfG7C0Zg4rbsvBpsR8Zb-rfk63AFHr5YZ-yxDlBYu7DxDZAiwKQX8W6ZhVPSGAunXT-I6CZisRDwJszSNKGfU2B-8pF7SrZxpAgPbCnsD7Yendgx3DK5DudJlNpJhiJ_aPzNqeRVTRPBIRcgZM1uzL",
    "real": 1,
    "rv": 1117,
    "pick": 1,
@@ -6317,6 +6597,14 @@
     [
      "2026-12-13",
      13910
+    ],
+    [
+     "2026-12-18",
+     16300
+    ],
+    [
+     "2026-12-20",
+     16300
     ]
    ],
    "ico": "🫧",
@@ -6485,6 +6773,10 @@
     [
      "2026-12-13",
      6800
+    ],
+    [
+     "2026-12-18",
+     6800
     ]
    ],
    "ico": "🫧",
@@ -6555,6 +6847,18 @@
    "hist": [
     [
      "2026-12-13",
+     27690
+    ],
+    [
+     "2026-12-18",
+     27690
+    ],
+    [
+     "2026-12-19",
+     27690
+    ],
+    [
+     "2026-12-20",
      27690
     ]
    ],
@@ -6700,6 +7004,14 @@
     [
      "2026-12-13",
      31900
+    ],
+    [
+     "2026-12-18",
+     31900
+    ],
+    [
+     "2026-12-20",
+     31900
     ]
    ],
    "ico": "🫧",
@@ -6724,6 +7036,10 @@
     [
      "2026-12-13",
      7860
+    ],
+    [
+     "2026-12-18",
+     7940
     ]
    ],
    "ico": "🫧",
@@ -6770,6 +7086,14 @@
    "hist": [
     [
      "2026-12-13",
+     31900
+    ],
+    [
+     "2026-12-18",
+     31900
+    ],
+    [
+     "2026-12-20",
      31900
     ]
    ],
@@ -7155,6 +7479,14 @@
     [
      "2026-12-13",
      10750
+    ],
+    [
+     "2026-12-18",
+     11250
+    ],
+    [
+     "2026-12-19",
+     11250
     ]
    ],
    "ico": "🍽️",
@@ -7323,6 +7655,10 @@
     [
      "2026-12-13",
      16590
+    ],
+    [
+     "2026-12-18",
+     56790
     ]
    ],
    "ico": "🍽️",
@@ -7346,6 +7682,14 @@
     [
      "2026-12-13",
      13190
+    ],
+    [
+     "2026-12-18",
+     16800
+    ],
+    [
+     "2026-12-20",
+     16800
     ]
    ],
    "ico": "🍽️",
@@ -7370,6 +7714,10 @@
     [
      "2026-12-13",
      16150
+    ],
+    [
+     "2026-12-18",
+     16650
     ]
    ],
    "ico": "🍽️",
@@ -7585,6 +7933,10 @@
     [
      "2026-12-13",
      10350
+    ],
+    [
+     "2026-12-18",
+     11900
     ]
    ],
    "ico": "🍽️",
@@ -7632,6 +7984,14 @@
     [
      "2026-12-13",
      35000
+    ],
+    [
+     "2026-12-18",
+     36900
+    ],
+    [
+     "2026-12-20",
+     36900
     ]
    ],
    "ico": "🧽",
@@ -7776,6 +8136,10 @@
     [
      "2026-12-13",
      14800
+    ],
+    [
+     "2026-12-18",
+     14800
     ]
    ],
    "ico": "🧽",
@@ -7895,6 +8259,10 @@
     [
      "2026-12-13",
      33300
+    ],
+    [
+     "2026-12-18",
+     33300
     ]
    ],
    "ico": "🧽",
@@ -7990,6 +8358,10 @@
     [
      "2026-12-13",
      10450
+    ],
+    [
+     "2026-12-18",
+     16190
     ]
    ],
    "ico": "🧽",
@@ -8061,6 +8433,14 @@
     [
      "2026-12-13",
      15830
+    ],
+    [
+     "2026-12-18",
+     14290
+    ],
+    [
+     "2026-12-20",
+     14290
     ]
    ],
    "ico": "🧽",
@@ -8181,6 +8561,10 @@
     [
      "2026-12-13",
      11890
+    ],
+    [
+     "2026-12-19",
+     10890
     ]
    ],
    "ico": "🧻",
@@ -8669,6 +9053,14 @@
     [
      "2026-12-13",
      7500
+    ],
+    [
+     "2026-12-18",
+     7500
+    ],
+    [
+     "2026-12-20",
+     7500
     ]
    ],
    "ico": "🧽",
@@ -8730,6 +9122,14 @@
    "hist": [
     [
      "2026-12-13",
+     8620
+    ],
+    [
+     "2026-12-18",
+     8620
+    ],
+    [
+     "2026-12-20",
      8620
     ]
    ],
@@ -9098,6 +9498,10 @@
    "hist": [
     [
      "2026-12-13",
+     8500
+    ],
+    [
+     "2026-12-20",
      8500
     ]
    ],
@@ -9707,15 +10111,28 @@
     [
      "2026-12-13",
      8990
+    ],
+    [
+     "2026-12-18",
+     8990
+    ],
+    [
+     "2026-12-19",
+     8990
+    ],
+    [
+     "2026-12-20",
+     8990
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/73719a8cc9118d021692936555f2c8cc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/xzD7qqwuaHIaje6Nx6ZAG-8MTWGVYqyJ26oDvA1JyF21vqTBO5-hqfbgnwOi89Htg4fCddacJpY_BP5K8y0uBCe7-dPH-h3y58OYfIEFy1UUyeUn-FzPQoEB5N9IaYVRf9AsFk8yZ5f2hweA8CF9C3LnaS96ax6b6CJ-ItGrAI5rOcJw_gAPjMPnMZHSwhu4ZcwnPZteaJdDl6z1udkYPauIQDwtvDTt8lPQG7FbdcaBzMcCElxHRRoz1dmI97oN12lhg5W9HNnKvj4PpZCM_s2VCZbrrhq8L5f9jb6D3U2UKfLtoIxwxqLt6ALNAxPch3JC32HY4qN56amCSnH70f9XP_fMBAk4vXFlWnV0Yk05anlts1655BnrOMr2UlYUt5mdV26qNEFngbk_QL3ex9s7G8DLVfo63prGaEJRHrWpzme1fga9aM92783OWXYpJ7VThQLXm695yW5MIHAd697kQ3GpUmjM4kd0xpaiBZ5SC99g_dDjMpmUjUZILaWqyWJTGN3fIrC63ojhwVvrMVau-KJ7-fdEQ4GSFRl2Ykr_",
    "real": 1,
    "rv": 4435,
    "pick": 1,
-   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요"
+   "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/73719a8cc9118d021692936555f2c8cc@2x.jpg"
   },
   {
    "id": "p8",
@@ -9727,11 +10144,23 @@
     [
      "2026-12-13",
      21500
+    ],
+    [
+     "2026-12-18",
+     22500
+    ],
+    [
+     "2026-12-19",
+     22500
+    ],
+    [
+     "2026-12-20",
+     22500
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/diG3pckLNlsQ3L3JdpChnGi1R3Df9S2KBezgjbAr_QtvacO804G3PIaxrdmILzpnEPB3NJUadUrWnNDv2qXttiUiZ_p8YQAeJ624g3qrc3AUzW2R__7O6dqYen5u8X5HxLk8FUpfsnFMkRexvTzYGB_A4-utVF3mqkDCVoEartsJ3IqOsbvqHZYLc9vZ8y__nTbxt143DedclZDJ1kH9tma1OBm7gX2e9c8QbXI-3cVkd5LWcRdqtj8hdCwY_sHQ6psNYVqv7Vrl5IReXR00yHl2eRoYWu9IpzhW_lsQv504kI7aQna1p_CkdRf_tXSqgy-0B42WB_iiZXNWYRBjH0JocztymuttF_ko0uvrRHYOyZrm23oRyxHJ9i2N0KlFkddXhcME5PwBm6Y_6OB_U1gB83Co9zP22rCFvGNbxml9d8LKse_-NQqvjsdAQ_GwjCm5dCu4JbzJqX55mGpGE1bY8e6DF4yNVdLqU6n7lQSj7Wg5-Ap48myWEBdKi962T8aRMM8tP2jJD1FuqOrUVWztIaYYVpH9m8HCmCd2qzH80CFj6h2lhyeQ0IE3W9it0Q==",
+   "photo": "https://ads-partners.coupang.com/image1/t7ilfF3gCdeMW5dntyI8Qs2SbltoYRxllpS-ly0oJF9zF0IScUdcul776E7N-FWeWKuFoa07efZqftTAQHCSBZGSSV-Dz6ctoextGcZAKiW2wQbTo5UtqtFxlq-vfNhdycDUdcfRyuyO23Q6NT6jZM0QcuKhJiRZsCLAVMtOnArR6adPxPsvu1ivflN4Gh4GRbCL0l_5ZMKr5YBeQnwaAmXpxx4wRylImAaI7BRR6NZib5782B7SWEPZMPuT848WQx1rRmfCbSESDD-ivZM5RoQNxXGg0sC7NOHgsFJD67H8GtUvq7FMv-Pv-l7cnruGHaJTMkQilpPB6xVdbpCEUEa8eJ7zU-sgDfwkA2Szg4d54jAt0_rEVSa38ZifwuFKC06QAYJPrBplzzD0Roi9p4is1kvxmC71DuH1MJ7eCg_QrdYodmBSSbNyLAi-zYNsrv2sEf6bIcjaApriikoeu6VTzHtK3-4kFy_Ut_RraCloXQkQ3mv2mvJnF_qxlDSj4p7_jC0Q5wKdq48yPocSWscyG7muHlOdO_CaN-4nXFTXnfW2HiPVgdhxuvCYMK_WpE1FG01sbuU=",
    "real": 1,
    "rv": 3920,
    "pick": 1,
@@ -9832,6 +10261,14 @@
     [
      "2026-12-13",
      15500
+    ],
+    [
+     "2026-12-18",
+     20600
+    ],
+    [
+     "2026-12-19",
+     20600
     ]
    ],
    "ico": "🧻",
@@ -9852,6 +10289,10 @@
     [
      "2026-12-13",
      17760
+    ],
+    [
+     "2026-12-19",
+     18900
     ]
    ],
    "ico": "🧻",
@@ -9893,6 +10334,10 @@
     [
      "2026-12-13",
      30260
+    ],
+    [
+     "2026-12-18",
+     33630
     ]
    ],
    "ico": "🧻",
@@ -9926,24 +10371,42 @@
   },
   {
    "id": "p20",
-   "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹), 1개, 12롤, 33m",
+   "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹)",
    "cat": "생활",
    "eco": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "url": "https://link.coupang.com/a/jrroxdw73I",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8360166336&itemId=27228544484&vendorItemId=92468963083&traceid=V0-153-c05526f147986046&requestid=20261220104202606106165199&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      12300
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://img4c.coupangcdn.com/image/affiliate/banner/d023a84b9104ac43da05d5ca13e174ef@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/Z54tlf6S_jRpkorwZ33vb_j1lQvGUKHVY_CJ6MC3mgsWUIOg4D_-S3JgaMgLVvdYRFukREtsFUp776P7eWZA12Fk1j_xc7SCa4A4b5iXdWOkM6uowM6FRwguliEsgC5Rkh1Sfp0GZqtfhzBuCPgxEabrRUG6GyVDeE39zNISZlU8DRyq8JQryW39Zorpt4cugMFStSI7whftTCmm5h9z65zfZehaki2xMuaun8nnDc314J_na1meXf-QXvLQfnLpTL1wxCNdBbrltSySenMK257NGegai1bNJR_Ft-VUuo7c0H8Z7UOyxhSlQ8Rjp90e-lRCrlt-Y_Hoskvzvu6Cmx-VUVd_rCLaD_J-ObPFRG-bjnBJHwuxXYtwDoU-kIspKzoTehvyfSO8KGom6A0Rgzi2kyFzKiLj8n54nSbSnGJsf6-RqBAd-FKw6kHDOAK152oGhA_M9fer-Kfk-bjNAl5vEIfOb6oSsCUOFvV18F1X7EW_Nb2Z5BwudLBNYNh-Y83TcOoiq8_TKA_jjopLm-QR2Gv1RUD1e0opiT-7nhe4xHT-XlWywcAnZNFE3zYnPAUAXkhQT_CtdfMZp68XEZBOhPM=",
    "real": 1,
    "rv": 537,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 10:41",
+   "oldurl": "https://link.coupang.com/a/jrroxdw73I",
+   "oldname": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹), 1개, 12롤, 33m",
+   "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/d023a84b9104ac43da05d5ca13e174ef@2x.jpg",
+   "oldhist": [
+    {
+     "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹), 1개, 12롤, 33m",
+     "url": "https://link.coupang.com/a/jrroxdw73I",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       12300
+      ]
+     ]
+    }
+   ],
+   "cpid": "8360166336",
+   "relinked": "2026-12-20"
   },
   {
    "id": "p22",
@@ -10054,12 +10517,23 @@
    "cat": "먹거리",
    "eco": "",
    "url": "https://link.coupang.com/a/jsU4C632Sy",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-18",
+     49300
+    ],
+    [
+     "2026-12-20",
+     49300
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/13df26af6c7031301c3b2b8f51d5fa60@2x.jpg",
-   "noprice": 1,
-   "added": "2026-12-14"
+   "photo": "https://ads-partners.coupang.com/image1/IAbAVn3Ik7-_AblrIAyItvXQksvS9aHcD1-PfTyLl-muh2g_HdZ0rhsmhh95gwOF_vSjlEopFLuxbXGOcJ_NdiMGX9HEgjZgUyRaQOL2EMl2SWE9FQei0yHrGlrKqJT7RjxUlR_lD9h2MkDUl33rf6pNtps8TIDb4phQSFadG7zziv_5J5djYRVRFtFjj5_wQE2oS2EKROhVlYaRse9r7rOfjOAlocVXrE4CZgSVT9QLHwKdwN9O9qOfJ1KoS5F_CoQjXg2cbz9EI1hHCR2FjSvNNLPVLy4IBTlbMMVWelfMZOSODQY8y7ZcuJorpEavNUnjCQZK-NuzvmcLAqgY2DzZ4KmYB1lB6szUD5vUFlxPu2ZeQrTeRXkgRyXodLqDPPBtjrdvxo3hGko5HBYtkfI-aJ4er8n133KvWdTRNKU-UxqrEXUE3e_FSK7D400tASi-_U9qVaFGjmJxC19E55rzHrd5kDTtaZAtV7FiofZA7IUd4_baM-0mPMKWQ0w3CU5K1JY0i9jxP517RXnE8zsSe7mWyDDAjk5o7rldSyHd5GXjpkUGGcdxdyJmb3gjZF9m5J13MRaKlfcx2bNc440HrdUrMOXkDujnBRmZeVIt9A==",
+   "added": "2026-12-14",
+   "real": 1,
+   "cpchk": "2026-12-20 10:41",
+   "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/13df26af6c7031301c3b2b8f51d5fa60@2x.jpg"
   },
   {
    "id": "baeksan",
@@ -10071,13 +10545,17 @@
     [
      "2026-12-19",
      22440
+    ],
+    [
+     "2026-12-20",
+     22440
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/rC3FlI31QIsrEKl_rOhbVp3IqRG3R2lirM8fMBQe583dPon-SXXMWsW3NGAu3WCu-2B9q4QhM8fJ2XRLyyCatEWp9K0BlIXuub37Eqy6BcgqV8rGoOX5G9GdNsObOdb-4Q4Swssf8skRst3V6D9T8JymY_nteWtIoDNcl5Cg4y9ERcXKajEis3An9KOJPY2HQx8MUnzgQXs6C_3SejDCIc1V1M2LUFm2CaLyJtxkNQotXs5lHJQJMOQIYvaw5cxDIYLIGkJqNt1srQ9T8QtFhuDmRDr5TRe_BudWv_mpLlxlANCmg2ANWD26L_TeusyzWlwREOb6IOfnmQU3WBNuAbzTIq1WTaZiQvZZ9Ay9hlIkx3dbEZXq677Ex2ONd2xm3Q9Jv0VnthNquBGvHHs3TWntC_uxYjEwaZW59iIXPqeOHt7pHDuD7jWV4wbeSF3oI-nG6M7jzBBK7MfhztwP-vjTbmNe8TzjyCaGvU_tB-JziwhHs7-7lOxYj_gsrDMV8WGPF4ZFcOGfKb0RMcPcFTMzH60_M2Hru3WF7cvuhumD7ujoFJgruKI3wHdvghz8XIGNZv7CKG9boJ0_KLGfVRlj19sWE-PzjsG8eTgah3RJgbXJtE1lHA==",
+   "photo": "https://ads-partners.coupang.com/image1/M7pbFz0A8TQwB5-yM5FQ28ARKuJWKrd914VL5TlI5oc4rV74Ducb0lojU5IZJH1UFWKw84I9LXik-uLY4WBixzcxZuNiPzVuBW9ciN53VEKFVEro_4RWe3iBEyWQKgRQTOYfdhxYSRAv2TpBjp9XGGahcgHGdlW0u8eGxGv9wyydNz0fnCTr5LRXJLiOD7FWywzYTfdjUP5QHAE_iKzJhB7j5w3mikSN_yG4TZSIqaIMMXiqsM3C0x3n8A0-xJa2LjibKMSYcsl21M08sVtqyO4LWqc5kF0PMmduh9v6p-5zHI_GHgF3ZBOvAaBS_Af4l7BIk94wnIHHyBwX9glqUNRp7zZLYwma1dZYVnsWxAMx4SVgFKu5qL2tniNt89b9DLzbn2xdVa__n3NB8DkD5I5fVtXzR6Sh-5Gd6wKIfATMjwHbGteZr9dwG4_pZVwCHbuRLWrbLublqPL3nNfCnHfuhMU1KFHOqGNhH6PpqT7-btbgYumb25CN7hVN6l6xatnZRms679ZpP4AHWxS0C6j13RKiGSpCf-ClZPLtAIQ5jn38x1C-1bZNPMyu2pXrKhgVnVuRX7AyOcg2UXuYtQTuBmAAcSJ5-CtjiY-k4YC9TSN6kJlSRA==",
    "added": "2026-12-14",
-   "cpchk": "2026-12-19 22:12",
+   "cpchk": "2026-12-20 10:41",
    "oldurl": "https://link.coupang.com/a/jsU7QvOBae",
    "oldname": "백산수 유라벨, 500ml, 40개",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/bbeb045f6f899ee49edca5f82a8ffc3d@2x.jpg",
@@ -10305,7 +10783,10 @@
    "photo": "https://image4.coupangcdn.com/image/affiliate/banner/6458115384e640aead89c434ea380012@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "pumapad",
@@ -10327,14 +10808,19 @@
    "cat": "욕실",
    "eco": "",
    "url": "https://link.coupang.com/a/js0BKh84rY",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-20",
+     25900
+    ]
+   ],
    "ico": "🧴",
    "bg": "#EAF2F4",
    "photo": "https://ads-partners.coupang.com/image1/5Nq6OHxxROoNgsyU5PGbwjMTNBr4QPUSHtBNyIZ8jOVabHZ2YJsVsweksPT22t4t5BZWObynGF_83xPCKE4ZF1zfYgr3GtXlixXF-hShOc0eo-r9g0l0D9zVmqyMTRzALO95aKayZ7UsynPtFPUx3cfUPP6gv3cSj-JQcjQ1B_Dyv5KQb8NCrTdKPws2xmv1z_S5CdlLOZ91KJpyItbBDaDyXmSIVVQMxPkp9aDnTWrL3sE_Qfl54ML6SnaUzdenAXWDA2s0z3lJoFyn1ha0YlrzeOYdq9KoD1AaL9BiC-oH1sVwaMtvBcRR7IAJOQBW8ow5OXHFt7DVHGgEpqVsaTQBAQGPV564WS1gOTKinlxEXGQf6BDtdF86UuXCzmC-RfeLvtDjLG4q69K1ng2DKGke1Z5gIUxpp_fpYd9cfg5r6lRXu7DVttTWo9grOGOnS5y6tgVb6d-t1aWxO8tXDqwGE7U42w-ot1hugGCiIio-hdSgBWw4-Sn6ugZl-qx3fqMJtxOktOsBYEVAkKrIEA_P5o5FFoKwY2Isc6KdaoP2pYg3oOitxjxTNZvCetsZZeENhzGrif2E1Y-Rtqh0939foRcj",
-   "noprice": 1,
    "added": "2026-12-14",
    "cpchk": "2026-12-20 06:51",
-   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/98a59b005766c1515aa2c3993fe7e09c@2x.jpg"
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/98a59b005766c1515aa2c3993fe7e09c@2x.jpg",
+   "real": 1
   },
   {
    "id": "lgstub",
@@ -10713,14 +11199,23 @@
    "cat": "세탁",
    "eco": "",
    "url": "https://link.coupang.com/a/jtbe5UULRY",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-18",
+     31900
+    ],
+    [
+     "2026-12-20",
+     31900
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/0p8X-Vu_l_04cVAR0si1SLedUXf1EMDOhnZTTEnIaM143J2F2SLFTt5ZRQ8Z4z-Sm2P17T6q12i6hTPqG6fJty0cqqIdTjnZFaExb7Oaz01RfY-q2bMh8fk0uKxJ1-tJg9Mus9jiPwpAT_PEp5PCUU3r4FLZqJBcBzESJaAEBYbo88x85Ce5--mZJVQKBxdYdgHM_b_VZVdWx7OC-65a3siW7mncp3JkPzrKC6N20N1Qse8eGeJtANXYuf9fdAfU98L5NlbiykomnTLbk7JZiXEZEWAnlz42YGDb3wbKoLohCEp_Qhv2W2sGgRJ-1H0tCv3eSBhBSK_0XolNExOVLXnpKmzpTINcSJCN_imiC_m-xeyxZVBVSnf8MZEgVa06P1wsR9gpVnpO4FqP9_3wicTHisz2dbDXdtE1CBs1x86GBgCTP9B_d53E24dtoAsayRpxpB6Knfesekvch2Sdli0NbZlyZJyryCMYCi21jO4s_1VCie1_QcpP3xmVwOlcC4_9Ezwo8eq0kYkjjfLZbrr0F_NnPDfGnVFhcmPp17WG0j8JitdZ4pnlddUVXOi8yQ==",
    "added": "2026-12-14",
-   "noprice": 1,
    "cpchk": "2026-12-20 04:01",
-   "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/873c69199a3acc4ec3865cd481064e9c@2x.jpg"
+   "oldphoto": "https://image11.coupangcdn.com/image/affiliate/banner/873c69199a3acc4ec3865cd481064e9c@2x.jpg",
+   "real": 1
   },
   {
    "id": "downyspray",
@@ -11345,14 +11840,19 @@
    "src": "https://ecover.com/en/int/our-mission",
    "pick": 1,
    "url": "https://link.coupang.com/a/jveM48THpc",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-20",
+     21900
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/_Bq8TwUMS5DvzNYJ_OSnhxTgvZ6MZ6GlBC4C3BTGqAW69G-mWop16cMjmz4aGVl39_GN4U_xZ8kX2_GAm92qEeOC4Dj8RemKvpF-ABWjj-bFH4suaxZ_cIe15syjfxccVkRmmCDTlOzB6GJYqSCM0GbSigG85PWevVsC7pFzd_-MZ-2A9cGJiV96n5u7HdeXnOC57VOMKZoeVac4kJ9Olsbzl-DGHhucMdUz_gk5EMjnW15e5Mt4zThDNdr5Jq4CG80xSnrDodWuY6219KAQBIaHRwWsQ7unzeSN7fHSmFCdSMtnm7_5sKDWenAGtIQL8pVr-BoaphyYUz8zctUD0-4X29_DFf4HTcFLd6gcFTgA5PjUgwgrFC2oHR4ZPBtnHHRLmWuPTJpC7lP0trLI2Tgz0HSaXAIrYg8KLHqkKQ-V1ifLivT1YR_RuOjB5r21zoWmsvkVHIOmWNFy7C_9lU59oHfdRCFOGGO1X0sEYwJtKP58tYBiq6UVmS1HcwTEut3sNfT7iJEqPWvHLqwrvBiZbQMd2bgMROehAf-APXeIiZl--CmYng==",
    "added": "2026-12-15",
-   "noprice": 1,
    "cpchk": "2026-12-20 01:57",
-   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg"
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/22e0f062dc991911f899ac297ae6e7bc@2x.jpg",
+   "real": 1
   },
   {
    "id": "ecoverapc",
@@ -11458,14 +11958,19 @@
    "src": "",
    "pick": 1,
    "url": "https://link.coupang.com/a/jvfsvFkWfk",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-20",
+     7990
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/PBo_Al61Am0R6B4DPJUzraWcDr2kVMrUmAyFqd2xL2zGnnx5EYFVLXtLdMKrwCi2iAqNZyH7cmiy0VCQnsS3SABodv8ev0ApAyIXIbZ6FRAuIA_h__x8BEya3vvvubuFvb1ykQwdLfSbkeA3ds7utkRPLVITiEyCKuM6rS2nXnQPwIBdqxFXfhUUvmv2dPPynLNCxo9BTYDcDCaxVVVthlJJjZeZiJqhgikdaNWv38ChCHXPtEjOvNz6jOtrUWtxtIPbYpAXnlTta12XtoWXqIJvFk0Yi5YjmYtOKPQJkUgeFHP5O9bbXW46KnTOqjzFg5atW53ZEvaAWE6NHh6TPKhiFQs54xYVkCg0kAsxkoJWvTnvcATeG1CIx8JpH1AL-HIN6IFESOubQOPJ3sFmJ_grBFBxlrwF54UKGRgEwnywDpYLKPJgNy1T4fENTLGYccaUK_cPgb0CAjt2Kg-jszIWJqJPhDCQ3mJRyqB6X2Kjrtu8r9egijSUkilszoBmqTvX-zgon5EkZIFH4_-WwIGP8Q_1EiLZBmEjEQEwePthNJmkblS7S_U=",
    "added": "2026-12-15",
-   "noprice": 1,
    "cpchk": "2026-12-20 04:01",
-   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/c63316f342afb1767a7da2331a54fc38@2x.jpg"
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/c63316f342afb1767a7da2331a54fc38@2x.jpg",
+   "real": 1
   },
   {
    "id": "cocoseem1l12",
@@ -11659,7 +12164,10 @@
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/9b0b0b17b934a93175e86dae6e9e2e3e@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 10:41",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "gravitywater270",
@@ -11725,14 +12233,19 @@
    "cat": "먹거리",
    "eco": "",
    "url": "https://link.coupang.com/a/jwylkbuVMG",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-19",
+     11990
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/krKSG1qp9wgcs7SUkuXcVy3vecdkJgiwPy-17O9yR0acMzO42YO-Xvxg-Kvh79VHglx6ZPphSBNPx_LLOm5LDLWD327E7CG8pFsl8wcLYdxjdQaNYu9hZ3CQXaVUJDOFRzgGsMrqeQQphN1_mALEANfJfhj344u8nE356jCqo6qrHl0kBTg6Q6o8s4Ec1KUNDYyYbtO9YgU355ylQuLyVqClV_c-twcUN29RPwiuxKPIqir1Uud0Hw4VNZuHY1OnzlnbNVM5DJeM7AVN2gE7pnkKmzEaCiEzioq2zdk2j1rHWvntxBaH9mmIFxJKBpU2U23u997L_MxNrO0Ry4UDVKHmqkbLl4FdbOv1d1CfRSv6mUxio5HX2-NcoDC1i0mj3mO3cwHZy0HhzAZUBJnEYc0zmJPkY0mDHgjp-axWTSLN7TE7BN5ZBz4BxAtcpuEVSvrHoE2n7wpybrYc_yB_xd2zBo0_1yBbeaXH623MUUDJ-f37L1ISgcEcPPuxF7645bdcSUfsg2BsJsycg4qfdSEc4LHS1RQslwqTKc7e_W40",
    "added": "2026-12-16",
-   "noprice": 1,
    "cpchk": "2026-12-19 22:12",
-   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg"
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg",
+   "real": 1
   },
   {
    "id": "dececcopure1lx2",
@@ -11902,14 +12415,23 @@
    "cat": "생활",
    "eco": "",
    "url": "https://link.coupang.com/a/jwyHkC0oSa",
-   "hist": [],
+   "hist": [
+    [
+     "2026-12-18",
+     89400
+    ],
+    [
+     "2026-12-20",
+     89400
+    ]
+   ],
    "ico": "🎄",
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/qLRz-19JYmov_tciqKMBH2DXm9yiowN5Qo4tRFucYS4O156zDdD8j-ILggzVUge0uk_xUHxuSB_O1Bzks6MypVpr2b7L6kGR36Z5WMiZpSwFUj1o21-khbIX38gsqzEp0qajrc9kOj9u35DXRhesmZTVopT6C_zPuFb51g5T8FuLOo8yfs01aWTOZy2F2Yi_ISWxxB9LG4u6izKlsbLqFEETTBHf6lA14Xz2jbrJJpFaBe9Jx16qhA5lF6c7pqJgGHR9pDx9F-hvZwYE1QKvteYiuxOUHKMw3qkf94eDFBxz7YlH9yQHKECIk6-eiRhERShz9rYdMmcB5f9YqWtZqiFFr1U4NyKSIefeQPI-DzeS_zkfATB55KbaNqku4jKsIZplvDBcFp4jBn3D8xUAKCpGNeuDiMELmlTrzqv5qrKNfN3TvdSaiFeum03UkfIzLm0SnulHcK97Bzq6mQPtCPmBCdPJDZzmG708kvVj9t6T9unH6PvCY_EUCNdJv5MctZeCGZvXjYHztRKmCB2kiXOummavL6mruQYuvKaAh6qGUGyJqVEXbrtcjVPcWfBge0uaZ2psUKNtzgPg3J53OjwA7yG-SwRlRirY1Q==",
    "added": "2026-12-16",
-   "noprice": 1,
    "cpchk": "2026-12-20 04:51",
-   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/9f00dfa2eef5579ba02625795901884e@2x.jpg"
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/9f00dfa2eef5579ba02625795901884e@2x.jpg",
+   "real": 1
   },
   {
    "id": "sajotuna100x4",
