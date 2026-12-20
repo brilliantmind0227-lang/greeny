@@ -300,11 +300,15 @@
     [
      "2026-12-18",
      11970
+    ],
+    [
+     "2026-12-20",
+     12830
     ]
    ],
    "ico": "🫧",
    "bg": "#E3F1FA",
-   "photo": "https://ads-partners.coupang.com/image1/ZS09j0l_CfB_45y2ZQCygQPvsQpDODd1-eYAtuvJds_iptLYI-nFJXTx2GdnLknI3UypUIaPCxVOhoSB73DhksJyz0UTZPzk-Ss2fSycRDL9z9jJ0_oIW7q48zOgsl_mynmXX_Qil48fQoFSNtcjDqz0bKDKp6IkG86AlJgyq_yZC6wP7KvLuSkWY7948wadkIxxCrEKaE84Fis3J6WNX4PFuUd071BBiq3pEAQ6ODhnn4EmehM-Eqiuu-543ibZqQsBgyxZDq9Chox4DdzhtzXIaFGvRuCNjP6HYowbdw3vhbeGjlO85C9kyBJKsjxGDVVWhfIR1XgL8ki5UT_TJUu9N8lJfU7pZ30NB2F7cYiMArdkRcJ3fbuJXHgFGPxWAuYNVmCxswvucVyZcmcYySt928quf7mz_H-qx-2wESAxOTUYDm-YHyotIHmGojzf6xpQrA2olPk5wyDHTkCR5BsGJ_wyBrEYZvvkd9Tk2l23YkU0rmlkcE5tH2HFCqfKkI1zy9Wmv80qe3aRVdFS8jKJqg==",
+   "photo": "https://ads-partners.coupang.com/image1/TRjNTTXKO6NZrcfqTQgY9U1VROyljpRClanKJMrYlZpNfxIelA5m9I-LAvyIIyyO9dT1-Nd0UI1f_0tSNbJoWdeSknrHXF8pJk3o24Fjwrbl1W9mrKzNM8pwlMlXbatTWsbubLTrvg9FBz1_cL7w4PF6XlBJBtVcCGMXFF_VW_3wV7Z5dC1l2hyECNglxvBuH9ycWU5CyQ9Qia_zqFv6ZEQXegp5utez8oD8wNwFNarc5_HfKIv5UHxEmAst7pCZ6www8iOeFIegB8OKUx77Q8damX8nvwcP6F2PA0OzKJthRtV3CVo7hLdsWLs2a67wT0wwJEu_07NNgtMBcxqUjNwp-4L85eDx0E1Fa0gCiWvGEbAEIFbmAPD2yi73fbEFXgADObOeWBYWV4l62_bV79Nv8kCHoi3wVFNTQenf41PGfCaDefSQ41CeRKeEJPaV97YgdAFbY_7YcHUg5ukUF21_H3lQBivQfSmTqKmbqV7qsO6WHNf7Ke9My3uLEAybFr2cCQ5AZJtuUiq29-i9VZ1Mf52whpQBuLYKPPJwtc4z3nZ7vlxUTQSRYbYR5VvtevsG",
    "pick": 1,
    "real": 1,
    "ship": "로켓배송",
@@ -326,7 +330,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 13:59"
   },
   {
    "id": "banana",
@@ -1168,7 +1173,10 @@
    "real": 1,
    "pick": 1,
    "pw": "사탕수수 원료로 만든 빨대예요",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "ecobag",
@@ -1233,7 +1241,10 @@
    "real": true,
    "ship": "로켓배송",
    "pw": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "gladwrap",
@@ -1284,7 +1295,10 @@
    "cert": [
     "환경부 환경표지"
    ],
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "calcium",
@@ -1368,7 +1382,10 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "hellogreen",
@@ -1421,11 +1438,15 @@
     [
      "2026-12-18",
      20900
+    ],
+    [
+     "2026-12-20",
+     20900
     ]
    ],
    "ico": "🫧",
    "bg": "#EEF2E4",
-   "photo": "https://ads-partners.coupang.com/image1/bpWQrtf6-dpVMjXVbl1dMHxDaggubRAhtKAvbBIHI0gCG61feQ5e09T1eW7iM8KtLlllmHp8prfYDF6OEksiDJn_0fag_9zmaZw6rqUdLtNSyJPflnodX8mLtPTBVd2zpTZnvdT16OXwrm_BwmxNd0nYGicRNmz6GSBrgwy8valdAZckLNrWvoeYGT-Gzb2Jwy0tWrXkLiN8PX06nrczUYFox7AbfWtEYoPr0m9AFEirIMeLBmXA7eW0WrfuYDgfNO_DdjBY4Gc4hRLAmrsybQGRiY5b8_7X_ra__oI_ZePO8ps5HtZUBvXLOtOpvwkIxncWLgfgg7PpGtIB5pFMDbHxDYXCMeSkxRZf949mGChzqmxxG2QAljAwIJnn83AVhNBFUdX3EHKoC9Q2ct4me1eIT5ASAVL_QFIZLg7m1xr6AJIDFYdKq2cH0nQ4XVMclihkK5lCahy3YLMo_kOx06MUy9V_WbuMbo0eMI5bH2a3G3mXm3RYNxOtyqhBZ4GOT-qS3efB-yEM7bJSA5gY5D-uei0YV8lArbM53-P_4XindlCFw5_8oNFrqcX-aCDHvouAAY6JkBs1rniD4yfR5-hY910=",
+   "photo": "https://ads-partners.coupang.com/image1/tw1jLivuEmdKbieNt7tSQMEt41JFgF24NKuK-v8acezFM_9S2Zjwx2BoGsk39kOV6bHHBZK79aaymb8kPWOZmJscJM-xJ_ijXuvcR0MVDaMqJLbnr0KNUBbBNgqdH1uTnUjNTnSzWIr2G8pohBYsrqzvQdE24acGF0NhngXP8YyvLj1g-YhX5glrxacSWY67C1bY7Js5nLZkwcRIgEHUzMNDa8apbocLjL4eWuLsnKQbgcl3hMAPNpLcIpNDESZ8gamXwwcnwNw1Ar8A9gNwcXHjBTlQXFn9CYGITtnTKKDCuWIy_Mxccs_NqehnyuvBc6r4J369sKGJgD0Y4y7I5BIMtXHSchDMhRZTPYmgEqSNXtj8EkdIQw6k4JsRfy4xv8cW9zutMObRjEwNFUQN-yHNO1ZdWFcu0gIPm1ukC-F064d7myoSSZipyTWWQr0aLtgYL4wVnsQNhZiLKrUPwvTtLPa6E5DE-k0oA9Tji08dKDwppC9OOTKjJ20j1jvi-e2uN1iw0qRMFm1FiAGGXUQJCBWfdtwVi5rxIXXRP-Mirvr8Gufm27Sql7-8KA93_cECeBG-TBU9dRpZfacrPjOfWdZ-Klhtfvk3h_BSheMzqOEgsrZIDn2r3XaDp5AJHeJDkhJH",
    "src": "https://www.costco.co.kr/HomeKitchen/p/654932",
    "cert": [
     "환경부 환경표지"
@@ -1435,7 +1456,8 @@
    "oldphoto": "https://img4a.coupangcdn.com/image/affiliate/banner/3ad47668880b31aa2581d06530b2c527@2x.jpg",
    "cpid": "4346698616",
    "real": 1,
-   "relinked": "2026-12-18"
+   "relinked": "2026-12-18",
+   "cpchk": "2026-12-20 13:59"
   },
   {
    "id": "lovemere",
@@ -2907,7 +2929,10 @@
     ]
    ],
    "pick": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "woolball",
@@ -11110,17 +11135,27 @@
   },
   {
    "id": "stshaker",
-   "name": "스탠리 바이탈라이즈 쉐이커 텀블러 591ml + 컨테이너 103ml 세트, 드라이드 파인",
+   "name": "스탠리 바이탈라이즈 쉐이커 텀블러 591ml + 컨테이너 103ml 세트",
    "cat": "외출",
    "eco": "하루 한 잔이면 1년에 일회용 컵 약 365개를 줄여요",
-   "url": "https://link.coupang.com/a/js0RCffI16",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8771655682&itemId=25515463726&vendorItemId=92507396673&traceid=V0-153-1ca4a020e77f3136&requestid=20261220135920062283190748&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     46900
+    ]
+   ],
    "ico": "🥤",
    "bg": "#F3E8DD",
-   "photo": "https://image15.coupangcdn.com/image/affiliate/banner/daf2118c31cd092fb685a8e0f99529e5@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/43bzLFHrCA3eScDh4x_GrBrUB1g21MvSHgDXRRiGgD10j5ojXERcsWy4BcpscuA3V-9oCjbdaKIhVIoBgR_u1KAS-Gy5GMPhoctc3X0tZtqU0cO2oq0qaukFleoDOWYLTRAknvOsCBPCFY7kTWfMWND3eWz6v2xYFAGQjf2T8iKA9QKVrwnNwOL2D5tpPArlfRmc4qVRWC3ZQcEaDulPPT7AjXNjbFVx4lQ_3xq7L_zQ1ITMtAYUEgh06czay164QyEumPnJ4173b5avf9xKnviu0qqXmsAIUT40wT3_tWhsFNEhM7lsgi9-Qp4BQIIn0Ffk8CCKtrSuha5EbqVodNkrgyvt4zrEi6hRsR9droycimS884ruS_-aoQc-LMtU4QZNDIzTGgM-cNJ0twLW__EQB_vqTJ1Xs1ayVnAiROQEH4LzNHPTMKeE5lMu5Zn2rGTO4KB33Ls1462elisuNfKHMMi4mUxRkptrPzg6TG5LdoIq5jwbzVImlXJ6OXZVbh4GflhKE3WroMffzJFA9_bYMLSMBAoos8dMiWFciT8e9NcQirqyzwoAOkelLMwkylVu",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 13:59",
+   "oldurl": "https://link.coupang.com/a/js0RCffI16",
+   "oldname": "스탠리 바이탈라이즈 쉐이커 텀블러 591ml + 컨테이너 103ml 세트, 드라이드 파인",
+   "oldphoto": "https://image15.coupangcdn.com/image/affiliate/banner/daf2118c31cd092fb685a8e0f99529e5@2x.jpg",
+   "cpid": "8771655682",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "stquencher",
@@ -11134,35 +11169,58 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/af8faefc64520b71b0c1db14935000bb@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 13:59",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "sth2rose",
-   "name": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 887ml",
+   "name": "스탠리 퀜처 H20 플로우스테이트 텀블러",
    "cat": "외출",
    "eco": "하루 한 잔이면 1년에 일회용 컵 약 365개를 줄여요",
-   "url": "https://link.coupang.com/a/js0UqKRV1g",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6792297030&itemId=21899909805&vendorItemId=88947945526&traceid=V0-153-7c5a22bf730aa718&requestid=20261220135916066083810476&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     36330
+    ]
+   ],
    "ico": "🥤",
    "bg": "#F3E8DD",
-   "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/EW1r_qkxtslvMqfjERVEp6txvnDnIe7ntevU4LZMA1OirOAMk6mrSEV7jYdiELkhe1CMrfWGDEJEouwb_wFYamyp0BC95msU7D8Z7z7X-OkNaqKWf6gJfZV1_s_FODhDEn_Oea3AJNFxBYIG6YFx3nPHnPqdH6AYglmnrPU4Xnqrav8tm0_qUgvWi7NpTBw0E1eC1RpG0NsNHvPoVMhO75IFdHRtooGEwIgj2MtyOk9RjGlyk8ls0MAaOL5T3U34RihrkASDEdZLmQFtPmIKz-Jmb3dSVIeK22VWEOCxlBTkaLA4lfXZVw5XAl7v15EIyHheOU6O2UrWnrfgmqy0k01Eb2Ftx9V8cihFOMB3FbOChqV0eEQ6MBcbc5ukFI8IUvmS3ysz3XreJvvyTwx7-JtzQ3P6szqWR9Ee12ulGJ8VtlVvYB_gZYj0dJAvNQpxZfuIpQii9IKA03oMRRbO78tAlTfUQ7gPXYAZ2ylGR93Q5gd4UQ3Jp2PGpwW8h8k2Ac9bR98DrtZC_4A1DBQCPWu7wx3WrPhQ_RRgNAp5HetuzLz4q486i0zbOigjM-vMF40ukg==",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 13:59",
+   "oldurl": "https://link.coupang.com/a/js0UqKRV1g",
+   "oldname": "스탠리 퀜처 H2.0 플로우스테이트 텀블러, 로즈쿼츠 2.0, 887ml",
+   "oldphoto": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
+   "cpid": "6792297030",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "stprorose",
-   "name": "스탠리 퀜처 프로투어 플립스트로 텀블러, 로즈쿼츠, 887ml",
+   "name": "스탠리 퀜처 프로투어 플립스트로 텀블러",
    "cat": "외출",
    "eco": "하루 한 잔이면 1년에 일회용 컵 약 365개를 줄여요",
-   "url": "https://link.coupang.com/a/js0VJgnQLk",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8949531373&itemId=24595466567&vendorItemId=91607056631&traceid=V0-153-b49e84f06cec5be5&requestid=20261220135917342164739315&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-20",
+     44130
+    ]
+   ],
    "ico": "🥤",
    "bg": "#F3E8DD",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ef232850178937d53d80cb2e0d9cf2bb@2x.jpg",
-   "noprice": 1,
+   "photo": "https://ads-partners.coupang.com/image1/qRKcVOpdhJZs7SFIqTaFbQFBXnZ8ew1Bb3Jh9_1UWS5KVOKZ6gim6LJrvxwI6O5-P5QhMRKH74vFkU_ep85x59i0pplZWT6hN3R674jbpbvbNoE8xKBDddCj4-9djrdzCAbaEJYp6DNlzJ_0PzZCQEvSCTZ9QEr6vwST_Kkp9yfjRmDVvBlXeoeN9KjLWelxvZqK5yG5PD8tELGTnP7IFNzxH6nox3wawOfXecaCzlcGZ11caFHsODh2qOrvBPVztV0LKXlC2-KkU88xR1CCnT5RyetnLeOzgn7CS3ppHkN1eRVo6cTU5ZKLrHXfHXHoEcK2_kV8YUHwu8FdhemH4GY8ILX6VfT4Hq_qeuHwwjEFXPdQgVOzq5MhXXN1lOxonZOdwgyHmpBYK2fZSnonuX9V060_YrAqD3FcTsLr0RSmT5LxzTq9yOgL5fXAAIGXeUQUIMrGeSUoWLTv0ZAxLiXm6erUfo92ROGHi4-UufXAhTqjs-Udc-I4BQFPTPr225sbBVj2QlDXqswE6BvWsk34QzIXCN98MDoVlmVZs_l6_jBymwH4vBeuuxyd4O_fQs48",
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 13:59",
+   "oldurl": "https://link.coupang.com/a/js0VJgnQLk",
+   "oldname": "스탠리 퀜처 프로투어 플립스트로 텀블러, 로즈쿼츠, 887ml",
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/ef232850178937d53d80cb2e0d9cf2bb@2x.jpg",
+   "cpid": "8949531373",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "diary",
@@ -12171,19 +12229,29 @@
   },
   {
    "id": "sanghamilk750x2",
-   "name": "상하목장 유기농인증 우유 750ml 2개",
+   "name": "상하목장 유기농인증 우유",
    "cat": "먹거리",
    "eco": "유기농 인증을 받은 목장의 원유로 만든 우유예요 · 유기 사료를 먹고 자란 젖소의 우유예요",
    "src": "https://www.sanghafarm.co.kr",
    "pick": 1,
-   "url": "https://link.coupang.com/a/jvfnM2S1DM",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=111229033&itemId=335040161&vendorItemId=3822099519&traceid=V0-153-d87e8fda89b99906&requestid=20261220135909705030748950&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-20",
+     10400
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/7c58f9ecc493d44deb6a245922df91b5@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/zHBhwoBh_7JLLZZLzCkl6RhyyFWc2kDW8YbSZeFf7vU0-rLPO7hrYvNMhpitBJ2S-8-_qauYiLXsRvP2vXjZVR9yjtOpXHj9UrxLWyCe8fvJtVYNkOTtry40P7SkAil8Q6vJIKlUTHV0wwP3jw8NupiH29LHe3OeMVS2-mopN-ziSktOvJ8TUccIk9mCrqV0rOnVc6HOn3y_rwfHc30MgD9pmGN9NRJh4et4ZMm50y4-93dPh3sVw0W4bYqcuukupMChAiXectAReTNrBb0GJlh-GWy--3P132uB1zWfAsoL7qbcfd6tISDDWlX_dVfgop1jvzVg1HisAygY-zNUWYT_La6K7aIaU3SolahLhAAGQXITJmZawILktSi95p1NiBEXHyVoDfEl9jP2idO3m8lAYWwzOh1JLJ54evxvxf70lX295h9dfHMw83v-N11Zfc4LJJjQgZtn8fvfz0mTKZRc7ABtZFDSQ2y9Bvc2cMXX0Id8YKXvO_bfUKEBspj4nawwaY3v8N1z4mRbL_HTZTGzD0DNNr3Q5g03Q4cHoEpu1-l5HrKZY3JiVKPr7K6y",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-20 13:59",
+   "oldurl": "https://link.coupang.com/a/jvfnM2S1DM",
+   "oldname": "상하목장 유기농인증 우유 750ml 2개",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/7c58f9ecc493d44deb6a245922df91b5@2x.jpg",
+   "cpid": "111229033",
+   "real": 1,
+   "relinked": "2026-12-20"
   },
   {
    "id": "ottoorgchoco",
