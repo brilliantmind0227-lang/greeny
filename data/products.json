@@ -126,11 +126,15 @@
     [
      "2026-12-18",
      8900
+    ],
+    [
+     "2026-12-20",
+     7980
     ]
    ],
    "ico": "🎋",
    "bg": "#EEF3E4",
-   "photo": "https://ads-partners.coupang.com/image1/9GvUvLL6irTZfCdM9AEUedcx8IySodfbgt3Ap5r4mfnloEy38UL3O_E6SznwfVU7tbLWL8aqnMHhMxnK5F2dprSWS0lQhdGnBdm12hoHOBleUrqaoLfEawrLEZhyrTUFqTzD7LAQbmogswt2wGYCAR1fs7ijlj8GQmeFYlo2DOLHoqlvu5Q3I2mhnJeHvd4gcrwcAPc-T3PyuvyIDdVjbiRffai0O4R0NcynexGtyO9Ok9F6T2gy4aelursKVPZAwJ2MwuCORMJieMNj3Bh7jK2A9JThE2BP0TgS9o1_Cmrvg2Ap9iq2DPva8k-Wkprp2M4gbRp9t1hQRW16SMrv0v0zGa0qN2tbk0_ggPKvFsvh2engmT__WOCBvm2jyCKzcxEcQ1wzpL07TJ6GG9nuTv5wFZdurnrktDjoda_ScX-akdjDV-iR-gE-EHf30z1RtZo0FajV-bcRbqENRQvom3W94em8PyWSRl08YydUwyIN7Jg1aODvmXNAEKz2sNZiYHIgINn8XaKV-5PwEZ1JvghF",
+   "photo": "https://ads-partners.coupang.com/image1/5yiL1zS51Q8oX5nS52hhP7bwlBb-E3Yn94c7wN8cJ_1CKxRxtH7u-DXFyjxko_nQrrZNbjOb1WOoUaDP-otK1PNs8QsB3moXMsu8lEvjrv9Bg9pjG4zwMtenBMfxZaDTVNhB92KC6MMihDkcqfHzo0obxGN3pCxGZnM5EpNxS4lzfVkq7MNbP2pTxR2Iv3ybvuIzGCZHbFSBl61JzrwT1v-4ftcgSCKYfkCiltWMBghN63FuRjLDYjXXAdpt9E_9Zp3WTALSSdS_WmWNouCqmRSWBhO7opQ04tjmqDC-ZyJ9pogkePHblek1FmwULKiCqWpj6vJ_jmjLKOZo3cZaFqvoBhOv74Mn5qNesaf98fjaMLn7J4y-cqKYOsz5VnMh4bsHN-OHC7iMeZpwRWDi_r6FO65tXuEfwkzYVtOGdYfbsWNcrzlki3j426mc4etjT2H9LmFvfxMlm75F4mn42Y0FGpDw-j8mwKbFd8MwFxWvRdgEb48KoXgMFhvUSYTw5leyb-1ibJegjBtfYV_H1QdMLElsv_OtprIcDyXH57WVPgk0F1GsigYBoQE=",
    "real": 1,
    "pick": 1,
    "oldurl": "https://link.coupang.com/a/jqihrBrrCS",
@@ -151,7 +155,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 14:55"
   },
   {
    "id": "tumbler",
@@ -6277,7 +6282,10 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t2",
@@ -6299,7 +6307,10 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t3",
@@ -6363,12 +6374,13 @@
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/V5zRjP_40q-FHU3iV7ycn4BehHemTF_7v7YA2mTuHu1ybLBwd_ik9A_rKWsGa47VDzwysfgpdgXD_9fU3uvWCOCI50U27OkXzbpsdIiD8FpTLwd_vDE_dz_dGLiJQfntNlGmPTGmTz3y2j4ZDA5F5UpH_rx5RDLyw1UZkxqcBc37JRg8tDTbo7ffsN7IZxD2M2_we6ZRjVdbva0JKWZsSen174fpY2E2ma0TW7nSyS9JrVXCT4iwRMVi6Rva8FXm_ccmjuACdnzn27dUE5vibp5ppR7uxN82IVgM0oxZIZL1LCRVmrPCXsPEVISCHxpyN0wn0RbEgi1aHMqO1h1f1CWSI1IpQj8YB0fj6Qz1lLmPeBfZRRwgPaAsbgrcAp_4dfRfKJ6c26hSymkKJpcShjmiNuxBr6KXykDu9V5MYvvbpwta7Vw8f9CfG7C0Zg4rbsvBpsR8Zb-rfk63AFHr5YZ-yxDlBYu7DxDZAiwKQX8W6ZhVPSGAunXT-I6CZisRDwJszSNKGfU2B-8pF7SrZxpAgPbCnsD7Yendgx3DK5DudJlNpJhiJ_aPzNqeRVTRPBIRcgZM1uzL",
+   "photo": "https://ads-partners.coupang.com/image1/L4-2KXFawi_eG64kL8PffjD3NbGRVdny-8ZZ25F9geFw26hjb_PRGDLFtYafapSObCOiHhVEEQH35lXqGsqEUY4Wkm_kge5epK0vnI50ZkQxQi_h3h1hMO6MSRk_z2fiCWTBuPJ8diDCzcMxfkObBR8YXcaS53_EyadF4h4fZMhjtWuF3HoOe-4lcsc4tbnGusG6GpblkeKnOz4aDCaYfvDAKkhOfJuRB9I3zK31oQDCSOUmn6t6IKnuxuJ2WEpsmiDgeNZbzVx3aTQ5ri5vaa2jc4IuORhZCjq5lJoi-5gLQZV0OWHTkDc-UCo-i9u-c9PjiBct8EN5OG-pQlEXy9bahnY7kxZu_EOYSAS4ZjSSSVii-hY6R7QjOXWG3PDKXRTcMx79duuFOTOxZn5-iMlySI6J1MdqdnouDXPo5FOKt7JyiPxHXBLY7WcmFyF3H9IygXRWOs3fwEGcGkH79ZlmsX772R0ZUULSOScQE9e9GLFcfVUYOGsHeRVGOUYGzbBk-nJHswJfniT62-bqUR2eoVQo45-NBq9PgyjbcRg6VfeMXdNvRGOGvQq2tN4gfDZ0v-5peZg=",
    "real": 1,
    "rv": 1117,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg"
+   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg",
+   "cpchk": "2026-12-20 14:55"
   },
   {
    "id": "t5",
@@ -6389,29 +6401,50 @@
    "rv": 1117,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t6",
-   "name": "민티드 마일드민트 고체치약 90p, 63g, 1개",
+   "name": "민티드 마일드민트 고체치약 90p",
    "cat": "욕실",
    "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "url": "https://link.coupang.com/a/jrqSubFCG4",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7450494057&itemId=19395098773&vendorItemId=93989571077&traceid=V0-153-cf48b36a7efd82ce&requestid=20261220145515676274828260&token=31850C%7CGM&pt=0&slot=2",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      9900
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/6553b474ce317ca9d1bfae35fbc8f0f2@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/GdmBuh-O5TFuF1ptGWL9amAytPXxFFgPIi5H8ZsuUrPL92CulJliujn3G-BsPztefd6_Bore-r5Hh5yAjWKOFFclK3HV0mR6OwlRxHmj6aO-hbE8ah8uLOkPcY8nAvBmetPDMJvjD24eLm6oWjDepAHmIfethujNAh8E5qNYxT929sfg5lR9zYfq5ZF23EHUojpiZZrde900SI9obwJijTY2_THYyFFDGlJ2H8g8xJ_PqRz3r_TacZL3cAfAjZHjItCWNZI4Vc2WlHE0OQ3a7cTwBACUlcFXtToA5gbFYJBGUiQOjYkAgP8-Y2FqDnmbGb3pzvjryw_g9pCjk6Q-Nt0b28lmZUO_wdaN81O3l_5ntQJEYfaoZz-6k2fO6GMDEGKH5y3B_PinOfKMMtUXwcjO2FUebJmZ5-I0OAqAhcJ9KJCzVGauHA3EA50N1VrPObo5-RqMtl-SBzwS3O5zA8qkG87X5IjDU76GhVGB0dhULs52yUE2ZbDO4lflUZcNsxFsHVcOdZbytMXDNJbqbhw6bweYbKzLoWZBRWVj463Jn6aJFHLd",
    "real": 1,
    "rv": 645,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 14:55",
+   "oldurl": "https://link.coupang.com/a/jrqSubFCG4",
+   "oldname": "민티드 마일드민트 고체치약 90p, 63g, 1개",
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/6553b474ce317ca9d1bfae35fbc8f0f2@2x.jpg",
+   "oldhist": [
+    {
+     "name": "민티드 마일드민트 고체치약 90p, 63g, 1개",
+     "url": "https://link.coupang.com/a/jrqSubFCG4",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9900
+      ]
+     ]
+    }
+   ],
+   "cpid": "7450494057",
+   "relinked": "2026-12-20"
   },
   {
    "id": "t7",
@@ -6433,28 +6466,49 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t8",
-   "name": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정), 1개, 63g",
+   "name": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정)",
    "cat": "욕실",
    "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "url": "https://link.coupang.com/a/jrqUDFfYw8",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7828615228&itemId=29467646883&vendorItemId=96374664451&traceid=V0-153-9934e219ad7c7aa5&requestid=20261220145518316090692529&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-20",
      25500
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://image2.coupangcdn.com/image/affiliate/banner/cc2dd1b2a64764c97528779544d54de7@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/wfpbdTBlPtWkbOsfwTMiXi8thN5clxZnGSOT2WEwPr7ts1Gyj4MorF9ZnO7Lp1RfUgTM93aHI2fzUV5_e0539AzMEH2fjRQnQ-U92OAnSGsQhA8cEkdQIllUoor5FDWuDuygCv-VASTFBOq0HmuSkomEyws5EmF8b0Q9qm8tV1MzymLl8hrTmpsGZvnobOr34EXX-XT30np7F4uU8pFtbwrHXPUlXLD-1KDLgS14sxhcjYgsLKnMrkxxtRK7F_UFnsm4opEOMtqqPBZQV8wJmoo0I3CdF1SFUrygMZdoSIlanNLeZfiZX5iccaQOt_dcBlhJGS1avCYyIQiJivCHubaq4GDjhY92K4WPJFi3BHLkB9t9TbzOzyTeYBh4CUft18kNLi8SnXAyxLUtqzZ2ZMrPXzjSFRMG_TH_m5ejnl2VTD4iNkVpU5he40FyFJ0hwwQcP_vn5QBKT6OmQ_Px_G8YnE47Js7E6qkbYF54wixln-UBD-X_1duimYdKbG_ii7szyF4FniFGQsEj-u99r5nrNRfEx_nYobmrLdwrR_iCZ32MY5smDGT8IzXvBjLiZVXSUYiCjNO5",
    "real": 1,
    "rv": 505,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 14:55",
+   "oldurl": "https://link.coupang.com/a/jrqUDFfYw8",
+   "oldname": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정), 1개, 63g",
+   "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/cc2dd1b2a64764c97528779544d54de7@2x.jpg",
+   "oldhist": [
+    {
+     "name": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정), 1개, 63g",
+     "url": "https://link.coupang.com/a/jrqUDFfYw8",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       25500
+      ]
+     ]
+    }
+   ],
+   "cpid": "7828615228",
+   "relinked": "2026-12-20"
   },
   {
    "id": "t9",
@@ -6479,25 +6533,43 @@
   },
   {
    "id": "t10",
-   "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트, 1세트",
+   "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트",
    "cat": "욕실",
    "eco": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
-   "url": "https://link.coupang.com/a/jrq0zJc7u8",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8678331356&itemId=26973804746&vendorItemId=93942680455&traceid=V0-153-d8e6c06d343aa9bc&requestid=20261220145506985175911327&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     13500
+     "2026-12-20",
+     24800
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/575cd7970e86559c374878b7c91ed1fd@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/t952rTtnCUFlY2Jct66o9tT5OlWUj2P0yJr3BkjBtH_EZXPQk1LjrjPha825-G-GyAUr_H8Idrg2XpFQAtqwnuUOCwcc2QwMyjItIqS7WMOarA6eDlyeJm6yXUd5VuBz6hj-6NSLyyvjiZSlUftuHlPaK6ClwYfWxk2xTCkahi1BP2Olv6HE3VBu_-IAV67kOxV4RS5KUJXeajo1tvy7SR-yZNmUr_tmxx27lxM1S-GNP8zjI73RFpv5KylxKzO9AEUuRSYpN3PhzY2x8LnklX1Z9zXueDbE-H0rt-DWe9xYwdjgMdGJF66xJI1KDtKXkP4z8-rEhH5cxIyHQqVJdUz0BfknpgVVfZPf-KI3JGAJvsHjojBNH_Z5lE51xUBIlVMY0u7KBtN3PrqP_ZplBOw1IM3XxK252YS0Wla_eaU2rVE-S_zwTFvIADQ4Cc0EhfJEdfxCbSS2A-Z6acZfhFgrAc5KdEqUR9TuDplqCEvCn6V7DcCh4HHvJGHz0Umd2QHpPFZSw8pcRwd31AywMq7Qt56R1IgUEYpCqP_p0B1hFPTAePgTAELg2tc=",
    "real": 1,
    "rv": 401,
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 14:55",
+   "oldurl": "https://link.coupang.com/a/jrq0zJc7u8",
+   "oldname": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트, 1세트",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/575cd7970e86559c374878b7c91ed1fd@2x.jpg",
+   "oldhist": [
+    {
+     "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트, 1세트",
+     "url": "https://link.coupang.com/a/jrq0zJc7u8",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       13500
+      ]
+     ]
+    }
+   ],
+   "cpid": "8678331356",
+   "relinked": "2026-12-20"
   },
   {
    "id": "t11",
@@ -6519,7 +6591,10 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t12",
@@ -6540,28 +6615,49 @@
    "rv": 390,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 14:55",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "t13",
-   "name": "루미 고체 치약 대용량 200정, 1개, 200개입",
+   "name": "루미 고체 치약 대용량 200정",
    "cat": "욕실",
    "eco": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "url": "https://link.coupang.com/a/jrq3BIL0yi",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6133492706&itemId=11712818358&vendorItemId=80748156640&traceid=V0-153-72af1108c5feeb8c&requestid=20261220145510875103675722&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     12820
+     "2026-12-20",
+     13460
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/6d5000097610673c8fad67c7ef82ad85@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/qtD0dPLo6Ap-LULLqlGwDzzkI-dkOj1FmBzOMGofjtIXxZJMcgtbso-XiA9O629UxbyW-KAN8Qs7tn0SJJ0yBwMoVkC6DiEQYE-8NpARaZ0rRTdqjg2gjsT63NTLJ7gDIU8H_1FDs85oZ74InAJtBpCFisclLFUFhAniYeEZ97aCrMgbZ4fC9zYDQCF8-cGOKq5zzDp6zBcQs2CWCZneT7m2J3dugtLJL5NRfF2Z4JZZZRkq_kGMxIfAJHb37it5qnP1BEun6Lqpqaeje7wANXTvd64V_hWbh6qKaj6e6-rR8tMWV_9lTB2uT8vwD2VRviPX5xm0kCOh08IcPt0rGl3DTIkbmLuQ_gwPqlQaT87UbkUxXRJSn9i8CBrjIB73wkDXtfidNQbLMTwS8zxDhoCl5xHokDrurPGH3yzKdI93c6v30sChC661chcBq7ZrUR3No_HvfDl4temFEsVMTF9_JzR30SkZgbSvi57xUMA5atI9aIz2fbwxpxL2fp8mD1wlPZLdVgKfV-evFfpOTNvvKk9wgCwj8x_xWBv4jBCLZEg3V2Z92xY2QqwtJiND6JMwYnAQ9YuQOGyx0Otn7QQ=",
    "real": 1,
    "rv": 349,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 1
+   "cpchk": "2026-12-20 14:55",
+   "oldurl": "https://link.coupang.com/a/jrq3BIL0yi",
+   "oldname": "루미 고체 치약 대용량 200정, 1개, 200개입",
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/6d5000097610673c8fad67c7ef82ad85@2x.jpg",
+   "oldhist": [
+    {
+     "name": "루미 고체 치약 대용량 200정, 1개, 200개입",
+     "url": "https://link.coupang.com/a/jrq3BIL0yi",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       12820
+      ]
+     ]
+    }
+   ],
+   "cpid": "6133492706",
+   "relinked": "2026-12-20"
   },
   {
    "id": "rW1",
