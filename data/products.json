@@ -42,11 +42,15 @@
     [
      "2026-12-19",
      37200
+    ],
+    [
+     "2026-12-20",
+     37200
     ]
    ],
    "ico": "🧼",
    "bg": "#FDF1DC",
-   "photo": "https://ads-partners.coupang.com/image1/3H4AtLeEXW23XmmV3HZI6KSocJ7LyGSP9xzCskTz9LAeWDrtDXKaTRaM8oJGm1Lu91c9kIEjN5o-vE-F1j_8V7rQvy6iXuQrVr6AQF0gOmOayudr8r1lvorv6tliy39eY6yosFiof10bCOGg3WxTKmkjsZAk9qU_L5YSC30FR5HI7c7EKipWL04doxy36v1HmX6LdKtYe7x6KGFW0A93Ba5AvIs86mHUE37iSMQ_jEUmFfla4uQUjtIdLFBMia1y66tjg8QOCIEQN7xxRgX_MqlOkAPQo2lcYNHx95DzJphLu46Li60JB2-IdIztO3fsSQDkCYWOSmFHqBSmFtrH8KlrIvfvvhrdMsxRferMFeu6GdR4pjcHKqj2_JseartlWgHNAn_MHM-q52VbhiQJuy30QnfaZNJUREVgkBEgPzHm28Caxif3rmgEKVOVu_0LI6zse7wgxZ2MdrkL1iOLXFpqMu7nK4bYAW2QKUU2BM_cr6J5qUvkKpWmk4njsoA0rzH6vF3vGWj1ZCSXA0ErDW2a5Fv4QGii0rwdZOhg8444yD1znC6hNiipbtpPR_Idxszs",
+   "photo": "https://ads-partners.coupang.com/image1/pP0vL9tuqiPe_nzCpGXCBfs0U-xzLJxQzmMqBaH7PKEUnhPFC6pcprOgEDb61ECEv-gH8MlKur9Ps7crku5F0aSE9slxazb0Svt7UFVtt9QFjmyQnDAVF5_-YORtHjdxaaedICHiIKgi0NUpkQBDbNHvsvVkl8Phb8ywYtASq5WYHcR2mvyyyTh8f0y_8ZITqXPGpJi0PeBUYd3Bio-4GhEL8DKllJGjofMsr6yrciAEm4H2IltbKhQjeCU-d4FlhCVEVebDlAmkmW2OLBMfIB-paAQ0nBMJMXi_yrLRFgWeGuyG1-FJ5EVs9NcloDgVY2cJVKoqVi4x4EKuIKzr5GtpW7GcDf-1sANPVqvJWZ9mUY7Zf_L_uRlmrAF9al-ZPlBc8ECKCZCe-vj6UVttw8XTdv1nNx1jPLdlSbW5TSw-y2SSh-Tdhl1Oorh4SXle8r7vbQm454dgxpBt4UXYVqszkYk_ogEqeySBuEoaEyZ0lfgNYd5D1Na_qCEA5ZAiHD98juHZgkq52jCDPe3IM-HuAOCETobSupDr9qnY0x17tvOCuIQPnHh5E0rW5Uws3oe_",
    "real": 1,
    "pick": 1,
    "oldurl": "https://link.coupang.com/a/jqkfCnrCNw",
@@ -54,7 +58,7 @@
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/d01bbcd2b86fb39d49d50971891bb183@2x.jpg",
    "cpid": "1357729447",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 22:55",
+   "cpchk": "2026-12-20 11:03",
    "oldhist": [
     {
      "name": "동구밭 설거지 워싱바 100g",
@@ -1137,7 +1141,10 @@
    "ico": "🎄",
    "bg": "#E9F0EA",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/6458115384e640aead89c434ea380012@2x.jpg",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:03",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "sugarstraw",
@@ -3352,24 +3359,23 @@
   },
   {
    "id": "x17",
-   "name": "에코두 세탁세제 센서티브 무향, 1개, 2L",
+   "name": "에코두 세탁세제 센서티브 무향",
    "cat": "세탁",
    "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "url": "https://link.coupang.com/a/jrkpICbf8S",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8323284869&itemId=13700521182&vendorItemId=94106945439&traceid=V0-153-dcb2533e03810ed8&requestid=20261220110323295277702105&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     21500
+     "2026-12-20",
+     54500
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
    "real": 1,
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/767decdd6f0384e9f0f7c5740bf08e42@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/bJdAkrJGGc6cAcKrbEh46PqTfsDmygpYQSOkQKRRknvAz_-Ku0LaMjQNPiMBBIFQrYpk_vFmK6LyplxkU2Zi6YQitSJuw8mk5MMjPOHLsD8ybjSCJLrl_2i0tECOx4emkCdcqVkLvah1X3YcfS4_dDWcRBXZeHsadzRJZW3Ondw3l0NN0nQQjey15-wG_1UH5auAaibiCCHz7quNlQeFKGcl5fLPJ-A7ReUa-29-_UEjXuHWGJfoPtPVRflNbD7IRyNMF_a7Kg_rBk6Y746MXgGfNcmkGHeqPu8oNPwOLC9DMILI7OGL7E_7LehDiumEWprT3JfM-75XoARD2zfg0U3WYDyaG-Bpk6wS3C1u6JS50L3YGVLhbOfIKIm38GMRbu2wZSQ9CfOIjm2g9GLMQtBiBwy6dotoGo9MZyhbCorf3raJMswOOavbDrMWzNAtWvcxNKakQLx35Tm7m13NLcc44TdhO4W7TetbAXIY0FdX2Atz3djvD-OtuHR6VORB0ziyT40WgxXLEISRJ-jhMi-bOTP0N2BgHWO3bgioANLJTpy4NkLY6fHkWw==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1,
    "oldhist": [
     {
      "name": "에코두 세탁세제 센서티브 무향, 6개, 2L",
@@ -3382,8 +3388,25 @@
       ]
      ],
      "note": "git 기록에서 복구"
+    },
+    {
+     "name": "에코두 세탁세제 센서티브 무향, 1개, 2L",
+     "url": "https://link.coupang.com/a/jrkpICbf8S",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       21500
+      ]
+     ]
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 11:03",
+   "oldurl": "https://link.coupang.com/a/jrkpICbf8S",
+   "oldname": "에코두 세탁세제 센서티브 무향, 1개, 2L",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/767decdd6f0384e9f0f7c5740bf08e42@2x.jpg",
+   "cpid": "8323284869",
+   "relinked": "2026-12-20"
   },
   {
    "id": "x18",
@@ -3801,24 +3824,23 @@
   },
   {
    "id": "x35",
-   "name": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 1개",
+   "name": "에코두 리퀴드 바이젤르 베베 무향",
    "cat": "생활",
    "eco": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
-   "url": "https://link.coupang.com/a/jrkEf8k8tM",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=92529105&itemId=29513594905&vendorItemId=3705554115&traceid=V0-153-46b7070a63bc9afb&requestid=20261220110324476315129250&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     9280
+     "2026-12-20",
+     9450
     ]
    ],
    "ico": "🧴",
    "bg": "#F1EEE6",
    "real": 1,
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bc4cf4ab99a369d8f005c20a02bb96d7@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/zpplXRoJbvfnuRCazl7dWzq8QFg8xNxQ-X-hQR59fWwVFpePlZwpr69-vRPgdYEE6NgLR8ymZLLgyYMfdRCUbtFjE2UYvCKThc9fDijlLFS8_JKrTxM4NSzDZWc8aX4BY-Wbn7mRLfktrHd5XdYvJC_yh3qsmMQB3X_ZBkLfbWqxKciEsNoYKHssZ8byvUmd6BYf5yEzk4Sdf02W51oTlUBT_fCYn6_0_Zx0ybjALDB63cTckABRa5xm_zfi35GEkgqC03PnA8U7CgEyvAqdvdmyouMQGz8NPutl9GOxFiZ_GDOoYv-SV6Nw3fKuHzxZ8TINbmVBMZGugrPluXbLDx-GOEehGbIq8Ad4v2NluqjXQ2eU1fyhyl16oqy0HE8yn5TOLq2N6zVbknjDMDHrg6vw8oMvlHD9sKrugVZmhjHOTL09BQ1P-91hC6eLxx64fnrS9VjZKcye5lHwAlvarSAlpDHp5iy7tO6p--5M5f7VYv3wsNo0Jzt9z8lSyg8xuQURntrgexoWYvflc4zCa1a1m94FElnROd_bSmAxMc3zACgRth1WoJ1oD8miYJ64yfDKlD17sr-H3_TJPd-L-zG0z_RkOGiJlb7IBSt2t99eLQ1jk6dmdJI8Ew==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 1,
    "oldhist": [
     {
      "name": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 15개",
@@ -3831,8 +3853,25 @@
       ]
      ],
      "note": "git 기록에서 복구"
+    },
+    {
+     "name": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 1개",
+     "url": "https://link.coupang.com/a/jrkEf8k8tM",
+     "until": "2026-12-20",
+     "hist": [
+      [
+       "2026-12-13",
+       9280
+      ]
+     ]
     }
-   ]
+   ],
+   "cpchk": "2026-12-20 11:03",
+   "oldurl": "https://link.coupang.com/a/jrkEf8k8tM",
+   "oldname": "에코두 리퀴드 바이젤르 베베 무향, 500ml, 1개",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/bc4cf4ab99a369d8f005c20a02bb96d7@2x.jpg",
+   "cpid": "92529105",
+   "relinked": "2026-12-20"
   },
   {
    "id": "x36",
@@ -4353,7 +4392,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Zdua-c-AkmuvgqEnZXfUoGe-BLWYaL5iVQEObss-Y0ZFTtbIWEaFOEYpTpdncQjMztswReg5F2NSNPU5bzC_7Lyi_vA4gIn5BrkNmxrDg4AbsoJ1txudwb0r27SS7udB4_VWiIOlAMnxiUkYkhmmawaXpIBWGegVFoLHSAx6U1dbyg4L2vKiSGjDBOFyMVhBdciTITVcwlRddvLN4QRL0O759sVC01Khd34ftMMvHKe2uJBIvmua08YkEtnf12h_ifHPvO99vxANQArzhsWE55jnYPCAbUmydFGvAoIBw9TeHSg--XZPbCjeP1BQxpFl2Ux4TYNQmEbZWlu6ltuSFnOGlu1TUrkVWP-fmSeLgn-xSi7BCQZ4fajygg_Ii5UXqIWvDq3YCp7EvVa81JPiealZkkfdNJzlca1dB_RBer253RV4buTfZVgC9t_57108Fp9hrQ4ijfyqQw88PKd_1yl1LHdwglWz1UHfEsiZdvFx1tIgQWHF5y2iPsLM6g9WFA3aeoRxgzbAkBP9ct06ZiUunItCmv2eR28EXU9esB7sprCOluTL4Tv5fjiJpyJWl5F02xDEFW0=",
+   "photo": "https://ads-partners.coupang.com/image1/FcLG0bUkVtVNr2riFeTGfmOJGHwZ8rwUnKzyASLf2IDF_AAhOt-pXVww3KS-4DZucbDMfAWDN8UNZJFP4TGi_O5mB-uuiCIZwNmx_z1zjXJL8Pz2MELvoZ2knChd3SmBtMwQ-irMWiDAzThBhkuXxwORYs1L1NGV1mNDXMW8MXVtmeG6ZI116WUmKHMum1y0z2TOvM4rVB8bCO3wNGAzzu4vu9j1gVO0Z9WfRdg1dXZ50BiAuZBZHywwsAwuOXby4ammyousH_0lwvN9tMiBtRQvDwk86W18b053o9-8l_0m3xLRmTul0xobdQDEfgutwPrmosmk_8WSwFQZgnAYwCvoWJTd3jqZe3BMSJ3j91eqdg68AumP3UaJwdraGtWgKGR4mUInUXjpoHsaVyd5AW0f8hoqWYZN05VouneHMyJKYMNzjHQ2Y1FI5uZiPS730RDveeXVLz1uYOFegU_ipU1wYhqE6SkUA_MctaGjoKyJzB4LnWSvpuj_KnwVaW47dkeQ9fSgAiQdBaUpjXw-CH0q7NZ8pZzx2KYB-uyrNKsuPEcr4ksh1sav_gZ9ohC-kHmTbhZkLOWKEUvwecXY",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4609,7 +4648,8 @@
     ]
    ],
    "testSrc": "폴센트 가격 그래프 캡처(2026-12-16)를 눈으로 읽은 근사값",
-   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/03c4de25b22362a7f4bd1761280ec3a6@2x.jpg"
+   "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/03c4de25b22362a7f4bd1761280ec3a6@2x.jpg",
+   "cpchk": "2026-12-20 11:03"
   },
   {
    "id": "n9",
@@ -4702,7 +4742,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/7Z2Z8rLtPFcs9Jzh7fItFrj59mkex0n9sTJnxjFBNGVILzvHGe3yudl8tO8AZWfdKIS2Uh0giVizWEmdh2S0_k7WYnUpcl-HHCTKtlw-RzZ4vFAgS-MmOImBybROeF8ntvzLbM70mtXv1XAkbBK0APi6JCgbPtM-FRs1MrqN9RYqtM0ByZfHehvy3PZvAX-7BD6zQ8IQ-dueYljrda5-vy3xE2yURkgqS92ayVxKaemvVdTt6oQn43Ddjn7ul0AD46GI9JPpBAiD0kGxlq1nHuWkcJeqyolf0-GgcqE_QxMRkLzCXw7lk1iYFyNoStBvP34g7iWI3ihKbPgaumBc3DbeeqfgAjQFU0rNDUpq2QujMAENrENF-XsBeg1XasHfDbzas0iAqRRq0zIZyxdZbfeRbZUYRD0qUljBCmxVa9Te9k_rRmsTYrEiCXwNIsjS9lxPdhqYAbMerqfdkCfEGyKBwTlhBZy12frLb8OGai0jXHUDKBMz5ddOdxER9aJD3sEh4MsNZgVUkcXyAtUae26pOdWmA5xncfo8Fkc3m8BI0mQbv8g=",
+   "photo": "https://ads-partners.coupang.com/image1/KCaVgn0Nt5cszhACKBUwjrKk7SzqqwOFcCN-Mz3NeL655d1f_3tZDn-LBjoYTM8nmnDTvIntHY0NtYZ2X_7M1JW5VnqRWZLRe8No5hJ4gDNtH8HqtalnkTCHeSdJrC7ghG21LxjBHAcesv_uHm-3gGRgj4iHs5YGMmmeFTb-cDofDnT--RE8rpqfDfbOT1hLArpoYx84Rnmh4dD5k3HtZCvMXWWlNOjgSLgnHMdnkuhrQxIFR9jSYNTbBCWm4eIWYRv4SRoIeu0rPjT-WVspAhyrHSFpcJq1kRCZgXJNdtjaY3-jmmdCJWHJpMD4Cbca2YUN4SNwNmjLKbRMuz_1xiNaqOYBteVuOQ7Eb8ZZcI79gWmPkiI8Ihm-bHapWvmwTDTKY0H63ykib7L4zL3LLPtlYv2goZSQLUpXejjK1IP39xXyotlN0VEiD4l5NUEuGdMhl3bxUys8b_7skZJSNsCgmAROUUs_7NC8JypVopyiFGo-AAvqMILEeZV-PkcOkaWT3Xr4b9GhTg2lIJh33Q3g8tfBSNwPwagcM7YUsA==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -4984,7 +5024,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/rV9BhcwRM55eVIUwrRCGAwIXbIt62-nkCxF3nGsM3nFtPzPkbstVNXJLCG3GscLn4pvt_CYjhT2h2yHiRgOJmu-2p57Lns3fNgnWIbvBb2lBfCxPUJ_Fkg31idRNhG16GYlCUHqluATnQfyRRdmbwpUw2aurPNN-VXEPnM7eo--Oesq2XneTiVdpWzgmUoQ2e--A0OxS4V8vuvNRO4umofN67RV6tHjWZ4lwVA5LAbBS77hfSmxghHZPt8V3G_G9BVKQ-n4PzIsH51ERKQ8qcVWanxmgIRtzxElIRcWnV_2yfMspaNaHBiztOnmJp27rtUO5L4Ie3VXtP6x3js2WBqtqNrsVbpU46dTBrF3nj-amB1QytOHg8TvnA5cqcsVMIUM6TxPtpcpqUr3VKOI4oyR5kxVnwrqOzWb5PgOwm6pHbD3QDJzqyL8n4HUOXj5w73ryuaDoj8ZOLj9O2FIzYmNe4YJWhEXyxax6jNHe-WFHobQo2QEJDKRJ6SdhHXzTyNeIcEAY858C5-csObFayLEogBVj3dnxR047yw4Q6sDki1k4cquiLvsNBU6d3tZGf8M=",
+   "photo": "https://ads-partners.coupang.com/image1/_u85prwygoT2yUkm_krxSWGLZnoiotVMM1G0-owXDUBVIa11w0t2QMx2oKs5DPr1IXuhUvSUumRsc0uPTOSDUwi6yMP3sykpSsLZlRFIn2cD0OLotw_8boAZh3QSqvWAT8b5srHJBD4Rm7nXs1r4fSiwCHGjP3F0UMA58WejM2KMzDwLFWbSth2jU3W3oNHHuWxTAWMUzOmp80f4qMyhZVGHkgg2iCeOEKlnTLhuDOAM7ObWs2fgQCMxCKm_sBA8olm8P1wKAHRuZfpX050SAwgl7_bBSX7ufLJWfg9_qo9cju-qRsdwRAA7vb4PoEnqboOT7H5hK3-maW_nZaa4BRIRO72_GrpHI0FmiuBuce1XrbI0y-HDHnnvMo4Ld2y1zjSwG-ZK_lR_sO1jMmazIBjpBnG3KeT1r9qdihpBsxC0omWoXDLSbV8J8__cVrBSwN6zIBlwps2bkk8YyuGEDoUIzi6ezJJtl7XoZJf0dV-rVFi91tA0R5PGpRkvk3rrScLqNbxirBKYbs5sLzGA1GhFb0DpRRw6_Y0Udzu8Zu8lnJZSYUnJxDKvSe4U38XP9S8=",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -5371,11 +5411,15 @@
     [
      "2026-12-19",
      8900
+    ],
+    [
+     "2026-12-20",
+     8900
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/g81Q0SAtty3qHAfKg135tW3yRKmfAL-bjcluHkTKn2akRSBig4N2PRRCVaS21HLulAGms1Pk42UkDunXgHtS7yvsWWqiBdMJDFWABpRN6XB4jAqtecnuealvlxEYpIcYq2y_aB_bL1gPD5aUN3ANcyP89uYmWcxuv42RRdN1O2-hNoCNcXy5q36Nm2hh9xVDonWDee2JVwpCaCjvxLAQLjXAVWNbo4JqT4pjr43FPejEOmazHxiji8penTDuHBgjs24aL6dpmEmvx6pR5erPUiiumm6lXi49Lf5GPzLFgjqL2ipdQ1LGXPYuCRTA5-hBB27TRqeuZQblJXFavSgR0EQaXYI2edReJG_G54rnCqP74ko0nKLxJfm-YDkdg89vbk4pYi0UVIufWmM7Zs1PyV5X4EeNAGYkRHpE43ppd6m00D2pnXkss3qUjTsrYDqe6oytCiAmI1-2kXykMevrlt0wiOBI7mB3BAU1iwK6JZTf1kxMlDDqug8yqBvNARDFjz8rrH872Y1i0GtcQoa57UdGUVVPA4eWoaDRGUBFS3YprQ0=",
+   "photo": "https://ads-partners.coupang.com/image1/B1-qwZDq0hpsnH5XB7gIhYbz2x154pe3Tby2D-N5Pn863_4gdC_Buc3WoEEm-kdPzOXnG-qUGZRUuiivrVaL7v4F8pg1LK_swVJ-lw6jhxz6aCDzstd9kNqlFr5rJJBkNrk28TKn77TDXijKvl_etKJa_9iZRTCTT5zf4aGksI8y4tug8diK1Sg3sD_wj7oGRMJnvZObxhL56KHFJrQ5DpQzmJQN7vfKtLKiS_-Abn_QEAln3LBU3crskZIkluV3SIULDxClU0yCaFbSukJYCIPE_aOA0aJg4BJE6El-nSpwZ0O86sk2WGsBoVtH8dxnt8x6p790Fx3J86wYC86SVX4_bpm1y-v2R6IstcMmdIMw1gTTLaB2E1esBu3fQpmpOqU94vjz5SxjzN5Aag6AD0H9ZvmqHShzVzMTtdLPP_nPUqDacJFmV_X2blJIPe-PjvgiM1ThKIjgm3Wnk7GhdPxjfsRDVFQmMlTacQmfVaogjL5aL1TUofkGouTUeZ1fmmL0Y-WxYOzsXZcDgj_uucx1NrkiyzRNW26NfPBJJ8kWify7YMQJ2PS87rEUSwreucKNa9t9B_pCkvA=",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -5384,7 +5428,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-19 19:54",
+   "cpchk": "2026-12-20 11:03",
    "oldurl": "https://link.coupang.com/a/jrqdccCud2",
    "oldname": "닥터브로너스 오가닉 립밤, 베이비마일드, 4g, 1개",
    "oldphoto": "https://image2.coupangcdn.com/image/affiliate/banner/34be99797e912e1e17c3425d920c9bb1@2x.jpg",
@@ -6109,15 +6153,19 @@
     [
      "2026-12-19",
      30900
+    ],
+    [
+     "2026-12-20",
+     30900
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/M8MbD7o5obB3Zo4RM7qiEJ7MrA0rESDyRANUDa6suaSQquhgOZ8LLvpkNxd5L77h0wlCU0s7b_TqFnYZDdGa1YvJ9HHsAPjR4aHBJQ8ZgYrNX9HWrrxQdKhDXgIwt9OdjSi-hXv_9r-lbDE3aGxfax7MB6RQxocTg__QMBWVOfBPc1ikWC1WU4acexS3HdCayQGsz08Ii_VelGjBDZbXgVSFpOaLltt9Iu7Gk8e93zpjRmHpUqpNUrHgWWicqHR2sK99ifm9HrIgEpNchen2S4YiHeFt5eWTf4sbWEQep7n-ztpgREWi3FCk5H-3i2FT1kRgyMQv9pd9EdM8213m-3ywQ3JKYj9bpd1dK2N7F-iMpleKAkLpkaQgXb0i8zEqa_ncBrcmrhME7OVbqXBxoe6ze8FzleZPCeW0AMPTKEMw3uImqI5wwakDzuiFsTlHiI973DoFzr1dlBKfBOYTm5FcOszse50NLkCxosyvo0GtG0i-8dZKpaUiYHaTY3YNVYGwnmv7uqPCFxCO_WPQ6TD55FWPEITIAOfljQfteCfQzQtNff4Mp3pzOg7_ul7H90XrQCyyLp3PU9YdrxWs",
+   "photo": "https://ads-partners.coupang.com/image1/140Gtj-Ri-QDwoWl196MfQ5chNHESwOHF_Ew-FqFQjTkQ_gmhoXz8VamIyBCif18WHF-hyC_VuXGdx68VUSCauWr02GxPCzMe4cr0awIXItcAjCZ87vK3WAqFER4F73vHeiY4JK1pOLNHNk3ttFGjcI_X2RzdSgb-sX-CzRr-eJ5Pkz2pszmql46NaIhgVP-1OIIxBZSH206hKh-EcpXuNcEDhnWdkvEqRoTMQ7r1Ivli4kuu-tXoajnfFpCHBdU05SPQwd72w7xOyTI-cVl2wg8BUXg6e6pn4Dox6x7Ao9aqAH2tAzP--C09nCpvk12IWaO5QzLBV3dQAnQqWCn881SOQDTJkGwpKpkQArxi-RseIRciMj5GRhCvnctuiXfGmejKb0LRYXzlCRxr6drJrMJIwLRGOazGrk2wwaN8seLmEy4bgbrNrGL5Dv7LyUqPJDzLjaV_5oZZ7k6E7nKSLR3Yq4lD-10DC41PhrU4Sg_HBhs6wRWeHgkku9LYhK8HfVAKQ1J3TAfCXMk6G2Ze2ByFjy9YNHQ-_5NxLDTUwm8RGJRkjcZ5xqkrQA1In1M0R6A621LdtG3C-FyRlEZt1I=",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-19 20:52",
+   "cpchk": "2026-12-20 11:03",
    "oldurl": "https://link.coupang.com/a/jrqtBM7Qom",
    "oldname": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1, 1개, 950ml",
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/909bd92c418c301fe437f60c3e8b6e34@2x.jpg",
@@ -6864,7 +6912,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/QycwNW4LFBbUgjWOQ-EEoNSnPusAEQ7ny6u-CbdpVrn1SOjKfvJSNnQcqlOm4fUEDvGjLHPJWOh4URezuQ1wCQxt-YegLqCXblll9rFf8q7QLXeFC_rEc2p2AYRNGTv89-OUdDb8-Gzm32vvF8r_WAKZsns0lO2TTjH2FywLXToQ67VJ5DaCfJK1Tfnj5TyV0i_FaRqOHo0ViagBUh6Op6J_Cr31fF6jhgfUIV6RI7oB673cixuJvi3R0lF9PirIWwmU7zFHduFeLY_tIfkJsx-izrSy6rUHmBZaAlqNg9ebWARdk81A_a-vGXwTazdaY4eMGuzBMpEkRBbjAmtePfUe5cZ4IA7BPPbdZA1iWfHL81J0QQtzz2Lqj7o2lQcZZhiauVFdSwnS26cGaaUFb5xoFXb_vRSrUJ_4H0H6n7HXbhpQXjzyfkmfNG9j7PUjqs16-B129-WKw8vIBPM2cCeXINUlcJql5DoyjoHzHKrFQJRL21_AWpLrPGHJQUZd0KXmlpfIgUvXgpiTYy8Oi-4yXMcwo0nW-EwSmcv-qcu2rc7canLqqgqbw9a-j5Te1NiU8p677H_juTp4YkWAirByVeV9lwl4h6yGaHnMtZy9g1G-q8NIOUU=",
+   "photo": "https://ads-partners.coupang.com/image1/u_UfgZQExP1mOvVmu9VGEaa1o_9OQAD44NayvEhuGHZx1B7jUfk5UiDEM7khWRcAPYq__TouLG6neyukWFSAK5ngnpez12e2jWXMekaUSTtGYjQOwxQjYrScO9o5SzI1JBJ_vuGHspU3IKjiYBifzN3b3UpIJ94CU2kjj2y6f8WnIy2ZdKb9UOfB9bZEhtdumgLkaKw-e96oEm0j8dpQhYkBz7QxQBHFqshtPQ7Q1M3nbhYby87nj4a_zji0Rt7qXwVTbNT5fsIV4PL73CzwB2LD9SIx7w4VRHO7X-ubFjap9lqzADBoLiV_VGNVvNpDDUZxG0phHhLTSA0Do6HLWuyNhg6GCGM2ZBIwJTcn8lmcw2JcktsTdH2lfxEyMILF6PIJJ4ZSu0SbOV8STJ0A7-jZNp80rznGDEh_plGxg8s3JrgS64yIJTNwQzvt_foFoDrqkVh-3gd-g3Z_yKtm9cop0io7zgUnh5s-mY1gKlsCAcHiLVkKEzbYWg_GDzM2Tfve4rErNY3fYxcjgQ7BD2ONtqlCcjhhGegP8q9vaeBs6aUbod0YGh0m8dX-",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -7487,11 +7535,15 @@
     [
      "2026-12-19",
      11250
+    ],
+    [
+     "2026-12-20",
+     11250
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/guJGBPspLautAJoZgp42Wpl88phMb1l3wvzXVp6y8esZg6WEf4DCOX7W4YxTRBtcDiNw0uvyYYOEvyOflmQb-IxVs6pt6_nkDmsw4x36QrVSQysLdih4N6essfpjR6sRNezjjjH3hR3wCxjZWwkmRWyTLMMDcalboOYPPn7u3Vy_d0PNIWTykxCNdApllazEz2ObsDoAw3yovZkmJEbGQbkL9LjwphvSWtTZonT7b0td-4Bi2gxEBLJQePzs059Kurn3eKmMIc6JcjyOxw10OJDXUcNMVC9csGjW_iDPrEKU8N9do6SBe6WfLgDugL-zmVL4By9tgzer2aISPc7c5AevobYG1luCllsQ4oFiHDX58dk5NgSoqDumeizmI8kSjr7M8D0oyzQwxbzzwL7ndDvNePk_zXFmiekSFz41axGJx0PnYeKLZsPW_db0VMT2ER4wZ4jXdOQZ4cC9GZEP1vaU0WPkU686DxfL1BoYau3IanxxJ84AlMShbng4G6ByWrH93bneHSxnvvCz2EpQNOs1hrdseFiF-cuwl519DyM1YWItm_h-ct2mNiuZS5fo",
+   "photo": "https://ads-partners.coupang.com/image1/y3-wzSJycb7T5Kl9y1LCc1LDUupaOQWIwFjm8OTwuE_UQ6lPB6u4XNuiilXgUFsl4NQa2DZJzGLXmMAXd3yAjgs7cA5ohni8e_8OZ-Q1dawWznAT_ri5G_uE5YuO1Xeo4rhUIqcrd_8b9QRWQxHl3aUhIoBz45rHksfB0tE7hX-6HyvPEfxm_oERm3eXselXAVv4hLJQ1uIMsgIifOoI35lzG2TW9XIM94cYXI-TokKmikWBFCUSvpaRnpFJMhJ463h0tusKMkmAFTKiPZz4Gcm9cmrK11gSRwH1Hme70c5nbzPePDhWn1-mqRoyIFH5hUlKqQ_9-sTpU_QN75SJHBtEtby9e4wjdEyNS6LYO3JXeeUhisUDbZmzjMAW6xTxVHQkn__ADuhBXz4B5vxBc81GFYnARkgd0Nu-nSBF2GphBOKSEf4kXthMTdUyR0eFo4tJjLL00PGHHiUfMLyCkyass-dwG9WWq7tsx9MmqmtBQaXfV-azybS02NoDSpAJUfbs4x3GKuaUWCbMRAppL0FgeEs5tpPYpDJmH9d8zhBtu_n7opind2ghHOX4N5Bd5RN6nF4lhIY=",
    "real": 1,
    "rv": 16633,
    "top": {
@@ -10675,15 +10727,19 @@
     [
      "2026-12-19",
      18500
+    ],
+    [
+     "2026-12-20",
+     18500
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/bx0DBM3WsZt1qALvb_wkQPWlxmg9IESreiG-EdwP4yjzXwFuS_t2WQC_fdi8B3Fk0ofp4em5th097SuGMRgGlkgaQKuXfLqsYUOpWxQ4uM0KkQl9d8lToDNcMz2XwwqaHq4io3MarMAIf8EEC3J-P1zUqwcAiiO4Igvx-xKPL82M0VgNFyFrBx3XkrcnYIVN_ZDXfCEnmCdSRI2Sg-sUXOkhBxF5A9c-wBNZu9j1Vn7CibuU5AheDPciUG5n7bPHOMrBzfsj9xSawnEdGVzqQDUhBaZneo1UMD2YtldVkRzYuWpOunakK6xwAuDiXbe5zTW1EV_LMRIT-3J8c1X5EJKTeC7mwGKBrFa0SyPmqoDRgeQTXAYO590n5ax-qv8EvI6OA4SCNK7ECAIVgkhlhG33J29LGO1cLEWmY-3XvTCO1LGGOvT9Il6AKicVDyigIVaXP944_xb_pAFKiYj6A46jfMu-1E8Y1LuI5GLAqDrokRT24h4PVFEgVjOsMuBt_yWxnXGSSWZlWmlL4nxAlweoaib276hR5MbqNbtXT6yht4KzO6S1jZ05uekGaQ==",
+   "photo": "https://ads-partners.coupang.com/image1/bxFOo5AFrux4mpvJb8vwtVZ0Ix4vO-4gF_E_RUrGifdR8xDX8WMCtBz-DJGtKlcOyOOrZvhOSmL2mNO34OpVnR6sGzqy6y8xPHq1qyo64CU_REN5CfC2cPz7GhzuZ9V-mJQaX7ZVvR6W6r3rmQ242bnVkAuu7ekvL5jH1KlmaEnpxz2KXfFxkDpOasU3eykpKILP4HOz6q-vZ1fE5mCOn-4ydFlSVpjtXkpD_RVktOmKWR-x4q2FyR7V4hvn-oT-rJaMJ9wcg0n3DT_xm0-YohGp8lN6zPbFlBLNPlVRE_uQaz5nwj0spnyIKzKjArns8pI0LhLqGLYWWtYnMH2DC5vVmzY3KszSxzZfS2_vMgXaHf3U5gZd2Jx6D2K4sFOt7D0vicKKHpoUDLvcjH74UER-_O5xTlf2UM00PAB-9y6GkZiYhlEByn3XuHcfBJiAXLC6x8p2KuwqrlCvcNlW-_bAMG5T6V6DSBwRCnoiA84pBimCfMvxXPvKfNMU2L_665DfFoWv2aaWP6FVzhWEhjs9cU3nZk__yje9iCE28U8stAkBA2OQEWlXbbSJQMQ=",
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-19 22:55",
+   "cpchk": "2026-12-20 11:03",
    "oldurl": "https://link.coupang.com/a/jsVj3HxZqC",
    "oldname": "라비킷 코트너 건조기시트 섬유유연제 비누향 본품, 40개입, 1개",
    "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/19961925b1d580a5ce2bcfdb2912553e@2x.jpg",
@@ -10755,7 +10811,10 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/a23e7f0e758b04eb71f90e6d518e700f@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:03",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "xcard2p2",
@@ -10769,7 +10828,10 @@
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/56c912e432fa346b1b722ae773d273c1@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:03",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "xcard3d2",
@@ -11322,7 +11384,10 @@
    ],
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:03",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "tumbler354",
@@ -11616,7 +11681,10 @@
    "pick": 1,
    "wow": 57990,
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-20 11:03",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
    "id": "thermoslunchbk",
