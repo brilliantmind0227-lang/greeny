@@ -8619,19 +8619,19 @@
   },
   {
    "id": "rK3",
-   "name": "프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml, 1개",
+   "name": "프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제",
    "cat": "주방",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrw6gX5Ns",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7414746733&itemId=19375093900&vendorItemId=95979874904&traceid=V0-153-4f99040555aeba34&requestid=20261221201026102256951444&token=31850C%7CGM&pt=0&slot=4",
    "hist": [
     [
-     "2026-12-13",
-     5180
+     "2026-12-21",
+     5400
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/8411aecd031062b80199de7b33941cb7@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/nscr0TDlG3GlPiwcnm3mw-LhRpP3A4o5i4e-o2AR2_a7Gv96u4Hy_a34HA8nX_XX3EuncDbvt48P31ulRk3UEIQWROhVBpvoVldTIWP25ort_EI0-nmaFeYSaaMYFkgO34j8QP7xJ6COg1KOg_Y6a4RDdXUZxG4wGXhyRR1WERQiXB7_El18XZe_S1Jxw--jwEbt-m5A20nzwwm26SYOpN5sMpxFnv1SCnm2ZpeNxvM2YJRGbcrNrU31qyZHepGWDHYO90SHvEvvTKKFvAs0a8O8LN942ulNUE3rqpXQqIqDaAt3VjZFdTQ-5YzS9wWvvHTpQAaAhH_zWWO90y4JqgbIofNZchcNy8Ex6R_Ajgl6Qjf6qPLKpD8DtFlXDk2X7Fqhr1b6pQlzj-N7TXfKyA5niZaNYspDYSVjgysc6A0IqwEodg-PgavB-G1qUjTZAIQ7U4i8cDq4Ju-UrIgcRH0YeWhzhS6aeEQsWBVd0nmEk-ZN5uWVqbiPbVeWGyYu9T2YF49vSXKWJD7k-QnWRvZIDS7G_Y7_Gn1TYfbvKDHv5SIAtRJMQB4=",
    "real": 1,
    "rv": 100264,
    "top": {
@@ -8639,7 +8639,25 @@
     "r": 3,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrw6gX5Ns",
+   "oldname": "프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml, 1개",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/8411aecd031062b80199de7b33941cb7@2x.jpg",
+   "oldhist": [
+    {
+     "name": "프릴 시크릿오브 베이킹소다 퓨어레몬향 주방세제, 700ml, 1개",
+     "url": "https://link.coupang.com/a/jrrw6gX5Ns",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       5180
+      ]
+     ]
+    }
+   ],
+   "cpid": "7414746733",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rK4",
@@ -8651,11 +8669,15 @@
     [
      "2026-12-13",
      5000
+    ],
+    [
+     "2026-12-21",
+     5000
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/01be7b2a8426e25b58d1e500d16a90a1@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/iJkA-MSPJJ2eS9rTiJMdVaYElLjUXfbdxOt8fZxM5Odz677qE0srR_rox5UBr2huoIa5LiBu5Ck6JKq2FLTeG9Gf3ocprbmY5-2AYEbEXDFmmVoprBTVk5Ye_304vsQknuPvgXWrIwDI8nk5g5GPfuULqZ595GlZyOd2MLserxaW8JqPBdhvokpfvMqb88xnEp88p9_s3g1A-H1aU4xIGSi3GgvpLB8EqIC77O4FHIANau6wMpBk_c83WQGiunnjU2ITxdhiAnYKZ7k93vaV0bTKOU-6A6FiW7AqKtpFqTf82W7RnfdQwlQHDL9GuVCx2KNImP7cNNQZqmoqGLGIml2IbxkkowCMsICUDEhyF3osOkgJabzVzOb247hsT4rA29rUAAxY0Eih5uctUdeNprJ20zLsky40oXz0TWu8SmJctSB1KiJN9_MAFI1OGx5tlkcc7H1RWS0Anu5ImR1YsF9rj1-YPA8YynIuJFMxqHJLYaeljL56aFf2EFnPk0hN4OMNqLgL8jWiykMa1xfqBLCZpS5RG9jUy5MooV1fNPgfqK7FP1jM8wYkxKaaAp7ENr6R2CJaRQiwiAxmNtpP2Q==",
    "real": 1,
    "rv": 3,
    "top": {
@@ -8663,23 +8685,24 @@
     "r": 4,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/01be7b2a8426e25b58d1e500d16a90a1@2x.jpg"
   },
   {
    "id": "rK5",
-   "name": "살림백서 구연산 담은 주방세제 레몬향, 4L, 2개",
+   "name": "살림백서 구연산 담은 주방세제 레몬향",
    "cat": "주방",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrxjBgprg",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9212218013&itemId=27217206253&vendorItemId=94184421049&traceid=V0-153-384d60731279cd8f&requestid=20261221201028664147741193&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     16150
+     "2026-12-21",
+     8950
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/68f5806a6f0bf513fdb89ccb3dcb5e8f@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/-QbOxHmy217b3tL_-ZM0RkqRiieP5IBkE-XzFKgs4caExFrNm6kPs3REu_fvD-B4GzaTrspc2Zw2Uf_s27OJsNpAVEl0Dz_IjGE0LJ-ay2vX6uVCyeahPi_h4g8efGKE0neZ6iYZ3AriCe4bbUyp2ievAQKV2wPPFs_345iih9XDxatnlwkrBdkvNpfMFCuNxWSJ9Pj8JltEt5sTqpRIVewh6f_cqAm4TIHHV6C9j2eXABkummtL91sgkG_wEPp6jPM1goIDGz4KvCzBBtnK5f_bI77PMEPLIy5P-NDFmKNXXo4h6imxe0x2liHQf8pJZ3ZlYdaoDOBUXS02TBbAHKbk-y5-o5zi0P_V5LWYOlTyV_urTDgx5vnhrmqPP3Rnb-WlE3bx12EG7ZZtFA0ii1hqa6quawOyfRDq57vEzwVxPzxnvYeBylaD5F6Rw1NX-IBYt8xFkjHAzx-JE4OtW3I0mjbqm-2zsfVM32WocyW2fAnS5GfRzTFTMgZ86pzD5-mLHyKmkrlNrz8Wi_7nhzFAbAjFhR8aisRPDZZKdas9A-sQxA4EOD4k3uE=",
    "real": 1,
    "rv": 10161,
    "top": {
@@ -8687,7 +8710,25 @@
     "r": 5,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrxjBgprg",
+   "oldname": "살림백서 구연산 담은 주방세제 레몬향, 4L, 2개",
+   "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/68f5806a6f0bf513fdb89ccb3dcb5e8f@2x.jpg",
+   "oldhist": [
+    {
+     "name": "살림백서 구연산 담은 주방세제 레몬향, 4L, 2개",
+     "url": "https://link.coupang.com/a/jrrxjBgprg",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       16150
+      ]
+     ]
+    }
+   ],
+   "cpid": "9212218013",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rK6",
@@ -8711,23 +8752,26 @@
     "r": 6,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-21 20:10",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-21)"
   },
   {
    "id": "rK7",
-   "name": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필, 1L, 1개",
+   "name": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필",
    "cat": "주방",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrxvAw5Fk",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9877402302&itemId=29592861777&vendorItemId=96496612056&traceid=V0-153-20a56ca344c75627&requestid=20261221201031085010861447&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     5180
+     "2026-12-21",
+     16900
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/589bdca54c4625afa22676144be20f21@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/vm8_oFqjaUHebDMTvhGbqxGYww-Q-qmTkIYTRi5PC7D0-vYZylOzpvT7_yN6K4FLME00JksKJANHTTvYOIqI-oHCHSqkaoo8JEiYzqY-L6NDbq00UGxQemS71UYFtu8QF0Nsn67GtrtREkRil6aoJpRwopjDK_GtVfAv9WtxciAlPM_ggCXUWGb6RA1yNjEhI_hg6jfk69KcmNITw_L-Zv0j1dovzPEYSt9pMbn57BH0GzLmY1IElZAT0uEH8zJHivwfIb4uWRfcAH94hFZqx6FxRbOY-lOfxk_hX54Kvsv5K5J-NLAYen1d2LPm9lBG-y7jT0CCTcwFgabc7cTbY6CofZLwJ_CzBZrkw-qWemUR2msT6vRauGVrpcUNdkBTJRb9TYQURlzupfi5KEmoLiIHy0uq8f10Z0ywi1WF2kiqV3bcwnVniO2oYzQdkjJmP9o5ZGp3LQyux6Zhi5fLkuim2tf9zdj7H2eZgoROqRFwF0Z5z3cyf84J1vhDTeautuvpGHgMM1ur-7SuEWr5_BcDbBA2GTsDVLP4cQS4S9EQrQB9tOHsRqvsnfttlxpTTFbeND3iQ2gip4HBYLuxvg==",
    "real": 1,
    "rv": 187505,
    "top": {
@@ -8735,7 +8779,25 @@
     "r": 7,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrxvAw5Fk",
+   "oldname": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필, 1L, 1개",
+   "oldphoto": "https://img3a.coupangcdn.com/image/affiliate/banner/589bdca54c4625afa22676144be20f21@2x.jpg",
+   "oldhist": [
+    {
+     "name": "프릴 시크릿 오브 베이킹소다 플러스 퓨어레몬향 리필, 1L, 1개",
+     "url": "https://link.coupang.com/a/jrrxvAw5Fk",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       5180
+      ]
+     ]
+    }
+   ],
+   "cpid": "9877402302",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rK8",
@@ -8751,18 +8813,24 @@
     [
      "2026-12-18",
      56790
+    ],
+    [
+     "2026-12-21",
+     56790
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://image4.coupangcdn.com/image/affiliate/banner/6503a7638e6868e61a6563ee45ec999b@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/3YtPN9lG3PIxEEdO3eQ8k2Rk5VUe4AbGuNw4hjhPd3r2AAB_kxdXUyc5uZZoGThYAu_9XwCPQVWtRogH908W4_zs_v2EzjqDTx1IXfdGUt980jT3P2MZRydNH-8ZLA4ONh0rA4fXRJUa-VbasAG4E-IKutUXk-76dJ32lR-AmkAfR-jVY_v3BPmxEIriTuWNR-Cyf3lRQVdvj-oTd9WvkzJ8lLI8WlKlw9Js05p_wg2fujpj76ozauXXvNZ4GdSHzuzc0AqiYqJmdA4Ea0_Z4oomFAkasA6-zL1JdZsMAKCD1cv6EUe3cs7Z3Gy1Y1giZyvYfVNQsq4FkauoZjxllYk-G8BMsGIzxrFlkZzeQqA68Nf-Zq61fY6cg8pCtiZrsXlNmNYiHvsLlVw-rrUfJsHGnc1MXdr_m6taKLKG47bPLE6ojym1E7P038Z61VKD2KpavnX7SYkWkuwbMi7x5O2FNI1H-Aurcfe5-rlGCyRSOzSA-jL84UpeLvWhgOjKshGjnnpQh9ckO8c0lAli4woe2dsMgP67FIud05y30GuodvZ3P-wnKX_BiSBS6FEdi9GrqYgCioLA",
    "real": 1,
    "rv": 9481,
    "top": {
     "c": "주방세제",
     "r": 8,
     "d": "2026-12-13"
-   }
+   },
+   "cpchk": "2026-12-21 20:10",
+   "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/6503a7638e6868e61a6563ee45ec999b@2x.jpg"
   },
   {
    "id": "rK9",
@@ -8790,7 +8858,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/d_ayU3sbzwk83xgHd_dkbtEbJV10ijzVV81lVleXroV3X63E8YOFIBZkNredfiy7fVOXbccOBG_fmi1r_YQZDg06EKWKK5sRzi4bTIQJUEdX4Gx90pzgdITY-NRw88atOQFUL-YKsaHu6EVbkNi9kCNUhGxIwc3Eq-xE7qO9pVyzYteN-AOi_RUFAHMxWos__zDnYuPsZJruHwDFXc4IYfDQsh34ZcFIumPD_z1WO25M_jCmRH_Em1dcdv-MruEC1OWFFqnePtf5e5wgbuMYfLZQp5G6geRaPyE3CWetMLYiwJ67dT3wZx_Dqiiul57WeF28bKYgUVpCH3qgfxOGltC29J_A7k9YJGVXAdQm_LNwkQ0JH1uobFRL_IE64SaGkhvhhtdJ2sw55uFTbXU27JCilBGAVjrE6z37hvjI6Yks5RtZuO6FpJHBTqMmz6iUuGJkmyXGA7LFSO5A0TUzGKi5FL0UbH8iGdCwGXjlMaUmFKn8O6gLxjto5678uH5MEeQonfLuFOanTzED-WfiDtDpGHe88Kqr9PPD-IyfME0kRFgPwCP035nfziRrDZY=",
+   "photo": "https://ads-partners.coupang.com/image1/6RsrOsZf5t9haTF16UEkS3S1cVfgfOopbQJnERhnktu_eR1xowJD0W9hyCapjC8NCJCzmXLKrtFXIN5CYbZSfocYKKa6S0BbvAEXAw_9TkWRD-ntn4WFn46yRxukeHcUPAD5apWuk_GPvERdUDxY4NfmSknKlyl8ATIlaahcMhdlBCeIu3vx-TRl6Gy69k7_-9FZaAPC_HBIC8EbIpO7ANAi8imnCgqIWtoTeqFugr4KXBJMPoMNJVM-U4luI1wEi6Cf5L9snORGH9gBaQcj5Qt2gStl8Yd-ptxwPpS4oEYyLoSTs_iuaA6pDJOOa3p3octsbVe8lHgZJqTFtee1D7ynQfwhl3LEe5x4ypP21O-GunMITimsJ8fP0-UBVEPHc9qQRLOtijikRmXLy0hm9ZcMANQjCp0cnp41aaRf86n-0klfehANR1fmnHs4X0ktnbuyv-JGDuQUBPkUSmoTGXKlohm0aul0ifl466Tc667ZGpMxo9E1bUhMvUA__Peib0ongXs8USBaT-NJoqMO4VvdvOgLbrANJ91dg75yAu443L9AQI298g3Rp4Oc_84=",
    "real": 1,
    "rv": 1641,
    "top": {
@@ -8798,7 +8866,8 @@
     "r": 9,
     "d": "2026-12-13"
    },
-   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/afcf3f472b26fb4f02a87e83384fc30f@2x.jpg"
+   "oldphoto": "https://img1a.coupangcdn.com/image/affiliate/banner/afcf3f472b26fb4f02a87e83384fc30f@2x.jpg",
+   "cpchk": "2026-12-21 20:10"
   },
   {
    "id": "rK10",
@@ -8822,7 +8891,7 @@
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Z7gRrH0-mSJXl_2nZz0I7tGD7IZDpyo5DQdNcN6X3xmpT3B8c0QGkF1vgyIJGv8Lqqwr5X-Ix4B7XagFy4lR1Si_NEa_NY7qEI1cV1dUrRMpS7L1O5DxYDPDEweexRRbwRqs77F1B_dFKWt7vC7ZJSn8poia-6FMjrSgfoRAH3Kolwts-2h0GPms9wADAS0j8HyuRQeYnGS5dsABnfBATwj1suZ4te_xxlSMyutPj0MMFxtu-2-2-vO2Vqg55SzFiIEOCv-QP_ePRzAo89mpamlUR8yvoFz_HPUayTtmysAWIirEDkRSClxtI0Pof8IgInC4-AX29uuFwO0gwPskWk9lmtbsYAjSGYUKR3HuRTQJHQU6wanVql4rutCjUnlbQqfv2h99nOVGVcVhtfGM0Pb_Teob70N2S8fMQIZXxvTL5bXBYoK_m6blktpf7Zo3LDIBIZbeDsvNfe2YUzKCo4tXnf--aGKTPsyW3lcJ0E21UbvyzqAGvmEqM3EYgjIBDtACqvMpuYAQhdTgwjVSiFoUf7pncHX9Hw9dvrHm620N8IlDbl_MXw==",
+   "photo": "https://ads-partners.coupang.com/image1/t68QMEHiQGNQQ8S4t7K-laBLXszwDHPFVa-rmtgicrhvYncZz12O8E2Mjt4F3F_Qzt6kcjfPu4q2gl4FkM3MEhCU9V0HCwPphgNr2u4tu_HkKETQQQ9yFWVsArRTP0N1xp6aacWuFPlkrgQuzkavpUzHtwLGQRhXPfWckvRvd5TQqImli3izwT_fg78U8K1RhhHo7ST8Cfc6F130tki4WKDWge0V0GK12-ne2GIFrJJttg28emF8L6Sq-nFPjTRVEx00wIDtC_jdrpG_d9uPAC9nTKejm6JPNK_5pKEZgJwn-3N2SYoL-EugnZ1tVK_v3l4vrTNYx4IITB4HEAH-TEPpOiL2rt6RPj7rAqzbWL4PKfqTo4uTUqyoyrLEg5cV4fGAsqdBDzC1diujzRn5PL9TA22a3Y4K5kKJZ4_ofi65BZCo3_vSs3oKWeXqpBEo3WNyLyyVybocVTwBQm51GFIN5tByWJ7Fcf0FIoTaPfShWw9C9HSwub5topvcyjd0Jz32U6ACK2DEOdHPvYuDozmuhHNCEaRZJZpZ4bkI9Bba",
    "real": 1,
    "rv": 2593,
    "top": {
@@ -9980,19 +10049,19 @@
   },
   {
    "id": "rT1",
-   "name": "그린코리아 100%천연펄프 3겹16롤 실크데코점보롤 200m, 1개, 16롤",
+   "name": "그린코리아 100%천연펄프 3겹16롤 실크데코점보롤 200m",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrBnLJwpU",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8387765022&itemId=24244081467&vendorItemId=70156933413&traceid=V0-153-b2329ba010422424&requestid=20261221201034733147743190&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-21",
      39400
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image12.coupangcdn.com/image/affiliate/banner/0051ad0abe36e1b65b2e002772bbd779@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/F5sVPrVfxHSOgw0xF6glsoIaLWh3seseZpVylFsXpiUOJz_56grdK70DjWmB745evcFan8az_9HTiKHrywFOHsd156gOJkCRVUd23AQmN_KTMXV-baCOYbLy7c4Ic8Md7xke3fUNfUGKw2xrVcMixH0moVD9mDrsKhkF48KlDmGGtKD0hzDNGFHUK4I8e-D-vtrVIz4t5g0gPWuJkrZr5bH1IXOPP2zG5DVY-Ojl7Q4nQbzko6nlJRVtwWHM3bWkO3IM2eL_qi2EPmrhzxMf__pmpGGj6tNAxQuWiJuz1iEnpYk9O362fsefB8So6i03TJu5F_pwFr0z3_SuAfUhi9rNHGggKv8Q6gn9VFyFSMA_E2utpGxZ3TwLT8FavAyqmvqJOu5cS5Pl6UwUFIuZEn3U_zK25nAeC-Yernj8Yfr6uUKTb-gcb_47MLERSq9k22MkI-GENewWUH3aQHRgEIzy-QGI_V9LnUmHYd2H4TqftLBiplG-PvnPTcIEYaO9pm4Ut25JrHlNyaUTGXQnNZl-TbujdmGpdAz0wlTwkZQCDfkCae9Y_Wo0SkN7e02CnPFPhIXUoYlTWGhlzbGio5kNBtsgq2LS1Q==",
    "real": 1,
    "rv": 5658,
    "top": {
@@ -10000,7 +10069,25 @@
     "r": 1,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrBnLJwpU",
+   "oldname": "그린코리아 100%천연펄프 3겹16롤 실크데코점보롤 200m, 1개, 16롤",
+   "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/0051ad0abe36e1b65b2e002772bbd779@2x.jpg",
+   "oldhist": [
+    {
+     "name": "그린코리아 100%천연펄프 3겹16롤 실크데코점보롤 200m, 1개, 16롤",
+     "url": "https://link.coupang.com/a/jrrBnLJwpU",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       39400
+      ]
+     ]
+    }
+   ],
+   "cpid": "8387765022",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rT2",
@@ -10200,19 +10287,19 @@
   },
   {
    "id": "rT10",
-   "name": "대왕롤앤롤 2겹 점보롤 화장지, 300m, 16개입, 1개",
+   "name": "대왕롤앤롤  2겹 점보롤 화장지",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrCgZJ8ns",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6224594305&itemId=12475672687&vendorItemId=79744488013&traceid=V0-153-2109dd156435ced0&requestid=20261221201035837255792701&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     36840
+     "2026-12-21",
+     36940
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image9.coupangcdn.com/image/affiliate/banner/55f853587456ad14cf991d4369dee6ae@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/7OlcXVKmFA3nVPvs7L9330dZZ-mLXcBLtlXW3hI3rBU5exfTo3frAZNQMtBB8hsDbxfV3knJN9SuL97s1WgvtFBT7azh9SPXU5yN3nzTiZku-H0hV1ocv5DQKushVkwAbmker_e6X1pzJr_J97LdPoGQhneJnvWo0GusoIyjp_0etpzpRd_LcifqFZDK3jxficaDtvvv69NI8b_-PlPQQje6XTjd8F1Yo3mhmDNtw0e_JRVZ2m471orybdQuV-RSPYMUK58N-eYXvaSbRDgrf_2iACLH3iMzckmPkcmuTB-peuwAEvQvshUrftVBh2cggr_Je8wmOj8jxqmEQyzXfvOsp3mIWOPxlmcOW4uM3wq4GqfmUJAQuglxjgit2Op3e1YE6mvi-N7K4rsVw-ra622xIS11ioQn46xJMCUHvPAxKK2MI9V6ENiIJRS2LlYOLkZI230LKXorCqaVHdlKVM1071SornTRCYdCxLexpqo7TZocr79NXhx4eFPYXmYGIfQsED8ejhsLp0GGFHmZDNGcsBl3bEApjkV2DzmsAlvrE71OROAvF5DkGdrcRGxVWlfhkxYTosYB8d8ZrhwT2t4lJQ==",
    "real": 1,
    "rv": 10359,
    "top": {
@@ -10220,23 +10307,41 @@
     "r": 10,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrCgZJ8ns",
+   "oldname": "대왕롤앤롤 2겹 점보롤 화장지, 300m, 16개입, 1개",
+   "oldphoto": "https://image9.coupangcdn.com/image/affiliate/banner/55f853587456ad14cf991d4369dee6ae@2x.jpg",
+   "oldhist": [
+    {
+     "name": "대왕롤앤롤 2겹 점보롤 화장지, 300m, 16개입, 1개",
+     "url": "https://link.coupang.com/a/jrrCgZJ8ns",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       36840
+      ]
+     ]
+    }
+   ],
+   "cpid": "6224594305",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rT11",
-   "name": "한예지 3겹 데코 소프트 롤 화장지, 30m, 30롤, 1개",
+   "name": "한예지 3겹 데코 소프트 롤 화장지",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrCmY1svQ",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8554356640&itemId=26522992392&vendorItemId=93944079591&traceid=V0-153-579ea2f104f80b12&requestid=20261221201037021228275754&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-21",
      10720
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/6de34f973c32083b6b07bdb59850f5b3@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/mzDyvZac7rR4qDeQmxuv8Oa3IQltRIAGBG-g2s_QipIgAERLuPEBa-721DEIY0-4s2CwYPhMystb1WMAyHZKgoy5fa4MMu2VZ0abrdvnVm7UE9o0ReWynCHkhUfxmJh-nfOo-nNp5WfdUJ9zMoM4qT4GvxNFJ8k17Y27RrEkJ9vB-KZiuIaeGY1wbX3mDAn3GLln9w999zSc2bCDQimjx5EHOjdCINd2qiG6JbEr-S8wiD_PXDUJANA8gAdTdutJA5g7WzS8TQ9YVKrmm-VvsZFAmPjNback9Qc5Il0P1YWSuXdVQosdmTis3oB7eyGO0t30a7ryWe3Q415DoWEE1vVkc7PQ3qHuV_i54o0PhcqUofGvH6CKKxIROsF--tWbbDhJE0JtzzdirlT9YxibaU8PF2DPGj06sEBKVUGjCaN1ekTfQ_1_na4xi4vTY5kdJdlCth4vfZ6PR95NR1Y-e25JTAket6UHJl8aCwYUAlqbiB21cdwIKqWIxOtXPAuPG0J825kV75kb9Cb9m00evU6Dnod526l4ycwn8yZF608NQqESAKU7MLxSXLHb1CbR8Us9",
    "real": 1,
    "rv": 9020,
    "top": {
@@ -10244,23 +10349,41 @@
     "r": 11,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrCmY1svQ",
+   "oldname": "한예지 3겹 데코 소프트 롤 화장지, 30m, 30롤, 1개",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/6de34f973c32083b6b07bdb59850f5b3@2x.jpg",
+   "oldhist": [
+    {
+     "name": "한예지 3겹 데코 소프트 롤 화장지, 30m, 30롤, 1개",
+     "url": "https://link.coupang.com/a/jrrCmY1svQ",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       10720
+      ]
+     ]
+    }
+   ],
+   "cpid": "8554356640",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rT12",
-   "name": "그린코리아 천연펄프 2겹 코튼데코점보롤 250m, 1개, 16롤",
+   "name": "그린코리아 천연펄프 2겹 코튼데코점보롤 250m",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrCtcBjga",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=5540169633&itemId=2307301351&vendorItemId=76010883634&traceid=V0-153-71bb331eb18a2cbf&requestid=20261221201038191274829641&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-21",
      34330
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/9ca584aa15c436d3f9e6c9553e37dc54@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/wYvGx1M27Ldu18emwYq4A4poDY0RD4VChjprZNmDikpLqVWGR02FeTr-JV5DFnmDUqo3u0F5HO5ebjcYIAiZFyZPEJbM2rcHb4S5LXNamqZ37OhmvOJnQZ9W9q1QcSr2Jk-AMGdFhKBUGl5daMcXXSNqN2t9iBUa4zUiMHLZ12GV5XkLn_blvPTFynhJrf3qp2mAlXkTmSwyPQJQvMdZlP0NeDxpBpadutb9UZ2oLblWJq74ANaohlfsBQqN_lXRSOfnsP6lSN17FpIX2TBjbPHTgyon6Gjr7r_ObwB2L5cZsvmS6zgw1LR0OpF12lzpja_Ry3x1461nYH98x4jYBYswG8djAKooY-RRuforhByg784pypG8vR5QlRBWQ6ERI5gnuR55mQ1iSm7V-rJXVDT3Nr4lCNDFA6vASA0Beh6ncPSBObw1R22gA8YPK1V32yUY-3vZaZ-H7tlQ4jt0xeUz51Q7p5bXxhMX_J4Yp7OsEHfyewouJSFdgoQDUlDA68qly1R2sx3g4IfJoTvsexe8qVsfrGJ83ulWUWcX8DbdJW0afd-Q4NvpQ5pRrVE8zdWdFWuiRA==",
    "real": 1,
    "rv": 250,
    "top": {
@@ -10268,23 +10391,41 @@
     "r": 12,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrCtcBjga",
+   "oldname": "그린코리아 천연펄프 2겹 코튼데코점보롤 250m, 1개, 16롤",
+   "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/9ca584aa15c436d3f9e6c9553e37dc54@2x.jpg",
+   "oldhist": [
+    {
+     "name": "그린코리아 천연펄프 2겹 코튼데코점보롤 250m, 1개, 16롤",
+     "url": "https://link.coupang.com/a/jrrCtcBjga",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       34330
+      ]
+     ]
+    }
+   ],
+   "cpid": "5540169633",
+   "relinked": "2026-12-21"
   },
   {
    "id": "rT13",
-   "name": "자연쓰임 블루 무형광 화장지 3겹, 3개, 30롤",
+   "name": "자연쓰임 블루 무형광 화장지 3겹",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrCAkpU5s",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6269022394&itemId=12810035098&vendorItemId=79744630234&traceid=V0-153-29b667ef3d6bd826&requestid=20261221201039672279965303&token=31850C%7CGM&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-13",
-     26690
+     "2026-12-21",
+     26790
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/9caa6a9526b93ed3db9404d6225b139c@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/7FQwU65mnB0znDgU7Kf_TG00OiquB-9AHWoYFNCLtnpxee5efUv9qZ6MJMzdCKag5fDbOJJ9oxJNuaF72GqcS0XfFk_XIq84wZDObwtxf1KbrCIa1FEpUVGYkibpfK-tCzm5OFw7OWuqeV0NNfiTdGk8YMvQutasFHLdHWLYxCpW9biVRk4LKQqu_WKociZHoPOZRyCkR96chSMQFaf1u9jcGcSuS2hCz41un0zzY7zGhcViDIDu6Q7zU4sauhK6BPombxTkPmaf0TybCqg-umQQUHRkocLb_jUhzrwBR7Q9fDxuiPlNdEUD2yD7GM-qTZbgpRs24C37dhUZwInry9zFDsShmsBUz0cBHuT93ji5hABkeiSkXs8YmDADzXXpexY0s7rKqG61dxcl6PNG2ptJGbKOO5EUXN4Yp1u2vKMDvv7Sy15OBqqmDQ2PNlmYWhq5u9hvzJ6ApRVyc3M_DPhDrPYrePDi9GdwEl8aMQ0hmjR-F4bs92XuoHE7ATvjnEJBS9WYemzwxucwLcVkk_JlRMxYr9iNO72xLoLA35F5Q7tNF5nf8heXXotkTeVDfZfa5TGrUvcQCGglB5eUoNQ=",
    "real": 1,
    "rv": 38224,
    "top": {
@@ -10292,7 +10433,25 @@
     "r": 13,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-21 20:10",
+   "oldurl": "https://link.coupang.com/a/jrrCAkpU5s",
+   "oldname": "자연쓰임 블루 무형광 화장지 3겹, 3개, 30롤",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/9caa6a9526b93ed3db9404d6225b139c@2x.jpg",
+   "oldhist": [
+    {
+     "name": "자연쓰임 블루 무형광 화장지 3겹, 3개, 30롤",
+     "url": "https://link.coupang.com/a/jrrCAkpU5s",
+     "until": "2026-12-21",
+     "hist": [
+      [
+       "2026-12-13",
+       26690
+      ]
+     ]
+    }
+   ],
+   "cpid": "6269022394",
+   "relinked": "2026-12-21"
   },
   {
    "id": "l1",
@@ -11617,7 +11776,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/u5012tFlFyon4OOQu2LApCFQGZFCW9m5ztg7smg2Nwta7AsdfZ90R7fbPNnrLSdK3I0vuKi67uKqD_S_k3E8kV7rsVK3QzBwRkdosr-oBab8nsdPZacPz0QCV1TRezy4n3YFzfCb4b7t3FiLF9RlgMpg92-Qvaaw2bYbPgqiRrVZTGFrzpM__HZg6fr-hbrguWdoEqB069muqegEs3N2rGBHQ2TJQQlGrofoxpNxLgTXIEIUSYDzUKzsGZdXgLCqNvn0K_48l51RtJnPBRaLt7BBUNKo45xfpImJaBKfKcwcUaDr_7yWAwKoqRZmQxrHOpEqwTNTML59FpX4LTBoh805H-sMosmc2A1iTOn5ffqEIV5KDH5DvbgFgm2wck5c7j0BkX7Wt2E0Wfd-astCkY_jxhcqL-dZIuqgxg6LK7kizOOGxBuuBPRY9SD76KGpTG-SJp0yXXUrU0bdahoO-MAHqWOFtPbsP0IthlenBTqLs8FJxWaIrfs2wN4Z5OHJiGoc_V4m2hZYIwTZcGhFz8HLV3kV_Sv5CeQZwFWMkJWVPnCN9usogG63H6lMnEKcJz41RGZ_uHwn2I-N",
+   "photo": "https://ads-partners.coupang.com/image1/p8qPUxTSWojAUAS8pwcfDGQMWwEpAKFf52GdS6RyC_CQ4pVQmgBXP4rlB0uY3jps-_cqJlHKN0Y_IzGppF6jsd-14kx9sC0ssynetAkRj1LY1Ku-9grfR-s1TCjAMszofWRLf-HwbWNWncvlnzvxPglPaRoGj-KKxgHgrcXOIT0JhYV2ridV_l1ud-ZQxNCkzTMHV_INDxC6bS-2sdjihOKHD-7mFCX9j5gec8JofldDbID6umds2nHUICl3zvSgm414VLq1lGAMM4asEN09d3R32g-TEN4UXnr0r2M3KN9ijDlxdsOziS0KF1Ml6q9o29oKbPi8oi4xu7GasFXVUj0PY5f72BgSC2k7uf4m1kqtWHSATPk4AWzoWKYUX4Z4X61atcTROrFthbhC4n8Nv2UeGprL1YJF92zBFnrKdY8WKDSfFkRfwWi8yIzMfeQDdR6wgqumzBuYy0QCG_i9dCfkbA9UFwM0gQeMc5LaglUpa5NIV1oURSrPqJNxcnu21UtYnwCI3YFz-IR5gfOpWyPnKFEp2uERitGdzwrA9wyXS-DQdg-yqqQf3bfOwzyA_s6ZczxeNgkv1zuvEgNPBTs=",
    "real": 1,
    "rv": 22950,
    "pick": 1,
@@ -11825,7 +11984,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/pa0G60dixtdY0fXOpZV-KM7uYxWC9NB9PTmie9rJ3ID30fK3i5AvGzmRkEsiw_Zf44LDULJ_RizadaJaDNBuisFPgvwshbld5m3-3n4xXKHZmLtVJ9cQNdPev2QI79nJR07e9ejKXKZB9OgqnK3dkvSH3200-lUxIp0T4_oIL2JvIBdsXdZ7hcu-WM9ytbRP8zTzAvSbb55BvIiUUDNnbGToXppWQw92o8C4fBIcdW6nK6OqZ8KDrad06ltmu_ogK7juE86CIlev6hGEM_O3VG4G8SRcuz9k1faoULlbGVreuapYC8vNleu4VvrGZ5x6Ptsh7khgoDeL_rYllE0aVpyanvXLD9s05LeCjFTvT8D5Gmr-EfGs6dH_uYPeHJxHa6ElNJUMwq0hxftLnJve-yX1tBOhQkI_6eoy9smNANBzPS0dNHX7K49LzckWCENJB2lxq8dM4OLMu1EgC5UxBqg_MyPuzmr0FwP6EGpLBiYi_NM1UxKr9apDGK2kGWy3g-ZfQk4csntR0i9Onnmmg16oqwX9vS5qUWZ1FPD06IbtGILTfmGRMIi9zhvRhVMFnQ==",
+   "photo": "https://ads-partners.coupang.com/image1/x41nFg3v7zKlsOi-x6CPeMAZwx0-TphZRjq29nIFyQcobRtKkjt1s-UGB25OPSG9eNfrYJOocPMdtUQYk-kZt7EoGRMze8WSvaiS6wkr11bZBJdkZ1Yp0I6Mvmf0rWOGJsWB7oKgJuL1atfaNgKSDiC9998GfSJ8z11cuqOsPTqP_q7dU8u7L9TP62cYmrzVpdZ0YTzHUgyKh6yOUFoFKnYz1E4wo0a2qg81XFwEhdu0FRW_uKrXRV1Kz-NbdSX-i5WMSxGYIYCZTYZYeWDP-r_rVNgDLMIPh9vUOzbrInfg41MjSd5nYX_U1beKINCkhWu-X8xZWtlQEl1xJoqBv8HkbEjQaNS4svWnr4GNHaYmpgWFgdclR75sEzI7sI1GA3WB9mhtoT4tQvVVF_ZFGdreSuOQNQ5jFwxDi-DwaFDidHGMEgiGskHq6xQAWrbZ2LjRJcmmdjhZHpffH4CgJ1QfNrKus-r_-lu_3jr0gpQyCX88-w1ezfnclhQHAxqjpjUzzN4zgK1svaTPyJ8tJCF-KFnjcu5h9E1QD0uw6h8wgjQkb2Aeo_JBF0ds6eW6t6jfIra-XL6z",
    "real": 1,
    "rv": 3920,
    "pick": 1,
