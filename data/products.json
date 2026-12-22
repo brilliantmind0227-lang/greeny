@@ -839,7 +839,10 @@
    "ico": "🎄",
    "bg": "#E9F0EA",
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/0da196aa3957c6d77c032aa782a0d97d@2x.jpg",
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 13:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "xcard2",
@@ -2149,7 +2152,7 @@
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/7af5836d93da491a8b06bab122da62f3@2x.jpg",
    "cpid": "9637075943",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 19:54",
+   "cpchk": "2026-12-22 13:12",
    "oldhist": [
     {
      "name": "아베다 샴퓨어 핸드 워시 240ml",
@@ -2163,7 +2166,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "lushbar",
@@ -2362,11 +2366,15 @@
     [
      "2026-12-19",
      38450
+    ],
+    [
+     "2026-12-22",
+     41990
     ]
    ],
    "ico": "💧",
    "bg": "#EEE8E0",
-   "photo": "https://ads-partners.coupang.com/image1/KQtYDPEfwB0x0fStKXlm0ZCWL5-BY_GvPZV_p9xTXwiH_De5CtyFnTXOEhJ6G4008Eme-lqrCVYcwAgSyx9DTOdr8T6KG25UZPEqLkHRN_spSh8mH4nq6W7rJgx1pbStKxLj_XyQN348iD-NcMsS8rYuvfnZef367zH3cZ-DfgQvIERTmeeDPKScsECpMnCM5Wx7LYYbq6-DUtLExLDU8K_kb1XejllmMtHAJjp2HXsRZOqcHFzwnXdt693g9Nr7nyll--h_LNNSMT_uwcfTaYZ_9nZ9g5BdPS5KJUEJqcobiF9RtX4bw8Bb-zPyQh2GOaU3qVW9DvbfYVDRoKVPDryv7n5p4ubSkJ2y27Cres0hQGx0S722ZgFkskIXpmJLcGtHcL-iwztKISFU77FN8cQP09_7oiyq-E8lt63ljxVt-99RMAbJFI7MJftIkrqeXIIANp-KDHXjLBYZpjkNytl_4J_AfEq2mUSJerSJXP-mVkZ8u8MBG_1YMNU_0yEL2W73tkYa2BxDsIMCVOoRAzcTclTXZQ==",
+   "photo": "https://ads-partners.coupang.com/image1/yldSNRABr-S2v_RSykp3zwcdG1gd6rxts85iC4Bx3VXbaV8Qlm-vH0aM682gpzYQLdfuHF4m70SL6Eu_pgTuoAEAYZjd56ozU5sPfJANUEwctrw08MMCpn15w2F2GiLz1n76XOb4r1x3m-Cyia1JCzE5D8PXGDXFTiaybPbtkZ74TRXbi9wdNlQDXVOfKA6bjS0yuQYdNwqUK4At9ASYvCkxw1ka0ivSaqAooFv008Fz9hjrZQylaZjsBnz9wuRLv-p5CZK_N5GsY2-rjG4V6PqPldR00uEasRL33HqaFnPv-dAJp8hxJkoUfRXOSjEf5YbEajo9EkMSKYNeunOxmXk8LL4Vx4rvqpFGrn8bckekCAD2QVfJQW6F25mExIZYzL9-rRhW3eH7vSOIk53oCrDfqOPWje5jdYwgFkn-Pput-Hi1jvNdJYGq4zuvHcN8aTiHULDyG02bR8z0CrG0bkZJeGb1SHEiADYgmW09sdTi0w9kB3kin-rss2GwiM2s6kB0-SY6-DP-cQWyIVRrN3OSfJX0CiHcZARweTpLFIJDlr8Udwe05m6z19-A-ZI66I0H",
    "real": 1,
    "ship": "로켓배송",
    "oldurl": "https://link.coupang.com/a/jqoFLWpD9E",
@@ -2374,7 +2382,7 @@
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/a12739afe2a4b660219552c3ac0d7708@2x.jpg",
    "cpid": "5386965948",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-19 19:54",
+   "cpchk": "2026-12-22 13:12",
    "oldhist": [
     {
      "name": "아베다 라이트 엘리먼츠 스무딩 플루이드 헤어에센스 100ml",
@@ -3488,13 +3496,19 @@
     [
      "2026-12-18",
      23160
+    ],
+    [
+     "2026-12-22",
+     23160
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/c73d90fd1abb3c7282e1eaa0b0ecd86b@2x.jpg",
-   "cpid": "8618761237"
+   "photo": "https://ads-partners.coupang.com/image1/u8TIS_IQtbvaHW50u1vWC9hWMc5Nfehgt5NDKJWtjXftkVY5GvNoppt51Gmx3CJaQYv63ZmGjEpnbap33ViEAMzQPjvbjSgiELWYRzjm-zczjMOItwrIAIJHWkxio_dQNjjVQ7axCt7gkvQNRPPFsjS7ODYmmyabH8LtMiKAJWjCpo7NEX3Yr_ux7TLlb-slgrftMbt0hJXwdwfOrHCpfisxRx-FVM9UvtB7mGVsIinpgQdquyGSTPdfd97YIdGltuFMneDQFXEc9c9wgicY-xHRa_JKmc4tfylGR6PDDEG2EaCmldCLrdPHvJmJwB2t_JAsyGQucOGl1WM3jx6pcNU-xi1xfQk43QKd2jdAP8Q7-22sRxFRVEcttE6L57FYLA2tn-sLI1DHF5hEgWJpIMTybf3kZSS_nxOYFdG6g08Zzwr4xw0K3RRGPdjogIl-cukDjKghu-52RKy9S9sccxmh6yuei32eFgTFHKOwiz-0Qziph2BBvobFMmMp4k97HbBJmEE-VGG7bH87JkFvKjmy09HsLZLZWD8qmWJWrb_-x95aVrzfokAX4I8pCBvsDkqFnY5S-zcRzUg4DGEo1w==",
+   "cpid": "8618761237",
+   "cpchk": "2026-12-22 13:12",
+   "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/c73d90fd1abb3c7282e1eaa0b0ecd86b@2x.jpg"
   },
   {
    "id": "x11",
@@ -3784,12 +3798,16 @@
     [
      "2026-12-18",
      7260
+    ],
+    [
+     "2026-12-22",
+     6240
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/A0NaFhIxynm_OxvBA223_R3AdpkemF0rFcAyxBBp6cxsDI7ciq5zeP5sfVrFOmTrQBa5aEYow5-rl5O_y_7EFtZRdp2k3HRR2FRwLlPVmjRtXihhODlkl60KXNHVMde4yE0OyjhH4En8m95MywAS55FYDyZEg9Vgk-klKcGMIVdlCvsP0DQOBzCelEjvWn_GxSpfw1TSh1yzFlde5o7zRUZnTYQUOjiR9WAq8tzlnce2IE_W7ongy1tGSgwMGCqMK-3HauMRzH64uXsE-02bQxuYBt4vJmrAbC1-odQkHxBpsRRKi2v5VlLm1T-fvFj8MAe0D7b8ujCtnHPGsahAQRW0RkxKIO6H3XlsaK1S5kwWNTlXlyNvTG3mna5_eKp3Alk9LD8KinQJFSaQF8xJ9P5fG3bJZx0ojBiXV6jZ3cCLMddyePrK2Evsxh9P3S08QA55XsjlR67gs2LDEHA6Pztj_BpTE-7yzgiB5s4TehDCFIxAGi3u7iBUiGn2MOB8ehzPka22_W7eTUc=",
+   "photo": "https://ads-partners.coupang.com/image1/CPL3ujHMDdq7gpq6COhAZQKWDcfJ7CPykjw40UH3bSKFWvxtlX6EWjUOwvI-3PkWYz51pjr2vGJesiMHL-Go6oRg97c3wtn6ZlK0SX5u3oPgrTxOYUM8ZvzJ5QHWY9Qn3ngblT9p5zVYM87AihcqXxJkwtokTt1LmBuj4sLxgHS2oUP8pYIuJ7uPgREGkvXWk97C_bAencFlNixwjWrfrqcyIXV-5N6N_uR-_JYQqNQ1wCevNAFxJOL0jS6iqPICaRCJsYfQqR42Hdj4ExvTimIP2vnNXe9w0svzVixCw7r0-uSNNUhNt3VIILefsb_CyEWgtQV2Tq07gI31OD6-M6DjnY1My2-rLCRpi7zfgFAHwuXGkeS8BxFvKIkclGOh1Q2ggL-Q7yjZOzieEmUBgyMNPdz3PkFC7iUKhP0bSfbkbfYth9_QmNWf6sdI8vBzIMjUOzgDLAyCE3DySPzO7Mp2Uk_23_x2Igdo3dUHZUn_GvTuMnSSqJrDfV5NG355RuEaqfYyyYB4Y89OmEAVNdy3bQ5Aj0mBS2MbjtlSd3gTwcj7TzHKLsQp8A==",
    "oldurl": "https://link.coupang.com/a/jrkuxRdUgC",
    "oldname": "암앤해머 프리지앤프리저 베이킹소다, 396.8g, 2개",
    "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/4f9dff9e7597bb8009dc91933c77552b@2x.jpg",
@@ -3808,7 +3826,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpchk": "2026-12-22 13:12"
   },
   {
    "id": "x24",
@@ -4932,12 +4951,18 @@
     [
      "2026-12-18",
      53700
+    ],
+    [
+     "2026-12-22",
+     53700
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://image6.coupangcdn.com/image/affiliate/banner/431c7d38d4299a98efe356f5e7231490@2x.jpg"
+   "photo": "https://ads-partners.coupang.com/image1/z0v_UA7bJJh5gtdzz0gqsLKgqKuZ3oAxjfJrXBQ-V6rXvoLtPBNpxp5li_T1Zxvw4nvz2_2OMz06cIyfrj49BYrC-b9sLRZ7l1siQRTLPCVLVav5nc9l2PCRGK3wPpbCddqIcEbz32r0VT_yMpHoCA-O19Mxot0k8_uvk08ZT65XZ5zFfCvl53vpGqygC0jJK571uKI69SAa5U3SOpcf3U9muU1zDDyaZ8cZezK6meiAQO4MLjEuMrvxRJQExOhky36Fgcy6lWz79krLpIkX4ROSXcUnOT2AYkIzC_-rf-q131hiP1G88eXtbS92nBVGwUqpTqNX-PEelYAVrxqQt_d7zymbVUoZJrqQnPmd14_Tc_UwPpDWXTz9saHwCa25KOqxuN2ALpMCdl6q3VCRniBZX7CGUAYN3ZRzEWj4uxY_BhnnaQiSj7IhkLuBgN10pTAo3M2xdYeCZ71Udf4Tn57IZ83f9T1JpCvAWyqby4rh4xSXVKqUHlyxIvcHfSGkc0HyPd2t1qGGWslVmvF_8kqvucEPBjRF7W4Z7IdZf-0=",
+   "cpchk": "2026-12-22 13:12",
+   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/431c7d38d4299a98efe356f5e7231490@2x.jpg"
   },
   {
    "id": "n4",
@@ -15423,23 +15448,40 @@
   },
   {
    "id": "bassopomace1l",
-   "name": "Basso 도나파올라 포마스 올리브오일 1L",
+   "name": "Basso 도나파올라 포마스 올리브오일",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwylkbuVMG",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8534976831&itemId=24707144052&vendorItemId=92082852285&traceid=V0-153-689cfd7b85fdfb56&requestid=20261222131303206274824289&token=31850C%7CMIXED&pt=0&slot=1",
    "hist": [
     [
-     "2026-12-19",
+     "2026-12-22",
      11990
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/krKSG1qp9wgcs7SUkuXcVy3vecdkJgiwPy-17O9yR0acMzO42YO-Xvxg-Kvh79VHglx6ZPphSBNPx_LLOm5LDLWD327E7CG8pFsl8wcLYdxjdQaNYu9hZ3CQXaVUJDOFRzgGsMrqeQQphN1_mALEANfJfhj344u8nE356jCqo6qrHl0kBTg6Q6o8s4Ec1KUNDYyYbtO9YgU355ylQuLyVqClV_c-twcUN29RPwiuxKPIqir1Uud0Hw4VNZuHY1OnzlnbNVM5DJeM7AVN2gE7pnkKmzEaCiEzioq2zdk2j1rHWvntxBaH9mmIFxJKBpU2U23u997L_MxNrO0Ry4UDVKHmqkbLl4FdbOv1d1CfRSv6mUxio5HX2-NcoDC1i0mj3mO3cwHZy0HhzAZUBJnEYc0zmJPkY0mDHgjp-axWTSLN7TE7BN5ZBz4BxAtcpuEVSvrHoE2n7wpybrYc_yB_xd2zBo0_1yBbeaXH623MUUDJ-f37L1ISgcEcPPuxF7645bdcSUfsg2BsJsycg4qfdSEc4LHS1RQslwqTKc7e_W40",
+   "photo": "https://ads-partners.coupang.com/image1/9AlL3AFKcmwzJse89DCAcx9pIYuVKEVmf-GkK5hf2huukSd92qYgLWjw2avXEUpawrdPaOsKqCoJR_qhDe4_Sj8kvrb1opmSvAygEFW3am8-K1ecPxPr1tqqZhEbEdUO8RSVfqcPmEQDbf5VN6rdSBFnBLtsZn7stuWhfe81lcS-N6Wp-ETbqiruRokRh_SpwBzN4ev4GBs7_tLGBmWh5ETu0toN90YkvN6JWdVgpxsNPmOB1IleGTeDOVyq-yUB-Su7YzxTAoaJOgoUcBTd9Dal2meWBFlkNcn9jfEpLt-wLRbvfWz3Wch9nJP5tTvMnQ7KXbE7UHBSytW0TsCm7Mopm_L63LFGA_iHrWDrgPpmNXab7tq_x0Nk_9hBfdkfvlax3TNZxKyDJYABRMTgHTmr8wKAGfmndZV_kqOuxYAJtNJgjAuPWJFaMQf6tDpN2eUaWFgk8SZSHCaCueR__k9aV7Yyue6Y5YQHgiybE_r5_yE7jaKKrOYXafcZL4S_QkDeRt4lL6IrtNMSggooh-f4JjSPCNeVMKoCyHEgfYNBa02u5tr_Yf5bfRI=",
    "added": "2026-12-16",
-   "cpchk": "2026-12-19 22:12",
-   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/2ed49f646d684a102a6d70c986ed3e31@2x.jpg",
-   "real": 1
+   "cpchk": "2026-12-22 13:12",
+   "oldphoto": "https://ads-partners.coupang.com/image1/krKSG1qp9wgcs7SUkuXcVy3vecdkJgiwPy-17O9yR0acMzO42YO-Xvxg-Kvh79VHglx6ZPphSBNPx_LLOm5LDLWD327E7CG8pFsl8wcLYdxjdQaNYu9hZ3CQXaVUJDOFRzgGsMrqeQQphN1_mALEANfJfhj344u8nE356jCqo6qrHl0kBTg6Q6o8s4Ec1KUNDYyYbtO9YgU355ylQuLyVqClV_c-twcUN29RPwiuxKPIqir1Uud0Hw4VNZuHY1OnzlnbNVM5DJeM7AVN2gE7pnkKmzEaCiEzioq2zdk2j1rHWvntxBaH9mmIFxJKBpU2U23u997L_MxNrO0Ry4UDVKHmqkbLl4FdbOv1d1CfRSv6mUxio5HX2-NcoDC1i0mj3mO3cwHZy0HhzAZUBJnEYc0zmJPkY0mDHgjp-axWTSLN7TE7BN5ZBz4BxAtcpuEVSvrHoE2n7wpybrYc_yB_xd2zBo0_1yBbeaXH623MUUDJ-f37L1ISgcEcPPuxF7645bdcSUfsg2BsJsycg4qfdSEc4LHS1RQslwqTKc7e_W40",
+   "real": 1,
+   "oldurl": "https://link.coupang.com/a/jwylkbuVMG",
+   "oldname": "Basso 도나파올라 포마스 올리브오일 1L",
+   "oldhist": [
+    {
+     "name": "Basso 도나파올라 포마스 올리브오일 1L",
+     "url": "https://link.coupang.com/a/jwylkbuVMG",
+     "until": "2026-12-22",
+     "hist": [
+      [
+       "2026-12-19",
+       11990
+      ]
+     ]
+    }
+   ],
+   "cpid": "8534976831",
+   "relinked": "2026-12-22"
   },
   {
    "id": "dececcopure1lx2",
@@ -15562,7 +15604,10 @@
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/a206d31505dcdf358ca2fb26ef3af03c@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 13:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "wwfestbowl2",
@@ -15576,7 +15621,10 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/9253440cd39e8370a04d67f72e74e256@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 13:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "wwfestmug2",
@@ -15590,7 +15638,10 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/348a22cb9c6fc29141447406e0b19141@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 13:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "frogpulp6",
@@ -15792,31 +15843,51 @@
   },
   {
    "id": "yumdropspouch2",
-   "name": "야미얼스 드로프스 파우치팩 캔디 59.5g 2개",
+   "name": "야미얼스 드로프스 파우치팩 캔디",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwyYlO86we",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8324821766&itemId=25014368743&vendorItemId=93316976590&traceid=V0-153-1a339eaa5fe17f71&requestid=20261222131259256277638576&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-22",
+     6950
+    ]
+   ],
    "ico": "🍬",
    "bg": "#F3EEE6",
-   "photo": "https://image10.coupangcdn.com/image/affiliate/banner/ef6b6a398813a307c7b8def043ea6b22@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/TQaNk1LPtUWm1_HhTYJkBAgvpnrtvwy7u8nLAJ6Da4iSQx5ztoHx8FKvUSX_vrYRlrPPaFMWwo1hareqqAZdnpCBXbD9QpWVrVqcgM6xumLxNFpE7PXA37f8mpyKX39WTBO0udis-1DJh5e9b40nLl5jffgg_N-WRzVN6Z6MifrFYO0anuIdphL5bZNFq478Eo_RCEO5uLQ1AFR1aGWEyg7xuQjWKjmzsW1GdVD57cbn4Mjy2C0E0H2mrd1nUO-GbByUUSa-vdXlF4FlBDlY9d2I7VCxXb-yFgdILlAVejRFargLP8sMiiue-2_qxN8CCcTD8YF57vgNmTFR47lfjERvTuLo-e7cUALM_l3J9Hw5BJTErQVyCXQexuGERW0gL7AGVA2HP47vRqT7QQe_S7drLrfLYIzAjivs5ZXMkRCYbVIfO84vwCXWjaSZa669awXwBRkQ10IMhLdfppdOw3UP2RYwPJE4kuxxawemTlZsuiVv566iboM3TOgiHWjd_us4oG0jd-LzSLBZWGWp08yBWbu6Hu0ouXutxOFRbVxYCptH2jzA2l0Yz-YzF7Auz2_yft_1",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 13:12",
+   "oldurl": "https://link.coupang.com/a/jwyYlO86we",
+   "oldname": "야미얼스 드로프스 파우치팩 캔디 59.5g 2개",
+   "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/ef6b6a398813a307c7b8def043ea6b22@2x.jpg",
+   "cpid": "8324821766",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "yumdrops369",
-   "name": "야미얼스 드로프스 캔디 369g",
+   "name": "야미얼스 드로프스 캔디",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwyY0jdGai",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=5196404846&itemId=61181694&vendorItemId=3095733990&traceid=V0-153-e24a786e7de468ca&requestid=20261222131257800005147208&token=31850C%7CMIXED&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-22",
+     14450
+    ]
+   ],
    "ico": "🍬",
    "bg": "#F3EEE6",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/58e895832023925c309bb0edaa3e6688@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/hwXOZm48VTNmj1HQh1H466tPQDG_B3f3RTxf5syNIxHG94EpGAzemspwYNa8kE9GPbHfwmoKLXcQNLL-vMzMBhBiFIvtRtNe9Hc-Er2VrcqeI9ycnIy69-X9P61Je5MiwVgHXGlT2fiMYHqEKzcJX1kITtvgiFLDKZzxb-uIDWqDezcBTRsEvKoYTjgWwwwIX2K-iGCpgPatZr-UUEx8YvmVe1T8IbcA7heQY0rUHrJjtU1m5HyxYF8yLEHsB2pVIUQ6VUcr9uLzlbtZM2kGbs67FVaiZX03galHXchNx4fuAvu7FNi5UztEkXojcmUTuVW-pkdckisPo778Auomd90Gm0pYo0svV9beuJxnsmA63_aMGAJlVkQ1h9N_Mgjw92hy1ozWZrUm-wot8KCCYhap-uFP-_IYDBLZZOLuREBOGteehWEpU9nK-AJ3hcA4zHaCklq8xs1XUXN6IjtfO4N8ksfmwkulyXGh0_FQuRCquabs6BY6ige_PKaY6IDfYsc4u0iheHFQ28NhAVhxK9l270Bmq8U9Str1gpkJ1qLk3fI32eqGgn32Tw==",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 13:12",
+   "oldurl": "https://link.coupang.com/a/jwyY0jdGai",
+   "oldname": "야미얼스 드로프스 캔디 369g",
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/58e895832023925c309bb0edaa3e6688@2x.jpg",
+   "cpid": "5196404846",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "yumorgwild2",
