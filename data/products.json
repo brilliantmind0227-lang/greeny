@@ -1488,7 +1488,10 @@
    "bg": "#E6F0EE",
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/421cc76d6b2d0e0549188f4528b73fbf@2x.jpg",
    "real": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 12:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "sbwash",
@@ -7813,19 +7816,19 @@
   },
   {
    "id": "rW7",
-   "name": "터치 고농축 세탁세제 코델리아 파우치형, 6개, 2.1L",
+   "name": "터치 고농축 세탁세제 코델리아 파우치형",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrrbbEwyy",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6710711566&itemId=15578675000&vendorItemId=89214491455&traceid=V0-153-724e1d67d89b3b8e&requestid=20261222121230830274827864&token=31850C%7CGM&pt=0&slot=2",
    "hist": [
     [
-     "2026-12-13",
+     "2026-12-22",
      19500
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://static.coupangcdn.com/image/affiliate/banner/69392d330b0d7149fe7a565f3f947b1e@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/SamcueQwzZ6OeHKWSfi67fMSgovHHbMMXwPTBjl6ZQv7gC4_OfFcXyr1JiWvMLji-xLeX2wJaIJXzqILZJ7s1THvfVDU4JfPfcCfkvfMUloHSNYuBJJqSW43WW5G8veVli8SCoRTrxkxZuMr8pJ7pUMErol40c--N1j4fbDrBD9hENtXSxBWFFiyD0WOdqJEC0GhqP6jMUEpsL5L2IMlGFFqXcxwL7tW44rczh68Fa0jBZ5aJ5DPYFJWsF82GFC1e27528yh8vVPw0UPzC5ApzKU3XRxySVSeSVRyTZCy-7hL6XYCUqWH1WpVEsp9QywknIB6fE8lgKr_YiLDFAAXEoNbNvE93W2yqEWrNRSGFumlPS8FyPap382PcB9yVRYzJuWGxDnJ5u7ghCA6zt9ycz4m_0qdIWzHUHw22EQ3n6hPJ7VwCTFhLPTM1yurCjC1hxODaJvpD_3IMDSh2Ag_urqSDzqQV3t7al9iOBd7tGxJbXzmYXQqjpshO_xDGfYX3KZCm3KxOKbkT4-jJEL49HZoMJPKsgdFN3T6Ehif-sMaFqAZnhoqda7MMlUsfqrYplmgyujCnH9",
    "real": 1,
    "rv": 3556,
    "top": {
@@ -7833,23 +7836,41 @@
     "r": 7,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jrrrbbEwyy",
+   "oldname": "터치 고농축 세탁세제 코델리아 파우치형, 6개, 2.1L",
+   "oldphoto": "https://static.coupangcdn.com/image/affiliate/banner/69392d330b0d7149fe7a565f3f947b1e@2x.jpg",
+   "oldhist": [
+    {
+     "name": "터치 고농축 세탁세제 코델리아 파우치형, 6개, 2.1L",
+     "url": "https://link.coupang.com/a/jrrrbbEwyy",
+     "until": "2026-12-22",
+     "hist": [
+      [
+       "2026-12-13",
+       19500
+      ]
+     ]
+    }
+   ],
+   "cpid": "6710711566",
+   "relinked": "2026-12-22"
   },
   {
    "id": "rW8",
-   "name": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+   "name": "피지 모락셀라 냄새제거 세탁세제 코튼향",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrrhcZfFc",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8527004003&itemId=24689455523&vendorItemId=95175775104&traceid=V0-153-8d79f6b2a59883f6&requestid=20261222121232105216002502&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     15790
+     "2026-12-22",
+     15030
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/70508d981f94df463c7927d91fe74c76@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/_T8VgfPNXZBPJlAW_eU_ukbjoxLUVBX0P25omVBrSGGKrArYgerKMjdjFd1z9eRLuloqZk2Q8UB4tlloRMwN1GSe6QSN0TfljE_xyAq2014eY7IUK5yemWq0m9PwwRKbkCbqwVYDQ5qUTskF-Hri80pPk-TMuDmNoEBpuJaS7omWYxe9dbPfKxfvrMnABd7J3xnzQ8paj12ar-xa3YA_kEUFfAB3CTLcHfed_zOZ1zOH6ZamqeCkO-FDgGpxvVNsD51H91pO6zmGDaLzJ8SbwWMTUzn587kj6rgWIsXCk7S2kB9dvS72k7OK5HFLB0iWcjlbvKnv4HtG3i73smN-HHGc2SDgyj0zDh7fReS8ErOTY8X5nCcSMuG-Qhi2unEAaVbg0PPx0ht-ol6PyC912Y8XdK6MgO2Pwu6ZGdVEBT-iK7WhwEWC7ekhDOTcUEOwEycn4q7xM2FI8XZ13YNjED4WtDEfad6wuxUX9nSy_k_0ogVlh3wyoThIcCYJTE74QP_zZrX5ofq6SHWEWUuxKJh3XF4iVLlV5NsaB0ZjDNOVebpl-V22lkZ19kA=",
    "real": 1,
    "rv": 38982,
    "top": {
@@ -7857,23 +7878,41 @@
     "r": 8,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jrrrhcZfFc",
+   "oldname": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/70508d981f94df463c7927d91fe74c76@2x.jpg",
+   "oldhist": [
+    {
+     "name": "피지 모락셀라 냄새제거 세탁세제 코튼향, 2.1L, 1개입, 1개",
+     "url": "https://link.coupang.com/a/jrrrhcZfFc",
+     "until": "2026-12-22",
+     "hist": [
+      [
+       "2026-12-13",
+       15790
+      ]
+     ]
+    }
+   ],
+   "cpid": "8527004003",
+   "relinked": "2026-12-22"
   },
   {
    "id": "rW9",
-   "name": "퍼플리 프리미엄 세탁세제 본품 플로럴향, 4개, 2.5L",
+   "name": "퍼플리 프리미엄 세탁세제 본품 플로럴향",
    "cat": "세탁",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrrrnfbbJA",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9614568860&itemId=28707179264&vendorItemId=96176616327&traceid=V0-153-68aa87b57297b89e&requestid=20261222121233705216003241&token=31850C%7CMIXED&pt=0&slot=7",
    "hist": [
     [
-     "2026-12-13",
-     7540
+     "2026-12-22",
+     7620
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image6.coupangcdn.com/image/affiliate/banner/04a7eef606daedb335b2c612a9d600f3@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/1sUhPnCSNkyFUuHh1mEyt4Zvnl2nvZt8OwNL29U8kN9_KJBKvNOBBhr24NPxNTnPBUr4EF0gw8RGYHXSQ6aX-rLY5h5rVOmiakQAKx0g8UCLn87SQgZaDqUIYG1two9HGC0Bk3pOD1U2K_dthGlOLKBzf_HVs9TLt-HSlIhsxQ6ns0qIXfl5Z2r05m3nnXoIl9uib3Ma79pDNUdH2AOAcn8TzGdChZva9iPN1tVn5ogLX1HLbTaUEqCxG4o4GlBzdXrNb16ExpsEElTk58PTToLqApOmU486lUqVr5R6OmcIAWiwTqEFmxvrZOj4eRIwh9O4XLCpfUQM_EQigHXhfFmhExzcJR0Vstb-wiRjalXKrF3ukUKF2mMh8sRP2jztj2dY5Z-fBdMotP2xKE1-C6BMQH-npoOQisBSzqscB6VWpTqovZHxuYk7syWVuVYkTkY2dCh6m6nh8LhIPxJkgY8r-k7Cgen--5hvbN_0F6hARV8PnmBQEAmgzCfD--h6MIXsJYEVxu_uOxBFkq2Hz2mm8NU7Tk-882VFY1_PibfNwcGEUgA6WPO2bA==",
    "real": 1,
    "rv": 6858,
    "top": {
@@ -7881,7 +7920,25 @@
     "r": 9,
     "d": "2026-12-13"
    },
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jrrrnfbbJA",
+   "oldname": "퍼플리 프리미엄 세탁세제 본품 플로럴향, 4개, 2.5L",
+   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/04a7eef606daedb335b2c612a9d600f3@2x.jpg",
+   "oldhist": [
+    {
+     "name": "퍼플리 프리미엄 세탁세제 본품 플로럴향, 4개, 2.5L",
+     "url": "https://link.coupang.com/a/jrrrnfbbJA",
+     "until": "2026-12-22",
+     "hist": [
+      [
+       "2026-12-13",
+       7540
+      ]
+     ]
+    }
+   ],
+   "cpid": "9614568860",
+   "relinked": "2026-12-22"
   },
   {
    "id": "rW10",
@@ -8115,7 +8172,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/KW05UZ5SGK8VOXbhKfqSw83fbvt3V8bNuCRQMzL6mo8G2BHGGoP8m2TxXy_WlXT4MOMp_8UqoTDHqrRe4EFq9Mb2SsDD5xjgAmu9xKEw2NX5rVyP8bRW0LGqNDHVsctld43xCdFlAhm06wqtLheDsrGcmDmwYVIRkaPtBP7qPq-6qrFQusyU--c35RMCwfP0p7SdzuluUChBOBzOVYIt_p4uildWZbp_MRt7sonx8i8cbqgn5roQ3R3NYC17Wp_qaGmnQ_EwUnCTbJnlY0yp8J-0IOfdUefP1Xzex3MkC0CIjGzS-YEXaV4NhscUU30sL2VpQtr3ppdkdrgbQyWDwKlORVLial5jHv3Wmhv-uAmiW-SMiUF8JPSb_ULwEPe95Z-R5MCq1eglSkbVLxPEYXM_Hyw2c6iW6S1D3ADuVFwSR9Gm9vsa5T7oowlAY1MAHugupbKxvPlUyuIZZjpq4NTdjtBufjWDTpWtsY59OnES6lMBYwvWPTC25dOwCiTmID-UsmypJIMZVLgZ1dtd9TksmhEZgPfUmDxs9VKYltMD7skjvc4QPGTTyU-1DcMxizYgd7AKeIiH67Ea3nCY4c51YUd_gvTiPie0GR5iKj3IgQHSXj7FGTQ=",
+   "photo": "https://ads-partners.coupang.com/image1/pLhWuxHObzX6S7UbpHRtqSEFnLL87VvzjgXZw1dv02mgA_ZfiQzV6ZhlBkQckZdryI31w5SMSqyYTFRE1_iT7d61EDwglHcB-FVNDxY1ar75R56ET8DMHP6KioCXeG0q9IuMsLPVtpokOPVKFeRFaRh50Suu-cUBQtCRhZWCmIMw6tPwHWCGDbLJaz-4keVpN8PCtd6A5j95Vq20Yiqhz8a6rXi5TVXcbBOdg6YB1Uy7hGELLbga9ywqweu_Wae3twqnxPelnLH1pmj-BBBsgXub9bDSjbhuXhHAG25LGnjlWcrDYX66BqDrkE1p1FK-bSQaFnpPYoePWRiV6KBZUnteeQSIa9lYlKvw3FeI5P_TmuUJpu0fizD_AsJ79rFCV9KbgGT2L-zerexq5_7dcRAT6ZcMfg3XU3h_xmYTKAsb7UsESCCe26gX26WhXKZpOkunEu3K54RWK2fuFURewKxOjHkLBQbaQir5BgEkwA8KbMkK19qdXVcZuxvWsIvGqVHyMqhT5TIHHgmnlE_bMByvAhyAOmrepFbZ0_zE8r2a4sU6tHEIHatNbOcmAQxfUS3I0Q==",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -8734,11 +8791,15 @@
     [
      "2026-12-21",
      16550
+    ],
+    [
+     "2026-12-22",
+     29920
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/0oHtITn24iGVmMWG0r7Shz8uxTjegRUT5CHP0yygQuL9TtyAqwUtu6EsMgnoPeALQ7nBSjWJ-EoSzThKuDoOW1AS6hehjjJyCXzN6UL-EI-TvGoWPVJnCxJXM4lZP9wpmv46wk2jhgs3l3F90HNX1cuu5cu_c9yOP_YBb2tmL0-otvQWyC98vrsXVXicte2SpoopUqsPP4Uebz0H8-ZoK2XTWheUedMo8OHEtm5hSnJELVg_lQAd2HnF03oRqHzmCsxpnqo1zQb-UdiwQ77Z11ZNOXaSDjIdTfUATwBMf-vtqgSiUqwcSBOb5PyEBKYRhfSlxuQoTch88E-zpM3hzz9uXQ8hJ7UfbsHaig-NF9DLk-lm9iaA9R-FL_htdvfISkL6OhadPvgQp6QmuN4u_K9xM1YoEpX7fwJBFYrGgY7nhqlPihkVMDFCd6CTSzzwaKyO1bytBQtkWVoqza16qI3j1CMHCnKjMqMdn8sxrwOz1-GJwjn121qbVmQ6wSFDPAc4TokOoldLb3y4abZOgii388_JRbgc-dJyq1Y49jiXXNgVmE4Vq1E9",
+   "photo": "https://ads-partners.coupang.com/image1/7tW5PbrVbQzS0C_d7hYcBjOOAmB24xMi8KhCVWsCYz5sSZhBPSevgg3q-J7PNE5JCkf1wpMoWjRt0v2zlk7G-gKwZCwmX5alOOxQeyNs7rqtXuDBoSEZo7-ouxbb18CUlSf-4p0fE5DHxDxZ3mzObWKCH4R-8tEOTdq0o3d8siDuwH7muv1sYGBYvNZdocH2Aok38LUfpXx4IzTkIlM2KWF0DrRRa7IS24rm5rv5dU93qYwXQnLUP-c8fIOArWuZ4MGgqXqXYd0qqOgI-h98CQMJdYH2GE4J34UNIMY0oZzuyEFwOHOmvikonbNt61m4nphsxxim9VGj3-2-5ALIG4Xc5pnexPGlApU34bdRmXRdgSiQ41Xl3Ta8E-6Vs2pX7pFx_mE2451cLKR3jTryBKpBD9-KIB-4JsqZA6qOuGF10v3wF5mBtpODSpfDjRX2pAnyS-6glHVgBTylN236Q5X6MxtEtJsgW-_tI-_QrmLW8rJPrGfVF80TL22mrPs0fdy-RsgZnM-Cqtga4zATwRdMP4Lgz5ItwibQRNnOvtbIax7Lk9h1WA==",
    "real": 1,
    "rv": 179202,
    "top": {
@@ -8845,11 +8906,15 @@
     [
      "2026-12-21",
      10500
+    ],
+    [
+     "2026-12-22",
+     18580
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/ROykywLqnKUCxw73RDFws3Af8dx_PtJCgs4A8uueEiRGDFFQ2-Y2nn68vNtlXyjX-dZ5lG0he4gGlpKwTlOhK8EmXfGVO97kKRkeHXgbLEE8E_BywIUmLYvxeMgWWExQJ61JSG-uVlb9PyQjqeojlYXE8hZjunRg29ReYLmsGGDN7U2nzu_UQys9kn6Rbgl2QbeHqEn-fBO3T9x-LB-9gFbxkuFfTuk2uRfJ4AoLJuPshAGLkH4W5OunbKtOQyhLDx_2fN2xIeYU6ONAFJwfpYezsCyEQEL9_5O7tJmtaFb-VOGmLvdaaQzew8ikmFSWZ2g1A8JOe4c4rwtNmwJtrDxYL1ML1fMtDYGFnWWMALbT3qBqj8Yq2V1UlZ0g7-EQ6BNO4M85uGkt-ssKi-J7T-heEsPp-cE9l4dAJAzlMVRKs1gghwAQQA-kgFCqD0TzCTRCP41xzc5mQ05P0WRLRzKefuwE6YnPt1bxx2BJRpVgVwOyh9EgEdwLprAz1xxoOQN2f0HCDEPwy7zlet6q_QwaWLEGm8wVLM05EMYsP4I4ecvHizXWpJPK7Sq1ElYPcTC8HO5yokkIhcd2Q8p4GqoP80ztXq1UpaakF7hS8U2fuj_yYg==",
+   "photo": "https://ads-partners.coupang.com/image1/NtVQW3J7AWSjfo2zNkuMJhVCNL7vSKokkhXttlHNgj1XtZG9BH1GQaTOKs9hXyWnvYfRMDnpAmI7U43zue185z94xy5ljuJgyQezb2NKC3gs-8pJBqrEBaoCPFuT5RnGqgB8pSYYZbvBQiW3yqcV5BIbg9y5SdjTodFN8ml3CIjy1VzheYMQ90CoUSddXVj9oeUYsxER9Didpb0dlG2xYmC8oAl2AhfbFUatxeSlOzfqLtO03lWeKtJjHRCH9LNIBhB7ik9mriO_24YORri7h85UvI2if6MSwqcDlGpUqtExnapDheL06hwq_hNZ8uY-uwtuY5qn0xr7gMSvEjdTrMF7bVtQ8KIfUGH487lwBPmp7ycNT7ZZHnz3GMdy21jt8Ace3TnYBCd_47yz2chTGRJN_9L_72y0KZIUFrQBxTutvqWCySppqqHHIxvN21-VLIHX1anhT9Y6Jq42HD_lkvrX25M4g0oZTMh2Euh6EkQNDTdwN4AriDEQrSMEA7PhQv-4V2wNw-J_Z9DuA5a7A6Hg0jPHq2pgk-DQWrK74q1Iz6Q5-TjHJDI=",
    "real": 1,
    "rv": 50610,
    "top": {
@@ -13990,7 +14055,10 @@
    "photo": "https://image8.coupangcdn.com/image/affiliate/banner/8f1735b42f88597758b3b05f49dd13fa@2x.jpg",
    "added": "2026-12-14",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 12:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "dentimate",
@@ -14734,17 +14802,27 @@
   },
   {
    "id": "strawberry",
-   "name": "설향 딸기 대과, 500g, 1개",
+   "name": "설향 딸기 대과",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jveGjkW66m",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7708594893&itemId=20657657272&vendorItemId=79445011579&traceid=V0-153-84dc2a4dbabb1dc9&requestid=20261222121242490274821651&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-22",
+     9990
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/760bdd262f0d5d24f071f3e432e99e02@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/TfcPpMytS0mBxLqoTTCF1lw9wRgwk-6qXPxaSXEeaqbB8Bs1xGpey9X2ox1gzIxLkcHoiKjevsO4uE4bRU5gYLDvej1h456ceswdLhwmmFpWxHhBXnqtlVtHebjlG5redT8UzTx-FdMcxPihdRTqHnZgsYUpsPi7MTW7r26-FqXhEgQuyW_p7myiQrLlhM8cEV7FNWo3KwRvtOyYlEVOFyLxk_vcXOq4UppmMQF4k3ls81X0n2pAqSmvLSdQAGBro1KWeJJEhpVySa30hR3mEx4OxvpsJ7RVWFGd3lpnmlrQFMz8M_bwKUJ8IVEKosvGNVAWt85Vso_Cg-GhCe5IM1KdM19klOE-JKjV-XGNagNYZl-tUdG3Nad4oxBLoeTdSb17kjhHjXN-rZ990hkbgLGlhUi0629FFknOwNA04OLvQnp92DyoBe1Yo6JdrSrGlnNAm_GPrzBzUy5-iibAJdiGvq6ZgfGgLkfYKBSgCH-VRv6zOqRSIteWH-Ui-OimjC_YsAyrZwXaWlqMq6GTBidBPUr9itZHGmFamf4YJ1ERn06SDlU20qQ_6FPomEiCRho=",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jveGjkW66m",
+   "oldname": "설향 딸기 대과, 500g, 1개",
+   "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/760bdd262f0d5d24f071f3e432e99e02@2x.jpg",
+   "cpid": "7708594893",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "pepero",
@@ -14939,17 +15017,27 @@
   },
   {
    "id": "samdasoo2l18",
-   "name": "제주삼다수 2L 18개",
+   "name": "제주삼다수",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jvflWGhr0C",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=9725928342&itemId=29105043391&vendorItemId=94676883405&traceid=V0-153-a6ca3148c84cd749&requestid=20261222121238648120967846&token=31850C%7CMIXED&pt=0&slot=6",
+   "hist": [
+    [
+     "2026-12-22",
+     19500
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/fc1d826945b9f4c8c96ee5891fda6186@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/e_plbdFt3aR7zJZbe1T-WzOd8hgkxXmlScRPeFNxDqMcfz2D_Z0rhInfb3W81aNI24ElyN0gPU4bYoVkH6ZUdqxZqoh-WrM7SxzLFKvLC7XIBMllmQCgw6wOXJ9oQEU_M79kzJ_I99-vNj51mI9Clyk_zsc-kWx-HXbZ5vGHPe3jkGm0LXEpqAA_Li4mrV4-1DtlMB6COuIalBvZc92-9bONLYhwOUe5vVTp8MmmI_Sw5o2xvzWdVyaAJaEgOkZrOcveH5-yX2X4qrOLv-n_N9kMzi8d5N-krDmwLLBkzc6h9h4WWbnN60Y0AYg7hrnnPJrwd_sdBa3vkwLSqIZKJ8Fifnj8vqJbq2Qg76Soz0fG7ZgBqp0PyCWkuutkEKky0g6tOxl4VWy2sMhHx-sMzbrpymePzleOXAs1xqFKWs1AXWy8fxYVZwfZVDsMTTL0Sphss-7p-6U1lPr5oj7Jr3L3CutXIxIApxxZgFIt8Nx4jEh2W6hAVHXiE39cbD700dzA9_vouyBOktHnEboSRyVfhi7MuJNYRjK1Wm1obesaqYUqu1Tmcr15Xd3S9Cp3gKcmVk2SApq2YIQPI5OXtzN8-l6YUF36rHAIYA2paGtuftFiGlxfkBqpdVzBJcaENZyMjmQzPRnphjimhtmu",
    "added": "2026-12-15",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jvflWGhr0C",
+   "oldname": "제주삼다수 2L 18개",
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/fc1d826945b9f4c8c96ee5891fda6186@2x.jpg",
+   "cpid": "9725928342",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "sanghamilk750x2",
@@ -15423,7 +15511,10 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/d408cd702ae043f7a40d5c3ba780d652@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 12:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "persillav18x2",
@@ -15554,7 +15645,10 @@
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/a146569031c8d5638b50e2f2b3526e53@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 1
+   "cpmiss": 2,
+   "cpchk": "2026-12-22 12:12",
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
    "id": "flahavanquick500",
@@ -15582,31 +15676,51 @@
   },
   {
    "id": "vividchili280",
-   "name": "비비드키친 저칼로리 스위트칠리 소스 280g",
+   "name": "[로켓프레시] 비비드키친 저칼로리 스위트칠리 소스",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwyN8rUbvg",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=6697745774&itemId=15501788078&vendorItemId=82721118430&traceid=V0-153-dd5bbabf7590337c&requestid=20261222121243691018420494&token=31850C%7CMIXED&pt=0&slot=7",
+   "hist": [
+    [
+     "2026-12-22",
+     3580
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/196faafc5009069246ea9b7d2298006f@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/8OX9dA5-g4pQILRn8CwKiAjOFjGwmwtCMPOz5cfeUHccSg5m1A1jWkSHeWZjsu_nkGRMD_AGhzKMgaqp49Pi20mYpnLTBXHfTQfQuxzKNs3uVGibd39aoBonlLRj3ZG4Q6xsca-LIIuX9wpXc-x4DkPxBsx9Bx1_6WfG1EUhgO42DE2unb5AMukIN9bQauVZJ4gMn0bWIuPY8-XD8Ei-gYehx1-LyEQ9UI8HZ6DF6JY6rOqdThuTZV5JF72DvPHriZKDgVI5hpARLGYTeOu5OgAhYsmIcSH1jQBQ6Qa2xHanOzRlplFGyPNllRpKovdms-T2lApYSqPoWR-LgYr3flq9Zkod5OPMcxH58nw5ScHMRqfcnx5vMK2eUzCswNm4Go0oteFgG0O2WpVtZ5untHBWt9aDUd-zsAMoI2khzN4TAwsV-Udchmz8T87U6a6d2Kf7yyFLQBOrcZS80tNSsSXcXV9Gx-UzVTFfbg5yLcEVTqadizvL4LN68ABj3vUdaOcoDsED7sygp0Ltn7Zc58ZcjTOCXymICAtPeT-Pj6V7EltnexbmJi-RXS-GXVgyXytf",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jwyN8rUbvg",
+   "oldname": "비비드키친 저칼로리 스위트칠리 소스 280g",
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/196faafc5009069246ea9b7d2298006f@2x.jpg",
+   "cpid": "6697745774",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "vividcrazyhot315",
-   "name": "비비드키친 저칼로리 크레이지핫소스 315g",
+   "name": "비비드키친 저칼로리 크레이지핫소스",
    "cat": "먹거리",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwyPHWPLxd",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8258520626&itemId=24334672588&vendorItemId=91350241587&traceid=V0-153-a75b232fc6fdc1cc&requestid=20261222121244940001835075&token=31850C%7CGM&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-22",
+     8550
+    ]
+   ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://image1.coupangcdn.com/image/affiliate/banner/a3551ae2d14e5bf2106fca6aea16e3fc@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/7BbDepGGJTe78Tka7GUeHwI3pKxqYdAeHcb2pNtA2mCn1KT-jYGlMQTQFbigMjHMQzsmw41rdrZfZnf8mW0pY0nNTmaNLqdIM9bXI5lg57OZjvqi_jlX68Xfr9CBjWsKB9RKhWhAzbyYeQX0jcAEFXl5rzMBUuCqNw5L1bN1nnzOVQYzdZaZNw5N9_1C4uyCltE2dft-b5JiTSdf2NhMHCQR9SGHnTcNEu02S2Y6zUOrtDU60Sj8hSKnPDs-uyQf8EuiCduGSXBgHtGDyw7QOtU235al9ppLvctSlEZV4TCoguyxXmssmf3aJPM4gbuVYHJrGZUoP3e04-UKisWxEwnUC4nN7V7CgyjFKDmJQ8GzehwVva7fIl9HXyiqO4f9iaomqpz5yeX-8zzB3PGF3NLoyyHy9Wpc80w5UkTaSpEbxFmluEIvhYnrYkNvrm-8LWjQepg-03BYMa9KyYPvVLqux9PuqR-eYoWYYcOSdQ9j4IiZRVuUt97HgOJRy8jkk9YIkrZ-37mv5hTygniShsgdnhExHJB_GSbmFBZUvvPCahyFV3aM2g==",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jwyPHWPLxd",
+   "oldname": "비비드키친 저칼로리 크레이지핫소스 315g",
+   "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/a3551ae2d14e5bf2106fca6aea16e3fc@2x.jpg",
+   "cpid": "8258520626",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "magiccanstella21",
@@ -15725,17 +15839,27 @@
   },
   {
    "id": "rascaldiaper3",
-   "name": "라스칼프렌즈 프리미엄 밴드형 기저귀 3단계 176매",
+   "name": "라스칼프렌즈 프리미엄 밴드형 기저귀",
    "cat": "생활",
    "eco": "",
-   "url": "https://link.coupang.com/a/jwy2skcyya",
-   "hist": [],
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=8750567903&itemId=25368771011&vendorItemId=92362949127&traceid=V0-153-9f61087e78cf42ed&requestid=20261222121234894317060093&token=31850C%7CGM&pt=0&slot=1",
+   "hist": [
+    [
+     "2026-12-22",
+     69080
+    ]
+   ],
    "ico": "👶",
    "bg": "#F3EEE6",
-   "photo": "https://image14.coupangcdn.com/image/affiliate/banner/c92e7edb7332f808fdf304239a188a94@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/_QesctOmuScV2FK7_QFpOEmOJT8RiBdveZVXbVvS2LVo7nV1uU7ywgTYPKhjdhcgYHLAtavStHnHeClWAe_oDtDgPQ8SUyvix6nXJsMbaoHFfYSFeii2kDbk79zSdfm_bKD3HPwvN9wumCCjdQ7IgY0X1nzVL2K5t3qvV_kzdyq0OxHyF3c3UWgyYQU9OXZ9Xj5zSWCrCBJnxire6yrhqzhKEQNP6Bvf-GJqAA9czpfuZ3hNXoPrrq84De0397J8Z0dlWNln_gwQhjqw-QJh1XGEaJvn4ybPtPjvj0J3qHr--wzFTCteUQLMdEmfdybZmyAg6ViYOohz6nH84XTuFeqmYcQ9w3t35wOQi62ESiz-PL7Q4PoOVk7C6ZbirvmPsRPh6UWa1oxMT7JpovDNMXC8_CcQoKeqF6lvLEgFuCXiXfHXv8drOuQ69tgohfupQh34yFYPNC7HgRKBIBRfbSklW4NJyAZAyxLfzMt_crjb2S7eOCvuv30z7-NCxrpFMjwzWe0gmhyV5Ngd3ABScaBUrWDqaC2hDwAFPfM4hf2lxWg-dQOk61XjYp9jBxbM",
    "added": "2026-12-16",
-   "noprice": 1,
-   "cpmiss": 1
+   "cpchk": "2026-12-22 12:12",
+   "oldurl": "https://link.coupang.com/a/jwy2skcyya",
+   "oldname": "라스칼프렌즈 프리미엄 밴드형 기저귀 3단계 176매",
+   "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/c92e7edb7332f808fdf304239a188a94@2x.jpg",
+   "cpid": "8750567903",
+   "real": 1,
+   "relinked": "2026-12-22"
   },
   {
    "id": "agajjangcloth5",
