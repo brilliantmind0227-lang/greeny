@@ -2212,7 +2212,7 @@
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/7af5836d93da491a8b06bab122da62f3@2x.jpg",
    "cpid": "9637075943",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-22 13:12",
+   "cpchk": "2026-12-23 13:15",
    "oldhist": [
     {
      "name": "아베다 샴퓨어 핸드 워시 240ml",
@@ -2227,7 +2227,9 @@
      "note": "git 기록에서 복구"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2,
+   "hold": 1,
+   "holdwhy": "쿠팡 검색 2번 못 찾음 (2026-12-23)"
   },
   {
    "id": "lushbar",
@@ -2454,7 +2456,7 @@
    "oldphoto": "https://img2c.coupangcdn.com/image/affiliate/banner/a12739afe2a4b660219552c3ac0d7708@2x.jpg",
    "cpid": "5386965948",
    "relinked": "2026-12-18",
-   "cpchk": "2026-12-22 13:12",
+   "cpchk": "2026-12-23 13:15",
    "oldhist": [
     {
      "name": "아베다 라이트 엘리먼츠 스무딩 플루이드 헤어에센스 100ml",
@@ -2468,7 +2470,8 @@
      ],
      "note": "git 기록에서 복구"
     }
-   ]
+   ],
+   "cpmiss": 1
   },
   {
    "id": "briochin",
@@ -3592,14 +3595,18 @@
     [
      "2026-12-22",
      23160
+    ],
+    [
+     "2026-12-23",
+     23160
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/u8TIS_IQtbvaHW50u1vWC9hWMc5Nfehgt5NDKJWtjXftkVY5GvNoppt51Gmx3CJaQYv63ZmGjEpnbap33ViEAMzQPjvbjSgiELWYRzjm-zczjMOItwrIAIJHWkxio_dQNjjVQ7axCt7gkvQNRPPFsjS7ODYmmyabH8LtMiKAJWjCpo7NEX3Yr_ux7TLlb-slgrftMbt0hJXwdwfOrHCpfisxRx-FVM9UvtB7mGVsIinpgQdquyGSTPdfd97YIdGltuFMneDQFXEc9c9wgicY-xHRa_JKmc4tfylGR6PDDEG2EaCmldCLrdPHvJmJwB2t_JAsyGQucOGl1WM3jx6pcNU-xi1xfQk43QKd2jdAP8Q7-22sRxFRVEcttE6L57FYLA2tn-sLI1DHF5hEgWJpIMTybf3kZSS_nxOYFdG6g08Zzwr4xw0K3RRGPdjogIl-cukDjKghu-52RKy9S9sccxmh6yuei32eFgTFHKOwiz-0Qziph2BBvobFMmMp4k97HbBJmEE-VGG7bH87JkFvKjmy09HsLZLZWD8qmWJWrb_-x95aVrzfokAX4I8pCBvsDkqFnY5S-zcRzUg4DGEo1w==",
+   "photo": "https://ads-partners.coupang.com/image1/jP072fciG0VvEANCjOaZKccaxNzHX_S9bopbITGaQcw66Dzvf21hd1gKOmyG_roDBGHYmoz_62lFfOGRPa52u6MHvllQ0D6jZNaFixJZUyUc9_joztYOS50Y8lrFaG5RmZ0IdRXx8BhFrzI9Kchqn-J-nNVoAenF-eOxXMzbzHCK15DZi5aa7Bbhy5oCAsE8bOgnFQzO7M2EDi79HMWcG5BkJ92Mh6lD1SQD-ypCt_BBc6xT-NV_l88vDESR7jZ5ZH7xTbX6TI88DR-Uawm8NWiiXIxrghHii6KEL8XY2VJVum4o7iZulghORWpBMI-Hmi5EKPJvQx9cbUexfSUpBksuPl7_uGPgmo0fxng2LcEiXBK6UZ2Vh5xtoeMHYjzYULqzCMgm3mY4CRUN_crhDCMkL8PBvWbb2EppUC9rjmpzX0ryUEU51X7gMLJPbjIewnGXLftqt17KSYksWXPTxK8NN-AVVCEpR-qNIcxlU3s7KmovcOGOg0TyoFfQBBYo30EDEV5HMhc-zP68U3nXegFl-qqcu0TeAhECoOGasz0mFil8jvySxkD6pCwGpH1rojGZPKPq-wzl8daS-RDxxw==",
    "cpid": "8618761237",
-   "cpchk": "2026-12-22 13:12",
+   "cpchk": "2026-12-23 13:15",
    "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/c73d90fd1abb3c7282e1eaa0b0ecd86b@2x.jpg"
   },
   {
@@ -3910,12 +3917,16 @@
     [
      "2026-12-22",
      6240
+    ],
+    [
+     "2026-12-23",
+     6240
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/CPL3ujHMDdq7gpq6COhAZQKWDcfJ7CPykjw40UH3bSKFWvxtlX6EWjUOwvI-3PkWYz51pjr2vGJesiMHL-Go6oRg97c3wtn6ZlK0SX5u3oPgrTxOYUM8ZvzJ5QHWY9Qn3ngblT9p5zVYM87AihcqXxJkwtokTt1LmBuj4sLxgHS2oUP8pYIuJ7uPgREGkvXWk97C_bAencFlNixwjWrfrqcyIXV-5N6N_uR-_JYQqNQ1wCevNAFxJOL0jS6iqPICaRCJsYfQqR42Hdj4ExvTimIP2vnNXe9w0svzVixCw7r0-uSNNUhNt3VIILefsb_CyEWgtQV2Tq07gI31OD6-M6DjnY1My2-rLCRpi7zfgFAHwuXGkeS8BxFvKIkclGOh1Q2ggL-Q7yjZOzieEmUBgyMNPdz3PkFC7iUKhP0bSfbkbfYth9_QmNWf6sdI8vBzIMjUOzgDLAyCE3DySPzO7Mp2Uk_23_x2Igdo3dUHZUn_GvTuMnSSqJrDfV5NG355RuEaqfYyyYB4Y89OmEAVNdy3bQ5Aj0mBS2MbjtlSd3gTwcj7TzHKLsQp8A==",
+   "photo": "https://ads-partners.coupang.com/image1/K0EsuwgMilbrZrMEK7uDQcp87gVxeYxs0tbWeyAcWECUVP7_f6E9Ov62crHe3tKqFB70iRK019E3vsTcH_fUgNDatHoxqcVsvgwi5xQOepYmjlHmQvZCMDaULgDwwwYqF2eI9Sr5cEtr5CqZzYHoylfwtu3FB8I78bBzl-l-pkA_2VafHRUCv55GIbz-436W3LM_QcQL3NKRYOP6RBPKWfR4WYfGjwzZMzsp5r9HN4cnM63he05FTCnnGRrpf9MDDhzEm5tNNrp45YxoRdLS8pOFELqeOIx3Yg9CMXbzpP-rUw2gtxYsxdoQkYytmaPON_qIuHnrr--1UhSjd9AF_qDAwtsAsgmtpHZGMEVohuqqo9R7C6ylRsLaJLgCKSqXNcwW7L162F8SZczvuA0P9T82JL-3T065KwHPlGMzgoLlCXKbGjI30VLmOskYKmVibPtJZZjWpomLG6WGpVCU-UcNft4f7NGSeNoh3gz6eKZgiMdccYfgD8sNDQsKHWUrO8TODTLsBKW0DQi88u4H-FCWWmX3xX799FdPkRQzTOFnhUrKro67L7s29tEm0kyeX9IfypuVnk6JKlR3dgG-gn5_G0QwSgmbssbz1aL-m4Q84Wg7lHw0qauBdQ==",
    "oldurl": "https://link.coupang.com/a/jrkuxRdUgC",
    "oldname": "암앤해머 프리지앤프리저 베이킹소다, 396.8g, 2개",
    "oldphoto": "https://image12.coupangcdn.com/image/affiliate/banner/4f9dff9e7597bb8009dc91933c77552b@2x.jpg",
@@ -3935,7 +3946,7 @@
      "note": "git 기록에서 복구"
     }
    ],
-   "cpchk": "2026-12-22 13:12"
+   "cpchk": "2026-12-23 13:15"
   },
   {
    "id": "x24",
@@ -5105,30 +5116,47 @@
   },
   {
    "id": "x68",
-   "name": "리노베라 칼슘파우더 과일 채소 세정제 팬지, 150g, 3개",
+   "name": "리노베라 칼슘파우더 과일 채소 세정제 팬지",
    "cat": "주방",
    "eco": "",
-   "url": "https://link.coupang.com/a/jrk5DYzFJs",
+   "url": "https://link.coupang.com/re/AFFSDP?lptag=AF9220743&pageKey=7156225928&itemId=18764325461&vendorItemId=85896126985&traceid=V0-153-4404d5b48dcd6457&requestid=20261223131529658267385794&token=31850C%7CMIXED&pt=0&slot=6",
    "hist": [
     [
-     "2026-12-13",
-     53700
-    ],
-    [
-     "2026-12-18",
-     53700
-    ],
-    [
-     "2026-12-22",
-     53700
+     "2026-12-23",
+     38300
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/z0v_UA7bJJh5gtdzz0gqsLKgqKuZ3oAxjfJrXBQ-V6rXvoLtPBNpxp5li_T1Zxvw4nvz2_2OMz06cIyfrj49BYrC-b9sLRZ7l1siQRTLPCVLVav5nc9l2PCRGK3wPpbCddqIcEbz32r0VT_yMpHoCA-O19Mxot0k8_uvk08ZT65XZ5zFfCvl53vpGqygC0jJK571uKI69SAa5U3SOpcf3U9muU1zDDyaZ8cZezK6meiAQO4MLjEuMrvxRJQExOhky36Fgcy6lWz79krLpIkX4ROSXcUnOT2AYkIzC_-rf-q131hiP1G88eXtbS92nBVGwUqpTqNX-PEelYAVrxqQt_d7zymbVUoZJrqQnPmd14_Tc_UwPpDWXTz9saHwCa25KOqxuN2ALpMCdl6q3VCRniBZX7CGUAYN3ZRzEWj4uxY_BhnnaQiSj7IhkLuBgN10pTAo3M2xdYeCZ71Udf4Tn57IZ83f9T1JpCvAWyqby4rh4xSXVKqUHlyxIvcHfSGkc0HyPd2t1qGGWslVmvF_8kqvucEPBjRF7W4Z7IdZf-0=",
-   "cpchk": "2026-12-22 13:12",
-   "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/431c7d38d4299a98efe356f5e7231490@2x.jpg"
+   "photo": "https://ads-partners.coupang.com/image1/O5QDtkFzbaKycwznOw1R5WhAEo2uzFJe9bO0FBKtVTSTKNT9E4Cdi67-sRgGwxOoz-djyTWgKfMf38AAn3X0ITBiMMDP-AHaODjMvrvlGG2a3HuCIw97_agDYm-47eigHHVrJi4nmMj1PVa4z508aPzWQ3XhORwOeMspZ9FRmA5bOdC2y0AQV3c9BSPD4Y-PhphxSlZuIb-FpqJQrx722ZsW_hUB8-nqjw1oJ2SgQvui_nuInZXTSTByObDSzmN5kC8yVUEK2nrwiWMlM7PY0LE2vJyuRzQJaYoD7fxNy3cnZRUh_7pfxa8Qud7RsJ53CPxNM6pis9KIZ5SOJs2bAwvIZGq7GFtRWItKALZz5voWla5gbI0s6_ycEWHQZeXb8TuQBtQAArKKQE8B7iBCOwNJ2vSz5dppHHArW9PAdC54guce_cSrMdouI3DD3dKEC1o993ou6oNeE6GDglVvr_ZFEqE-y3sHBkSa4TmCVPGkuWOz4Y6OFh2gKtF8yM5gOVyPwipgS8RmJJgYNkUG56msSpoG4Fv-qn3hET89e_YKIwnmDI_FgdIpWgGM",
+   "cpchk": "2026-12-23 13:15",
+   "oldphoto": "https://ads-partners.coupang.com/image1/z0v_UA7bJJh5gtdzz0gqsLKgqKuZ3oAxjfJrXBQ-V6rXvoLtPBNpxp5li_T1Zxvw4nvz2_2OMz06cIyfrj49BYrC-b9sLRZ7l1siQRTLPCVLVav5nc9l2PCRGK3wPpbCddqIcEbz32r0VT_yMpHoCA-O19Mxot0k8_uvk08ZT65XZ5zFfCvl53vpGqygC0jJK571uKI69SAa5U3SOpcf3U9muU1zDDyaZ8cZezK6meiAQO4MLjEuMrvxRJQExOhky36Fgcy6lWz79krLpIkX4ROSXcUnOT2AYkIzC_-rf-q131hiP1G88eXtbS92nBVGwUqpTqNX-PEelYAVrxqQt_d7zymbVUoZJrqQnPmd14_Tc_UwPpDWXTz9saHwCa25KOqxuN2ALpMCdl6q3VCRniBZX7CGUAYN3ZRzEWj4uxY_BhnnaQiSj7IhkLuBgN10pTAo3M2xdYeCZ71Udf4Tn57IZ83f9T1JpCvAWyqby4rh4xSXVKqUHlyxIvcHfSGkc0HyPd2t1qGGWslVmvF_8kqvucEPBjRF7W4Z7IdZf-0=",
+   "oldurl": "https://link.coupang.com/a/jrk5DYzFJs",
+   "oldname": "리노베라 칼슘파우더 과일 채소 세정제 팬지, 150g, 3개",
+   "oldhist": [
+    {
+     "name": "리노베라 칼슘파우더 과일 채소 세정제 팬지, 150g, 3개",
+     "url": "https://link.coupang.com/a/jrk5DYzFJs",
+     "until": "2026-12-23",
+     "hist": [
+      [
+       "2026-12-13",
+       53700
+      ],
+      [
+       "2026-12-18",
+       53700
+      ],
+      [
+       "2026-12-22",
+       53700
+      ]
+     ]
+    }
+   ],
+   "cpid": "7156225928",
+   "relinked": "2026-12-23"
   },
   {
    "id": "n4",
@@ -8258,11 +8286,15 @@
     [
      "2026-12-22",
      7620
+    ],
+    [
+     "2026-12-23",
+     7620
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/mihPj5xR4qbhGCs3mtB96jnQWtUUE4mkTFr2JL58Jmmy4sRfDcAJ7GarzWyQzoFc1vPitg_SnJ8VMn3sU-1u4MfyvzfE2wdqwd1EtJMoCR4qYLKzW1zVpZWqlYxhPw_wOMqwx3yWqQ5Qn2j3vE3cdk8eBDS3NNoWjV8Iw1N1J76Gu9WpqgG1QjdSIABdsQ6t87mrnGFlshzL7yKu9hbTyRyz8UdDl8X-65LsNEJpg0kj3y26rPnCQO44pWe8wqmNypIxc2wXz4MV2vPvmhOcgZ8TS6uAxwCOEGfAmMgxBHpv2Xst8yVfzwQu5mPJcxxbjZPwF7QY93kRvKAszBEyXdOgWU2BNnTRpOppyRkBr2hVxaI5BmLoJGu98LEvJSUTNziHakBDtJeTRDSPp2D6E5BJJZip3NxtWKjqLEgSeW-DTeGOI9Op1QSlaPE3y7KjzwYZSVeDHhMeYyCd4QMvSgfS46Cn9YxkYBzSKrTZCBh-mMCXU3Tg4K6i5okV25XmqsLG1G315XalKH7zCjY_QcM_RaoEnn_SPytXwuL3-EFLkNWdt4DoW_CD8Q==",
+   "photo": "https://ads-partners.coupang.com/image1/ImnrKA6BwfVZN55sIg5_jYiRZqlOesq4wcrLcUlMs8PqDvQAobZRiXltWACxsPlVFZdmSA6EmMvkvdpFIwB50n-IdBlekIe5xbz_5zdxOacgDRq193qiT2_c7xz1c9rWoWP7sm4CBN-SPpmgKdJUh87jCXNTZ4zhuQWg_5tWC6_yvAwraFMBLORL-7nLLNsInHfHMtTOLbBbIWLRaAFXLxdEFdFXcTpkNB-FyGQ_6RU_l_MSQa27GqN_CMrCB-6zP40xH3xeiPcYjFyCrj342nESqZ-vfAZj2IkyDBAlKlDKHbh44BlJZbtN6evX5GhCncFdxxUohBs6L8fvaUpqdfGFUPgfYoGXDcrmHO89T6aoLN-FfrE3ihns9HDHPOfCLU9WzKKOfC3rsamOrgxz9sdjtYMkmjE1Q4aqylqCuTXevL85VwPonNMHbxtX_J1YmfRNurpeuCEEIQ_XvLudWRiHoiXr00LbNY58IGSV2WEP_snQnHge7RB0liQlzamXKo-dqmk5gxqnN_r8fa2tLQPqP7t7QEcCsRtr6CgYajg50VVB1SqijvnUMcU=",
    "real": 1,
    "rv": 6858,
    "top": {
@@ -8270,7 +8302,7 @@
     "r": 9,
     "d": "2026-12-13"
    },
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jrrrnfbbJA",
    "oldname": "퍼플리 프리미엄 세탁세제 본품 플로럴향, 4개, 2.5L",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/04a7eef606daedb335b2c612a9d600f3@2x.jpg",
@@ -8535,7 +8567,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/EoOdz8G-TNe9zLyBErMT-cCMdqyU_F550tRjo_l3VJaIAsIwaZBD21jUeuTAfiWZTNRq5j2wmBZcSsGqj18Q9CgaTAODmMx9Un4i-34nI6VSw9hN2hYsJXYz9mNuB3OnAoAb5ZCbEvMI00TahqLVN85OWprz6dfp42-FhSvc6uUC4h_Mn61gqHURNiJarnano115LVI7ZZmGjBogyT5PDUN4BlLri-adZNKQxKJ3O5GOW1bxlCiZXv-5xrFfpOY7TWdRzpgUsJbLHXY640qXJF5UWny8bZvftk6V69VszMeYVWuTtMPx8Q8dVd6L0CGMfU3k0euzq0arL094nwOpz4nb2DhOiZDehyzM9_RrV-xqvC1A4buPL2s9UdZJZlfW9fetjOLVeTw05ij0zqsIGKOG20hzYd_MmWIeihkwZ9vJooyY7T0GlkGfr9PvNKkUYJBlPmT2COdLVZnmxiP1iETvbiMHenHv9tGJtWePIF6vG0auFATY7Zb947pk1LysdlaWg58hFz9jJaY7Nbt_AHJUKLgc2zbXlka1CvvodXq7IIfnu3M3C7EUOHjC",
+   "photo": "https://ads-partners.coupang.com/image1/hcQMHYZYZBKjO8xLhcH9LFH-OVq5T-TlF10bvzthEi4AgeMOuErNPhZBx6VO7s9qfYL3WRUVgJIFJucXh1HgLQnuIl2Zd-ljlivBn0S_t21gcJdfBGjI7tynARQKl2bsYbIzTcj97GYSRMpqPBY5afSpmcp_g3JFONhn8k4WBDHOBgjXrfJs5yId6APvJ_kkCHmsMTbH1uDb0C7I4NXJtxSnzKRXiXW8FQOPgnbVi993sPXExV_zQA5Lw_RsgbCl6IhwSpzoOZhySg0lemtV9HbHtGFo4H90NzOvE6a2L0g_m2yujgbVBoP3IyNxfeeO8DNU04QHvTHyX7PJdkdKQRTfmBFQAWlTjvuOaCSkWd28wrbHK7BboeXR_bn9CwAKgTizwWLuTnqN9S_0u4-h_NxLNF7cG1_vOBjVMFeTHs5w7EGd9R3Pq25vkDEgb4J8gSgoKcSOVZ6R_nYHdzKmJlPnN5zB9mJ6bhjXy1D0zq20iYAepV6drfCYL7htJ4HI0JBRaGnYqQ1ANj6G55QLYr7fABpCvLTZl0dLZesKEN67ZSrK2phMYnhf3-83_p6xMV1-6Q==",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -15704,13 +15736,17 @@
     [
      "2026-12-22",
      9990
+    ],
+    [
+     "2026-12-23",
+     9990
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/TfcPpMytS0mBxLqoTTCF1lw9wRgwk-6qXPxaSXEeaqbB8Bs1xGpey9X2ox1gzIxLkcHoiKjevsO4uE4bRU5gYLDvej1h456ceswdLhwmmFpWxHhBXnqtlVtHebjlG5redT8UzTx-FdMcxPihdRTqHnZgsYUpsPi7MTW7r26-FqXhEgQuyW_p7myiQrLlhM8cEV7FNWo3KwRvtOyYlEVOFyLxk_vcXOq4UppmMQF4k3ls81X0n2pAqSmvLSdQAGBro1KWeJJEhpVySa30hR3mEx4OxvpsJ7RVWFGd3lpnmlrQFMz8M_bwKUJ8IVEKosvGNVAWt85Vso_Cg-GhCe5IM1KdM19klOE-JKjV-XGNagNYZl-tUdG3Nad4oxBLoeTdSb17kjhHjXN-rZ990hkbgLGlhUi0629FFknOwNA04OLvQnp92DyoBe1Yo6JdrSrGlnNAm_GPrzBzUy5-iibAJdiGvq6ZgfGgLkfYKBSgCH-VRv6zOqRSIteWH-Ui-OimjC_YsAyrZwXaWlqMq6GTBidBPUr9itZHGmFamf4YJ1ERn06SDlU20qQ_6FPomEiCRho=",
+   "photo": "https://ads-partners.coupang.com/image1/gywHtp6Z6NVhPm--g84edBQetuMn280RIb0mTCvy_Gn8ZjIUJVk1eAU0cHiGkpRU0yZyrjpOgQcuaO05dhpZkCtY8kgmY1_jaNnRBbFNNcLEsK998JDHsiDTf1jX6lP059B_YJD6SDCw_066t_YGk6CqNhkzNrALSxqnzlVyLXu1tnllQSjx5zh_Q-PdmNdsfR5AEUiyORx8BpUWU24aW7wNt_HUJ9w1U7aW55lUnJaUt5UXNUCH-GQIp_0_RX8j8sHvsLxThsH7lgaVvXzcAkWGJdoGgVxwAx808hPvYsxzAs1ELrcMXl34tERodGjiDpWCcyKvybAlsGOv0yulzHghzJQMRhqTvDBIoZ5wkEf_1kmnpQwGgIe7V1SerIsHPl5WMo30nAk68cVr8ZuV6eA1kxBE2nbqhBBk5XSAiGOfZzET3lCAQP65_Ox0D790L9UTEH5C8cz_fVRuyd3kGCA-hNF3IzQPloiG1dbdB7TJqJ44pxa_HhZQSCQ9TsZ0HhvLLufF0SNMmhRW9Dkd22auxUa-h4sI3NRo4EGTk29fA3duwDIueoxbrQ==",
    "added": "2026-12-15",
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jveGjkW66m",
    "oldname": "설향 딸기 대과, 500g, 1개",
    "oldphoto": "https://img1c.coupangcdn.com/image/affiliate/banner/760bdd262f0d5d24f071f3e432e99e02@2x.jpg",
@@ -15954,13 +15990,14 @@
    "bg": "#F3EEE6",
    "photo": "https://ads-partners.coupang.com/image1/e_plbdFt3aR7zJZbe1T-WzOd8hgkxXmlScRPeFNxDqMcfz2D_Z0rhInfb3W81aNI24ElyN0gPU4bYoVkH6ZUdqxZqoh-WrM7SxzLFKvLC7XIBMllmQCgw6wOXJ9oQEU_M79kzJ_I99-vNj51mI9Clyk_zsc-kWx-HXbZ5vGHPe3jkGm0LXEpqAA_Li4mrV4-1DtlMB6COuIalBvZc92-9bONLYhwOUe5vVTp8MmmI_Sw5o2xvzWdVyaAJaEgOkZrOcveH5-yX2X4qrOLv-n_N9kMzi8d5N-krDmwLLBkzc6h9h4WWbnN60Y0AYg7hrnnPJrwd_sdBa3vkwLSqIZKJ8Fifnj8vqJbq2Qg76Soz0fG7ZgBqp0PyCWkuutkEKky0g6tOxl4VWy2sMhHx-sMzbrpymePzleOXAs1xqFKWs1AXWy8fxYVZwfZVDsMTTL0Sphss-7p-6U1lPr5oj7Jr3L3CutXIxIApxxZgFIt8Nx4jEh2W6hAVHXiE39cbD700dzA9_vouyBOktHnEboSRyVfhi7MuJNYRjK1Wm1obesaqYUqu1Tmcr15Xd3S9Cp3gKcmVk2SApq2YIQPI5OXtzN8-l6YUF36rHAIYA2paGtuftFiGlxfkBqpdVzBJcaENZyMjmQzPRnphjimhtmu",
    "added": "2026-12-15",
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jvflWGhr0C",
    "oldname": "제주삼다수 2L 18개",
    "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/fc1d826945b9f4c8c96ee5891fda6186@2x.jpg",
    "cpid": "9725928342",
    "real": 1,
-   "relinked": "2026-12-22"
+   "relinked": "2026-12-22",
+   "cpmiss": 1
   },
   {
    "id": "sanghamilk750x2",
@@ -16394,13 +16431,17 @@
     [
      "2026-12-22",
      11990
+    ],
+    [
+     "2026-12-23",
+     36760
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/9AlL3AFKcmwzJse89DCAcx9pIYuVKEVmf-GkK5hf2huukSd92qYgLWjw2avXEUpawrdPaOsKqCoJR_qhDe4_Sj8kvrb1opmSvAygEFW3am8-K1ecPxPr1tqqZhEbEdUO8RSVfqcPmEQDbf5VN6rdSBFnBLtsZn7stuWhfe81lcS-N6Wp-ETbqiruRokRh_SpwBzN4ev4GBs7_tLGBmWh5ETu0toN90YkvN6JWdVgpxsNPmOB1IleGTeDOVyq-yUB-Su7YzxTAoaJOgoUcBTd9Dal2meWBFlkNcn9jfEpLt-wLRbvfWz3Wch9nJP5tTvMnQ7KXbE7UHBSytW0TsCm7Mopm_L63LFGA_iHrWDrgPpmNXab7tq_x0Nk_9hBfdkfvlax3TNZxKyDJYABRMTgHTmr8wKAGfmndZV_kqOuxYAJtNJgjAuPWJFaMQf6tDpN2eUaWFgk8SZSHCaCueR__k9aV7Yyue6Y5YQHgiybE_r5_yE7jaKKrOYXafcZL4S_QkDeRt4lL6IrtNMSggooh-f4JjSPCNeVMKoCyHEgfYNBa02u5tr_Yf5bfRI=",
+   "photo": "https://ads-partners.coupang.com/image1/GB76lyh0-AXUgWmdGFXG2q0xKVjHBlYDXV2HaWfS6340z1gq3kqPIbru14ymD4uh57ycZQDmkWEWpO-E5hq9oCJn2DiBbTNpePVk8flgko-KTedMF3HLwQ0V8nWuTmeesWw8ZP6Wjvj6XcHucPgs8GlDISpLMSkYZVWI8LPXuefNKtlOUwr9lQjmvaIRalnnxEC2x2my71VMRrVaDuS1agV1Ipn0rt6XggYd3qWJgWm_a9YzwUgICpYhq-jUdTakjQEEupCH3q3GIJSc1Dy5RaWbMdmmNStg5AlXyQKICXlYdhSD7_THILvYjqNSEN0KjUx9JnQ4VXJ9zYWanYFP1AX449ilFjKprY127Vde6Pa-c4ygqCFl1wXbLDmFACxJjrOUidaIE8XJMv3Xy8Gqaxlh56t2SH_FC44YKk-qH8Lag9PKJDxhuybCBj4tT3FNnwVM_I9bEYvXobwW96E05gMY1QAozHh_q803wrEClKKGD5GyfhYGi6-AHMtFWIC5Y4B9rQAN9BWDHylG5EYu_rzxME244fqxwhMjP7281ZtFMcR5G5fzavRp-QcO6zDy9bLD6OgYF_1I7_ZUtn7BUnb8",
    "added": "2026-12-16",
-   "cpchk": "2026-12-22 13:12",
+   "cpchk": "2026-12-23 13:15",
    "oldphoto": "https://ads-partners.coupang.com/image1/krKSG1qp9wgcs7SUkuXcVy3vecdkJgiwPy-17O9yR0acMzO42YO-Xvxg-Kvh79VHglx6ZPphSBNPx_LLOm5LDLWD327E7CG8pFsl8wcLYdxjdQaNYu9hZ3CQXaVUJDOFRzgGsMrqeQQphN1_mALEANfJfhj344u8nE356jCqo6qrHl0kBTg6Q6o8s4Ec1KUNDYyYbtO9YgU355ylQuLyVqClV_c-twcUN29RPwiuxKPIqir1Uud0Hw4VNZuHY1OnzlnbNVM5DJeM7AVN2gE7pnkKmzEaCiEzioq2zdk2j1rHWvntxBaH9mmIFxJKBpU2U23u997L_MxNrO0Ry4UDVKHmqkbLl4FdbOv1d1CfRSv6mUxio5HX2-NcoDC1i0mj3mO3cwHZy0HhzAZUBJnEYc0zmJPkY0mDHgjp-axWTSLN7TE7BN5ZBz4BxAtcpuEVSvrHoE2n7wpybrYc_yB_xd2zBo0_1yBbeaXH623MUUDJ-f37L1ISgcEcPPuxF7645bdcSUfsg2BsJsycg4qfdSEc4LHS1RQslwqTKc7e_W40",
    "real": 1,
    "oldurl": "https://link.coupang.com/a/jwylkbuVMG",
@@ -16685,13 +16726,17 @@
     [
      "2026-12-22",
      3580
+    ],
+    [
+     "2026-12-23",
+     6800
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/8OX9dA5-g4pQILRn8CwKiAjOFjGwmwtCMPOz5cfeUHccSg5m1A1jWkSHeWZjsu_nkGRMD_AGhzKMgaqp49Pi20mYpnLTBXHfTQfQuxzKNs3uVGibd39aoBonlLRj3ZG4Q6xsca-LIIuX9wpXc-x4DkPxBsx9Bx1_6WfG1EUhgO42DE2unb5AMukIN9bQauVZJ4gMn0bWIuPY8-XD8Ei-gYehx1-LyEQ9UI8HZ6DF6JY6rOqdThuTZV5JF72DvPHriZKDgVI5hpARLGYTeOu5OgAhYsmIcSH1jQBQ6Qa2xHanOzRlplFGyPNllRpKovdms-T2lApYSqPoWR-LgYr3flq9Zkod5OPMcxH58nw5ScHMRqfcnx5vMK2eUzCswNm4Go0oteFgG0O2WpVtZ5untHBWt9aDUd-zsAMoI2khzN4TAwsV-Udchmz8T87U6a6d2Kf7yyFLQBOrcZS80tNSsSXcXV9Gx-UzVTFfbg5yLcEVTqadizvL4LN68ABj3vUdaOcoDsED7sygp0Ltn7Zc58ZcjTOCXymICAtPeT-Pj6V7EltnexbmJi-RXS-GXVgyXytf",
+   "photo": "https://ads-partners.coupang.com/image1/05InjhlOIQUELXJK06hyUlSJCjcdR-9PmAmX7Q9qe-GtZMCEx4xsdlWis1bVGCb9yhaiNuoPzhruWuk6BKQWGRBQd1ejXn_e8Qg67PLdi5_zcJA5Hcqyc3gSrsxHhRgLr7UOBZKVdZuPndH4pZwK2diEnmp5ctQ70W5NoSSCrWXYdEJOIuaZ9GfIOwaD_nNWdEBDDKl6_v168iFbf_Ep2g-4maRLZIY2Z3QQ8SzkkkVz0W1wgL87rwBPLqZh08envxFtDSKseLm6gJwhX8WiMPMV4VEh9vKOzbkVAhDQf3JZPYU_sZw4t8rY2BlnHSd34GGp9HqDuPiuN26Nu6fGB5XHWq3Q3CHO3peseIo07uyOuFc-Qs_xHszIkoDnpRCY6snRhITs_LwG6Hk5oSYxqrwWZjKz6Jk78d2gQhM2mqummN1Rpa_yGxvFiiDao_2b5qsreFL6oA3iHwi9P5WxKjP3j3BNWxzfRvWBFU1fVfITmem92ntfzFxvVZucjiRj0GLkERrFRnHgbAUl2AkvxPlCzQPcHmk9nxAMDXlQZgnBpDRHZWxYf3m_rqY=",
    "added": "2026-12-16",
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jwyN8rUbvg",
    "oldname": "비비드키친 저칼로리 스위트칠리 소스 280g",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/196faafc5009069246ea9b7d2298006f@2x.jpg",
@@ -16709,13 +16754,17 @@
     [
      "2026-12-22",
      8550
+    ],
+    [
+     "2026-12-23",
+     3850
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/7BbDepGGJTe78Tka7GUeHwI3pKxqYdAeHcb2pNtA2mCn1KT-jYGlMQTQFbigMjHMQzsmw41rdrZfZnf8mW0pY0nNTmaNLqdIM9bXI5lg57OZjvqi_jlX68Xfr9CBjWsKB9RKhWhAzbyYeQX0jcAEFXl5rzMBUuCqNw5L1bN1nnzOVQYzdZaZNw5N9_1C4uyCltE2dft-b5JiTSdf2NhMHCQR9SGHnTcNEu02S2Y6zUOrtDU60Sj8hSKnPDs-uyQf8EuiCduGSXBgHtGDyw7QOtU235al9ppLvctSlEZV4TCoguyxXmssmf3aJPM4gbuVYHJrGZUoP3e04-UKisWxEwnUC4nN7V7CgyjFKDmJQ8GzehwVva7fIl9HXyiqO4f9iaomqpz5yeX-8zzB3PGF3NLoyyHy9Wpc80w5UkTaSpEbxFmluEIvhYnrYkNvrm-8LWjQepg-03BYMa9KyYPvVLqux9PuqR-eYoWYYcOSdQ9j4IiZRVuUt97HgOJRy8jkk9YIkrZ-37mv5hTygniShsgdnhExHJB_GSbmFBZUvvPCahyFV3aM2g==",
+   "photo": "https://ads-partners.coupang.com/image1/1X_w9dIJmnpqiuAh1bcuVvOkPt3y4I1fB7egSVkptYDJVvg3kWALnnScQ84L951Gt65Lw_S-s66u1tGkNDaYMer1Bu6kzZ5Y5sY39GLHIJELPtCC6EgDLcpLq1JVYFRACUOYJUAysfNznJ0uyJ4y4f0jrnNFLpv3Zi4qjFa6uX5SbvT8WCcDFLzQeVzaQeVbRraczuxfmFDzY5w5L5iW0YUeK52b2uYlV4k_PXNJg7fmsn5M4-VNvNXzkXW0LfXoWoXms1CJbX8aegnfrCdH-Z_tu-fX1SpQ72UIGB1fkQJDg7SjLMcs2cgEmvSgzU8g8qIeX-v4VAhKDEBGU6f9QUBcybUnMz_u4Uh_loViz1Qn5D4McgJKEnfDhLPsYuQ2M8XA_9bfRyBxAv-6q9DT5kg1XyQoLL8fSwfZD_UHXJRz7KL4FqBDwAgrfdmJXmqXB5hppq7272Rd5gvuj8Bw6KXavLcB0CgDlepYMnG7obB9HZWGLdYfVnG0nMDjguN3FUKMzKu7J4qmyOqQu9kM6kT5mG_8ZBZvmiDkNyTKq3vRCJ_hDPKLG7Dmig==",
    "added": "2026-12-16",
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jwyPHWPLxd",
    "oldname": "비비드키친 저칼로리 크레이지핫소스 315g",
    "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/a3551ae2d14e5bf2106fca6aea16e3fc@2x.jpg",
@@ -16868,13 +16917,17 @@
     [
      "2026-12-22",
      69080
+    ],
+    [
+     "2026-12-23",
+     34540
     ]
    ],
    "ico": "👶",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/_QesctOmuScV2FK7_QFpOEmOJT8RiBdveZVXbVvS2LVo7nV1uU7ywgTYPKhjdhcgYHLAtavStHnHeClWAe_oDtDgPQ8SUyvix6nXJsMbaoHFfYSFeii2kDbk79zSdfm_bKD3HPwvN9wumCCjdQ7IgY0X1nzVL2K5t3qvV_kzdyq0OxHyF3c3UWgyYQU9OXZ9Xj5zSWCrCBJnxire6yrhqzhKEQNP6Bvf-GJqAA9czpfuZ3hNXoPrrq84De0397J8Z0dlWNln_gwQhjqw-QJh1XGEaJvn4ybPtPjvj0J3qHr--wzFTCteUQLMdEmfdybZmyAg6ViYOohz6nH84XTuFeqmYcQ9w3t35wOQi62ESiz-PL7Q4PoOVk7C6ZbirvmPsRPh6UWa1oxMT7JpovDNMXC8_CcQoKeqF6lvLEgFuCXiXfHXv8drOuQ69tgohfupQh34yFYPNC7HgRKBIBRfbSklW4NJyAZAyxLfzMt_crjb2S7eOCvuv30z7-NCxrpFMjwzWe0gmhyV5Ngd3ABScaBUrWDqaC2hDwAFPfM4hf2lxWg-dQOk61XjYp9jBxbM",
+   "photo": "https://ads-partners.coupang.com/image1/O4crtAZbBmj9IYsYOy9Bkmti3aQ0tso7ajWKFs-rp3LsoqGPKWgDjJ1bNQRjAH2IH2y83R1mC8f38XDVRpTTYR_PBv_FEYH8MB76u97yu82wMATTOErP2Oi9JkoZyj7jJnZkmlTqoKP4-04zFInecbJoGKFiTzr10kwhFLlLbt65T5vjCrT6OztKF4shHjY8NYmJ3IhZCQgo9fphJjaanYCl56Q3Hm1S39wHTA0Rj1en-vhHJa-oaH94le0QgVNkjeqp9FbuVSA8OPo6jQXyozMgW1iQxKb8YtH73HUkacD_WMabVmvZgnfJHJ0h7HXcUtsVWtGHws0FNtd8dShhRzXMzINbWzj2HrQuCRbBsJ4u311b4aSs68nhvBN6k5rH6KGW4ZSbEr3xB1S5QSfoMfAMbfJy41AhprBG94aEyVCnfnkHnKSmB3AaT-mXPWxg4RoK3Zbgq4iRLIR2t_sm08XRxCQNrJxHlZN1AqzAtDAM2XbjTqe0E6A49l85Jo1uecT0TdQfeLENL2i76RmU1qmSm20aLwGerFMCXfRIZhcNKyIkDbWmtaht",
    "added": "2026-12-16",
-   "cpchk": "2026-12-22 12:12",
+   "cpchk": "2026-12-23 13:15",
    "oldurl": "https://link.coupang.com/a/jwy2skcyya",
    "oldname": "라스칼프렌즈 프리미엄 밴드형 기저귀 3단계 176매",
    "oldphoto": "https://image14.coupangcdn.com/image/affiliate/banner/c92e7edb7332f808fdf304239a188a94@2x.jpg",
