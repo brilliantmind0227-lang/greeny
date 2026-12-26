@@ -167,24 +167,33 @@ def main():
         return (1, it.get("cpchk", ""), 0, it["id"])
     batch = sorted(items, key=order)[:MAX_CALLS]
     found, calls, relinked, hidden, photos = {}, 0, [], [], []
+    stop = False
     for it in batch:
-        kw = re.sub(r"\[[^\]]*\]", "", it["name"]).split(",")[0].strip()[:50]  # 옵션(쉼표 뒤)은 빼고 검색
-        try:
-            res = search(kw)
-        except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤 (더 부르지 않기)
-            print(f"검색 중단 ({it['id']}): {e}"); break
-        calls += 1
-        it["cpchk"] = stamp
-        time.sleep(GAP)
-        for p in res:  # 이름·용량·수량까지 같은 상품은 모두 가격 기록 (이번 검색 대상이 아니어도)
-            price = p.get("productPrice")
-            if isinstance(price, (int, float)) and price > 0:
-                for x in by_name.get(key(p.get("productName")), []):
-                    if x["id"] not in found:
-                        found[x["id"]] = int(price); x.pop("cpmiss", None)
-                        img = p.get("productImage") or ""
-                        if img.startswith("http") and x.get("photo") != img:  # 배너(240px) 대신 쿠팡 상품 사진(512px)
-                            x.setdefault("oldphoto", x.get("photo", "")); x["photo"] = img; photos.append(x["id"])
+        if stop or calls >= MAX_CALLS: break
+        nm = re.sub(r"\[[^\]]*\]", "", it["name"])
+        kws = [nm.split(",")[0].strip()[:50]]  # ① 옵션(쉼표 뒤)은 빼고 검색
+        full = re.sub(r"\s+", " ", nm.replace(",", " ")).strip()[:60]
+        if "," in nm and full != kws[0]: kws.append(full)  # ② 못 찾으면 용량·개수까지 넣어 한 번 더 (특정 옵션 상품용)
+        for kw in kws:
+            if calls >= MAX_CALLS: break
+            try:
+                res = search(kw)
+            except Exception as e:  # 호출 제한·키 오류 등: 이번 실행은 여기서 멈춤 (더 부르지 않기)
+                print(f"검색 중단 ({it['id']}): {e}"); stop = True; res = []; break
+            calls += 1
+            it["cpchk"] = stamp
+            time.sleep(GAP)
+            for p in res:  # 이름·용량·수량까지 같은 상품은 모두 가격 기록 (이번 검색 대상이 아니어도)
+                price = p.get("productPrice")
+                if isinstance(price, (int, float)) and price > 0:
+                    for x in by_name.get(key(p.get("productName")), []):
+                        if x["id"] not in found:
+                            found[x["id"]] = int(price); x.pop("cpmiss", None)
+                            img = p.get("productImage") or ""
+                            if img.startswith("http") and x.get("photo") != img:  # 배너(240px) 대신 쿠팡 상품 사진(512px)
+                                x.setdefault("oldphoto", x.get("photo", "")); x["photo"] = img; photos.append(x["id"])
+            if it["id"] in found: break
+        if stop: break
         if it["id"] in found:
             continue
         # 다시 연결은 꺼 뒀어요 (2026-12-26): 옵션(용량·개수)이 다른 대표 상품에 붙어 가격이 틀려지는 문제가 있었어요
