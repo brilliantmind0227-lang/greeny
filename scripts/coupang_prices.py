@@ -127,6 +127,12 @@ def main():
         print("가격 기록을 못 읽어서 이번엔 검색만 해요:", e); api = None
     today = time.strftime("%Y-%m-%d", time.gmtime(time.time() + 9 * 3600))
     # 서버에 쌓인 자동 기록을 상품 목록의 가격 기록에도 합쳐 둬요 (날짜별, 같은 날은 서버 기록)
+    # 잘못 연결됐다 되돌린 상품: 서버에 남은 틀린 가격을 지워요 (한 번만)
+    clear = []
+    for x in d["items"]:
+        for dt in x.pop("apiclear", []) or []:
+            clear.append({"id": x["id"], "date": dt, "price": 0})
+            if api and x["id"] in api: api[x["id"]] = [r for r in api[x["id"]] if r[0] != dt]
     for x in (d["items"] if api else []):
         sh = [r for r in api.get(x["id"], []) if r[1] > 0]
         if not sh: continue
@@ -161,7 +167,6 @@ def main():
         return (1, it.get("cpchk", ""), 0, it["id"])
     batch = sorted(items, key=order)[:MAX_CALLS]
     found, calls, relinked, hidden, photos = {}, 0, [], [], []
-    clear = []
     for it in batch:
         kw = re.sub(r"\[[^\]]*\]", "", it["name"]).split(",")[0].strip()[:50]  # 옵션(쉼표 뒤)은 빼고 검색
         try:
@@ -182,8 +187,8 @@ def main():
                             x.setdefault("oldphoto", x.get("photo", "")); x["photo"] = img; photos.append(x["id"])
         if it["id"] in found:
             continue
-        # 같은 옵션이 없으면: 옵션 표기 없는 쿠팡 대표 상품으로 다시 연결
-        cand = next((p for p in res if str(p.get("productId")) not in used and "," not in (p.get("productName") or "")
+        # 다시 연결은 꺼 뒀어요 (2026-12-26): 옵션(용량·개수)이 다른 대표 상품에 붙어 가격이 틀려지는 문제가 있었어요
+        cand = None and next((p for p in res if str(p.get("productId")) not in used and "," not in (p.get("productName") or "")
                      and base(p.get("productName")) == base(it["name"]) and p.get("productUrl") and p.get("productImage")
                      and isinstance(p.get("productPrice"), (int, float)) and p["productPrice"] > 0), None)
         if cand:
@@ -200,7 +205,7 @@ def main():
             relinked.append(f"{it['oldname']} → {it['name']}")
             continue
         it["cpmiss"] = it.get("cpmiss", 0) + 1
-        if it["cpmiss"] >= MISS_LIMIT:
+        if False and it["cpmiss"] >= MISS_LIMIT:  # 검색에 안 나온다고 숨기지 않아요 (링크는 그대로 살아 있어요)
             it["hold"] = 1; it["holdwhy"] = f"쿠팡 검색 {it['cpmiss']}번 못 찾음 ({today})"
             hidden.append(it["name"])
         if DEBUG and calls <= DEBUG:
