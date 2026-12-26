@@ -845,7 +845,7 @@ const MINI=(it,low)=>'<a class="mn" href="#/p/'+it.id+'"><span class="mph" style
 V.alerts=()=>{const tb=window.AT||'price',ch=window.AC||'요약';
   const on=D.items.filter(it=>S.alarm[it.id]&&S.alarm[it.id].on),h=hits(),low=on.filter(isLow),down=on.filter(it=>dPct(it)>=1);
   let body='';
-  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·텀블러·고체 비누처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지·화장지처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료 일부는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액)의 일부를 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
+  if(tb==='notice'){body='<div class="nb">'+[['🌱','초록바구니 시안이 나왔어요','지금 보이는 가격은 화면 확인용 예시예요. 쿠팡 파트너스 승인 뒤 실제 가격으로 바뀌어요.'],['🎄','크리스마스 친환경 선물 코너를 열었어요','텀블러·고체 비누처럼 포장부터 플라스틱 없는 선물을 모았어요.'],['🧪','작게 시작해요','가족·지인과 먼저 써 보고 고쳐 나갈 거예요. 써 보고 싶으면 「질문 보내기」로 알려 주세요.'],['📏','묶음별 단위 가격을 보여 줘요','칫솔·화장지처럼 묶음으로 파는 상품은 1개·1롤·1장당 가격도 함께 보여요.'],['🪙','수수료 일부는 환경단체에 보내요','판매 수익금(제작비·수수료·세금 뺀 금액)의 일부를 기부할 계획이에요.']].map(n=>'<div class="ni"><span>'+n[0]+'</span><div><b>'+n[1]+'</b><p>'+n[2]+'</p><small>초록바구니 · 예시</small></div></div>').join('')+'</div>'}
   else{const chips=['요약','전체','60일 최저가','가격 하락','원하는 가격'];
     body='<div class="chs">'+chips.map(c=>'<button class="'+(c===ch?'on':'')+'" data-ac="'+c+'">'+c+'</button>').join('')+'</div>';
     if(!on.length)body+='<div class="abox emp"><b>아직 알림을 켠 상품이 없어요</b><p>상품 화면에서 「🔔 최저가 알림 받기」를 누르면<br>가격이 내려갈 때 여기 모여요.</p><a class="pbtn" href="#/low">알림 켤 상품 고르기</a></div>';
@@ -1311,7 +1311,7 @@ fetch('data/products.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;D.
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1775a5eb86e14a7a9ce4b9c2bc73e473"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
 /* 자동 새로고침: 앱으로 돌아왔을 때 새 버전이 있으면 조용히 다시 불러옴 */
-const BUILD='1797644554';
+const BUILD='1798246149';
 (function(){if(/claude/.test(location.hostname)||location.protocol!=='https:')return;let hid=0,busy=0;
 async function chk(){if(busy)return;busy=1;try{const t=await (await fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'})).text();const m=t.match(/const\sBUILD='(\w+)'/);if(m&&m[1]!==BUILD){const a=document.activeElement;if(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))return;location.reload()}}catch(e){}finally{busy=0}}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>5000)chk()});
