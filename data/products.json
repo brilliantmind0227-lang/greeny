@@ -1567,8 +1567,8 @@
    "real": 1,
    "pick": 1,
    "pw": "제품 사진에 환경부 환경표지가 보여요",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 04:01",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1697,8 +1697,8 @@
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 01:57",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1725,8 +1725,8 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 00:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -2567,8 +2567,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 00:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "oldhist": [
     {
      "name": "에코두 식기세척기 타블렛 세제 450g, 2개, 30정",
@@ -3494,8 +3494,8 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 2,
-   "cpchk": "2026-12-19 23:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -3568,8 +3568,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 2,
-   "cpchk": "2026-12-19 23:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -3591,8 +3591,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 00:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -10710,11 +10710,15 @@
     [
      "2026-12-26",
      27690
+    ],
+    [
+     "2026-12-28",
+     26480
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/rjeK45aMkOVBgXXrrkp5IWCyGbapE0u1iz0q1LdgciLTYvuIJ_hr2f7MZc7o9USiCg583d5oriSG65MY9l4gEL7vw7EsE1uxjRZ1IOcW2ew07OTXqqi6lVSRz8KLskNiXVgOOLTuIfBqbUYVovmzMWF1fSfjxcVNN3YL9za3YnCWEH1ZwSYZao_nB7RzwKkK814GXrihGkVZhYY6VIgVMG2LDpVPxbmAN4QR_1B1P23l1iTLPB_SbHLRk2D5TT7UV4Os0dPjD5I3G2DUrJ3mnB52I3yx4Y8Y7sKg85Q_gBEPaiNqDOw5VZVld3bT5UHhW3axPKXRsiURjtVy2gIJ-R62l35PXqwYAgXkDp1tI_0B9aoFQWcRYAma9wgnzqWUnjLpdZZhw8itOlweugp3SjZ5c2dBVLLqCteyRzjZz3O8u1HGmWzYdek0xubdLYDqV8ZRsadqOdENug02MrWbHrRYHaGRvFwEh8UUUl_8RMc4SRfihGnaF6zHrIOgzhHnle8lgZJU1c-DdiGrB4IpU7WO0hkAI-7pgrBNScDK9OG8yzbarRDtZLhbFjJMAwfOSwu2tw==",
+   "photo": "https://ads-partners.coupang.com/image1/dgUr1-csDsljwxu5dnkkZCtqV4Dvkp0zHXLILSWKybUCDderWQVnE-dbcWFFflhGununavsTwjpF2v-BA0QDhSk_bf8ODy1RDVpyikyBdPj2PNj5r8captq_ftrgfVpRzeKa8Gm8AL-OQbwBs1qPDZV4URalVmK7RaYhFB3PXCHHTscWTrhpUpQxdUbBj5UGRd3PFY_NCwEwCsjob3Vvjr-f74aH0V56zKe41D0ziY5tB584DXxdMo17-PhwZa7vjwjTxdLt6hkX34U5uoWbXR7b1mBPZeofRR-p1LFi0vsaNzIChsZgITTY0PyovBN1_cZKFsVnHE-rVa0PcxTkY5cz-hiiRBZB8QWbblXc2kfvY0s1QnOuTc1jcnCMXN9D9dtDvIORVfgiHAgvSVNBSCM-YPkZ0bJjYIlKH0AV0GkPN8AnO3-X_C7I4mJOcIsdhMlAUGPGhdx7Bxe2djaQm4X7g8Fd6TMWKtcOafYRL_1cufwcf0HreqBTpGmt6BwjM6KJUf39f11m7ZE5jqrvgn0WZc2aV5rb11LpfIAlp4q3tmHgLFyd5_eMMKJtSOVbdnc_oraFZzGgzbZGcyw=",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -20866,7 +20870,7 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-27 23:53",
+   "cpchk": "2026-12-28 00:53",
    "oldhist": [
     {
      "name": "잘풀리는집 3겹 클래식 화장지",
@@ -20901,7 +20905,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "salimdish",
@@ -21523,8 +21527,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 04:01",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -21540,8 +21544,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 04:01",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22241,8 +22245,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
    "added": "2026-12-15",
    "real": 1,
-   "cpmiss": 2,
-   "cpchk": "2026-12-20 00:53",
+   "cpmiss": 3,
+   "cpchk": "2026-12-28 00:53",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
