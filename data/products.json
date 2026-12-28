@@ -219,8 +219,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 04:57",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 02:12",
+   "cpmiss": 2
   },
   {
    "id": "tumbler",
@@ -9386,17 +9386,21 @@
     [
      "2026-12-28",
      14900
+    ],
+    [
+     "2026-12-29",
+     14900
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/WEs2h-nXsTnV7vekWAB1W_JEr0_LdOTUdduYJk91_oz6jtqavHzyHbtKgRpmiLI1mV_FgdNnAfFEmlVP7QNiHstyZ294vftYfdlqKsxqJ0QKtsvRdec2ymwkodPbNM7-uV7AgnTVb9-nEL-UKrID3iHzhJqX4PA2iQUAE4jMrYa2YU2k-j7RGqIKCck7gpeNindiymiiSHgijsCGjgeY4iKBYzP2O8CFoKfxmsBv14ySWImqmrakmgPTKBL4lOEzuhebtvVCbU_VGmpNHBC4aAQNGaUKwwcAckl64_3xfnEQHa9GXx8Lje2EVxus7Y0IUR29iGdQ2JxbNoTKycF0T7sQ5MsaiFEJGYqwjG78gDCb1IH-XNF3liDIpI8XiujsAb8fi7hEp-R0sipK8pSEoPBUpUWNQMQNfvW50JRMCrNL0moK2sBKFXtJ_7ecztgV3zv-ZhYL8EWruw0ZXMhouCTNGLDifM7MnqVMRGFfSsdDSzvDdDLzmyLMjkhF6DcCq5ybqU_3QfYNI7AW3CkQ2HkjAdCj6PVMQogOSZZ4rhzZC-OMdGD-nz9bpQdGcM8jPA==",
+   "photo": "https://ads-partners.coupang.com/image1/2-tWjpMwFm2rN1ud26OGkbtL2txmMRtoYWjGLVw3xMFOwM7Sr7L0xL-mzzIE4hlA9zEn_E-nx3Lb0asbvwWcv6K6zWgzLiC6BSxTKsOnJp5anKLH6V8SmXolcUVlD4zmMzBnrbUaGqSHescg2O_xRXIQgnGh_anTj9_7hg5BbFGpy_t4Ir2epazj0LRaDR-5ROg2QBOWvu6UbcKxKj4Dggn-JpZhIKAYNXSztYIVgUNepPgRcgjKHY8szR_toEbbjdFOkz4k_BUtpoh_UUdjbvQ4Z7cdrQ-BKZi5FgI3pOJOMblD_ySbm3qv0dn3EioDp0TO1GeNiUYf_qGMWPQUnH9TQhDV41Kyh4ODfvV5m6Jr0lbsfee5YK5C8Y1QRZLHwVS8m1imKDzKhGfYmIM9pqntqZh-4HY2gL0-Kl_yvd5Ce6SeXStyorjrrbdTe9IAUjgvRHNdFsx43zGGPwnfNvSxga07NP8wE1V0zXOWvFogBbh6RnPKzNRrykjTLH6KbJkLBp0wgtm98LfHIi_5xn__Ik13BSXusapStgQgO2dAGvGpb1fKYgta",
    "real": 1,
    "rv": 1117,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg",
-   "cpchk": "2026-12-26 04:57"
+   "cpchk": "2026-12-29 02:12"
   },
   {
    "id": "t5",
@@ -9720,7 +9724,7 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpchk": "2026-12-26 04:57",
+   "cpchk": "2026-12-29 02:12",
    "oldhist": [
     {
      "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트",
@@ -9759,7 +9763,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "t11",
@@ -9855,7 +9859,7 @@
    "rv": 349,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpchk": "2026-12-26 04:57",
+   "cpchk": "2026-12-29 02:12",
    "oldhist": [
     {
      "name": "루미 고체 치약 대용량 200정",
@@ -9894,7 +9898,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "rW1",
@@ -20532,7 +20536,7 @@
    "bg": "#F3E8DD",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/daf2118c31cd092fb685a8e0f99529e5@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-26 04:57",
+   "cpchk": "2026-12-29 02:12",
    "oldhist": [
     {
      "name": "스탠리 바이탈라이즈 쉐이커 텀블러 591ml + 컨테이너 103ml 세트",
@@ -20571,7 +20575,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1,
+   "cpmiss": 2,
    "real": 1
   },
   {
@@ -20630,7 +20634,7 @@
    "bg": "#F3E8DD",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-26 04:57",
+   "cpchk": "2026-12-29 02:12",
    "oldhist": [
     {
      "name": "스탠리 퀜처 H20 플로우스테이트 텀블러",
@@ -20669,7 +20673,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1,
+   "cpmiss": 2,
    "real": 1
   },
   {
@@ -20712,7 +20716,7 @@
    "bg": "#F3E8DD",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ef232850178937d53d80cb2e0d9cf2bb@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-26 04:57",
+   "cpchk": "2026-12-29 02:12",
    "oldhist": [
     {
      "name": "스탠리 퀜처 프로투어 플립스트로 텀블러",
@@ -20751,7 +20755,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1,
+   "cpmiss": 2,
    "real": 1
   },
   {
