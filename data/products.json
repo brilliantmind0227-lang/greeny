@@ -157,8 +157,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "cpmiss": 2
   },
   {
    "id": "sugarwrap",
@@ -335,8 +335,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "cpmiss": 2
   },
   {
    "id": "tissue3",
@@ -3645,11 +3645,15 @@
     [
      "2026-12-26",
      13900
+    ],
+    [
+     "2026-12-29",
+     13900
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/sWDkLdwPmBWCStGOsXs20reSzMf10DCSuw9vErbErupFZZWN_-tzGROx45Y_W0O6QyZZY-OFSJChS4Nn-b6AEzzu6OCcYpWSjCtzGMt52CgzlHY2H3jEBmhaA8cLwOcWjO1y4_HFWFoQ6iP0uZ_yDZRE-aMyEajAEmMxkpI4xoPr6Np-CnAafqjvKuRRpQYKsjSOy676MZlaI6rH0I-zDTcjCd1QzHCee2aWFeU-lUM8jWX8RrpRXWPHySP43b1T6eh8GhlN4m9_r2ioGz_hztxa9gXPGGN4wU9zbWUPoxZVRTBMbERkylorH3MsMsJ4zoeSgMTvX-oeBtqZP9bazPMx1sLU9UCnehdxnFiKoiidcQPGw-tC0yyRf68T_CwYlTl99WvdFI54rNCyFu3l5xyAnXnsLijf95xQCjK5xpIyenmBx2gQ6tDbHuVf-2WTlIwtpXpwD0uK8TWmtlEXiz674PyFL1qcrmoMgTbHkHVkQD7IziGKvAkmyAB4wUQrVVhK_iV3dvOX3EhQ4zcOX2aS5jNL51EZ4kGbIYyN1NNpzF4t7l4TklmKk4BK3DYnQL2u252yV52L68RaDaCL7Q038p52pAgnnVvWGQ==",
+   "photo": "https://ads-partners.coupang.com/image1/YHSeuClq4Byum2-aYNQHzARhVwGZIQx6OwS9R9CbWWgyh7Glz-7ty74j_xw_K1MjAeDzcOGgULPsNVQ3OFCgcLXJoGf-Nm6xckzX8b9XBWJNurLMJgG6YiawteiDROTGYZwTVbbv3TfLb1Lkq7dZsNi300mV9Jh3LKiAnjUxduFHQ5996jWRiVN8MPh5HxHNz_sNaQgL9Oj-QnDb1MuissTxGKYBMYuoLvxw-T8nSnW7Bnaq5Lgfy7DNehIIr8Pdn44bQmLe247IlPyt6Y17NGgOcvC_zcWfJwNB3FPCD-fpi8qM406lYDja7vA4gCRElpiy7BemP7Fhrg1mpG993nKzKpwAbP4z7l2vStGqBF_R3jLHMjZmFo51ZNK3jvmGn-tT1Iq5YvAmlL7QZDnMBS_-B-cIiXebnqT-sBIdyCbcrtf-gxdTQXxBoFF8by3glzfJmLmQe4z7oZLxODe2EaEau6fGJAUK1KEOAB7xh8yC-ZQwr8cHwLMiKxdo-zsoJ12nIlraGRs7Kjp5aj9lbgp0sg6UXU6npIHYGjdmOZ49DIUQLMaML9GscvPDvtbWl4s765eczn4Az5uFz6DgX26miLh3Ptz8-km6BVIO9H3TSiY=",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
@@ -4072,18 +4076,22 @@
     [
      "2026-12-28",
      19210
+    ],
+    [
+     "2026-12-29",
+     19210
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/9C5SOMeqH6AHXjsA9Po_4ckcrZPEUF141wsK2OzUNr49VOjyMqj0ILDVYYxW6YraVixxwdTh7OUPFZr5F2_KodsoUeFEGu_4jl-3QcKxXsYHbEXajdZXptl6htXlwI-L-vZXAiiRCWWL-zTfvb2FyVHgaNWS2WOj7oEZac1NqbXqbioquc8pvk_ztUvnNTYm5B2gM6M0UXn_L_g-4Gf_9WrhP_EMNoCLqPqNxayTwVB5mj705JCfaw8EVG1RCmQ6GPU8xnEEnXvPT758zk_NArfYI8njyk49gnkKYofP0tqe3TWW0q4KCrvc9189CReAJg8fHSmRGhrHA4hoDizqq58vhPCPG4WHKXj0jBN6-bgOgr3crpTOrAUfSeNpJVClkn3LOYHyeFpyzOgZUrEQogJlpiHEFF_8d6lQWLCyL00WaLlugWjG1dtIPheQF1lm_9qFtSCc_ra2J7P7Oe4QrEI2dj_523B7NWWB5wUxebZ5fAJugqxWI2I1tvSvhsa3Aukh9rURNfWyUCpgbYbbxWsov8CMSy8NhIGzTCpptoILEXPAAYYM53C1wskK",
+   "photo": "https://ads-partners.coupang.com/image1/0ugeBKKnTMoYY6060kckh6avOpXzwNO7z6qZ-58-9XEjpshd1G8fCQhuLkgmAv_ttFgy9ABouKjYueS5wemL380IWZ-jlz6ZSA63_6nTNwq3alY6MlRLWHdSAncm9OOghTTPGqCKashua2RlEbb4FL1ZQzAcdslIfOAFdPhH9YS1_OkJYlcaN_WwDRWygIog3SISNWftfXMT8nEMkldZFFpLWocygPz6aPM6eWcVnKCk9x6aFS8fYlrw0tPD-irc9YZWmy_K8GwCAgsY1axTruFfg7-AXqLGmD-hQVpLjz-dnF8fpKvkeaP7ib730HhOJykl5hax8m434SF-KkfcUuAleTO4hFXmdo53ZxZyQ2wTXLsNuc2GCvY0RknnwaVe04p6P-i8ZwiVH0ao7995iKHz4F4xvZ7jXHDy7DBkpmW48rGtbPtDOW-LNSFwNnyBvhtjWW3BM9MW2rc_D9DCSST5PvMKtfrMcelzQngnVt9C1Z09a38SXQlz6DhQglKNizLJMw58vf8XRVdm5kpNtL8SkRdu9oHxE3rShj-cIA_iit2JV6F77dzmwJXRbK1hf5ZoDW1FAGCmpVunlc-eeTekMpWjek4WgFRXjTA1W_A7jvslIMb_gg==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
    "cpid": "7360371176",
    "oldphoto": "https://img5c.coupangcdn.com/image/affiliate/banner/fb5f0d8ad402d1b7aaec6af185317b10@2x.jpg",
-   "cpchk": "2026-12-26 05:58"
+   "cpchk": "2026-12-29 04:14"
   },
   {
    "id": "x15",
@@ -4123,12 +4131,16 @@
     [
      "2026-12-26",
      11900
+    ],
+    [
+     "2026-12-29",
+     11900
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://image7.coupangcdn.com/image/affiliate/banner/3507725758c09ec28a14d4ed2f750bde@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/fiWd4241tcY8__j0fpwVCgTm-l6sPUnJH4Oe-DQe3HMi3OuIzwj0qWlGC94dctDf4w_VJ-hCdG6dsjDWpd5ynMAVkBSXm32UWNq9u_ih0cy6cVLNKN5ibBOIj_KtzACYO-DBvV-D4TegKUDgoxFnk93oKUujStB-jE1lQ7TSXFU5Cc4h_RRnUAnHpXmumECKm21Ne_oH8UivP5rLm9Xf7tunZx1A5DfVv2nBiL9_dbcJP24VXNDMrpwYQ8phTfTeJsFisPfLIUcChcRGlU1jhonDWmmAqggClB3tDTKoWd-w8IsOt-hmvfRso6yr6TPE1Q3H3vk7MlPBn8JrudDVrmnrYTKsxLgwdE_6rZxNtodA5YqQY3vTc-Sps1_ucADm-iBdRxfGBdfFzwUlfeRzQP0uan7JWP3RwcRQtwGsAr0brpq2mgU17UHLxnzyCG3USCGh-60fVKAutWlvZTH2rpTFaD5HL7L_yrQVJhLyxLKYrNMbzu7UU3GYZU861KTNgrmD5z1Ax85IftVX9bh0p447qVtUX7BaCA==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -4182,8 +4194,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/3507725758c09ec28a14d4ed2f750bde@2x.jpg"
   },
   {
    "id": "x17",
@@ -4394,8 +4406,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "cpmiss": 2
   },
   {
    "id": "x23",
@@ -4548,8 +4560,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "cpmiss": 2
   },
   {
    "id": "x26",
@@ -4648,8 +4660,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-26 05:58",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 04:14",
+   "cpmiss": 2
   },
   {
    "id": "x27",
@@ -5850,12 +5862,16 @@
     [
      "2026-12-28",
      84970
+    ],
+    [
+     "2026-12-29",
+     84970
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/iVodQbgQ-Jmm7HfciS_JoetY8zSzRFB7Kkipalr5fbjD7v8qhVx0Grn3WjwdWZ2xCoUv2ARBFF9lkWnA5GjHjeXpI8HcdeZyyjaz7rMzEz39zNsW2yrDiaA0OoV-GNHqzN2HBZwhdfaGJzbLwQHOhrmL5dA7qD2HFx-j7itmiiFbdU9Vs8mCAV5kMKHD0-vivydb56CpV9OQyuFkXwLDUJpnTq0tP2gO7fh_lZOSr5n8D_L3gpLCi-IJVJdWrLu0kEy4DOQzc_DJtvVHFyKX1VPlkchxJWSPPpQ0WjpIRTG9eJBZ_Y7I9lUfv_INXYx5jZnHWZoPMfOgn8aqflGoEq5F1qEIAM30fDDyb8b69r1gMjgWRh2SNy6IxuqhJdS_WYv0Raxg9zP9eFEW10ZNGO1myBffHalAn3k4D-eH1W7Tw2EeAgHR5ln_CC4UOpXiJbEq4MOW7dMqNBlM4R-CS683aVkPKiyIf61Nl7RlS0hUsUdA8vswhEoe1-b3wKNfew3hzbJb8msVFbq8OpOTcoN3krLDmqgJ91ZE-s_tbCEj7bCAnQ7Q",
+   "photo": "https://ads-partners.coupang.com/image1/xADffcBiF6rLnurzxK_HqECJvPnrvWj_A7ESboEuNxwKzEZUmxTG3Mm0E0dheXaoHhpGZvoTpKjgbpkhLzRV2mpOmk3jgtkNBmIkuwQgQPshuyMcBsjZPXyvJaebuoAU_HW2tfAxce3iQGpmxdWHL56y6IQ4h-8iTOXJzTvzWygFMZesqOXgxH1SxVe4FyFIPGe5thGjr6CR2P6nEFIQBiUel3_mlATurETQ290AHURwB6uBr_TRjIFlHe0EE9KnAcKP3e73jYJxBDtAeuzgTUspaAWFk-YedGjB4iNhFlGSnfMG5LLvWpcU1GEsmh9NIDcUZzx1sOBKSxz-DW8uqnWslJr6nLc9ToEOeCCRDHyPPlRUigWZyep8WSCYj9dimG2Zs8LYTkJlwPXt5c6moBIP5JBxkrfGHiOktAwqsRbw2Yl177-KmCGuGHGnu5NfYJdg4nFPGg2y_UTXbrieHNst0dAanJpnXLWrrXGPJ5Le1YQIm8lF71mLv-u_M--8hEx_1q9OhdMZjQVOwbwPnnqbb5ZXmVff86rJHgnTFZ62u6SUPO0=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -6039,12 +6055,16 @@
     [
      "2026-12-28",
      135900
+    ],
+    [
+     "2026-12-29",
+     135900
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/UHJlZNqkPsvq0rWyUHXIYpd3Zq0n2QpPbI5bX4gXAQZT18WpMF5VRJ9ZB09TECh751pfG5-w-w0O5Gctjvbr2e2AQsxOcsSAlhjcrEoz8qrdGC-ac4jkwaad13-A7hCjKUS5Zqr1z7RNrfe1E8qpdQ77RxAJpG9D9FKoHP-V_QDKspZa0vXm8fCHxmxzZGsgD9cIjGmc89426PngKwKmfLVnBdam_3yLBFj6oDmbXoT9_w7wmNK4MXV6AeZ3oNWvT8yr1JrJw7tWO-8T3DAZkTNjReMk8BrDunqr3O8Z4xEmHcdPHHrnFroBEhnTURjxH_2_F1VQT1-cHwMSa34q9aXjX8cSlsQc09tBOpt3onodMC1HIg3a0QY0qo_JOTQCl03Q3WFpBciSdbcDfxtOku8NJGuclAE_zD_0MbEUfgumUY9x5Q8vYlCNAuZ2HCIR7WwfwiXAZDYRDsvsOZp816hYMnYvSolgvCPt8vodBpuTBUE5k1hujmLEcrySi25JN-OgAuUwL_pIoVNUA245DfTSi1VVR3hOSxtX7T-N6_WMJSc6lGMIjwMfLvLY",
+   "photo": "https://ads-partners.coupang.com/image1/y-kcFr5sLgEp7P6Ay4MJEOMTyy_13QZ5--vle6UxNR7vn1YI0VnwWeaEPa-YHUUsNBPnHiCVa0eN0Ct1KawwVSXY5eOetq6fif8IY7ehRyfqNpW-O4AmtIoGN9Iz33wx_cVspy6jrttbNEpoUh9aTk6nU-Wt416igFaepJxL-YFFYxBZI3s9l-FQa1-fdN_JhG15vMoMg8tuq99MaHQNPxAjYrND9av692m-zHB31_GsAwsXvN820en6K71sVQA7bXEgaJZJVG35tEYyRBAfUgDKENEi2kP8yuO1cxz3rqbI9qqkztdlS5cz-jOb33Kd7EsuUMBWC3y5a_qxhN93TPAMYnKb8tPAXQD_nt2EzU7IycgUhPsqczMsVhUiQg3JlmKhMMpkKaPIUKK0b39r3EmPub0ak_22cNzsIHn1Co9ENU_cKzf20ONRz_w1sRnB7XgO7I-6F4zh4X5CdUACe0WW4BxXHBS3alYBDN4-JtdZwZnVPB9te5D6WH35EdoStdJrlObI6OmNYkwgPyfLduzv2BJAvInrQgfh_zW8ZQ2rEH3uUqMaY6hdyZSUfSaoMHB2geITHORxetyJuk5a8oyo4i1mzz56tRj13E69Ml53QOPaZR23Vw==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -19152,7 +19172,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/ZsJKdMamSAp-jqyRZrB4-WLdbLMwHuBcid6d9jLSDzkC3YjRARbbxz6YWnKl3zEomp3cQjgJl-qWlHvpb6desCXk45xpXJWL_aGzvzl2aYjBhFzQHWIVCY6y-SIeAr7JCrFIzQrp1v2E7iwrQxd7ZXOuOptazV32B6WHYOTbwY67EVztOfdXVil2xyd1k1SeQ58xbhVzfocSDAV3zFMl_RF91HH2ziRV2kaokACVIgB6f4lfbyTApywH6feiAX6qYKAoFsEhp_aM7DX3IndvTTL1p8KwIbxH8tY931vOaNQ7ZzGgwz-HXcU35T6uEcm9xzgQOZi_gJ43q8dc5cMZgu49GZvpgHA99DK7z84kaJa74GqSi2if_Peqdtc5RTLFoq14zqXA2VhMUt497hR5_slVEg0nEAh3SnqdqCL_kaksLY5RSBtCy0_uc6JkKFxriHfB5iGPhPg3bNJ6sz1bDRSgrSEMd6OwkPTpSJJcIfRQiDT2nS9GtEegUeXvbFGO8mtNPzPPgdzgcvteUJveAaqgGIFNOJ6z-S2DGBS_bxpcgzuIk9Us_8zkQgd4FL6yzK5LlHmCnoAiLzGGHTOFKz-x2g60mh7hUvTdcgK7BmLWlDwTLgpsqDH0vw4TvXwGa6U=",
+   "photo": "https://ads-partners.coupang.com/image1/RKh-rjNbora8G5q5RKDMGvDMD8M5cgLckk3lld8RLO-eDlVjxr50WuDWFfo3J1fQLqs7Ui_iVRHq1l7Ty3HbBUghjLvUFKltWfqck45LSltuVjcrhcj0b4V1Vvnjc4s8z4szAVWzL1Pn1srvXE4sXJ1lE4craQlPDxETwj1jOFLvpZhrxUjJukI6-DXtrAh_7SJ5GYeInqF2padRwZO7MIN_TcnK1N9ThYZZFpKQm4nS8uNYYeY33ogD0E1rSv5HMwaZKivmeBEjgb72cfkFtoGnjBnJdPhx6zUBXU4nxAWyFG7X6BHvtNZ0f-uQsLAqgZ9GyATowsoaFs4ORY3-WOsFeSUqPLmEo47zo0AIvmG4wgWInK9b9VKi9tohiEd9tPQ2jskRIRrH7zKEVPt4cUpPLUQlKxRzucbR2KBcSz-b-XVSLhqZbxHhP7kDFcnAVgWQLWZokt_FLiM3uvmyM_HjZas9cNSWht8bo9HvijZgDTSUU-Q9AMrsZEQBv7BNtehqqJOvuv6-fF7MwEIdHVDXGAovmUne205U0BY75023dvBArHzu8ir7atpVORM6UEqh24HODNiYTHZKpZCaZPbWk6DSe0jRyWk_AR8FngfVw81JGrgD-nwDHw==",
    "real": 1,
    "rv": 929,
    "pick": 1,
