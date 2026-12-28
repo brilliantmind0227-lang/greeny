@@ -11324,11 +11324,15 @@
     [
      "2026-12-21",
      10320
+    ],
+    [
+     "2026-12-29",
+     8320
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/WCTpaWPobzGNQG4sWBla1AoykUNmmK9Vg4p0L1UyLvTcGotuCMQwR1G7xCIutgBR8nqskJPOUyvIfaB1-cSgBkB8vIqdP2WHGRwyyn7kSOxnyZetml6IQ61lhXkbXP7v0ocfzHg_d93HeIQom_1Qtb6pQrq-KTNWay0HnO6q4cM3Nj949pGMYPXjkEVbAVQoAqanqcYReGuvKneI_35_HTfYbZ5lVSq68xub6nJ-Xx3kxX4v7gWYNBO8fAIsBn3d-DqCTNE44dGs2nQ3jg1YKmvXQbaiK_JTb-IxXJj1fet9rx4ukIxmsAK612znoeaT4hyRDxut0PAybOTeYxRQWK9Hwit3wwsQw48ynctoamKu-LlUfiuJ28Xb9hZWqesWphOPNYzqMDE6iSyFi3P77k64ExmpGFjyjoQrTMgEEep_qKZQbKnhWZY0xsFjNlFbqXNXCuAeBcrY5wgmqG-x6AiNFMhf_EQMOwun-bYPpALdBpAQQsrLdbaZrgWgrPVkQMMP2OOzyiYIrdT_H9eKOtD-bIBmYVbmnW2zcs4Q7IqB07NKclah_NRShXgq4NyW-wmuDhcLI50=",
+   "photo": "https://ads-partners.coupang.com/image1/fDcsuvGFlLFysMn7fPNLLLr7IottUc-_i2q5uNo6oN1R4WWBVcj2SA3dP7e0uFgwThujFg8pZ6qTrZ_0LwSbJVR52itWMoAa4XHPw1u1n-I92jy34xUqglyYiZSMoXGtLCz02UmXNpQ8OFtx6IpKNiGgxpBzGLbLCarUncKH4CBrZI4PFC-8b537a-KKaaJzKtE9wT2CpmDGd1rbf3lpWKpC_X2cS59RlK9m_E5mDibV9A0YZQfW9dhgBkoeCFUCkTcFTSYu_fKcYTLFAzN5W2de98Kx0ercyFNSoPDLL6HUTRrgoWNrRvcF2z_ShqYZKdkAfH8v7K9C1SO6W7JMq5h6zp9qQfODQh2dlQUTggu5oAkJ_DFr4DT9-JcSsA7i4jtV1pUMvNecZTs1NOiDg1IySqmBvVF-GQwZzMC4JG0bzTAB7aLJ4DRiCm9QC1grTVMk9XKlq5aGszJ9bt1BfrQzN13S5obkf75oGEXueeqRFEzOXrkDRuHWGkTxiIQSjKA8aJpVv5Tm9UNnNGtlu7BSTjzgXwl2Tvd5G21utRF6idIUdAKBKgc7Zt77s-uw4WxlaPKztYOuiTcDc5bfdXm66Q==",
    "real": 1,
    "rv": 179202,
    "top": {
@@ -11338,7 +11342,6 @@
    },
    "oldphoto": "https://image10.coupangcdn.com/image/affiliate/banner/8b378a6f3f51436974b46aeb7e8453bb@2x.jpg",
    "cpchk": "2026-12-22 20:06",
-   "cpmiss": 2,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
@@ -18803,7 +18806,7 @@
    "rv": 3053,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 02:55",
+   "cpchk": "2026-12-29 00:09",
    "oldhist": [
     {
      "name": "크리넥스 3겹 밤부케어 화장지",
@@ -18842,7 +18845,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "p11",
@@ -18891,7 +18894,7 @@
    "rv": 1670,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 04:09",
+   "cpchk": "2026-12-29 00:09",
    "oldhist": [
     {
      "name": "생활공작소 대나무 천연펄프 3겹 고급롤화장지",
@@ -18930,7 +18933,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "p12",
@@ -19005,16 +19008,20 @@
     [
      "2026-12-28",
      20600
+    ],
+    [
+     "2026-12-29",
+     20600
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/Cx-hJcSnhM5dgj1kC4OWuA7OzwY_Uv5M_-oDEko55lspL-94Chq6fT74HPnXeu8mAHf8FW2SZ4Cf5LFG7oXJLUuoTMSmk4TSxtm9nXu_BajhUBOHprgNMPpkxTXt2zIskLObq3Y3HuWj1HHCui_KDTwonLzQzR6QxKIbg9jDDUfaB4ytEvQOJUzAkplxnl4Nr8WCo8tuOTEXaXnA2x5LsdzlGjKO-s1LImzuhcVWYrtxxMGABxZuewTZ-7-topmomjgBOUOVWctpyRATImK94hk80taOcrqbygpGvfSsXbBTKfoX2ytc8uB5RkYOPiTsINXZgpAZuvWqlWcMp-jqoF4Evko94RHoWP2SJ4TdR11xZvhiCO-hd4PxDnuZ3r2DrXEpQVKydrca5_EL8PtMlkmiVi1WBbv5zi7ST9R9OR5RhffK52nQRvib4sIJYoh8AwFEP1qBTCVEm1_3vIAO91KCqYpBBFub4BnnuWYOlea-QKiuHYJ4LgF9-hxJ0G194sH6-YMwu6j5J6oOOMe2ba0M46ZK18KUAYE3gKaCvIwDWG8RCjNDefCChfFaf4VjqQ==",
+   "photo": "https://ads-partners.coupang.com/image1/-NQtbn-CJCS9P89y-DbHjwFjQtdHz7OwyIGfXXB3KyEbv-CvOodIIVk98uE6mvxpJJ3rXSuYRcxVf5WY-VyWAcJ2W6rb1XvLyMU-H_eOjsKD83_hvSvuEARDA-CM-2Muu-MOTfCes3LPl6vW9jS8MLv3yhS5lLlkY7eT6YgL60um0RKMuapn2f8Z_cXhQyoC7UZtjC9g-MWqWWMmaAFWLFF7le4b6F7UY8vHrv4iWtQPiBkH54OlaInWgNc8Jnhja6yieMVqkDFVm9EpAFsop9qHFCwae2TY2QhcprlTXBCpS3Sn16HNlCsNecRHKXZKYi_Mu4S6Y9GBsiKPd4zhRnWzEXxkFH3BNxiv3fdQSivHUERBK6tUe0gr7a3a1-a27VDxX88zN2Smcl9HMGMwrkUahsQ-8FPZz7w5_z1nzV4jqiR6FY2QywoWP2yftKWEVbzJ3MABr2DzxyhzglmBHj0qo0UL0HRDKwzild5tlPToaC2OFaY3zOqBRJhT2L7ciym-zSNOGbmtCrlAzqJes6ben5je-jsvA22XrI_cg7xQj9V64XnElsuM",
    "real": 1,
    "rv": 1122,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 04:09",
+   "cpchk": "2026-12-29 00:09",
    "oldhist": [
     {
      "name": "하우스클래스 대나무펄프 3겹 데코 고급 롤화장지",
@@ -19101,16 +19108,20 @@
     [
      "2026-12-28",
      17680
+    ],
+    [
+     "2026-12-29",
+     17680
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/_N2ZnB0abclJAUne_DX623phjV9qMCvSWlfpZSj0Z6_48QylBjsIgD14aG9clJZCwLDCEzNfbmpVBtE2kFtor6BL1Ufhtpu7Xk6a-DxYbvW2-KQGS0K5xIRevYbBA8l7xnrrg7lusyvIyt60H5OnIZ7OcBsaBnaUogvpVMo9eo5J31H_NI2lO-YL-6csbQR192zReli_eizpdDL2s1FNPOznd_FHf0GMRZRHUSX17FoBKogrHabM-rksTZEEWgy3haMQYabszAfIYr4UFejd0hdvYcpUci7rVWoiv9IoLrVJ7Y6igVmeZVnXuMZk1M9emo0C_2V1SdHi9QQOi1qGY5pRSGE2d_8USAIGeWDagDcnotv0Ufuqj8TzoZbW1QLDuPvAubu47ejtz0M3fOvk5SGhFWw-eeNnqjh4540YHqeyZP6yjWSu7aC-ve7jyBXeoREIHTW3PDK7RICyR4EXDG9hzE8qb2WQtB4sAOmVsCYsejO8fYhsVQ28EZwWJB1HwrsnrM0bYjxqMxKvz3H-KlQWILf0gZe6VfNXv1jHRFS6XewGv--8bFc6xITK-6AhSAncvoD5oGS1ymtQL7UTqdDud1ePhz-oIUuq6AZxbflM4IMZIFhYBenxZNfVxg==",
+   "photo": "https://ads-partners.coupang.com/image1/ZsJKdMamSAp-jqyRZrB4-WLdbLMwHuBcid6d9jLSDzkC3YjRARbbxz6YWnKl3zEomp3cQjgJl-qWlHvpb6desCXk45xpXJWL_aGzvzl2aYjBhFzQHWIVCY6y-SIeAr7JCrFIzQrp1v2E7iwrQxd7ZXOuOptazV32B6WHYOTbwY67EVztOfdXVil2xyd1k1SeQ58xbhVzfocSDAV3zFMl_RF91HH2ziRV2kaokACVIgB6f4lfbyTApywH6feiAX6qYKAoFsEhp_aM7DX3IndvTTL1p8KwIbxH8tY931vOaNQ7ZzGgwz-HXcU35T6uEcm9xzgQOZi_gJ43q8dc5cMZgu49GZvpgHA99DK7z84kaJa74GqSi2if_Peqdtc5RTLFoq14zqXA2VhMUt497hR5_slVEg0nEAh3SnqdqCL_kaksLY5RSBtCy0_uc6JkKFxriHfB5iGPhPg3bNJ6sz1bDRSgrSEMd6OwkPTpSJJcIfRQiDT2nS9GtEegUeXvbFGO8mtNPzPPgdzgcvteUJveAaqgGIFNOJ6z-S2DGBS_bxpcgzuIk9Us_8zkQgd4FL6yzK5LlHmCnoAiLzGGHTOFKz-x2g60mh7hUvTdcgK7BmLWlDwTLgpsqDH0vw4TvXwGa6U=",
    "real": 1,
    "rv": 929,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 04:09",
+   "cpchk": "2026-12-29 00:09",
    "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/0ba3861cac1ed72674bb6ef1cad0e1e1@2x.jpg"
   },
   {
@@ -19160,7 +19171,7 @@
    "rv": 770,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 04:09",
+   "cpchk": "2026-12-29 00:09",
    "oldhist": [
     {
      "name": "[국내제조] 어슬릭 대나무휴지 천연펄프 3겹 프리미엄 먼지적은 화장지",
@@ -19199,7 +19210,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "p18",
@@ -19247,16 +19258,20 @@
     [
      "2026-12-28",
      33630
+    ],
+    [
+     "2026-12-29",
+     33630
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/JeqB3lfX_XueryFcJRO3Zdfb7moEXpfYm8Y6qM9Q4j8HgNNVit0GiZYI5I2fMW5-igSPqeQpIH7krbwZh0iDGWxiPsH83A2KItQaEptMa_rd4l4Oyn0iYl0AVT6Rpw5jEojUxB3jZZbZPgn5LlcEZmZqqgdBaiaHIka5hmlpoZT7VfQj5XaPRBFS-ZlACRmzG8mmTvl2lMwqihhV0qQzI0EhLj5JO0g9qUroXwihQkoq6xpT-nNcnqG7u04fEZhyTiN6xQPdQD_6ziPgXkTIOs3gy4x7U9GcqRBSlJhQkDpxqYT2d8mI-cs3m0ujPv6IuwdltuP7pBepzcKoxktdIkBjtTloveacIybRcUMkQH1nJ6Aas33SZabm3GOtz6zSj31Djawlxh3qdMHkNu5ywC9wYZziwJ2O5at4N_fb_7FLKf-gN-YHZxHNZ9lokNe6XIe2A_T_tKWcJBZZXVWfrLU8WVHxa_-Yjh5tapqXM-wtWTFHCR45w8O-V7RyXWELP2ujutrwgmUzTs7jdZLQEATdULIHBo3pvqbRWUebHE5ZtOatTE81LM_tXcyxQb0SdNTljU-bv6je",
+   "photo": "https://ads-partners.coupang.com/image1/Vxm9WpTXPPa8xu90V3jT0alof7h6hdZCFvQWyr5LHzV8fz5Lp1MwLIKJCu45h8gRM-798YmK99w0LhpzbFJ_rPfPe9gQnmaaoHKRw57mucw6yKmbuwNmSaUbuyIS5Nfn5hH9wF1JM2Zz6T2lVDb8I32EsCFxUFCyTOhoqvbHMqYoQ_pLenI-acfrQKduOW8bn0rtjRoQ2iLFtqXMONOG-8DztrQs3b-r4WfgASw5IQSvRj-2uNgA9nh7NazdeKu1aEqjJbQs9NZ4KhGtql7_F6LwauA9C_-CzlmRDrOPSoMRgwU9pHGEBrZ4ENUGUukqsIMknz-JwgoX8p0HV1I6bwY10DUSqajArpHPhX4_l4KAPswO_llpPg4X7sQpl0JBcg2ogHh54zW1IG1oleBmCGIexTTttIOwg4sLvQqB6H8hIbfPqI7eMRaPZ_By_yT4Lw6dr44ZEXC4Kz9fsqQugs9Vj4aYbFi6vkvWCWJVNDv4fOkO-wq1waL_r5EVnJkNnM15sEH_YbwFLbP5SNM_5oASfjZ1lmtiTOfAwr_QkW6szakthbMzlISVtaSJzPEEpNjF9zrTdO1gMJQxy9NSLTk=",
    "real": 1,
    "rv": 715,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-26 04:09",
+   "cpchk": "2026-12-29 00:09",
    "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/a2277a5a838e22ea9016ccf16393a44a@2x.jpg"
   },
   {
@@ -21003,7 +21018,7 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-28 00:53",
+   "cpchk": "2026-12-29 00:09",
    "oldhist": [
     {
      "name": "잘풀리는집 3겹 클래식 화장지",
@@ -21038,7 +21053,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "salimdish",
