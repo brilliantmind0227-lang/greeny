@@ -1316,8 +1316,8 @@
    "real": 1,
    "pick": 1,
    "pw": "사탕수수 원료로 만든 빨대예요",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 05:54",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1440,8 +1440,8 @@
    "cert": [
     "환경부 환경표지"
    ],
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 05:54",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9326,8 +9326,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 05:54",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9350,8 +9350,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 06:52",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9525,7 +9525,7 @@
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "cpmiss": 2,
-   "cpchk": "2026-12-28 06:52",
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9892,8 +9892,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 05:54",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9915,8 +9915,8 @@
    "rv": 390,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 05:54",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 02:08",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -21009,11 +21009,15 @@
     [
      "2026-12-26",
      2700
+    ],
+    [
+     "2026-12-30",
+     10400
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/hdhi_wK9YbVesDerhRnPI5DcFWn6HB8CmucxXn5wJSQ7w9MPtCaDyo5aWrYlmybjYZZDFHhkG-U_KDGwMtIlcLw1emSS508CxrxtiOkzsRK_euYmUnzDq1Q_aGKuSDCa7oGvjR9bXTIxRUAc_ikyBno1dycppFt2DSBdgLd8NXtlxQD9a4SihHKZrMypVN26Xmkj_2DkQ0sqIg3cu7Oy1paYFtAv9aYuqRVcrEDqBsWFaHLIi4V6f2BsccVUSC2L1m0CNYb7VMoSBfNN5Wg8WpVKPvy6RlQ8VIlHyyu482aJvVFfgV_RLaib-WEgrUPJwiVsiuS8DiePC0kioastl7k5lDZHwaFx2Zw4IrbMYNA0WYwLDzp9egyFOl6PyIT5Zk8P74BWyFkIiZui9JIZ8BSYzAuue7yF1LFD_OHeZCuW9gLm_QUR6QJOokXn5CryyhS3pk-KTSINFfX_gLvXFGIhM08qi0v740NqcIMy4pq3hNyxHyxehbpxDV-3sTc0TLydDZ5HaLYCnBUJMpVwOR3Ku8XRAwBsKeb8fOdt_CXDZ6VAVMDbD5dlqD0r8CtuxruSKKvDAsTasAikdtXtsExPD_3bRP9oNyfM19pNx1JUAGxOS3ub3bRs8b_B52Y=",
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
@@ -21052,7 +21056,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "oldphoto": "https://img5a.coupangcdn.com/image/affiliate/banner/bb5f2ccc60bc6637af6056a691941a05@2x.jpg"
   },
   {
    "id": "mintedsolid",
