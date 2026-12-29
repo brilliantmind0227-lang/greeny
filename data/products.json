@@ -3165,8 +3165,8 @@
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/bc90b29ffb885b58324db9895d1a44cd@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpchk": "2026-12-28 12:09",
-   "cpmiss": 3,
+   "cpchk": "2026-12-30 06:01",
+   "cpmiss": 4,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -3673,7 +3673,7 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/Vre7cDcwN_PttH-MVglLVTfcIYPaHF0Ykl9ODetx1EGdwa3Q4Tklw0fkDUngHGRECQPTCzBBdIljIwEhbZyw_LC7j9JLOc8TnTU09_wgkHgs7ns133BVML4di1q-8KoB82IdY3eO77EeXvF9Y9kTovJmLpXF-TyumTTGCc7H6Va6CuS_Wrpz07v6jBlysYE8-CTTlDzkQhKwFSAMTjJ5cr8gcIaH_6-UvqqjZ-foH6JQNDLZH10V0AqR1Ly252OITz7IIUX0i7Br9Fafc_auDcUvjQgt-1Xz_WI-KsZQqQPV1zzpveE-nYw6fktRWdD-qYIlganiV7YuZ05tRGSI38OtR0WpM0M3wdKIiMmGpwvhMIesXchJU9wseJqm3HmD8fJRKVkGMGlgAl2Flkc4Ppk8YavmhZBDAlKsPSpjX-IK9PBafZCkJ114MlW2M2BKbHxczOELwcVaayZut3k_WdU1AD7tY7C6lYzMZ6WI6Py-Xc-5uq5o_bjvYdwTj9uAZJQTQKSWE4awjxw8tVp1gQYNAcDGe9pV46fOkpxHPKO_0n0-hOGnKV8TyBaWyE1VIC9cf5lIVLXGQ2b0xo5nQrV7TK6QyxqkAGdoNQ==",
+   "photo": "https://ads-partners.coupang.com/image1/vKk8ptkILbkwIAThvB_Wq4bpD13YsCm9CFxlXGavb7yM_OYO-Pm-C7uNIUgFd0UZM8iLvMRaUakN9B4gF_SteDP2SKQSVNCbDHl2NDSV7QYSiRBASkMslXX-6gnMn1kZybUWioSqKj264w3tf2lPApsUwOkpjECfUvC4v9oUPUAXh2mWcd2Lss5YobsKoFKn9V5ImTfNt372iei_5Me7P7TNdtLn0rK9tt6CKRz9sh5FS7ZXIEUw9j-yYc0OTTsf4vJHAMJcvUtXJsjqWVtRfHA8Ld_U8m8M3NnvyyaKfz05W0fNL-oJ7x7FIHAvAbX9FS-4oL9oPwNM-oJ8gdk40xEhFk-WPh0w_lTgtPDFheLL-HDD7wD52T6KQ9I3WX72WCp_EpNxF-oVuMJxF2NRKwysjZ8QJDnVtXpFWDN9hoAi8himurBTt-x6Iw9KINRS7q3bsDrIeVqnzOvM3NxlV7tJ4cP5dPI-fgLhw9izzfRlLn0g-DAez3KjFe_ARSgQZHbI3u97wUoi9j5P2s0-ccytCIjFqKcKpjEMsRThHC-QEmEvwxkeo87yYeqYjBFCnj3N_5heSc8iwxDPsphTLpLnrAinym3DbvhsmSdVFxGT3hAX",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
@@ -4338,8 +4338,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpchk": "2026-12-28 12:09",
-   "cpmiss": 3,
+   "cpchk": "2026-12-30 06:01",
+   "cpmiss": 4,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-21)"
   },
   {
@@ -5558,8 +5558,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpchk": "2026-12-28 12:09",
-   "cpmiss": 3,
+   "cpchk": "2026-12-30 06:01",
+   "cpmiss": 4,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-21)"
   },
   {
@@ -5596,12 +5596,16 @@
     [
      "2026-12-29",
      58560
+    ],
+    [
+     "2026-12-30",
+     58560
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/5kKoMJY0Y52xEz8q5icJWoG9CcwGQ2ViRIEK3FCaoc-ZPFcNnwyLy4nDfQt9HKqo_kl6f4pyi_p7T5npt2q9PhkwDNCDZ46vlx2-4lrp8rx4bXunQcJv5Vu7d1NX5YBHUDPxyhkpwgV5_valg6SOwluZPvRZ3m9n7LylL4ywgHo3Dry33Wf3DrlctZ1iWobsJFtReSvjkziPxfPFpkri9TSc95_zPVQ9KJZeE8n7Hrf3dOv5a_G2AMr0f7iuu-3MxNq6JysYJufuEn-nn1QdHH8i-c14El51biNYAZhuNwYB9sOr2k3kKZpHyJr9mqMArQeEBFcpTYIto12M14Dt4uu7MoztjO47z2KLNZdB2reDUV36fqiQSGr1K-aZaozzcyi226GD9OInl5ILdOIEtlgnvvT2GwkHVBubsuoevvtI_oUn-oxri_zFycCzMrp1MbJeRn_a4Bwzelgn18Hs4nn2ORW5gKOYRI3wxvSefiomvuRS1iwp8iAMf1LkLBy-B7SVlnSNCbnLq8XyLbMOEOGAZyOV8aMgeB4cpcIp0xvLqMNh0skXRsU_FdBLfNVXhrsjOJMvJTkKmGZshjQYKUEqvS_kO7rhrSvDViUe04uMYVYU",
+   "photo": "https://ads-partners.coupang.com/image1/4RjAyIIWyKTy7PMp4QIH_2hHeuPr8d4accd2HO5IsK-RaKv-oooUU9L_EtsWVyrAokg6m87JmusN8b9afiNP2MLoAEuNUzSVt45n0WljRqNAa1wRUc_9pVvoOyjy-REs8UxLcEEHmwTlQy7alvjNVth4DLxaBvBtB0-kMsckhgMhRa8ZtiyA3dfxNK5-KypjzUTTUMx-RXZDvKBBMdlnG8gwdMwthWyOixRt1bCkXkcuvjNfGnq_nm65fU2f7Ry3Vw5XBzFFhW23sd7GGi-He6Ltqw--ABl8CYQKZZgXk_kOOnsrFFvSMP20AXugTQiqe5IxhQNDAJ6djawYRvmslorZFSYPmuFSWO3CPQzc7HmdTP6kpgm_2XGGvMYXjlYhAh7Ph_ZdzHUNFYIxwOgXw-YC24JLtkl507uRW0Gk0vGWsX4X5fGlwy0GD5K7RaqkNOuTi0POvf6DZuzFuIc9ePE6_nTEOBMgBkyE_EoIWTD3tRkKcsu1n8by4m6XdUKqeKcAjhJOf_x070VshVWkOyEnVFarIlgzq-hUPGKBdDnxNWVbmEq1Vg==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -5702,8 +5706,8 @@
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpchk": "2026-12-28 12:09",
-   "cpmiss": 3,
+   "cpchk": "2026-12-30 06:01",
+   "cpmiss": 4,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-21)"
   },
   {
@@ -5784,12 +5788,12 @@
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/I12IDtMGRQyJNowQI9OlyVAy8aedYx0sWaMLvgW_f2L-esVLSvx_1ZwvDV3B2XajvaEn-ekQj4TWN-Va2T-iuQdpU2AxO506cmiye2Owz63c3M5HzzPMBc3Uz9AbBjDB0suh__VkBJFTnlhYABz-7jlSaeHArWZf-EclWrrpRlXHH9GgolTqnQ_AkReQTspPS8CBVcOqO2siHAwwBvqwboVANEZVr87KmJEmo17tQsLD2kodFNBpfZylGFtmhxNGCNssHupDrN1TRDMLW37WQjJQlKJzVsM8eskXzBv3qc3eI7UMIC0AhKDOL5R8oZmjcoyxmSY2Y8TtBAE2z8ruXSYQYgEfpxAzS-53zU8GaYVr23mj18D6k-P8SabMOD2bv4ReZAdTqNKRulyHTbvdK8L59t4XbUxa-_cEKi7fXRE5czIUEZIWHsjP8WUe5kI5RMYUKns_VMSB0-q4T-XucpDsdvAC37HO4f24eGh5IwP7lclcyrGOhQ1HFRbO2fKuB4aemICh8-oARDp-6ioV-3nDCRzlkldyy5AOf1ss9XE84aqX",
+   "photo": "https://ads-partners.coupang.com/image1/7Zhr_BuULdwcJ9KH7Q2cQIdhpI2VDNjtB-JeUQ2Oh3RoVXawQ2rj4xMziOozlpZFkGUTDZS-IABb1Rm4OLG0MGZ7XlOSjWnlwZUmimh6NAidHNd499ci0rGpKklgFM6ewmdaRZDG0pB7iYpKB4ODrSxoBtxbFmrjFg-FCvX6pBNtb5ubxZYHybKX2uk_cS_fFulhWzRPTYqrmpCxiXud-Nz_Q_wkDr9l5qHWt2rHTMqYRIc-YwaCsA-6roWoi2KRDowQ36v6Bqz4hoybuOVheelXdqUD_fDJbzKaZt-bX5SvIzAidy8MTScp5AxcEPnTLWiyTdmXitRo7Bd1MB27j0QNlr-jyh7MQag2qt5KhOXO_CGmtXoL4EZb2L7FL-LUn5msw0YaCAXZHCUCLTIbTjsvDpv-hqwqQJYIco23JlXVq5T_yCCjZ7_tgAp6l5jekPxkTsW0YWQMCAgFOcokNT-hT8DwOFzfSVLf0JQmK6373Tnr8c-_b9vhnraOJo4KXdIK-ekO3Dzqba-inV4KDtpqOyiqiV48jNMZdq0=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/70b7f2227e27efbd92204381ce87d647@2x.jpg",
-   "cpchk": "2026-12-28 12:09",
+   "cpchk": "2026-12-30 06:01",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-21)"
   },
   {
@@ -8476,8 +8480,8 @@
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-28 12:09",
-   "cpmiss": 3,
+   "cpchk": "2026-12-30 06:01",
+   "cpmiss": 4,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -10969,11 +10973,15 @@
     [
      "2026-12-29",
      27690
+    ],
+    [
+     "2026-12-30",
+     27690
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/nX6LTgWCXEwGOlC9nTZBFvBLSEmJV4BvdnwKHknKQsQV_88_RwbDa6WNv1YoxnxQjiwmDBqosfSpCNOMtbzy4rOraroP3nPIvV-OkO-1qaNJQiMd36Gk0QRLz3Dq1bHLRj8bcYgTH-YTiO_EMODL7tSM4SdPUX0jK-HwOov6CLAnBqshseI5wH_hm4a6TsfFIsqt9xIaxbX5HovK-_DeeNhkyKE-klU3blOf09I93-zJh01WbdQfA-VnBqSQ0cHbse0PE_6hdId14mYYRTQpW9ywkZKPKaIxdHwrK42VcrAVetk8U5fUP4BVRAxQZgiX3oQt2GfF3HCBSvx-j7yKh2-7s_QSZg4F3ZD_vbywHTelNltIk5BZ2JQAvIyjR8nRs-m0BcSGg4iGyiCi8h1V8jDda3lGcTiUNltHXnbBjNaF9Nq4luPXoMkCbJSoMzS6AbgK-pm97o3nJ_cXkKlkokeo8SXXsAFH84rcOBxXfRMKZMGw_FTV6ang3js3BXaUMkUbcCF27VwNkGS7smq5aSzYNjLXEzbk5uufLxkVJhcPdn6u6y_4oox3sWAmDvdbl1JjswrHOIIx1zbefmVBQTWfa1gKVpo0_lNeT8ts4NuWsYTy6Igud4A=",
+   "photo": "https://ads-partners.coupang.com/image1/NMM-9ax-Jd30xm-oNBLypEKgGJeBHT-d_QtBqYlHP63YEwJK86gmNS-7E7GcOpoLwrEx4Y1oJjCYcqNHOxqp2Te1sIfuDuU2jDo_Ks8CsYNmLDAZGIHs-jF71vK2gnRXH9axEepfBT0iELWHT3wKx5nnAZckU1ix_eYvx5ZPvpt0xUuqolb-Y3XSWq6Hp-05oy5fadn6Gd48YWii9SzHXZp_3dk6L-Dq_kN-gRYvrw2MqTl3txhbkoph0znVGmHfj9JuBsBtyHF7zs3Mo7F0bATJPAOoHJbXKtiPmAnPWYn44xaPPiEXMQ4NYbv1RCWBUXFaegweaGiqbiH5xNCZCjWQnTtoRzfUGZzJTWMFvvLMJhjhnvbY27Uy8dJCgPFXAdyx0vf2gXbPwX6BZUKMHx9aDGRB9gA9LU3afK6DZLiQH55OtVwCiLcBVw83Z0HMXLZS5xYetPkr4LhmEDEtXctU4lYJtWXXmgaztoi0AKqfX8x_THqM4LJxV61XN4JqGVNonPl0VFCeTTv2_hsWueLQpe7RGNQzGb19XS3h-tR1v8UxJOs-W5i-P9c2g_Tb8mjQ3j4=",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -24520,8 +24528,8 @@
    "noprice": 1,
    "src": "",
    "pick": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 12:09",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 06:01",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
