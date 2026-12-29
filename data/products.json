@@ -1701,8 +1701,8 @@
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1729,8 +1729,8 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -2583,8 +2583,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "oldhist": [
     {
      "name": "에코두 식기세척기 타블렛 세제 450g, 2개, 30정",
@@ -3510,8 +3510,8 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -3588,8 +3588,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -3611,8 +3611,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22023,8 +22023,8 @@
    "bg": "#F1EFEA",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/b9807e6a8d85df94b7ccc27fc2bf97ff@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-27 23:53",
-   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
+   "cpmiss": 5,
    "oldhist": [
     {
      "name": "써모스 보온보냉 푸드컨테이너 JBT-500K",
@@ -22145,7 +22145,7 @@
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpchk": "2026-12-27 23:53",
+   "cpchk": "2026-12-29 19:11",
    "oldhist": [
     {
      "name": "써모스 일체형 콤팩트 보온 도시락세트",
@@ -22168,7 +22168,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4,
+   "cpmiss": 5,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-24)"
   },
   {
@@ -22533,8 +22533,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
    "added": "2026-12-15",
    "real": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 00:53",
+   "cpmiss": 4,
+   "cpchk": "2026-12-29 19:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22940,7 +22940,7 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/1590ae3093fe25b07fba7718050c7457@2x.jpg",
    "added": "2026-12-15",
-   "cpchk": "2026-12-27 23:53",
+   "cpchk": "2026-12-29 19:11",
    "oldhist": [
     {
      "name": "오뚜 유기농 밀크 초콜릿",
@@ -22979,7 +22979,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2,
+   "cpmiss": 3,
    "real": 1
   },
   {
