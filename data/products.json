@@ -357,8 +357,8 @@
    "ship": "로켓배송",
    "src": "https://www.vastlykorea.com",
    "pick": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:05",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1358,8 +1358,8 @@
    "photo": "https://image11.coupangcdn.com/image/affiliate/banner/b96269a75b94476c52ce75be828bf27d@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:05",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1908,8 +1908,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:05",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1935,8 +1935,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:52",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1966,8 +1966,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:52",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1993,8 +1993,8 @@
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "real": 1,
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:52",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -6358,11 +6358,15 @@
     [
      "2026-12-29",
      19040
+    ],
+    [
+     "2026-12-30",
+     19040
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/TzvuM9GaNXjb7DeTT6OSp1LwPw_WxbmiqxyEW68dU0TJ4B9KD2zFCNE2rUEkU0FuPia4HmMnafgzKTg2axOFLVf8LJTF3TOYVLZzJw_SBpNXXPawrzRlMwQS5VmGhcjrwGyJ-C2Y4cv4lNHtw7T8V5Nw5vZ5C1BXq6s5_bKGomnXpWGe8-tHh4hgfAggtLC7SdHVwIfxoJJLVsgFXkXf37b3FpTV-sPitL2G50tHO7YBUit2kZj1XSwcmHV-A7t1RxkockZUMZGt9okVsav2LK638ZqIwEj8IGL47s4LVHYhArTAHFwC7kCKoT_jUcE4Hi9uLcyCj4PLuz44q9JdsQGzW0f3IdVz9ta052zrxEKhN_5ZwwHrK6sYZZbvCo2wh5ooFEs3hwF_-UR2usR5BIplKNgbyrvXim8QFNSKczyZxgfkWNbo8AKduXiHYG3mcTO4iF4IJke2nZtSCFHqylts-Mnn0T0qjcUlIh9YOvjbw9ve3IXyXllQapYanszXlEPNUU6cC9kUvkAS7FG0sZ2I39SvSIUwLhnFpHEsHehzXWz-7dECXD9wx4M8Z22clIWGAbcBdBVpXbSeHyYfRg==",
+   "photo": "https://ads-partners.coupang.com/image1/XbfIboL9xrk1QU9kXa8l_dZMuAyl1bBrodEwjkz-c-hjhRipqb5Dkc0eCbqt_vBrcyNcY1L1_EZGQJ2xkt6Q_nzmeaP8WuhTigMuIqZ_uUXesI8w4sJfjFi-uYkZYkl76t8NUK2GqoH6UIyBj6YRMW-t2hEMU1fW7i1uXs_Q93o-k5TjdysU9FA2xhkcVlCW8iaJeEkYh34P7e-G1rt3oIwNjvZd9H0uEqPAEaHDXSdQa1YnTxDvi_5IDPnYI8gEMFDZVb8rkwVrM5d05PPeEg_xgHDykNsU3N-yznejtL-6c_FVb_ySOmukneHiG6Tep2fbvRR6hJrCE4pDZZg-Uiw3ne94_74wxYszL8BC4kT_7wdLpv6xFvOgUfRakfpHOC_j1qDNSVaIIqESyvJTgA3ivaoZecBUWcGL6xG7VkQYQDsKrfNbOhofdcr0Ks1LQa6cTmQii0Wcswf7-lNrEkiQH98DaSKl6gD1T1U9x4okBOP3Ol3T-hyERivjGW8cG4JtfX3RcD0FIm5gIbuPQbA_nxewYlOTuYY9v2bh7HiVtXtyU-nkrkKJa36trON7_5UQVioHCqS-AG6ta2Gh",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -6619,8 +6623,7 @@
    ],
    "testSrc": "폴센트 가격 그래프 캡처(2026-12-16)를 눈으로 읽은 근사값",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/03c4de25b22362a7f4bd1761280ec3a6@2x.jpg",
-   "cpchk": "2026-12-29 13:24",
-   "cpmiss": 1
+   "cpchk": "2026-12-29 13:24"
   },
   {
    "id": "n9",
@@ -6791,11 +6794,15 @@
     [
      "2026-12-29",
      38080
+    ],
+    [
+     "2026-12-30",
+     38080
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/CQW99-ufcaMALGvbCYYdlXyON9YvNUmiKylrYh2YhUC1PwVIoiOEtn9ufou7gu8IjfbH_iwFkKfCPnv1SSIYROaw20E_onhsDNHK5mPl2cx2c82aNUBufyOWJ2OxpXB3FkVbE2KXGCeD_wB-Tu_8B_42RkvZLEOj8aI6O6tm0pkM4H5nM7OORf6jcdOUD3LjXPVlRIxamgfKN67tppBYulmZgie2w6psZiMQ-cbA3GUOFRePGO50SpH1Qkkauf_tWt5WB1gt9Sg2X7k8d2HHQZHmDO_Oa6nUb5MUDVlIqvlS9Be3KeVThhu3Yp0f2OIGqyDVR17N_NkTEgEQSRLL-29dOBHEZwjDEmTb8J_Wp-aS4BMo06oA1W-24L5SU1KsG_QOWPHVRN9yyA4bSvfB2DvE6zbT1_q1I9FG6KmThGKtvioh9riOIdkzuSnV0dCWW4id4oR8RinpOrW8EDvjwCJHC91skvG-MfbMz6tcCzfnlCJVBo3QN9muc5SysZ9ek8xdxc0_SqpDHz4Rfj0woIMz0h92Qty83Lx7PRppZ88yfcWBYoZs",
+   "photo": "https://ads-partners.coupang.com/image1/FJpwdw-DAzbQlgBEFLpbO6uRZOjvsBx0qqLSIqAt82Go7Us3i5PXkKyMjIKrpJpIcti_2hRCxAAIsaLggLT1ILt0ReNqeBv1YI6Qxi39COs79Z75-9OgGc697iyG0VL6agCeba2KlbWEyaMk5yb8L3tkHheXmg2tHjHpnWyqLsdlJybyvLo75yeBHfmMW79hZO-Zh93ZfiwqcmyVD8fspE7zkSjagiaN85Qpcr3PHeTAeI4R021ZzDe6riknxjoALA8eAms3gsAZYP8jr2AXXuYxQna_rLNmMKVJXGRHIhTE-WzaG369uOrzx8wXj6XPK4tLryMuW1mjSNDH9UrtDohvZxIv9G-N4fFPOBxgey6ItOBLY5S4JbVrc4w7mJU19VWYBa4BoDXHEeA5HD50u2jdXmD_V1TjK9YXnpnGxfhbPfSzIx5Vj3qEzOkD57qiDQ9IIxIV48vggdEsWp_59W09Lg7W_MLY1gddHMXpSpFGd9q5OuMGXciZtUQ1LTvIER5IkfruDxCty5ny4pt67KXOgp4ODAQDkT7aWZYdRQ==",
    "real": 1,
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
@@ -18672,11 +18679,15 @@
     [
      "2026-12-29",
      14400
+    ],
+    [
+     "2026-12-30",
+     14400
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/-xOTNO-QMu_BxGfd-wz9LddWH1LLU4ZI53wqPbeVem7s5kkz8idU5AMyJalku3_CgWrxFQ3xPLg2Y4VqMoFqJKWrGbPQcCbLEivoyFqlFFvmpEKw4XUcs2x_R6Cm2WELvl5lpTaWaDCdzaNdoNprw4bFS8vPiGD0MCsAXf6z-DRyY8Ocg0t6ypWWxmKn6WgFe9GsBJGpMPWIWOug_m1ok2MbmTEtbHraFYTWzGVlNmUnRFvkdKMczMnF773snTbqs3eCeA--QuLf7Kqj7s--ZIRUIyht6Brf9gLoUXSRHdppeKuLmcU3eaE_dM26kizHdxWzYNGaTqtNQx6DFsH40OCh1wNu3BSb6aQ_bsW20SfYJUfKX_9aqahX7fWcCneVpkGwyCTyB-jbUt9fjczYZjtlZmy0h0ZuO-PkF7OtE7MJrBwNeh1pLPX7_n2TUJ9ODZA6dB_JT_sxmrikAaZwKA6-Lf44SYm7lDvdFMqfISCcne-19MCaO3j5deXn8bJyAhVg_GRxoDJKFRERt2Q77Yo3YkuVeGzmOGORU4ApOW8a",
+   "photo": "https://ads-partners.coupang.com/image1/Ri1dqG16nkW6lhDmRhy44fRsxkb__PO6JY0NWxfW_1RU1AiTCe_qNdpukf0cxM59cO3O6REkGTbdij4EB7N6w3KeVFdo4v-nyz4il44m86mCulP-brSSkAzR-a5OwTJ2yowtVFZ6h9vDQ-s6sthQpdcJ25g9hHb_NPs6k3FRwnk07-pF1lAxa63fOg5-FUAkJmyGxtZ9ab_2-5EEWdjX-8adLUBa941X3Tf8tb-OZh7SE9eO4CmLA6pyOxwiTUjywkss9DgpYMQ-8Vu-3-M4i-wOzs--B-oL2Q7CsoX00d7rLZm-KdTvY0-trZxne_HKWLyVeWxNFYHfUCbC4hmd6Op5ZMWG8iZ3H0xuP6MYJcM3zRhUujUB2ZFdRCGGd4sAB94f30FPzoDMu2I8AWgkjH6HH6aZcECSdMdl6hgDUCu65BuTe34vlZ8WkDQRDDGkwyUN_SZQeozbWvSsnlWer-x_OQ8thFz76bu7eqboA7FNuQJy4y27NhzgqU9DWO04_4cqjs-Kh_gT0gm6FGRr3emlLmwUx36PaR2rXtdqqryA",
    "real": 1,
    "rv": 5562,
    "pick": 1,
@@ -18846,11 +18857,15 @@
     [
      "2026-12-29",
      22500
+    ],
+    [
+     "2026-12-30",
+     22500
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/3lfKcH-sZU4tEwRM3oCEHUIv1ITlNYbfE8EwCcQmRnxJf9r9xt-JmBmRXFmL2orhQtSaxh0PCpo_hg40yX9xkX6jSEI2OhCDzBxyu9f-HysIhQyqcOm-uXmu9-Xnd9Q5YP-rY8C-XVOW0Ui-VKdcZTNkZxGpq-VZeGJCssiQzFFlItCnIVoc8gcpLRWPdw_C7WHaGbVI0_p3oYoT3juhWSp9aNQNSPtQ3O2U8Ij2-qefgNAZQ50gqpm1hXV41-O6-ToE5iWqcRX8sh_ceQ2RULlcgq2_CD9rHaokO2XbxKLW9TAaE7w42cmosc5TfR6tHKXnj6OT60LVe1xWLBu8L0ovXMGsSAjhLPXgjGGCZ3l5yqQOtFyRWBgq4kZasHBapfmMKUxsMyrgDvPKZL-U58-aqZKD5yrITBkwblTReR-8sYs1wzmmrHQzj_hPGixiU6GYMInGkb-xLQwuwh4J-xbGaGqFRIDgnMy69cwyCNq3FBRrVPpCyEtBkYDhSqhWTkOEk-bVrq-MBN8t8vgRSHGhQqBPLlLvCUlIbQ7zBIxRopvNeUPalH5jNV7GenG5tw==",
+   "photo": "https://ads-partners.coupang.com/image1/xM_83Caz_nHjYy5QxE8s7ChrgO14qEqWsfyGJD-4ruuhpg8KDRhmDspVC_4X0F2OJMYII93x4Gl-0RATdSw7VaxQlNXUdGygEgiBiCVsFHIKyuGnR4kCO3RvrdO_JhJGWHRuPI1x7Pwg6azeReamg3GcU4Aha10LoAqesNbwNo00HUTthTmiVzYSpPqbTgzg1iFNBCB0o6uCgO0tLGDimir8StWJm9z3VgiiOrUi8YDDu5syPuLGrfmXl4N_5RcevJj00-fOMOkYF8WqzeqhUmpweB07aX0KlEIyoZcfGNO713q9AEJwhzo5SgRB1isG1YB5-VNweRKyNPD9UJqwQkaddDF7YmFXUWaOJNS2YIdhhUabiNLy1ieEBUWNhAzHOVk4Z7r1pZeOCwiotB95e313nLlDcKzZ4HMBvFaKmF3yusZ1EH7uloxFuXSr2lOs5G6QNybN5vWSNCSdZxNgv5rjE1qFJ_AElx7LC9uUyFO0lYzQrcf90x9U3YnTVWbXpRlMRNhaJQrMxZWcyMUQP8tHDzJgvfeNaTJIIedPFnO29dJ_A0nDCP1y9f8sRVh9kA==",
    "real": 1,
    "rv": 3920,
    "pick": 1,
@@ -19106,8 +19121,8 @@
    "rv": 1670,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:52",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -21170,7 +21185,7 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-29 00:09",
+   "cpchk": "2026-12-30 00:07",
    "oldhist": [
     {
      "name": "잘풀리는집 3겹 클래식 화장지",
@@ -21205,7 +21220,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "salimdish",
@@ -21753,8 +21768,8 @@
    ],
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:05",
+   "cpmiss": 4,
+   "cpchk": "2026-12-30 00:07",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22073,18 +22088,22 @@
     [
      "2026-12-15",
      69500
+    ],
+    [
+     "2026-12-30",
+     61200
     ]
    ],
    "ico": "🍱",
    "bg": "#F1EFEA",
-   "photo": "https://image3.coupangcdn.com/image/affiliate/banner/860f68d8d4ec3727ddc9698d2a958f10@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/kW7MV_EyOXM3dNuEkc2XDOFOu4GjaswqrhiiZO4OG6B_UGmzgjbKljA0gJNXTZ2vhNz0zXZMrjvw-JojNziVD48DzkJOo8TVgF8P5yFxh5yCuNfe0C2mwNbmpmE9h2GAtYsqNLymLpvTG5dU6HPXnb1k4fya0KG6c6rOIsMtAhko5hSyKFFNfGpfd64uDoetjTqUFIKgRdIe2_48QUuNMICFmEcFxbT2vlz7YmqND6S_pBeTXJ3LiGW-g1paKE3Spf5GpAwVHJ_usD3p2ZrAS30ffxstHgWEsOkz4eC6Hu2FWqwCOeZMmlMLgTkjBpSK__cSwm5Re1ME0GXGYWmn-nzuIfySOkDljiRaP29jp2fSFqXM6rWMH__XcuaaibxUOekguz6mzYaaPpEvar-drdhLJfNviertsfs-o0knctThTpM0nlWYngQcJBsWjUIOMEpdtndz8-2O8TyWL92EB_4zhdS2AYWd0-bYOFjUDwvzv2zIVADOTMwSauZG2BFazGvAC-lTHVEYPcXVly2CSZ90FA0jGHN4CHjI0clPV4JSWmJD0QcizX8=",
    "added": "2026-12-14",
    "pick": 1,
    "wow": 57990,
    "real": 1,
-   "cpmiss": 3,
-   "cpchk": "2026-12-28 04:05",
-   "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
+   "cpchk": "2026-12-30 00:07",
+   "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)",
+   "oldphoto": "https://image3.coupangcdn.com/image/affiliate/banner/860f68d8d4ec3727ddc9698d2a958f10@2x.jpg"
   },
   {
    "id": "thermoslunchbk",
