@@ -4942,7 +4942,7 @@
    "ico": "🍽️",
    "bg": "#E8F0EA",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/KpOlMj5DijRwKK1bKvrVwEe5JHuxewdPvWzouNzIayg3eUJPbLfthoRAjyWNYICyNXfVAAnPvC2UMPl58gcESzU4Pgx6FQcdISO0Jj5YHZnjZ9fTqDlz4j8Ro4rooo-VxjkR0PrNmtwI-SM2JI6NK_595tFS_q6MyzeVrwmzLTCvCGdADEVaSnQwdPeUwFqip__4hFKrbRIglW6F2sHhB9GIXLCVZ_E8njuUlpUaadlU0hNS9z2O-N8--y5NqgxFPPrJEKS87TAwOdybe2giJhUGBWQJ4Lvb0YDLlwQBfByJ3YLY-nyD2TM4lJdtlAr8qM8Yx1nkXADwSRCKpD_R3to0SKfG0eWdoHCHm4Tck-eOpN--dVlfO54jhB68odW7sWr81iIiB7Hafn9ou1gv9PqoMgroKzGMVdWRFG446Gr0H1zdwpRMY-DF1m51EuKEvnmnyD-AWoiqd80cY2ZA-KS7PbVLfV9s1YZsDzF90fLey23T4FbYIXChS7HG2oBIC7wJyWBGyCcJv0yO-01zWlJZK4iC3Xq3i_BPaQKLDb6Zn7ZK8dJ8xJ0=",
+   "photo": "https://ads-partners.coupang.com/image1/y8xHPcKoxPX19MQFy_CbebJIT-SaXt6ZFPClDs3jvkaOH5g1ju3XBbM128Ay0dK4EqbtKtAzzjPTUiPWpACKitU_9gZ6SXy6asj5Fxz3I8DwGa3WJNpy59Aur0N-wwubWqwDk-RhNKp_b4QU_IJQHyfuYkHjQJi4Kg2L1PzStyerql1dUXKBIHpF3a1FSFHaum5Y4HVIGJ_VQGLXM3rt3UrbnY5p-KNLrL7_0MqL7RZ6kxiwFttJ5_1QwBrwy1ZKcShiV2BpkTqD2QRIRxgg8cC7tgoluVT1NVCYn8Qx3E_8_4U0Shw63AcgCCcnlAgGLgcuNkWw9QzQl7gxaRW0fMkkpu6EgA5pmlYRgjeClsE0BPdCCTlOwMOKSiA3NVEbJf_wlUFzv7_Ab5UY7yIPYHOMvai-j4ShZIgvHekEgfBIYteI2g0yxh38pJ1NaGwoGwU2kFQVKbPnGSPcI3Yt9SOtTjjuac1I8KQPW5GhkmZ7gVgmq06yVOeuMLYBfSmqsgQALuD_i6_ptsKdGq19rSa15LesaG9JgSd08FE5iSAHLYHYwa8HBGA=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -6243,7 +6243,7 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpchk": "2026-12-26 22:14",
+   "cpchk": "2026-12-29 13:24",
    "oldhist": [
     {
      "name": "넬리 100회 쓰는 소다 분말세제 리필",
@@ -6282,7 +6282,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "n6",
@@ -6619,7 +6619,8 @@
    ],
    "testSrc": "폴센트 가격 그래프 캡처(2026-12-16)를 눈으로 읽은 근사값",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/03c4de25b22362a7f4bd1761280ec3a6@2x.jpg",
-   "cpchk": "2026-12-26 22:14"
+   "cpchk": "2026-12-29 13:24",
+   "cpmiss": 1
   },
   {
    "id": "n9",
@@ -8884,7 +8885,7 @@
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
    "cpmiss": 3,
-   "cpchk": "2026-12-26 22:50",
+   "cpchk": "2026-12-29 13:24",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -18153,7 +18154,7 @@
    "real": 1,
    "rv": 1692,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-26 22:14",
+   "cpchk": "2026-12-29 13:24",
    "oldhist": [
     {
      "name": "휴대용 접이식 정사각 장바구니",
@@ -18192,7 +18193,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "g6",
@@ -18240,7 +18241,7 @@
    "real": 1,
    "rv": 498,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-26 22:14",
+   "cpchk": "2026-12-29 13:24",
    "oldhist": [
     {
      "name": "큽니다 46cm X 40cm 휴대용 접이식장바구니",
@@ -18279,7 +18280,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "g7",
@@ -18327,7 +18328,7 @@
    "real": 1,
    "rv": 442,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-26 22:14",
+   "cpchk": "2026-12-29 13:24",
    "oldhist": [
     {
      "name": "휴대용 접이식 장바구니 에코백 라지 대형 빅사이즈 쇼퍼백",
@@ -18366,7 +18367,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "cpmiss": 2
   },
   {
    "id": "g8",
