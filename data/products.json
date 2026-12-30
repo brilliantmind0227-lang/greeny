@@ -4705,8 +4705,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-29 04:14",
-   "cpmiss": 2
+   "cpchk": "2026-12-30 20:57",
+   "cpmiss": 3
   },
   {
    "id": "x27",
@@ -8166,11 +8166,15 @@
     [
      "2026-12-29",
      30000
+    ],
+    [
+     "2026-12-30",
+     30000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/sMs--shuc3iye79AsGqo2-4PPPj-fgcwP_2yKLBTIq4isFW-eRnFWJxrgJOw-4R5rJAxmpIPNox38q1U54O9ZGqwc9VjplAT3bM5tAepR4j_MG2lZShy32FOt-TyWa1IjBJ8Ebv1NaiDsh04gVUinbbyU9BP5jkUXUwPJmrEhol0cpPCpN7bDmn72CAQATIzF04xXwq-w25aOIaZ27ge8SoCwvIgFKZ9ZQPP4vBQXYkv9I0gbgEsi-pMQtKDRc0UMC22zwEMloGRUKnxaic4jnsMCFsRpB28eVUknjG-CcDRrOUaYRsLNyi22hZmWeJ0lgloShgQtyn8RHbUqAQqaQ6oRGQY93dZ9x2EnImd008AN8kjlmoZRgn1KbKxdglq3VnhjQLAzXPw8hL3X_w9zJkbO0bRgOh6Mqq4qlhT8_qi1pzQd8spxbTdQSW8YKBYCgDztT6cOT18g9h6g59DCfyUJYP0syTIM1RqgknOM3YnfrddjNk9pb4LcYccXmls-8MTni0aUE3u9L229DsrmuHngXcDa7gdyUTRowscI5rbg4ACnqdRr077SAHiIYiefKgcRndpRECdbjdxGQ==",
+   "photo": "https://ads-partners.coupang.com/image1/vdYokDLZ_CT0YNIvvWPBeu2mTTSJqmOpVQ79HcTTjscKFcEP8i_g7L0g5I7iNITEBAi_d7Z8hrCy026srMX2A2NiEY-HhOFAvsXY0mamW_K6BlhbUy05a_wurwMh9ucpLB2Zi0N-qnjlkt0A1oJHOGhcwrkmbKqf98OfHuGFYVP7LY7-JTfqBdwHtUW7KGJ-fyHj0sdn18fMTNxaN6Ch36PV3Zm68lL7oKZwoR0UzH0mlBs77m_6oAu0ppikYqvyIO043wQt1i0fdQXJ9-8LpU41J_I0TlatfQL5BJE6lWk29cjK6JcfwwIuNMf0YBbpxDR4Z4I1GFFv0STONgIIfhGeXuEQ6QTZ8GhC6wh6vy9-54UTS6Z1yNxOK91OACuAtF0b2BnxdOEuSYTiPOYSXGkbksWz4yKZ_t78OyerMqD8OgQ3Xdf_X9LObxrSI866KhKiMtZy1lz-1pMPS9NnLxLzQi26HMgZcnP7ewVAxmLTo3UfcwKwH6y7lxfW9Jp_-802diZxFuIXHp7niaLDgCwpJVWC_sI-E7MFGvDCkRvl_wvG2gd4k2VAarWzpdVwaLBWtSJYgS_JRXSPAw==",
    "real": 1,
    "pick": 1,
    "pw": "미국 농무부(USDA) 유기농 인증과 공정무역(Fair for Life) 인증 원료를 써요",
@@ -8179,7 +8183,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/61d0e4c65f6211c50014e1e3c718ffe4@2x.jpg"
   },
   {
@@ -8237,7 +8241,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldhist": [
     {
      "name": "닥터브로너스 퓨어 캐스틸 솝 바디워시 페퍼민트",
@@ -8280,7 +8284,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b8",
@@ -8394,7 +8398,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/uzeSHc9GLUYeIaYYu9CAkCFl6z8cao8JV26XPJBnMPV-tn6Aa5fs9XD33nb4Q030CO4yWt75O5-9_nMI8aZAv0DA1FLsx7O1NoestGrlZrK0nNcyRq3EPq6-ATdWm29xZVxaEMFOBjVVSB3zxo0RJkCk5dvBYye2J4pSQy2IrRymze5bkdNM1waozlFvf5q7m2LxdkGNrOFZwBvcscRgAYDHIsyn8ezj0mawc_3vksLFFvw1kT9qen8B-B01NNjwHXMBIL1F9Ed_k5_i6YNEFNhbMVTZfMIE9nUytYkdEuHXUK00Jj06CZyhTAyYP-PxAj_K0VCDNkPA4fu_Aw3QZiprkmp8nrRAYme9YmOl7fqm19rliDddPZz4vCFVbzy-nKw47_cdeDx7fWA4G6uL29JxwmOG0UPC9xnwO5hXPC7ZyIw1QWk20dqo4CeRIF70PcATZbgN4ZlKhF22ziSo611JQ5sPIyuqfsZU0pTpQWKSVQTnenIHuJQmb1fu04TK_aPxRlUuD1kbuHVzd1SAP6S5uQq1tCRDIFo_7QNQzd7ZK0VpQx0kRKZ5ZmxAZPnSzKu_U5VLkOiuGopI4uwTv66J1bg=",
+   "photo": "https://ads-partners.coupang.com/image1/5cvbfjicwQUxWGil5YXcsND37bDSQr5tdxnp67_ARUGWXd4kFv8tNVyTmaFqQ_KbwEosiiOOeFeI7V2ArJB4uykavF9S9oBhdme1DNBKxxrendgOfeyxkGi4M-ZUEQ4bCMn0WcnKh9zL2Vk-KYCFgh9kvtgoigkrugocvdm5HQFQoYaGFoIXlgz_0wzwSOjuGGJMMCfz88MKuh2aLg7h3PgLhkWQOx6zM78iMCR0qL9XFM_SOtdfOcuTVGi2T_VW18VVGSKJxohNdZEd2DcCk0YqAUirrXAUFFQtnQd7nwYBugL8P3niQ4mXd0A9pRESYswa9qDgr_eig6_s8b-mEH2lG_hWCOrTGZdxx-rofESRxD4ELFisMJ_cBdlxPOC6e7Qu0XIDl0s9i_mQ0kC58W3i7hPrqOtL-awv19lkNXvyn2m-n18i6Ki7K4BrBxKviDxFVPe4Q-aJAvM_lbbMX7xF6fXfijg-gdhEfgwcYYaFd33N7Ery6putaFnaqy8fTJKulKuRn0kOSfFc0Uwd3z4hCPCwfkHGT46Xk_nZ5xnOcRuVBS-5gQ_wL3_g_J9EFWcPAn-ZtTC09fcLqY9nMA==",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -8663,7 +8667,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/JRHARzfuyTeP5MGOJSpDqkAOGvxC9Rr8-PE6l1xgSttGigwJSiqB66Re2KMbiGHX_3VyBStHSuZOGTVHoKxGKt8fwlMJULNSg_FCCQwb1yXRoySkkLo1UzkzA_Z0ayeOMhtMNo5cj60goWuCtHUl7XQ40psuDadXb-PQ07H3KacpDR7UGpPtnH5GVY0eCO76-o75zta-JrHv9cgV6dLzexJr4gqDg3SdOKSXCTR9_DJejpaSAYbKyK3S2FzOMcHy8D22va1pGQuyUuKa41N39AWHhTUf5J8KHxQ6s-3V1JtiIrzmhIFum5wtlf94rA-FsPjoptuKFUFTQ3cmHXvJV59araiGHV_53WqhrlhDsb6IRvBzxARZv3FbKuo2ti9eP2X-ptzu12bg_hpDwoHX0elTtGBIoW6ZMyaWtWla_xDrZXRpyfNfKbpdAcKU0YsndOtwE5Ek4dM5tjJQNKc89KZ73FZRXxJDeNkt1RVdh-VnKOR7os4CIi5eDT3gX4QBYrFEnMuMz1x9W6eqbtGabrq0A-U9MTRUZwbZGDkP-WuPs6ycUDRXK-CSG_dkS1mfPjRDygSiO6S6hjlhqEIt3-Xk9oQ=",
+   "photo": "https://ads-partners.coupang.com/image1/rX1hdpd8ziWkIFnlrZJAluGpjwwI0BkhnSIKo06wQTeYL-HTXkqxg2LkUuiKPb3Y4mIfztobCxqUzwa4z32qmRTkLKfSsk28-fI095USBQsaij4VSQDDnEfRRVsDLxhciFYURLgnPrcc3mZFB8lGc2XDbaBohjn4XxC09stOUDpj3_gfR0HZDpreNN-ee6_22m1d3flBHcpT6j_Gu8JbvHUdDdBtYYH4RA79f1rOYkPs-92vuiZdtYpE1SWwTEhizlbgVVwIw_U2QQYNanN-z78N_28YtnTqdRA3p5ps4XK0Myl_R67SWx5-I9GVo8J0-ZhWvJ8C2QMh-q20tV91WHANibq87AqjP41y2gOYWE7bT8H-NpYS-Q0dW17pYx0_vsruyRA9G7jVGQ6CtRGxIU9dxXFqPFdxOeMQu1XBFWFeby37oDhuwV_zdW-PBAEChCYfsFlnkC0tnT5IguRATnqb7GWPBAaoMMWITEY3-an_NMC_EHK60xLR2G_bqQ6xCmCJRHtFDI_PULLTlfHCSSOmDN5wWwt_ItJt-cIM7bLAz8TKw-9emCpI8i5DOMAnBLaMh5yGGsoS",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -8732,7 +8736,7 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/PiWyh7s2HowUw_UzPtti0nOC50Z05xqc4IhxHFJWeyxrPcn1vwuPKsCBxs3pwz1wD2UBhJSBFurrzReVsGvna9W-cOBjKX-xSwmwbX7NJ6KTzy9ARVb5Xfae5C2LnkPhH5gx7odXohZL006nrg1rveLCo7FVqoMTym_hwieLF3J_GsZ0D591Ns_YA5e7dECekxLzL0yKRoAV3WMpRwVtjlKJ_PILsbajBN0FKbC2OE3K3lnypcVlAcgo-mt1tK1xug_mguWWxaXyyF55mlETi0tEx5k_vsmhqcURIgP_U0dhwq-mF75e228GNoWolDepcBUFtYV3AUcZo_y_qP8tp9r6uhFdcWF52aJkW10iQId7PoBbTqX20oJETv8Bl9lLnMPFnKF-vyr-tJzWcxhniTTa4_I5e2TTFJWSeBescrZzxs22kcWmxMKcfM4hlpCwIVpu5DIWDglohnI7o-uBbvybX_hRKPA58a1ka9iw9vQsyJipOZw-savm9cbafNt3YPxCoeZxBmHaK3Urw6RfqgCtISCVxgyh6uadjyyL9A5Dy-RIz87uTNQ-dQ2fZO8cAdUseY9Uvj2E4Ip8x3YM8SKRADM=",
+   "photo": "https://ads-partners.coupang.com/image1/_ZmnuUNdOdfaWvyv_YwCMWEkPd0zfngInD_3ri4BCpqXB9bhKBTqcqaVyEOjro4SzbpF-UMUPIZ_QldSaUpA6XXedhbzCzb6WOuvdNn9MWlUywUt0W988w5tf9FpqjLZDslGH4CNSzupKPKcpB_CQEAx17_xkCypMUth2p7piHbFvJZ_93afWXz9_uUBfrVSQC4zq5_J00bQUNWs5yGdFO3tdkl509EVa0YaWypTVJffGk_U_cHZCLyoNRxdMTPUwm0EirvjnAbAIVWeKPf-8c9rE9lDPlN9KqnWbhdmUwZjdGu5NDUGo52vtClE4lHthOBtS0inSVy67c-eFYkZipkccL_7qlYfpmd4MOyN79C6RSk4pnjqq1vbuZxX3tN3mWxOIVesfTJi4P0Cfu84Bh_px1yKQr06vtii8q2-RyDHYWJ6Vio8Z7fos2d5EJGiNaO2eFTIrOoYT3YiCqJB_SFQtz_ZxZ2nZGw2IUIGvGFp1NjjINfbAvuOyL6KCN1TzDahYERN8RMYQ6n_UX2jyN9T8V42pMSqjdKbfaYziQLibR8Hv12SzFBgdPxL2VQpS03aStZiqNPB",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -8880,15 +8884,19 @@
     [
      "2026-12-29",
      30000
+    ],
+    [
+     "2026-12-30",
+     30000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/vcM3vvhWTEqp-el5vQZCKnTOXpT6mzNtq65r2dvY9xwgjNMbJK6L73UkvcIod_YJrThX-Xub5wo4YVMXIPpYa9Zg_aypbZkCK00wbtxk9f9FkCXS4SXI0azOPb1jcH3ttOdl3fSTEhPF-olbP_NkGUE_EpgktY5wmT8GeGSDXCuJop2CRVXEDUj3rqoZjBNajAV2gliccJF92n4MQlO9RYwCm87D1kqy5QylifU7dAcrtYeZvG70a37dNS-sOnAIllLVTppTvfQnnc5B7oZd4NcSTw-pmxxjqhN5fgVWJYVjN1mF7LyQN1lPirHYnOVT7NEvpD64Axxmsh4l2dMZek8I76v2UcB-2Fce3S5LDSSm0bOPLkKpf8ZQLu8ZU7pcjHLVXdO0sAoTTX2mVcWEWu9il6ywz8iS_zopOeFYR1Z6JfRuDTNQvxYp7FSDLXYfOibjn8Lwb3kXYDdRBM6_Wsw4us-Bw0KXVEL2A5Jyu4FISKKUmLeOWSoYRy96sjuKckYRr0ccwikyRSN5ZFawtxcvHP4Bc1ibdutfNOCLHZBIW7qDZ19YXc5L_YE21D9H24xFHur-Pf6rjvazJdYe0A==",
+   "photo": "https://ads-partners.coupang.com/image1/CakZRwGuV4Id8icxCW_dAvK8B50Uv1HxRvoguftEv7qlzFijVj-IPqYwx5JEpfZRBXfWweJPtdy_iaJEHAM_5_Do5347YMDGKv0CXC2nOIvomYQpRpqS58ZMAkpZTDRa9V0ycHnZ5hEX-QbV93lIAucQqOfvK8PgxIGACVXctaQkmfZsFAr2NI5ZEe4gMmjx7N533ubH_iKTkTH2oGGC49yJaHHCj_0578f5Fl0Sn11MM9yiz9AmZZHzvzRILsUzbEOW1lrmE3wtNUZ0PINc2gt7S7Wc580VUFbe_41AGCfse2joe29Bd7PygOs7ghMl9daxWWg6bJepCqp9uviWKgLLY2kqXj8A1zXpLP9G-Eh4TDeMK-JigRDFSAIzc65GcsftkzZYmA-dhYOTNBP42QtdblP9--4kY7nh2SgGm0V2p59V7it_8TUOPQERfmBrbGGjjZOkS3KEi83FKXcTa3YoB1UhtVPnszqkRrtZa_gjr2HRWURdKJFpM8_KBMWBc5iOGeBlg2d6D6KzO4vtFCscn4KRrA_A0TnBWGo8-e41A3PosvslP2wA_hUSIGC2dt_-lUDtM_mjCtWnM_2H4AnqP_w=",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/70b25be8bdeafd4e22f02d52cd971ee1@2x.jpg"
   },
   {
@@ -9032,7 +9040,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldhist": [
     {
      "name": "닥터브로너스 얼그레이 퓨어 캐스틸 솝",
@@ -9075,7 +9083,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b21",
@@ -9132,7 +9140,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldhist": [
     {
      "name": "닥터 브로너스 캐스틸 솝 클렌저 라벤더 세트",
@@ -9175,7 +9183,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b22",
@@ -9226,7 +9234,7 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/59a90c03536bcc2f512e84f6418b43e3@2x.jpg",
    "real": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-29 05:00",
+   "cpchk": "2026-12-30 20:57",
    "oldhist": [
     {
      "name": "닥터브로너스 전용 펌프",
@@ -9269,7 +9277,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b23",
