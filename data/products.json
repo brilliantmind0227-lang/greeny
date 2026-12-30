@@ -219,8 +219,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-29 02:12",
-   "cpmiss": 2
+   "cpchk": "2026-12-30 18:09",
+   "cpmiss": 3
   },
   {
    "id": "tumbler",
@@ -9905,7 +9905,7 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpchk": "2026-12-29 02:12",
+   "cpchk": "2026-12-30 18:09",
    "oldhist": [
     {
      "name": "민티드 프리미엄 고체치약 63g + 칫솔 + 더스트백 세트",
@@ -9944,7 +9944,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "t11",
@@ -10040,7 +10040,7 @@
    "rv": 349,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpchk": "2026-12-29 02:12",
+   "cpchk": "2026-12-30 18:09",
    "oldhist": [
     {
      "name": "루미 고체 치약 대용량 200정",
@@ -10079,7 +10079,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "rW1",
@@ -20793,7 +20793,7 @@
    "bg": "#F3E8DD",
    "photo": "https://image15.coupangcdn.com/image/affiliate/banner/daf2118c31cd092fb685a8e0f99529e5@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-29 02:12",
+   "cpchk": "2026-12-30 18:09",
    "oldhist": [
     {
      "name": "스탠리 바이탈라이즈 쉐이커 텀블러 591ml + 컨테이너 103ml 세트",
@@ -20832,7 +20832,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2,
+   "cpmiss": 3,
    "real": 1
   },
   {
@@ -20891,7 +20891,7 @@
    "bg": "#F3E8DD",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-29 02:12",
+   "cpchk": "2026-12-30 18:09",
    "oldhist": [
     {
      "name": "스탠리 퀜처 H20 플로우스테이트 텀블러",
@@ -20930,7 +20930,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2,
+   "cpmiss": 3,
    "real": 1
   },
   {
@@ -20973,7 +20973,7 @@
    "bg": "#F3E8DD",
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/ef232850178937d53d80cb2e0d9cf2bb@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-29 02:12",
+   "cpchk": "2026-12-30 18:09",
    "oldhist": [
     {
      "name": "스탠리 퀜처 프로투어 플립스트로 텀블러",
@@ -21012,7 +21012,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2,
+   "cpmiss": 3,
    "real": 1
   },
   {
@@ -22726,13 +22726,17 @@
     [
      "2026-12-29",
      15800
+    ],
+    [
+     "2026-12-30",
+     21900
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/Rfm1l-N32HV5JzoERU3V9jh98pLZcQsFMss23H7ChBz8i1raRPcZqWz4CXWvKjUiLRz9I8aWmsbq9rVEgnLOoWxQ0bYiyZvukslisQ9SeCzBJQwSVb9MXSWeIAQ7MNRqZqVwRqxblZ7p2WfoR4eyU5kVDNglrzRdpbvRgP3NNgW_wquoWzau0RDtzWAFKemK71NmA0O4n82DLEPJHbANFazVZSX4eGzZQhSSDHPEBw5BNSblNhUWsumlKCdcg7SQkrxGHebBZ9MLhubOdqVGsL0dgfxaFV9FKRfYVI4DcLe9iCRK5--piqZ_myZSGH4lk6Cx4JQ_X6wH3Hxx-8Ebuhe7JGHtOvdfnh4fM5FNgkof4i1QEyD5hu9VB_rugYsmnwoo4AG7atW4OeCy2NKf8iyYkbQrr5iMuqXg9xdCZEzhO-t1vJvnOM24J-h6Gs2cS5M7hznttrRN9fXH02CNZvPZteQXkrKwT5nmX1F8osnYBj8LxQ2fOHtvOjgoHZpgD05_aNHhrGv6X-fU-QPOS_j7x74q82Ejhu-m8yV7YoUp",
+   "photo": "https://ads-partners.coupang.com/image1/BH0Vf64oyrmxbtOHBOPD3T34H1QlFnA56AA5PLQNkcySG3kFyOEYeqkst29dbT_FPiXQBqYCoLkDzuP0XBnpKTtI05FHAn22ImUv6RK7MBu9bMvksNdwoKYOT9yR5F1-JJDAx9GCIwHQmHfYeK85-XoINdcNVYtU_7Amm8BJDRZUfvBEZ5vPo7dhmM7xzo8_Yj5vvgfDxbSwiTpX-hYAdFuJ4VAHFRU6vmxxKD8Ivo2aBMyTBX9EZUcAGM2EF_uJKBO27_29Ns1HNirmrfwZ1j7KH8jp4KAZnrZpO1-Bw3kovOBQI62TLKmz27wiYsRsQYptnb3JtPbdtiph_RsHyuyJGGWA8Dy-BqCjmE2h_pRZOLgCumHxhXFPrsXUqatl96YgIft3Lx9rRZL2p4hm-Zwb7M-So19NMp7uB7oDMF128HApCLlMz-l0ulfCvTMG3waovMnpP21rRTfv1apq-vpJTz0xt8iqrMidnc86CIgcJQf_-VhEA5chNoOk5RIzvihC_sgVpDxDVCEXe54HKMvrmB2O3RUU-sc2VdfqALJq",
    "added": "2026-12-15",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-30 18:09",
    "real": 1,
    "oldhist": [
     {
