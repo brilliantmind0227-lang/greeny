@@ -1851,18 +1851,22 @@
     [
      "2026-12-30",
      7080
+    ],
+    [
+     "2026-12-31",
+     7080
     ]
    ],
    "ico": "🍽️",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/HNRBf6IUmhggj2h7HEqDeFs_DhEH7NVUgmCkI9w2dzLd3r39Dx60WKv1aSiu4ifn6dLjvPsHIwUgn1mJbo-MZUyVoJObyRZFIVTf6S_88R0K6o_Iub7mkgiePoh1PBstX8TlTLd-IFvZ4INyl6OGFaHrzal0464WmA1kruu38msKI5AceNrYPer-EZVe5D6ncYRpo0nlaVepaaccNVbVvnKnZvVHHeImEUKjtwoIkCMNj2zK76tJHtf5XEuHEGXu3qhs0WPycjGhqdKUwM4quxF4uB3DKPultdq9B4ICJCsj0JbhTC0FK-P3b-detkB0902TwL4sWE-FWPvKNIDU59wh2yuYS6_Z-4siocQVdRzB0pb0PIXgz9IY0uVibcz6BplC5BidxmW9eRCLDIzgfsS8pt6c__vru-yEvap6nO-AC7cVJnO0YPQS_kn48ABWNLfkGV3LXXg0ivko493mcDTFWPs3JzEnbEvhKHMGPJGGM6HyEOzLseVXdkB_Ut92bV9GdFO96ZGvS08myO3lcnEh5CwMvDQbtyo6WcbMbMGZwZSWkqYpov4=",
+   "photo": "https://ads-partners.coupang.com/image1/kv1u_BV_hA7QOW7SkswBuZE-NehscE0159OkKIw8N6pKYSdchlu8QwaX8rCwv_O1Xpc7ryttDnip2d5UN-rhuY2t7K1_Fv4kvblSMH5z-9y5qHbxFfaogyKn9zcA9oADeKIlYW365jV8HFGinlChPn8ynQdArYKOn5gFlL8t0OI8TlMF05RiRV_vzhDcoZ1mVtCywuZo8MX85gV2Dp2nlgeaXPChZFuqBXMxfoXDsZh2wqZCPcCYoxF537Fg8OimGq1PUbUvTWHTt4QB2VFvIzFfE-vir4lQZH5wPrVKmQKG8K4fdIXUzlv0I0Be92UW28i4O1-bRcgo-fV9vLoi8zem9M9RYbeP1chCnmORqZsuTpnM26zcmZAYuWxIPAQA313yCsa8VsuDv9gylUL5BqdkAfWeEP-gRBiIR_u-XeXxUxCSYMdhzgkTPSvgstBwzqvvoOyUIJVx6aCOfAhGrOzRjUYufM9t9GP7VoUg_RCkMSobazeR79hdz5Pai-k8jOFgtVW4Unr3VFRCMB7vShnHOP9-VUlPZw7pElmK1I5U",
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
    "cpid": "7055245794",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldphoto": "https://img3c.coupangcdn.com/image/affiliate/banner/128c7da5950901b8d1f1452fcb1dcc77@2x.jpg"
   },
   {
@@ -2166,7 +2170,7 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "프로쉬 다목적 키친클리너",
@@ -2213,7 +2217,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "froschmini",
@@ -2239,7 +2243,7 @@
    "real": 1,
    "ship": "로켓프레시",
    "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "프로쉬 그린레몬 식기세척기 세제 미니",
@@ -2282,7 +2286,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "froschbath",
@@ -2308,7 +2312,7 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "프로쉬 라벤더 욕실 클리너",
@@ -2347,7 +2351,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "avedahw",
@@ -17610,16 +17614,20 @@
     [
      "2026-12-30",
      8500
+    ],
+    [
+     "2026-12-31",
+     8500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/AojOnzPIwGZnF1ZtAnEXbPZ5C4k8OGbkn9c1gYwodZnYGCAXfGxCAjpFR0m2E4DgJwtCuAO8VD2rEMFj6m0d1hfPxDJiwgT3aGjsFxbEknRklNUeDFQk4u5toYquLH8XnD9W18c9MdnVt5teWhwIMDnH5w1zqD3fKk_w-pb8O7f8A3td5ux_qOXR_bcu7rDIzEQnu1oDAGiFfBlqfXsryR5Nbwvs8dyCot9bxkk2JXXJ0_fT8LbtLdGClJQSHWjs9Hn5ZKxVCqNw90h-00r3YEYzoM13KPC36aU-lBFjy38k31WQiF4FaCq8vPUfsDKwtW8mRmhhckg1NVNHFEL13WSpHWcKqWrebKQO4YEB8jjdmP90PyJ0hvShhIbwVLSNzcmYWHlq3mpIJq-UA1e0ihqiXlV_oBTmNmR2czBEPi-pZ0uYNfeny4tqlfG-za_NHhuwR8zlOyY6U3ERckynac518BA5aXNyMeBVNVHptBTeKGy7m_NH3XSgdnyG_3O5wBelqmgILTDZ9DiRnGQazHcIa2hr-hWJbUOOUw_sU8aEq2Wkk2nNav8=",
+   "photo": "https://ads-partners.coupang.com/image1/GyX7rTVjVWyeMBy0G6ulV-CO1QtxGrTSxIeY07VLHBJF0CrkCADJKv4KealdrQjD-4QpsxdTXwil8axGtc7FGPPekB3n7NNQ32N0pFqjDxuK-xQkKGX6JavRwenCbTkBLbJRn72vBDOjkJvl1knkIamkFNBEnIRe1NpzVRwh6RZeZHN_pTpaGxh0zbzxqtT5nRUCh6e25pvHqJIwQA_bbLWc08L9QwncYzdB5GJwamb7gX8Iukll7W-pwz4hRdYDRPcKQbygIbjkI-sy-scfBI1j2fdeTlncoiuaOQt8efE8aUiMNNAKlcLiJdZ7qkfDZXuxyPeFvSK9g5lpSPuTJ2Wq51cL5QyiK5Ae1IX_6IbTFK2lojmxC1aayQdkhAEjzP2EP9fxio7nX8cUw7CC5_AcuBPTI51xzXciak8xbamr8_y9hFf6CDR7_Pxp7aPpvJD_PLYDgkfzMllk_vsPL2l6B1YJc0p18CP16lgViWhBOgm8JPBWJbybC1yB0NnMrsxha1XMd_e9vycZ9D7dzKDhNOCG61hWypCtYjGp54FPGsEFTSwIFrFr0HIw0X-89A==",
    "real": 1,
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/ba975f94b0bf1787b8933809a00aaf59@2x.jpg"
   },
   {
@@ -17978,7 +17986,7 @@
    "real": 1,
    "rv": 1418,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "원이네 포켓 휴대용 장바구니",
@@ -18017,7 +18025,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "g2",
@@ -18581,7 +18589,7 @@
    "rv": 1867,
    "pick": 1,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-29 07:59",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "노마드 리유저블 쇼퍼백 캠핑가방 52L",
@@ -18620,7 +18628,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "p1",
@@ -21348,7 +21356,7 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-30 00:07",
+   "cpchk": "2026-12-31 00:08",
    "oldhist": [
     {
      "name": "잘풀리는집 3겹 클래식 화장지",
@@ -21383,7 +21391,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 5
+   "cpmiss": 6
   },
   {
    "id": "salimdish",
@@ -22775,13 +22783,17 @@
     [
      "2026-12-30",
      21900
+    ],
+    [
+     "2026-12-31",
+     21900
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/BH0Vf64oyrmxbtOHBOPD3T34H1QlFnA56AA5PLQNkcySG3kFyOEYeqkst29dbT_FPiXQBqYCoLkDzuP0XBnpKTtI05FHAn22ImUv6RK7MBu9bMvksNdwoKYOT9yR5F1-JJDAx9GCIwHQmHfYeK85-XoINdcNVYtU_7Amm8BJDRZUfvBEZ5vPo7dhmM7xzo8_Yj5vvgfDxbSwiTpX-hYAdFuJ4VAHFRU6vmxxKD8Ivo2aBMyTBX9EZUcAGM2EF_uJKBO27_29Ns1HNirmrfwZ1j7KH8jp4KAZnrZpO1-Bw3kovOBQI62TLKmz27wiYsRsQYptnb3JtPbdtiph_RsHyuyJGGWA8Dy-BqCjmE2h_pRZOLgCumHxhXFPrsXUqatl96YgIft3Lx9rRZL2p4hm-Zwb7M-So19NMp7uB7oDMF128HApCLlMz-l0ulfCvTMG3waovMnpP21rRTfv1apq-vpJTz0xt8iqrMidnc86CIgcJQf_-VhEA5chNoOk5RIzvihC_sgVpDxDVCEXe54HKMvrmB2O3RUU-sc2VdfqALJq",
+   "photo": "https://ads-partners.coupang.com/image1/2MsTJZkBcBkxvhwf2HhPnghYaXbyBUXfYPXsgTxlkG1iViGMhQszxgEdoq3sh2syYsdZI2cNJXtCA2S6mM_G1k643USMtrNK73oEWFfRq8nrsDSYKVYgAZIKE1W6lzJbhsLhXYtKI-nXUhH0frkaXyzthSeEKPSm0ygDly-HosPquCr0w3oO8oRIGtmgojoedVW95DYviu2nnAC5GhJfdNLIEBR6HoPbYjHSZUVrjkUqtcZOlHj0JMTfMVouOoNcq5hIcWMiAnHKwm0ik--tTV6-7JMxbyGa3jPFdk6dcxNJme1EeLcrX-riP75i2gheu0iaEEwSFSYEHhTwCsHoynrQ2YaDKwkUQ2tgkNusszlejrq987uid8bCcgSvzqTOHesMcf8ej9YdtXI7D78vOZEbPUBZvv1cU9sdAWsOJr_QwFbdi6Hdh5JS4o5wpKNQ0qMHqMVW4qbDOHWpeX0Ai4bRxHebs6jpehuvI4mrUxbMQDTxGzG51HfRMvJsPFWYVDBFKpREv72LV5cXnCKATO2czw5ilwbbi6CJkgmESJDZCTpP7bkZQZc=",
    "added": "2026-12-15",
-   "cpchk": "2026-12-30 18:09",
+   "cpchk": "2026-12-31 00:08",
    "real": 1,
    "oldhist": [
     {
