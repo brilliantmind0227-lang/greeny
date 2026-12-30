@@ -1571,8 +1571,8 @@
    "real": 1,
    "pick": 1,
    "pw": "제품 사진에 환경부 환경표지가 보여요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1674,8 +1674,8 @@
    "real": true,
    "wow": 7770,
    "ship": "로켓배송",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -16751,11 +16751,15 @@
     [
      "2026-12-30",
      7500
+    ],
+    [
+     "2026-12-31",
+     7500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/5O1KuIRUsTEpiiP25NMUDiyNtyAtKySrB1SV9lk80PCp7qYE9dWf1NKZViBBTdkY76OHRA_SJ9J5NwgFBumuRKkFQeGOgojB8OWM3-lR48Z5wz45dT0_Koo9QWW5jHBM8evc3_x6FLX8RVDLRsdL0Ug4xp65n5HnaSLeu91Oc6hWt7TKDTyIOfrEo60g7nfAgQoh6oqGrXHSwwEh3I-ar0TcSy4pKI6QN4hd87jPjaiO7VAqoLu6qVTHJDDvfq8TU82BP7h5Uso8ql_g0Z9mns3PUPyoQhbvMan6UPpInDBtnMYDy0ClaSPk4nElPR5Eqg0QaWsZosTgUVD5qfKHjqWUgrTVHTyMJNOf3StxbJmMX6BhH5pB0QXppdcV5L_2zGYLQYonh_gATjV8o9jCUHa7o419TfTbM-REXe_lK9NpFGrCxiNq1bfuRpCD8W1G3S1KnvXp0aRvwmwiPztRD1-nInWdBY-HwR-J86lu4W7h-8d7eG2ZWEQCDaaPHXcbmUxAWeTEJCT-Cf3TrFZf9QffJlKVfmNTs1SkFqLAIUqR",
+   "photo": "https://ads-partners.coupang.com/image1/UVVTSn6JSZhKywN-URUv6H2OT9DqIL9632NVfGgUDUHrljoFFbbdlIqDDiwBIJ7blbSxQgG4N17dqaCnjWTMCmUNaOl1ww4sJ0nY9E4FF6VHQTwUK95pCK1utyeyzNqLk_bQNQ0TvXn4iDIeuHo4nVcW4tHLWv4ROG7X9tEfX_zmSHHUNJfDRudP4JMctduxo9VzpAfZJ0p33jmcBqYMx5w-Yi8P-4U3PafEf7taLQpdk4jY0PgWb4__h9_gHxXUKSaf-3gfNV7fFybnxlohzYBBNSYwAHLgex3IrhdpcaW2ftErIhRhhX_511gAo223aQ880-H81r0jm4s5jLtKyqi3P1hyW00Dx0swj_VtsQugWqbR4q1awSW8sgYoXu1GSv8K817EJIPYjnbooCJF3JflEvUMlSG2roMHWuuLP-ZgGEPMKxfDOWiMxE4GubrzCBxGs44NN4D6FBZ22RW4rBnGpRer0mhj15fdNlLVqIIvu65ImAPTpraFiZ7LvhfiRgmsA1p-XXRTIPNi9jupxMt62ijcvA360AKGu0_JZLbDTBZ0o0mCxWg=",
    "real": 1,
    "rv": 2113,
    "pick": 1,
@@ -16901,11 +16905,15 @@
     [
      "2026-12-30",
      8620
+    ],
+    [
+     "2026-12-31",
+     8620
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/rvsuYW7bAvFNZjMXrl6d1xk_XPyuaisioP-2f-C8kVsutAj9AqVJjzOKSqXCAgxn4R0phr8jK1y7rUaAvP3Kg6iz8IsTKKauUDb2TPGA8x_q0AfasZspaM4SZmoMuCaxQMtOKhH5tPuUr-x6iJ82tgGXVGHafIwrU94wXi2CswCQ7IFkrLEzetUwd34cfWKHgdyBur02rDPSIRMzXNCkXvwv90yGI6ubknJwSnxDMcofGX_ilTYuNKxifGT9YtnlY1RJZ0Ar--Avr11rkve60edhUpGKBFWmWLMjOR-Lbg3_Gg7zQiRHByi4zIhAfDB33ZaD0VPEisqrNm2yBK3c0yuKwequLJpvdsR94V2hrv7ISQ8Na9UbvssbtWxpWMzXzbeteuWFpU-Fd3Ykk8UqSyPVnvLJHeTJBEvEoKz1ouHqAfuxWtK1oCOSggoaMID8fS-28h_UG3r6gjoV5dzNYHlkzOsXX2s5MuwycZ_K1760O7GEXD5NBATPanxo67ucopij8NYKyXTBvXwJMXUxDg2GYqrdpBRl2-LDjgirt6jVaA==",
+   "photo": "https://ads-partners.coupang.com/image1/jJmBL9JV-836sojmjH4CCBnNH_EsgUKDMczK3Pj2xzI74essSW3i7S57mfcCeu6T1sVxRqySYJIRzYPGaGeMXht81hivFdWzChjvCgsvejDuqWWSjAXwPapYRdjMLAqujz9GGnAwgj3k7JfV22joT6Fz16s2mukcAxlaozNhiNz5XTpiXzlzF_mt7LQ96HWJCC3vpzakBlVXMBiJ4uzEIr7VnPjJNFerC7iE-IAQWa5tOHmfbjCRUefkJ_xxNhxhkc7rKmhnuwvwVnn81UqsDjdxlCrQNhyj95cL175A5qG5pLhy3xMVnBVjDjL_RWkylswex2ueW3PMZiU-wvJrnrkyHK_MnqEQq620LxzJ7jRo45dDIocA24nVqdFBsHtwGhXtcg8Ub5xzTnV4QUEgR7UWvHNHYNqz6qlbBB2zaG8Lo3Noezf9eYHPOVkQRg3kUOS5QVKDxiRzkDev6NEMHdiPYN9PW7cDtmp-O8kxELTJHsdvspuD1A1q3-Pakxidnb4jHeatsIkiAfFjiV43d0qyVhv5ipyv6z7pzf4H0-IY",
    "real": 1,
    "rv": 1713,
    "pick": 1,
@@ -17139,8 +17147,8 @@
    "rv": 1028,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -17602,8 +17610,8 @@
    "rv": 575,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -17664,7 +17672,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/GyX7rTVjVWyeMBy0G6ulV-CO1QtxGrTSxIeY07VLHBJF0CrkCADJKv4KealdrQjD-4QpsxdTXwil8axGtc7FGPPekB3n7NNQ32N0pFqjDxuK-xQkKGX6JavRwenCbTkBLbJRn72vBDOjkJvl1knkIamkFNBEnIRe1NpzVRwh6RZeZHN_pTpaGxh0zbzxqtT5nRUCh6e25pvHqJIwQA_bbLWc08L9QwncYzdB5GJwamb7gX8Iukll7W-pwz4hRdYDRPcKQbygIbjkI-sy-scfBI1j2fdeTlncoiuaOQt8efE8aUiMNNAKlcLiJdZ7qkfDZXuxyPeFvSK9g5lpSPuTJ2Wq51cL5QyiK5Ae1IX_6IbTFK2lojmxC1aayQdkhAEjzP2EP9fxio7nX8cUw7CC5_AcuBPTI51xzXciak8xbamr8_y9hFf6CDR7_Pxp7aPpvJD_PLYDgkfzMllk_vsPL2l6B1YJc0p18CP16lgViWhBOgm8JPBWJbybC1yB0NnMrsxha1XMd_e9vycZ9D7dzKDhNOCG61hWypCtYjGp54FPGsEFTSwIFrFr0HIw0X-89A==",
+   "photo": "https://ads-partners.coupang.com/image1/Pn5y1jNdkhhcXgzuPuEin2UCQadYZRi3ZBQWDfh6VZ_nit9yGuHMmgH4kDJpG5Y7KkbAXCpln_1hAPqb_PyV2e0juz1fPxiK2-87XzmUYL9P6QChOyzThC5bfSoJfHX22412AeRfmZkC1U_sYpVIc_tCoEE3iyZIQvH4WGgCiziWustXYuUzQ0Ftf7vxX0gmze9HRx39QFCAQjf_Yp7k2P6-QeVjvGQi35cmaGeR3aJ8d9L-g8Zl8y8OxqRnAMs4rgzj0jNcrjpa7iHrd2-RQfbw5sdx8QCbgxSRVBkt8FCvXQUWwb6pWLsitKaMqYL8Mlvoe83wajQwg_YqobfRFBg9H_9cAC9oECBfr81MiSCCxwuW300auQjZHO823upf9KxObCFL1fRH9U2VgHNxWSuO6RipH5srmiE1I2rasLdkURrP3M0C21M9IJduQ94GoUkHfIZ8QsnY6v3aQcrzNhO7bX0_Hs2cgxKFHJ7YeRpCQOUg3bX49_th5TXxD7hc1RBe15zkmvurqx3sNHCn4z0x07xPBYVaGBsV4JYiK3vAMx56D6Ew5QSf1v0R1Phtn_6ewQ==",
    "real": 1,
    "rv": 352,
    "pick": 1,
@@ -17779,8 +17787,8 @@
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -17802,8 +17810,8 @@
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22055,8 +22063,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22072,8 +22080,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 4,
-   "cpchk": "2026-12-29 20:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 07:56",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
