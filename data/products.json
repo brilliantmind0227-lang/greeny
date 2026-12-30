@@ -8556,7 +8556,7 @@
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-29 02:59",
+   "cpchk": "2026-12-30 19:06",
    "oldhist": [
     {
      "name": "닥터브로너스 퓨어 캐스틸 솝 페이스 앤 바디워시 라벤더 2p + 펌프 1p",
@@ -8595,7 +8595,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b14",
@@ -8647,11 +8647,15 @@
     [
      "2026-12-29",
      30000
+    ],
+    [
+     "2026-12-30",
+     30000
     ]
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/QcqdNLpQ3iElwp67QTLEEMYMuuD6nIWm6zAisluPVLtt1b6JjJpBqIZQWioaHu7A2MmYM4UkvUt6nih2f6mUip3GvEKo4zBaFXjGl4gF-b-MhgLRKv3erwWgAJ4oM2G2fGF0XrW26TFzdCJ6PwzfqYHZ2tpDDQtlqb7W90CFoblYpb4kJdYvJo_sWiXa86u9yP1ivzuNmrlndWG4Q0d9xhf1nbhSHOWTo9TzNrZj73G82jQ9p1A1vQ917DKMZp9l85o2mFbdpl1RKLJQ8x93_gTasXuRWdc9s2GvZGV1K3st16mvpud69aDbzj9RfMKOAvClwlfla-OIPuN1hOyyOlGcLu8uUaduIIfV3gHeHIawIxc0sqEXQZTUJxKd0FfNFzrSEp4xuh3YDruwRXhZPUWGlfJnLW3eVEuksxmDdyRPaV6UlUnAf6jd2yglMp77WQHxELF1HBqgvcA7SNHpHGAWAa6ui8IiIh8RGFHef4TA5vIWnZ3yiP9yogUbB-Ek40DCw4wUWgHzw2aw_moqkT7szUYtR-o1djpaR-P-TOf_Jty3qataluUr2_YXOwBSiDqudAxAWslfBl2g",
+   "photo": "https://ads-partners.coupang.com/image1/JRHARzfuyTeP5MGOJSpDqkAOGvxC9Rr8-PE6l1xgSttGigwJSiqB66Re2KMbiGHX_3VyBStHSuZOGTVHoKxGKt8fwlMJULNSg_FCCQwb1yXRoySkkLo1UzkzA_Z0ayeOMhtMNo5cj60goWuCtHUl7XQ40psuDadXb-PQ07H3KacpDR7UGpPtnH5GVY0eCO76-o75zta-JrHv9cgV6dLzexJr4gqDg3SdOKSXCTR9_DJejpaSAYbKyK3S2FzOMcHy8D22va1pGQuyUuKa41N39AWHhTUf5J8KHxQ6s-3V1JtiIrzmhIFum5wtlf94rA-FsPjoptuKFUFTQ3cmHXvJV59araiGHV_53WqhrlhDsb6IRvBzxARZv3FbKuo2ti9eP2X-ptzu12bg_hpDwoHX0elTtGBIoW6ZMyaWtWla_xDrZXRpyfNfKbpdAcKU0YsndOtwE5Ek4dM5tjJQNKc89KZ73FZRXxJDeNkt1RVdh-VnKOR7os4CIi5eDT3gX4QBYrFEnMuMz1x9W6eqbtGabrq0A-U9MTRUZwbZGDkP-WuPs6ycUDRXK-CSG_dkS1mfPjRDygSiO6S6hjlhqEIt3-Xk9oQ=",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
@@ -8720,11 +8724,11 @@
    ],
    "ico": "🧴",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/t-BI7hha4i6l-XlbtyUW4LLoIV7wH5Tayo3Uo11M_oz-oQCj8VjhgYLxnitn32GjhYJWC_Vj2l0HURUigePObh-rFoibguHmy3mdpumomqr6x4AAshLvzo2y9DORIebUN0Pfzl72EeHL2NrBjOAwDoktjQPdxMrX7ApbuADW75YI6blkNZK4kD-2mf8ggV_UPpQ5g7MPtsTe_Hq5vVZRqLFUEu5iZUTLjk4hZK30df9dj_GYUOnuzOu2JLQM-uYmF8_5eUJosuuHyrr58QuZXdQkkve8pzz2931OaSSTdWYXgYyFpwq5cOF4hANqd2nvesaN5xp58QsuMXC6hbgJtILHdPZV_8iMy8Xlv0afnvUX1RDO5QpZd1bmVTt7mIGIvrYSQQlb8miZ0JyFL8WW9G9ulkEcvCPdwRwFJWJ9tGgQQ-UBwRoS342y4aB7B3ZwwKBC56GCrL2IvFegAlSuLow8zqd45oTR4mZQgO5_x9yRnAOLzIlzHsjwSbispC9F_42Ye5S_4KuiqitgWJ4NNNHOeRzdpETqpMs3YPawN4rJcQQB3MKpaJDAnt2jnMP6kM5xXVUt3CaomEpg",
+   "photo": "https://ads-partners.coupang.com/image1/PiWyh7s2HowUw_UzPtti0nOC50Z05xqc4IhxHFJWeyxrPcn1vwuPKsCBxs3pwz1wD2UBhJSBFurrzReVsGvna9W-cOBjKX-xSwmwbX7NJ6KTzy9ARVb5Xfae5C2LnkPhH5gx7odXohZL006nrg1rveLCo7FVqoMTym_hwieLF3J_GsZ0D591Ns_YA5e7dECekxLzL0yKRoAV3WMpRwVtjlKJ_PILsbajBN0FKbC2OE3K3lnypcVlAcgo-mt1tK1xug_mguWWxaXyyF55mlETi0tEx5k_vsmhqcURIgP_U0dhwq-mF75e228GNoWolDepcBUFtYV3AUcZo_y_qP8tp9r6uhFdcWF52aJkW10iQId7PoBbTqX20oJETv8Bl9lLnMPFnKF-vyr-tJzWcxhniTTa4_I5e2TTFJWSeBescrZzxs22kcWmxMKcfM4hlpCwIVpu5DIWDglohnI7o-uBbvybX_hRKPA58a1ka9iw9vQsyJipOZw-savm9cbafNt3YPxCoeZxBmHaK3Urw6RfqgCtISCVxgyh6uadjyyL9A5Dy-RIz87uTNQ-dQ2fZO8cAdUseY9Uvj2E4Ip8x3YM8SKRADM=",
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-29 02:59",
+   "cpchk": "2026-12-30 19:06",
    "oldphoto": "https://image1.coupangcdn.com/image/affiliate/banner/70c93cf50d351489a9a5946f19d4df61@2x.jpg"
   },
   {
@@ -8777,7 +8781,7 @@
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-29 02:59",
+   "cpchk": "2026-12-30 19:06",
    "oldhist": [
     {
      "name": "닥터브로너스 페퍼민트 퓨어 캐스틸 솝 바디워시 2p + 펌프 1p",
@@ -8820,7 +8824,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "b17",
@@ -9571,13 +9575,13 @@
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/cw8MvF5VuQk2Vuqhc59PhHPOMsF4KrRSXldCi-BOl_jutKiEnVmVvpPw04x6GVDO2TvprYpfqPwo0weqPSil-tjTF1AURQ7yeB2EJNJti1tbzmUfEGqhI_3yY87eaOONyAmoVra8k5ScnNFls7u7-WjwdXrf-noAFsf-wpNARyF_sTyQUFpllGARHAddXk-AEcrq62NMt6AUJHSPAuA4pldrfhjdb-6GQn3R2uSih7SoNQiTjo0QCOHUwu7BisGqHY-tdaJFXnRaITwk2zWxsXoh74P_89_zJpNjlwMxNnjBmQBZWUwxkGejxnSfvq866n14Z_M-EBQmvpK4DIUpMa0rlQGJdtxHab0NQUodE6Al9A7UcDKfA7nQUhwObxG1atpPtn4Z-mVsuaAVhfwDOYtAGGbF1NGOjIiNAX4Su_HCFEmx-IHBd-_g_G5ttOlf8QNpAjn2OCkIh3Z3I5uhADpRhdq8l2W6_jFVD9rD6Hm5jYE0d49T62D-7f6kG2i-RJdXjvzcrK93nM4Df2Vva439Jv6rGdXJFZkjxXBBMKKEDvKqj4aE8FwB6SWV0dt4Q1CGPdXoEBFx",
+   "photo": "https://ads-partners.coupang.com/image1/3jSnO2NHYRlpwmLZ3tId-89aXUC_t6FMZoG3TiZPFMmJosjUn-jyKJfuk3kkqZ05KvdCNbYRKgjrNv4hL7k9lVRmk0ijIldPGhyk8oBji23QZFd63CEKJP1NpRVhOVRqUyQZcnveuhNQmLpGDUI0CkpOhtU97UPIC4OOuN67HAC3rzg442vvnf6JJq7zJCI4nIhqtFCkuBD1_8Y8eTJ51ZzcX3UTkfTVge4P9DABZQSOopYWmMCalQbxks0ocMUUAo5Wkg_pLjWo72zYbm6IWMEffPydB4bQMRz2evD9twUqy6l2NJSX-K73DlSU_3Fv2PDW2T8vYxMaVYV6ybh-JIHxOJa_WQ1LcB0O4vGQUJ7GbMcWtEpx5ora0kTa0QZ1SFi-56p54cZU1lWTEGMyaaiYtvdCArY9ijoaK_0iGJ0vyMdD5TIcL-kKQVjXJhkf4CnfpHCKv_46ePhw_-vYeusskHnFS9anUBbCL3Z7S477h13xA4ATa7yjCSv0V1zofv5dj9tC6y-r7Ryyir8TpnIEty9YBA4DNB8mdRJPNyNZW2ROVwcH7vsqqToDI-sIEA==",
    "real": 1,
    "rv": 1117,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "oldphoto": "https://image8.coupangcdn.com/image/affiliate/banner/52f6fbffd1269a035567ae7934a9687b@2x.jpg",
-   "cpchk": "2026-12-29 02:12"
+   "cpchk": "2026-12-30 19:06"
   },
   {
    "id": "t5",
@@ -9650,7 +9654,7 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpchk": "2026-12-29 02:59",
+   "cpchk": "2026-12-30 19:06",
    "oldhist": [
     {
      "name": "민티드 마일드민트 고체치약 90p",
@@ -9689,7 +9693,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "t7",
@@ -9762,7 +9766,7 @@
    "rv": 505,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpchk": "2026-12-29 02:59",
+   "cpchk": "2026-12-30 19:06",
    "oldhist": [
     {
      "name": "[불소 포함] 민티드 울트라민트 고체치약 90정 더블기획(+리필 90정)",
@@ -9801,7 +9805,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "t9",
@@ -9854,8 +9858,9 @@
    "rv": 458,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpchk": "2026-12-29 02:59",
-   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/41da4961740227f5207e901c7e874100@2x.jpg"
+   "cpchk": "2026-12-30 19:06",
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/41da4961740227f5207e901c7e874100@2x.jpg",
+   "cpmiss": 1
   },
   {
    "id": "t10",
