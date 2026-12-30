@@ -7854,7 +7854,7 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpchk": "2026-12-29 08:57",
+   "cpchk": "2026-12-31 02:04",
    "oldhist": [
     {
      "name": "넬리 스웨디스 주방행주 3종 세트",
@@ -7893,7 +7893,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2
+   "cpmiss": 3
   },
   {
    "id": "n62",
@@ -18262,7 +18262,7 @@
    "real": 1,
    "rv": 338,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-29 11:09",
+   "cpchk": "2026-12-31 02:04",
    "oldhist": [
     {
      "name": "[개별OPP포장] 대용량 접이식 장바구니 대형 포켓형 휴대용 시장/마트 바구니 보조가방 쇼핑백 에코백",
