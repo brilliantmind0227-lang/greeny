@@ -16446,7 +16446,7 @@
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-30 12:10",
+   "cpchk": "2027-01-01 00:08",
    "oldhist": [
     {
      "name": "프로그 무흠집 아가베 천연펄프 수세미",
@@ -16485,7 +16485,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "l4",
@@ -16809,17 +16809,21 @@
     [
      "2026-12-31",
      7500
+    ],
+    [
+     "2027-01-01",
+     7500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Rk7pXSydtTm39wckRhAvHQgM7Z7M5xzLDWa4PTL4V3jM1A9qgToHpACriEVF9xIuPsJp9Rc-BZ-1K0r03sZsZS3TztEiMf0SLX1Xhl_PWN1p_fW8cKXTlRHvCVvXuOZZUkwTcDexanuIvJhp0x_1JpXFwHkEBMkuD-o6PYLpxEGumzjxCqGQOV0nM26j0Ratf_pXG5-7x6c5XS34weI9I8PeH0ysknkcLJCrSch1VqOasKCKB-bYL76gLc-9vxzRIU0YiovCuPIGUF5BEwwEJ1En4NC7LY02eEmdwVn8IBkQoE6nY2yn_nw28524UUZOzFE_DY0oy2UrmP6RkL-EZi0RmT0FW3u876WZE-y5fcLF7Mk9PVyin-ZMBl0tri5E6gSP6HBmUxg9gyGh6cGMk0EMQWb7O_FF-d0gQHwmObeVx2UtPa3W3P40LI0PSlfuWd6fN-phK3mEzVq6xWKRM8DVmGREGsLDzVu_32KI6K2dRW0iBlMCZZn3IFJn-P-bopa4VWGWHciSNqQ9ws-cwfkkZppaSD8K4QGyj4U_flH6g6nr8TJgGFE=",
+   "photo": "https://ads-partners.coupang.com/image1/vkpN1adpc9_Gk29Avg3lTUQGLKyyLVOEdAeb0vAO-izqdTBG1FBzysWGYt_WAERblGeAN2C31ofazS4SFm-xWF9XcFg2qzwBP3LWFMWD78ZLziRm2vA9_KVTjNMr8FEXn9m0Hlt0PK4qEvM006sMUyLHVmYgFH6Y8KfLMuETJR3yT7RKozHPUvjAwG-pW5pCG9YA1mkWGRPDldAa5u6wiL2adGQrhgYY4kqzNFc02sKQMEYA07kDCkFiJwMibnAifq8lB1zJ0a4lFRVUz2NTVlzj2GV2v_p63kM9WW-YdjAGoTf-0-vCZAORo3RtliLm-9GOVld7Rwp6Gw7H4ZHqBs9IXAW7qTDP_927jkNr-DFY0UCUENwbRjXgA0emY2__xjgFtoNG6axWh6XlrW3HMGZzySMr4d4O7cYfzz2DKXWlNzaP4_RtZrccQiyYjkZPw-d1Nwui5TDU0oIh1PjZAcmQ9Vh1bnSxdk2bs1Ip0UlzVyWM1X5K_VjpUvfC6ZbVEJuGz3MuHDGMGIwHXFfls3ViPPXIK6diwpHtlrrKHtEm2KQe1s97vt4=",
    "real": 1,
    "rv": 2113,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/0d0315c2ff95d855187b9df0382e1285@2x.jpg",
-   "cpchk": "2026-12-30 10:27"
+   "cpchk": "2027-01-01 00:08"
   },
   {
    "id": "l8",
@@ -16963,11 +16967,15 @@
     [
      "2026-12-31",
      8620
+    ],
+    [
+     "2027-01-01",
+     8620
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/jJmBL9JV-836sojmjH4CCBnNH_EsgUKDMczK3Pj2xzI74essSW3i7S57mfcCeu6T1sVxRqySYJIRzYPGaGeMXht81hivFdWzChjvCgsvejDuqWWSjAXwPapYRdjMLAqujz9GGnAwgj3k7JfV22joT6Fz16s2mukcAxlaozNhiNz5XTpiXzlzF_mt7LQ96HWJCC3vpzakBlVXMBiJ4uzEIr7VnPjJNFerC7iE-IAQWa5tOHmfbjCRUefkJ_xxNhxhkc7rKmhnuwvwVnn81UqsDjdxlCrQNhyj95cL175A5qG5pLhy3xMVnBVjDjL_RWkylswex2ueW3PMZiU-wvJrnrkyHK_MnqEQq620LxzJ7jRo45dDIocA24nVqdFBsHtwGhXtcg8Ub5xzTnV4QUEgR7UWvHNHYNqz6qlbBB2zaG8Lo3Noezf9eYHPOVkQRg3kUOS5QVKDxiRzkDev6NEMHdiPYN9PW7cDtmp-O8kxELTJHsdvspuD1A1q3-Pakxidnb4jHeatsIkiAfFjiV43d0qyVhv5ipyv6z7pzf4H0-IY",
+   "photo": "https://ads-partners.coupang.com/image1/jdkKs6mrsoNMksGnjalmcwhstTKB_iMjs7s2M2cmKZKj-M0FVlxrdkj1zsLK2smLSd6KN26Dob7fqC80yQP7aAif1DY1514JtI4GCBATTS9ygnu9WWnA1nac2WPuCzd5bwIj9bHt4Bgig5WjIlGU1mr4owO2d6BVwprVjm-gfNUS5B4vhcIgLfIcJj9Up_1Op8ULVgygVIIKOyYxBJDPGkRzFKl6LwTZFJ5ndcFVVGTJvg9HhkqfVJb_cqXIslCWv1o98dS7ro-AGhcrMhzHl1zXMTQtpwsw6pqSBz8lMOqlRQnEqnhSmmhQnDa97HGSffEjQf_luVD0GpS6dOVHn98NcV5MUCjmX8DiPbXz6ZvsQdPxrXmfEOyY0KrxSLZwJ34UpSgJkfM1LyrxPzMUMN8Csc63xnMqyHo3hllVFGoD-cmtHWPRc6tk8cGMq4pORIRznbX2ViX7YLibxPMtvQ1MchQkIlStfWNNShSWix6B99vA0sVlomrJX2lRApAKhiLf-WrqdwWTjyLzILRjgZNo7d0MLH0fUT7TOYJaig8Q",
    "real": 1,
    "rv": 1713,
    "pick": 1,
@@ -17722,11 +17730,15 @@
     [
      "2026-12-31",
      8500
+    ],
+    [
+     "2027-01-01",
+     8500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/Pn5y1jNdkhhcXgzuPuEin2UCQadYZRi3ZBQWDfh6VZ_nit9yGuHMmgH4kDJpG5Y7KkbAXCpln_1hAPqb_PyV2e0juz1fPxiK2-87XzmUYL9P6QChOyzThC5bfSoJfHX22412AeRfmZkC1U_sYpVIc_tCoEE3iyZIQvH4WGgCiziWustXYuUzQ0Ftf7vxX0gmze9HRx39QFCAQjf_Yp7k2P6-QeVjvGQi35cmaGeR3aJ8d9L-g8Zl8y8OxqRnAMs4rgzj0jNcrjpa7iHrd2-RQfbw5sdx8QCbgxSRVBkt8FCvXQUWwb6pWLsitKaMqYL8Mlvoe83wajQwg_YqobfRFBg9H_9cAC9oECBfr81MiSCCxwuW300auQjZHO823upf9KxObCFL1fRH9U2VgHNxWSuO6RipH5srmiE1I2rasLdkURrP3M0C21M9IJduQ94GoUkHfIZ8QsnY6v3aQcrzNhO7bX0_Hs2cgxKFHJ7YeRpCQOUg3bX49_th5TXxD7hc1RBe15zkmvurqx3sNHCn4z0x07xPBYVaGBsV4JYiK3vAMx56D6Ew5QSf1v0R1Phtn_6ewQ==",
+   "photo": "https://ads-partners.coupang.com/image1/m09SaBS_GnTWAd6nm3GJpIWUs39JgDNH6gyldvV8yh4piH5ek2Euj5-zl3NXdpWS7RrpJ7zvOdO4t332bsj94JK2vqd25K2-rdmaob1SswjQR2AxMcAQPna44ik44dguIx0bA0zk0-J-AWi_xOi2SR2eahD6MNEYk8yLzj0nzpIDvtzsPdIGZpI6R5qE7A479QJvIliwi9wKU6dzgpS6CcQYcl6ofQeurHIeKvh4e_I-jCTzZTIf9EYHwaYf9DbVLOuHa04rDEXwydOIGDgXD1_5rN-_RIIagA0_QNpkjQN9RPITfhYjyxtC16jVHgGYNPEgevoQMA94UmN5dYUbVxFq-al5GCc97DNEIpcUGrjnPILnz5lDf8cHHQlcFhr3Xp4U2kscwkv6s5Njka0zNDQvbNoiXJSn_wxvW0EF3lnqW2gjf1cyVjeb26AyFtTG_QJwqkGsBBOmRLlRrQPo4NaUcYvc63NaN93VsRNPRi7Gligwrnf36XBkU_at3YKeWNGn5o90abEOvW7JfaJCeK1pTjWJaIB2sv52LHip_OGZf7GrGOr4D4w=",
    "real": 1,
    "rv": 352,
    "pick": 1,
@@ -17781,7 +17793,7 @@
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-30 10:27",
+   "cpchk": "2027-01-01 00:08",
    "oldhist": [
     {
      "name": "생활미소 강화 소창 행주 5p",
@@ -17820,7 +17832,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "l22",
@@ -17915,7 +17927,7 @@
    "rv": 325,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-30 12:10",
+   "cpchk": "2027-01-01 00:08",
    "oldhist": [
     {
      "name": "지구오필리아 주방 천연수세미 10개 (10~15cm)",
@@ -17954,7 +17966,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "l25",
@@ -18003,7 +18015,7 @@
    "rv": 309,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-30 12:10",
+   "cpchk": "2027-01-01 00:08",
    "oldhist": [
     {
      "name": "모던하우스 잘말라 위생적인 대나무사 수세미",
@@ -18042,7 +18054,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "g1",
@@ -19858,7 +19870,7 @@
    "rv": 537,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2026-12-30 10:27",
+   "cpchk": "2027-01-01 00:08",
    "oldhist": [
     {
      "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹)",
@@ -19897,7 +19909,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "p22",
@@ -22907,13 +22919,17 @@
     [
      "2026-12-31",
      21900
+    ],
+    [
+     "2027-01-01",
+     21900
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/2MsTJZkBcBkxvhwf2HhPnghYaXbyBUXfYPXsgTxlkG1iViGMhQszxgEdoq3sh2syYsdZI2cNJXtCA2S6mM_G1k643USMtrNK73oEWFfRq8nrsDSYKVYgAZIKE1W6lzJbhsLhXYtKI-nXUhH0frkaXyzthSeEKPSm0ygDly-HosPquCr0w3oO8oRIGtmgojoedVW95DYviu2nnAC5GhJfdNLIEBR6HoPbYjHSZUVrjkUqtcZOlHj0JMTfMVouOoNcq5hIcWMiAnHKwm0ik--tTV6-7JMxbyGa3jPFdk6dcxNJme1EeLcrX-riP75i2gheu0iaEEwSFSYEHhTwCsHoynrQ2YaDKwkUQ2tgkNusszlejrq987uid8bCcgSvzqTOHesMcf8ej9YdtXI7D78vOZEbPUBZvv1cU9sdAWsOJr_QwFbdi6Hdh5JS4o5wpKNQ0qMHqMVW4qbDOHWpeX0Ai4bRxHebs6jpehuvI4mrUxbMQDTxGzG51HfRMvJsPFWYVDBFKpREv72LV5cXnCKATO2czw5ilwbbi6CJkgmESJDZCTpP7bkZQZc=",
+   "photo": "https://ads-partners.coupang.com/image1/IgfT9EmrRJK_B3Z7IqulKVix3P4Fv3yVSct0iRf7OybrpZfHI-DUbCnejB3BnDD5w9SKand4RstF5fwUsdVKd7frsd6Bdqan6-u09sTYmwWx0kwyJI_WEmrBXvZ2kIeTs3bOYr1RSgfwmEL_woRCGvIXACkvtVY3qlRCmepZpuGbv2Y_xEg615okRwqaqTKYUDHoO3fthji9UhM7oQCGg7qMzwgLqYG-Ap1oHFr6tOBsryorI9QWgQ2eTwimX6gvdxgF1YGwJanruRzAxs9mFeqNQwMWsHDjlfrMCsOgc9al8FbsQt8xevLecT6KGjoBh9yJTz-Hea4MXJKaTQe_FS6mU65vdn-9xWwPFOZI2TD8hqAptdiQ_Xk4PNEtRhxkC34jIQCr8SIeNZedv9To_I4lqhRqAQOedd79Rb1MvM4J-ENhRtfi55oHbunUJIjWtQEShSXfoU6wLLVQDZdz_GWVqgWeZqjcQoxwBsUQXnAK0Ylf00--aRBelRYeoZ40HZJ02A7v8jMwGtaHCtfP05FrhdXDUJLboIS4dJ-wCEXTageC6OzTkw==",
    "added": "2026-12-15",
-   "cpchk": "2026-12-31 00:08",
+   "cpchk": "2027-01-01 00:08",
    "real": 1,
    "oldhist": [
     {
