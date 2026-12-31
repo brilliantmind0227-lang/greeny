@@ -1381,8 +1381,8 @@
    "real": true,
    "ship": "로켓배송",
    "pw": "옥수수 전분 등에서 얻는 PLA 소재로 만든 지퍼백이에요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1440,8 +1440,8 @@
    "cert": [
     "환경부 환경표지"
    ],
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 02:08",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1549,8 +1549,8 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -3477,8 +3477,8 @@
     ]
    ],
    "pick": 1,
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -18822,8 +18822,8 @@
    "rv": 12752,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -18845,8 +18845,8 @@
    "rv": 12752,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -18899,11 +18899,15 @@
     [
      "2026-12-30",
      14400
+    ],
+    [
+     "2026-12-31",
+     14400
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/Jcoeq7GKMyGdK2psJe49AodAOklCKm-GHv-JUmP0O-SUzqz6DYDQKRlW1A5vhXtfwqqbW8zp6TsgBm7ve1DJjhJ9YFF5hm4S1hspO1peedhBEm-Z3_oYiMkWlQmc0cpDNxa2Dlv6QFGqWU-q-biMXqFEKJoC0NI59KOu4Xe9LZKjt6dgTMq7rb4gwqzLbi7nCBI0M5UhMn5DW8bqIyYAjwcJ73-SzBVlB6VoWHojePHqorATlXf6gmz03Zk8fYVCC74ZvrQvTlBrGL5MnPrmDHaNsAAQxuIKzrqPnU-zK3fWgvIGHDV52XmMXsR4x0tgRxKsi_zaFfU9GTPjJs4QrVPJi8ZuX9n8qa0AvV4e-TphOBcPCMTS5lVd1TtNbctQHBD6m_vwBG9TAsnq9gEKEwntuyHADPCPZhUDytckaE-qE_veCwl-tmf--Iz9w-5rDTAJk9nIFI3eTdyMc6VVH_EVE5iqbswLmufi30WmoEg97DkFmxsiw3QH7e4sffzOG_vw6fIj40ve0Q3zpwHBY-PGnXOrzaPWoXmXDZJmftqI",
+   "photo": "https://ads-partners.coupang.com/image1/_j-gmGX-5Qrk4hWa_iXJSNXZMa73-uRoRP2-1hOPO_VMMf4NaI6FdbBeEZNcrYEz3H_drDKa38_uq6dzD5ltGZQeBH3sLYPz3dkModG6cE_Dn4zhIKP6Y3LXgnGEEudLCqn79KhWAPa8HQ1ugxbCJ2-Sz-He3jjMNEyb9EHSsP-6hwmhw2Uz89qXAuKAAJmsTelVpuQm0pJtHjKOAN-oPDF9AA2H2qyn72CygDlSFnHWsWcBN7RHYXOfAhxjiJgAGJL6AeJOPQqiHL0KxtZvkxF9Mjqeb5e5vin8wYLNHzrb_ObDlyNBbGQYWtaYQVjypMGZq8nr85lzlcJiNyxwpl8WqYFviIQTghFuVUk-lzIKGtj7xxd3CjNu0uSD4apqKsffQE_l5CMVRapDcYBQSVIW3KCFnkDNtY-O1_Q1BrJHQMjrH3dz0_AT8pa81yM3lry0gXl2do6AjoILyXOK-XrcMdv0fKdeXkKM6mfnnJFA4M2qPKR_TKY9TZ3otaE8f8OQF5CrpmjdZMlpbpSfOBSjq7s9FbFzm2YB2Tx3WgGm6lTDQ6W_1g==",
    "real": 1,
    "rv": 5562,
    "pick": 1,
@@ -18947,8 +18951,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/3f55020b56e9b494a5afaa40245d8c04@2x.jpg",
-   "cpmiss": 1
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/3f55020b56e9b494a5afaa40245d8c04@2x.jpg"
   },
   {
    "id": "p7",
@@ -19082,11 +19085,15 @@
     [
      "2026-12-30",
      22500
+    ],
+    [
+     "2026-12-31",
+     22500
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/TdZS75a7JM6p_Gl-TTJTOKt_ZkDJoCCHrkAyAxaz9WR5nezkWD4mVBmlzbF3HBkcvnLY8aUN_Rd-B9FDEE2olVxsZdW6IVo09h03QYAphs5jklzKLSYvaOBEyaou1IGlAgR_-Z8BEI6lbf_xS7BNO1qnXRJRXgWtqFKcXRai9o1y_TZLpy-54u1zjGBLz_uBmB1e2gsPvQrX6Ua7ww_sIggGYMnYh2AjhjeVx4crH20ZR4YZUDMuu7uwm9N8LHv_1cnPOvzJi2nE_v1mK5ECRuF0JBJVNhtgWylF6-DWxMEjFqDC8CxrH3jolQINT4Zw5pCewnocqx4KML-eOHHw3Jl49XXpkb5c8e2_dTOSrhrNqyXRb2VoqAw0_zWA-sywvxpTpZMR3aYEztaH-AYXF7qROB8USy1eU8nLWLAlNp-SuKReCjw4Blkp35XGr3DhM7_oHTqVaLRxn-5OFHTTNEz-OZa9xsmBqSt4SK0PdFHDLMhWjVSalegfTBBOeHp_ESt5sSgeVgLhJah1nlCpVQxPP8378cKwnSlxXbXPG0axO9qzhBfu8AbNC_0x2sx9DCzzyIcF8Nw=",
+   "photo": "https://ads-partners.coupang.com/image1/sKKpSPXTCfoUnK46sPTg-C_dU4EZNSKFUxcFjjhh8_WCPmXsBd0Vvo1dFVvzRYbe6D2QTgBPdEXqZMtvGxjrLxPtyl24Ug2PuA5kwdUu1PtJZI5Qf2T2inqDelBn3DS8wJTAjgMYyWFFpxZx6pqMFqAUCHXHvMr5GPzNyNZ_fppg0_N8slZ6vhG7z2Jrdu59TJXQ52-ev5LrXc0ofBiGvf3i9x-ukTSCpmfLfyntMqtep82m2jExyOrWtI8owZ6IcLz-B2f5EpGRh1kBhCuQV6TednLg9I1u3U4TX24bUvRCEAsyRGhpBGMkJ2ikTSMgcZlz_mKHLZS0CgKsQd4FxSICURdem6nRYTuP-NtH4QbpyaozREpDlaC6hLJiyycE0RUBNjn1h6hid_V7gJE8cqi00sRfRCCYEwqxI7gc9x4us56aDyUu9VX2R59-ttUH7wp7NmSNSWBg9TC7LNhHPQ6o-f4H8l3PARFighIjn-zcf5QwK7ACl29mgKa_79M85nnxJ_jfw7R40e0cTAFYbvIwSOtGkwhQZ7SlH7r28BcbZvBi1zFboheNhH_qqzmjAQYzA06jdBR0",
    "real": 1,
    "rv": 3920,
    "pick": 1,
@@ -19143,8 +19150,8 @@
    "rv": 3053,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -19508,11 +19515,15 @@
     [
      "2026-12-30",
      17680
+    ],
+    [
+     "2026-12-31",
+     17680
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/ozOdTW_jJfkr0D5yo_ggBgzj3JM1EEIaEoLceqDaiQAAEP1bLaOnfhgCr8b0WtCVqEB6iN4CcOMPtTnOXjedJEGzg3U3-ueZpPtCCPB-Zog-bb8_udEVGhMlSS8crOUx8AF4LUOQZeXiUo3dMQf33JKH7CJOjHWVrIkA9Qx9GOuNJ2GlfnEkps2nUBahpBnHKgxcgD4I3WPMlfAbHiBvbyqgSZ8RDtxaASvvA29u5PptM06mvQFIhVZ8Hf1QJwWiVqoGiWo4Ve5KcFqdPV96RspSZgdulOhXaUBp5M2xurBbRIGDxK55vsjquZBJDn8vjmSWVCjlkAYKfYFnfIxZyzMFTNevvPBmKe-_yxAg5ph-gLExElexZtO29SHw1ZhzWpw9eHUOy-JYSHGp_H23dV9-HG9RjlOnxBiHJ5DKV2WlriXtMVEXPytKOXMUjpgVd_xYl7vXspnUx1xqiSIUHkE1r35KtH2l2KNzUJJmMMyITrtp7rt9uFfbk8j8HfrK21GSdz_vjQNce6bUjAJ43XEylMVy-nCPs7EPuyxGLau9mrLGHFlySJP9cpsBbV6zEnFe7non3YFoL5i5RgyNFt5yX--a0Z4NBZk7TrQCBmy9QNR3ztq9yUlms0kcOfDp-ZY=",
+   "photo": "https://ads-partners.coupang.com/image1/RbYjx_xVej3YfHVkRa-7tR3M2QFXiVj-vhJ9KkdJQA38B-YngDNJrLDOhsNMXNKCBLguRTFhmFwiBTzyLAD0T1ZTdiO4EQ5hB2SN1jsk908SR3YgAR5k1nwhUWxAvE4LpmmzaNXltpNAMyb2wu-uBdls9YOjborCxCehyOXm2mimzTeVUCcl34sfiAvR2KrC38ZKA0n6D6R99Teeta90n2QKd50nHkKEshrYVCPSRLlq2fKGj5IcaERL42bKAP7axJ7kdJ2jZStBoGLJF5XQz0TnVU_MTYE82gSzEoHzHqHNrBZJAMuoJmt386dOTI89wJ6OIY-iaUGsI5xFt3HlgHR-LACZpRD3bRremGB08XMPMU4t8w7kccumLU6yHjOIK7feJ7nd0FY-KqCEiykZMRWcVmToSVP0023cBjrIRkHeND-9B6MCTJ9KnMfewfylJvCOh1ZbcY2YJqHQZCzJ0yqisY8wvIwM2Zsxqsdddm4b8NH8yjkD5jVFBdoELEnJ8c5Sb_jLiRrVB_twldrCg-3FxyTZZx5-6TaWrR_VRWkJGmyX9i7fqVjyYU3SqpCqqHAvGmsDVydkx6pg1d2l0W2JvJf04JL0Dg2nqVG69N4V4Zn6gtm1dodQPyZUtI6m0Z1eNCk=",
    "real": 1,
    "rv": 929,
    "pick": 1,
@@ -19995,7 +20006,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/t0pUEmMzpY9k9eO2tyBoMGsWXVtdsCT4EYbAeES27odVPxB6LK930oHRre_hHCT6ADQXsaZTHQ85nR016cIzAfRzlQMpPY66x7OUIpqJhHTgDkKJ82tUhAZZPQjwOBnWUXNxESP0D-fx2L8JZQk3BQxp7ZjBBSL-lCMryDEEOAWv12ea_xWtPldEO_M0VgL6wmsf31qffmUOlS20PhtQEHeWrLydhj5t1pPxBLIgFwTa11PvSs-wne3KSLbHd_a3MT8xbQ8C_loZcslH09sThdVXG2nhewvfWq9Yv4OJGmzirCA5Nl7VD9WDtcCztGdCLZ0sgd5uJg9J3CmDP4xd7OfvB-MDc9q07k7QjXOKPBzGnDDLlXyYPV9FkmQdQjpW8er4HIVF74Z4i4e56vKWxgS_JkBkYDUT8HBmCIDReJWEsPn449s1K1hIwWIoYSkXNllD-I6oe9PF226kPmRll-oh7Ze7uJBhe8CPq3wYyqK-V2xc_v99zvEOIcWDSkY1VaW4jD-wKzxNDvtZQJpwltVto9TrS1KKH57uFhmsccsokD7rEnQEhVEE",
+   "photo": "https://ads-partners.coupang.com/image1/6dvBbAfDaBsRMDh06eQH4B-or7OlT0rXY-jUjFNV70bGInHV9a4QJv3TPMdA8BZOt0NRZo_Kz1KKR0SpJeuUWOEXtRsuFj_bmPfmdnaDrJMICNyIzyXFis8zMe07WHJU0zHqY2Lg6DYgmx_TOusCVd7XaNO5_m5uBivnPEQ1JFvoKLqOcjgnDsU3dnsAO4UAUnLdzOa_2oV7_5N7Wi98twJt5DnWm2N15azC2frSw-py1ZNRNJu5VW-iIpsSaagBWKahfZEqtJ6aAoI3uk2QGV7Av58oOop3P9sVeWnkKlIWcnr5Tk9dF1gd3tBz51_aLRPkTnIumP2J1-2p_pbrFmS3Zit-am5uY-UQ92-g2-b8uvEaeDvDjZDHIYfeBdCUDcJIu3B1DtvOPLUsVwCnYpjpuWeV6qrlO95FttjUIzqPsTewmF4PdouM_7ZVzCeWp3psitruytlUNyMUEtnJqv92_YpFCO8qoh1SgMBDMqFvQJEMRTv_aeAXC5vVfdpWC9hwaZktxShGkcgomj0fWhbNxJi_BFuDdP7IR5UgEX6587QPN3hod_HGOcdSH_-0Ow==",
    "real": 1,
    "rv": 272584,
    "cpchk": "2026-12-26 16:27",
@@ -20966,8 +20977,8 @@
    "photo": "https://img2c.coupangcdn.com/image/affiliate/banner/af8faefc64520b71b0c1db14935000bb@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 4,
-   "cpchk": "2026-12-30 01:07",
+   "cpmiss": 5,
+   "cpchk": "2026-12-31 13:14",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
