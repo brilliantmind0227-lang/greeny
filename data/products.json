@@ -8124,7 +8124,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2026-12-31 01:07",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "닥터브로너스 오가닉 립밤",
@@ -8167,7 +8167,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "b2",
@@ -9529,7 +9529,7 @@
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2026-12-31 01:07",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1",
@@ -9572,7 +9572,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "b24",
@@ -17846,12 +17846,12 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/m09SaBS_GnTWAd6nm3GJpIWUs39JgDNH6gyldvV8yh4piH5ek2Euj5-zl3NXdpWS7RrpJ7zvOdO4t332bsj94JK2vqd25K2-rdmaob1SswjQR2AxMcAQPna44ik44dguIx0bA0zk0-J-AWi_xOi2SR2eahD6MNEYk8yLzj0nzpIDvtzsPdIGZpI6R5qE7A479QJvIliwi9wKU6dzgpS6CcQYcl6ofQeurHIeKvh4e_I-jCTzZTIf9EYHwaYf9DbVLOuHa04rDEXwydOIGDgXD1_5rN-_RIIagA0_QNpkjQN9RPITfhYjyxtC16jVHgGYNPEgevoQMA94UmN5dYUbVxFq-al5GCc97DNEIpcUGrjnPILnz5lDf8cHHQlcFhr3Xp4U2kscwkv6s5Njka0zNDQvbNoiXJSn_wxvW0EF3lnqW2gjf1cyVjeb26AyFtTG_QJwqkGsBBOmRLlRrQPo4NaUcYvc63NaN93VsRNPRi7Gligwrnf36XBkU_at3YKeWNGn5o90abEOvW7JfaJCeK1pTjWJaIB2sv52LHip_OGZf7GrGOr4D4w=",
+   "photo": "https://ads-partners.coupang.com/image1/O5arzdpWL3ZU9OfLOze79yVISFCrRvXlXAT1WuuAmO2xz80u-i4esr7FieWxlmDXjefUD7gKKqjK4gsCIr8MTYe1taUmFPkkoa83kbFQNm54Q-8z1R3Ao0oTOd-HvMP0FuYn_-sId1Y7zH2d-IPoAFRoRgDXbNwmFUqtPjxpYlf-jyopIf4dMmwC4ILKGKL7r4ctJtObs_Do2FVNw0XHyMSmLz4OHxBe17YtrDNGBSwjimP3CXk_JN3qVy-HnU9ZrxZXcL0r8p8ivNEtiop_5agwkIgSQu-qMQKT4R8Xj6XSqrgXXLmHuDswzjS2NwBuSh4XFcuL2hKcKeHwP13rVxgNjxnJAe5X-pju5yslpR4eacrqwWx3gbIj_DKm7NI04Xy4_kn0KUJnuIrWEDcvGIiK_K0VZ1uNHvy6sU6s1vzBy6X9_GWB89-aCQY4cWuFlnRJEAJ3hElOzKGOrnBofnyVVYRoNjxb0rojDLB2jzAspHfdhxD5re-WsclnP_Mk_82dwr9LUUnITEMAlIhqvHe-E9pzBgQr_ePHB3tEQZBBEhERmEZrl6tAXrUe-EJO64yi",
    "real": 1,
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 00:08",
+   "cpchk": "2027-01-01 13:17",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/ba975f94b0bf1787b8933809a00aaf59@2x.jpg"
   },
   {
@@ -18297,7 +18297,7 @@
    "real": 1,
    "rv": 1754,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-31 01:07",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "휴대용 접이식 3초 장바구니",
@@ -18336,7 +18336,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "g3",
@@ -18384,7 +18384,7 @@
    "real": 1,
    "rv": 621,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-31 01:07",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "벨리안 휴대용 접이식 장바구니 46 x 66 cm 2종 세트",
@@ -18423,7 +18423,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "g4",
@@ -18813,7 +18813,7 @@
    "rv": 1867,
    "pick": 1,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2026-12-31 00:08",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "노마드 리유저블 쇼퍼백 캠핑가방 52L",
@@ -18852,7 +18852,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "p1",
@@ -22897,7 +22897,7 @@
    "bg": "#F3EEE6",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/e4da87d3d7df802c19d897c8ffaffdc1@2x.jpg",
    "added": "2026-12-15",
-   "cpchk": "2026-12-27 23:53",
+   "cpchk": "2027-01-01 13:17",
    "oldhist": [
     {
      "name": "롯데웰푸드 빼빼로 초코",
@@ -22936,7 +22936,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 2,
+   "cpmiss": 3,
    "real": 1
   },
   {
