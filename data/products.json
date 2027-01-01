@@ -3157,8 +3157,8 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7078,8 +7078,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7541,8 +7541,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7697,8 +7697,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7724,8 +7724,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7751,8 +7751,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 08:53",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -7774,8 +7774,8 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 10:24",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 23:13",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -10657,11 +10657,15 @@
     [
      "2026-12-31",
      16300
+    ],
+    [
+     "2027-01-01",
+     16300
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/kWjxrT9ahzD1d_ZwkTK4xCtNrIQvu6MR_awSC5pH0qmo6jG8evnXb4S3enNMaeItKFLe-4KtA9hoK5Pvf8E-gJJ1LQyLIPkMh4MHWKS6lfoq6yUnMnnGpfKBALmLrSJZOoBGIX75OHKGodVDH47rUUiPYY_NOi1_VrXrd57fZBcbSSfymB0TlVSBjR-Du814LnohDbg5NeizPadPNQDbmrMq4k4ix9TZrao4dLrsPonVXnuGsOcZNWp5rn2kHpXyiqrrcZWeOf4zjcPsjxfcTOoQH8DVEohHqXZq8iQ-Os_HpXLCZFqNvl0LhK3UPdtzMHL_wjvcZv4gqASe9FBuIMTjdFdVhpuJifj3FsQekeH6Q6ZDkN0ttK__erLyPumBTkg8oss0BGbA-BJhzqLlaE1hVNQLFvVRm0_intk2mGk44tznp3g0QrBAbhE-ZNw4TexNL5OhNt_Ji2yJU6U6Aon9DWB01UaJ2ZHZlGBCYjP9gykGXDeFA5D-WOoMR1Yt7ux5LLhbHwLAzeGKAHYPRjMY3RD5aXkSQowZVc0ODJvjNrItefLmbKABlwS7kDC-rvsxpt6vVtv2_ssEABHXveM5H1t9gB3_-9CEvM_Ox7ema5vbcMLzBWpiy6LB",
+   "photo": "https://ads-partners.coupang.com/image1/l-4K8jJaOQ2_j3r1lxKlMxQPUTvq3oQoFXSD70xWprcF1yly3or8YDfFl6yKUtEhuOFUmc1Gi2NXHuLyizknEQr34ejAAPz00Eu9ecNf8lH6K5eZDeTF4KIsHGlrE3MV_Q-zWTdLgCp4xJxuF9-dWwYHjV6GbD3d_Bq8krViMpkL8IIQosFZYK2QVB1iD5krFOJJJUpVDQIQyvIePROnkS4L8CgYjCS7L0LQoIcmPJB27ZyPoUMWbmTdFjdtn1BCda92-BDPbup8UBdrBmfW6QTwQJyhXWHpRvoBlAovJjcqVv70PYQcF9hJogrDBGqZ3l-9hWaQrsWT-mke6CiACFR4t_L3hLymnfKi2avXjH0joyhWLp_3G2tr0IM8e9kPxkHQ5XMW_naH8umJ7BoRV3l6xzy3SKrVZX5FQWsHCi-frPp0o4iZHE0VoJP_4RhJMO3eQkNyCyyQDMwYMVQk45WNKtFiGS49wyYYALLCN7lpcUmgFbbT8cvYeJV-bBqSnd18dfBtyIFfSpnmE9HibibhDpfNo90ToDbSNLCfRACWSQTtNbTZGq0iRxfPNUDqr3utJ7DKa_j72p5CV5rEituE45E8cLIkv9uduXWxUVYBw3DT_chE92X5DKuNL11OPNPSXQ==",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -11252,11 +11256,15 @@
     [
      "2026-12-31",
      27690
+    ],
+    [
+     "2027-01-01",
+     27690
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/3vVRGj5m9_-LfnOk3tPMowomexF-W0QH2eu9sG3m3iBtA3sVsWyqpKdU67DGwcll5x48OQONzQQqfW6c2VjM-BelWwx0VCLkyT0R_78SeeUg8rWyG9I-KcQJujxIzNF0dxrrlc5JJZfnnqyRsqJ_sn38n_ta8BMkUJBCMESdK2lDtV01p0GAJV9H8Te4_FT780Js5d9vlzivpg0B2ncANpWwgE10ya7Xyvg9gwbwQ463JyLyKDLNkN4HSbv1RDiB1muPSEXxDXN7B0bPbPnGiEB7ivRt_WiaSfSC6oloLcofI6QyvCt2UuqliM0eHKPpe9xlIhe5mMrsBUs_B2tFD-exUXs8qS8QzZ7Li8G8pAGB9IJu_O9e78uWimycchA0wSYu5bz_K4E7cFCGFhFzGlV0aUlpJqCPRtQDfIlNA1-14yCv-QQIbUAS_M8VW-0jQtXIzZBIZNa5eT8q1qvEisFHrc-VN6dtJW7jThSt-HyiXBhLNTiWruHPcfXchQVk7ru9SAymovo3rPbaCGKWPzkM8pLHIMplmqAp7-YYWudTEsbRRFrncz8BC-5P5NBhnhGMMA==",
+   "photo": "https://ads-partners.coupang.com/image1/CCljrfEDfE6BLZFGCHKhVQkaWwB6meK20h9nE0DV2SwPjoBPyf9ViC3vZS6XYi-QP3uLwOITJYtXt0ndn0rdK_MtvSx7xLhNMxcBB1uNU9Q9avFtaP6ClI9rhzvBL5DlgcMMP5EcZfT3rDhdIaCkFOA_kNm1eWRwipdZ6RpYYsUDypqgmy4vunGwnYNw38OtngE4z-Ip9skF7OJ_BuRtcEK7u73OOxIHgT-Bp0Todjny5OGUBopViekwH2GELo1HepHR7L2EUSbJiaJtHL_gPa8u7EnHdMJDY4ecNJdmkNlNDvIZcNX2rJ79zkk4zWDpyX2YwdBGKPdNqwy54TOEy6OkVSHKJVLlJoRHVQQvgHAodBaqlOweyrlF8AI37QSuKWdII0kvHNZIiE8fUtIfFE3qyBBWidNDDCLWt-Vi5RRJR2t1K_U_7VnCY4D5kXftcH3Sod7eW2JFl7I4nLIYhgT9hqBHQVPJFq-0vGf_9u3pa3gr4dHmnI7VKjTPEtVCzYITNZJVH6l9Z_vU56u2CNIRQPzpqOVeZktqijvCnpZuL_ZJHdZc9w6U8PKTIY1gZCFvlyCL15SslMO6Ft4CkSkg2hfDmDBlqCUB5yWAbhyuuJGuKMgNeXqJUp_8MR1AlQ==",
    "real": 1,
    "rv": 36629,
    "top": {
