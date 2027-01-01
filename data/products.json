@@ -268,8 +268,8 @@
    "photo": "https://image9.coupangcdn.com/image/affiliate/banner/d765399eecee97b31c758a053695ad70@2x.jpg",
    "pick": 1,
    "real": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -379,8 +379,8 @@
    "pick": 1,
    "real": true,
    "ship": "로켓배송",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -2860,8 +2860,8 @@
    "photo": "https://img2a.coupangcdn.com/image/affiliate/banner/96bcfd3126a1a1cb6ba571165c13c285@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -3135,8 +3135,8 @@
     ]
    ],
    "pick": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -3503,8 +3503,8 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/a9b351842a9e3bf1a6d41e3f7da78e07@2x.jpg",
    "real": 1,
    "pick": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9954,8 +9954,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -19744,11 +19744,15 @@
     [
      "2027-01-01",
      17680
+    ],
+    [
+     "2027-01-02",
+     17680
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/7c22siokXBEey6xB7Zrwb-nPRoELcv-YQC0drcKHOpZKzMxoBFfRITCStatoJuPk6LJK9X2eTqJXKsSeX25INvzxHXstr8Ica2YgAqhdSdN5WK_krujxCJplyJFtuzapIdkjuxViLM4V0aJYJJ2vgoA4rqul6vIJBzCiPFmmVNvt3a6603A8RGXSugKa3V3oyC07Uv_z_wP-AweHgwdOvFcByYBQj1HIlDHTUfrN5ZUo6k80rBrton9r1YC231VcoRFSAmSgqs03eXpl3rZcU6E1g--YwQSSQ1adhIRI0fCYPx88NrDA65wbdN_shrv0BMkRP7bQyd-fIRmY7f72tZ4LeXZx7NOysEf9c7xVVJ0ekk65YKojfUtCVCm0zV5Z-UDPdG103eNEdmusE3CLzaqgXGqOteEXOVyXza91KBk5m-OxtXK0VYOixa2Gk8KRxh2B_3UYV6jW0fGYzjy8mIl3OZzXZlES_jBRScnmTxjHk9jhgZp_-wfsiu3V_deDWdbIeL8pkmzkpY53Lg9d047VRibh3HwevIt13uh4Es25jF8Dm8wvCZmcJ_hlsA2yEL7Tu4uCI5YxIhzNl-Kx1DO4J2vATQoBFtMYY8_m_Esc5sXTDSRUPKFbDiooJvQmYvori4VDVjZetLAw8dxriIA2NA5x2Rm7HWwmpIzQx6cfCVU5WIMm6miR-OqqqEvpRMM=",
+   "photo": "https://ads-partners.coupang.com/image1/t6h53vntSOYJsj8ct-oDkmUTgbEr5sLNz8x9SbBuQThX1p47n_x7Yde_Dj8QajgxkoHa1QGKrc3Q-TpsXK22XNnavchtaDLn5SX7rfJCMV6J5sRokO_Nt8V0jQ08M7wDl9F6uYidmVzRd0VU6H3FQHeFs4OXLj4Lv6IylvRw4UzLfdrqHbKIK_5ux_7ejfUDwDNRENDpis6YzFrE6t0LWiHjdL9QFEfqe8AdYtXi9AQHJpIslKKRx36BBCyQxHvnBEsfPOoqSq3fT0ZpHIvbFy_wjgq8KjJuUqdAT4NR00zASXeCm1uQPCOQqqS3EgObFVYvM3qGuVs_jffWf0jnutfCq3hhOEPN437U9P3hV6gxcBDl9PqjghfIdp9cmlib5IFtAsM4e8IGrHJ4_C_06T7xKvoHIDyr4L1G3wTp6EgqZHQobMFq10azxOrT3r3HTng5ZwkD6vcxpAPLrdIUFkSEXxCbhWXjh5ksPsAMlUaK1Ji7iPokTYP_FxOBx-7w8CDvweaskxHJnKPfkEvakfJAVhhiHZSyg5SFDF0oST5fEM5gtowLBgNLhLi3lmvuEy0ROViJiPchsuFzygwhNTuZ06cDhyn0kXrSJWBcno3p4m4KdUxoItfoNBwQWw==",
    "real": 1,
    "rv": 929,
    "pick": 1,
@@ -22268,8 +22272,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 31490,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22285,8 +22289,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22302,8 +22306,8 @@
    "hist": [],
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22603,8 +22607,8 @@
    "wow": 57990,
    "ship": "로켓배송",
    "real": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -22620,8 +22624,8 @@
    "photo": "https://image6.coupangcdn.com/image/affiliate/banner/de23573a8395117bc79c6924505a52ec@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 15:10",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 04:11",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
