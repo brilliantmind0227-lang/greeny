@@ -1316,8 +1316,8 @@
    "real": 1,
    "pick": 1,
    "pw": "사탕수수 원료로 만든 빨대예요",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 14:16",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1440,8 +1440,8 @@
    "cert": [
     "환경부 환경표지"
    ],
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 13:14",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9627,8 +9627,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 14:16",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9651,8 +9651,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 14:16",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -9806,11 +9806,15 @@
     [
      "2027-01-01",
      14900
+    ],
+    [
+     "2027-01-02",
+     14900
     ]
    ],
    "ico": "🪥",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/L0xllC710z6jK9iXLwv4BjxHfXyLQqU9lqmkzUZqOagxsLNIGpJFMZRboa0rWm2kKIEGCVoIyVIUsGzs09Cc5rs_FXDFA2TNXsUP9NO3pcenD9HlUUJqONJX3ubCESUwrNVtKhbvr-or5_rxNFxLgd08sHzpndpptTf30hwSKYbyYWGmSMSk6WYtw-PwssQcaBY7d0lSghGkP_m5NMVrDZfcJ7xCdnjGnvBayNckDRPXmUSxc8ft1qwuOiUCouvWUcdeif7wShpLKOnfJtjp897E8sqGJ_ToJTwyCZfiED2MeY8dPt60mPllxZ7XuVkU-ABlYw0lr7v4yMtLo71clLZGfp5U_FXiE3I2aziy4UgM99L-zFkd04ZFg9EOl4ceCfHjPAAYaGVK-YSKUkn-HtqokvnQkVqWnILqEpd72bynlW7y-J-PYgcp7a6DV8p3FT9IOgti8xpWarS87QjeuoZhmnP_bOmYfXThAZgdtcbASI2DPBHvX1GvTKefYooi9kjTVxAraKEO2I9yGIRrQwVPbZ7SwllWaZBJky4pm85ZOgDLLrjhwaOHQPHir7XCd9B1QO6Eepo=",
+   "photo": "https://ads-partners.coupang.com/image1/6Ms52qxklPg_HUa36FTfT7v2NslDZ91NQRUI-01CUzTUofROBLmopUJhGi6p79NQDOd9ATEKcTX8FJBsJcaoq7uRFA8_zUqfoe5FPUICD4N1CzMGvY0cAgLni2VzsGkNruuSZeKa-VX7XvDaNAPbLmB_bWX6RwdaPDrMI-5DnOV69pq9JZhJhxsEx36db0SlaawjHTSpLQx6DC4J9iRocHlDP-BSvpqxiOc5TSqJyvnFuwaQ76w-qvBEwiEpBFiXf5KmnrfKz5yP1OqkcJse_3zIb2XS0DtXNW1Ob-RpeunxFCsLcIaQIxlR7T1vG2dMlXthmGYlSnRwyDITi2EI9IGcz0do7t2JKVkkAFOow-lXvycF_I-vi6CxEmu05MHx-yovdzfwNihWzbnOKcEefJ3xYAu_olShSF2HMxuj_cwQjGjaBUPo_eUoYnQSqIJ3r_7v7FMcFNQZcb6VOVS1aimwYS8Wgxxj8ZnsyCVnIUKb076tP53f6GUXuutsJIQFo-R-QIgtbjxwPZEtVQYAPncG-K-Ji9pzQXeOYudrKtcuBM9Bfl91sQI08pZp8SORVYtNRPOArZ19",
    "real": 1,
    "rv": 1117,
    "pick": 1,
@@ -9838,7 +9842,7 @@
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
    "cpmiss": 2,
-   "cpchk": "2026-12-31 14:16",
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -10206,8 +10210,8 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 14:16",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -10229,8 +10233,8 @@
    "rv": 390,
    "pick": 1,
    "pw": "플라스틱 튜브 없이 쓰는 고체치약이에요",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 14:16",
+   "cpmiss": 6,
+   "cpchk": "2027-01-02 02:52",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
