@@ -1337,8 +1337,8 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/a908db076f8fd3f82d175221fdd9a5a8@2x.jpg",
    "real": true,
    "ship": "판매자로켓",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:00",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -1894,8 +1894,8 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 6,
-   "cpchk": "2026-12-31 06:00",
+   "cpmiss": 7,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -2106,7 +2106,7 @@
    "real": 1,
    "ship": "로켓프레시",
    "src": "https://www.rossmann.de/de/alle-marken/frosch/c/online-dachmarke_4455304",
-   "cpchk": "2026-12-31 06:00",
+   "cpchk": "2027-01-01 20:03",
    "oldhist": [
     {
      "name": "프로쉬 올인원 베이킹소다 식기세척기 세제 30p",
@@ -2149,7 +2149,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "froschkc",
@@ -3527,8 +3527,8 @@
    "real": true,
    "ship": "로켓배송",
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -22415,8 +22415,8 @@
    "photo": "https://image10.coupangcdn.com/image/affiliate/banner/6bdcb59f55a9a5630624fd24f57a719b@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:00",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -22432,8 +22432,8 @@
    "photo": "https://img3c.coupangcdn.com/image/affiliate/banner/2fce0cbbe4b54114929ae0573602758d@2x.jpg",
    "noprice": 1,
    "added": "2026-12-14",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:00",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -22455,8 +22455,8 @@
    "added": "2026-12-14",
    "real": 1,
    "wow": 31030,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:00",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:03",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -22685,7 +22685,7 @@
    "photo": "https://img5c.coupangcdn.com/image/affiliate/banner/576b642fdf8ec7f434b58c1c77216ca6@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpchk": "2026-12-31 06:00",
+   "cpchk": "2027-01-01 20:03",
    "oldhist": [
     {
      "name": "모슈 보온보냉 라떼 푸드자",
@@ -22724,7 +22724,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "hnsmenthol",
