@@ -7982,7 +7982,7 @@
    "pick": 1,
    "pw": "인산염·포름알데히드·형광증백제를 넣지 않은 캐나다 소다 세제예요",
    "src": "https://www.costco.co.kr/Kitchen-Laundry/Cleaning-Products/Laundry-Detergent/Nellies-Soda-Detergent-15kgWool-Drier-Ballx4/p/623030",
-   "cpchk": "2026-12-31 02:04",
+   "cpchk": "2027-01-01 15:15",
    "oldhist": [
     {
      "name": "넬리 스웨디스 주방행주 3종 세트",
@@ -8021,7 +8021,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 3
+   "cpmiss": 4
   },
   {
    "id": "n62",
@@ -9182,7 +9182,7 @@
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
    "cpmiss": 3,
-   "cpchk": "2026-12-31 02:59",
+   "cpchk": "2027-01-01 15:15",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
