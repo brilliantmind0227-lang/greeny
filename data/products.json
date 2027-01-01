@@ -8192,8 +8192,8 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 04:15",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 16:38",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -9593,7 +9593,7 @@
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
    "cpmiss": 4,
-   "cpchk": "2026-12-31 04:15",
+   "cpchk": "2027-01-01 16:38",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
