@@ -1571,8 +1571,8 @@
    "real": 1,
    "pick": 1,
    "pw": "제품 사진에 환경부 환경표지가 보여요",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 07:56",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1701,8 +1701,8 @@
    "pick": 1,
    "pw": "인산염 없는 세제로 시작한 벨기에 브랜드예요 · 벨기에 공장은 제로웨이스트(TRUE) 인증을 받았어요",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -1729,8 +1729,8 @@
    "real": 1,
    "ship": "로켓배송",
    "src": "https://ecover.com/en/int/our-mission",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -2600,8 +2600,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "oldhist": [
     {
      "name": "에코두 식기세척기 타블렛 세제 450g, 2개, 30정",
@@ -3580,12 +3580,12 @@
     ],
     [
      "2027-01-01",
-     24240
+     24970
     ]
    ],
    "ico": "🚽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/3zDySadBVdNyVEyw30WhttXUMMeRJ32WiYvwRYWBUAeAMgwWqrcgGb929iDbZEWtGrs5idNckjGuH7xWt7qnTJ9Xy767Sve4X-D3hyCfmqNuNy90GmmqgGnl08HN89DkyDky1GH5Gn2OzFC1FPnUMmfqsBcP_f-8R_351n27NG1p5KHbFiAcHWFZaKazaCY-TKgLHlxxqnHIXncK2zxoJr5ZKN1hXgN-30iW7UwSe8iWaMeYbYmMnxJTF4gtGoSaZBtFOGM-Tqb7zc50miqesn03XyFRcDcOgVc8YBK3gBPTldaYzKnpXGvzOzTFx08PKfyUrnd__dKY7w5sLlPNbnk8WcMm0udkYShHClxOLlm9IXBN7UwBvX2_BrcmePDOKWvU0WRA8Alo4DjAkzvRQ1jQJZaaMGrZ2WqOxDQoJeDwNrcWUJmcN8ezYh-wx0QWClzqgAwVdcLNiEUIlCQsdO8wDxZGztj-eyTcE3Aphmq9GiF29zE4X53VaeAZUGqK8yUHgUCF3Cb3L3H8zla700wVogsbXGKNFiCb1sSyO1ZgMoucclY=",
+   "photo": "https://ads-partners.coupang.com/image1/FDLe0mHDFmojZmmMFGpdcRMbFOz2XuP0M6Opx66cas5g19MIrPTKuf5p_SO--IztVQpTddgvq-dYkSg2wNc48iZgL_t6BveIRdEsB6iFz2Ql-39rL4S3pJgZRGK-DxGNz4cLTjaXWa4i9bJtGEYl_azy__fOsdRggR9qt9vDoJqL1tAQQp_UNFb3anglepg9FkqUZAa25Mkc_EhmlyjM4e4M--eVe7BaimvUXHOfRFbz4aDCHdyrp-keMvfGwUvRCXXGwgPyhv46qs75ay1PFIxDDm0W7r20PojKjxXwAFPBF8BnzYsVhMJc6RH3NYK4wGJ7yjV2bnoPLQRm0vkT05fW44x0HT3ZjjQSQiagRadzQpsz-h9jYWPXiaTblMNtmAeAIncvhdIqJQ-tCADkEYIdyI6haTP9XlJSlCtIq_mQgTKFCgaAMYZzHT_nHjXW3urvEGyYK5rQ24BAHZbH-7P5N2rnG431rQK_uiu1I0qfXHA7HDq0AL6JeffbawFSEEJ5q3QQn9Jz4uVAqaYS2p_4697FPBEkGiEYkU-PRmHCmh6_YGyabQoJBfDM816SiDoofSRkGy76wYr9Mlbs5ene3dIOEYm5aZCgwBK2dUrfP8Fjdu9ckNI=",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
@@ -3613,8 +3613,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-19)"
   },
   {
@@ -3636,8 +3636,8 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "real": 1,
    "src": "https://m.oasis.co.kr/product/detail/19075",
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -3702,7 +3702,7 @@
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/dbVNGrSXVlRv__rzdTW7CYjc7VnaCQCtXSJLS5_Iyks_a64I1G_zUATeM6x0OEcMyimkXB5Foip5vI5xfwTXdqbJJV6YAyL1SZwviCMFZYLXkhLwnczPfD1mf-8sOg36FX-7fR_CYXV1I-iwDLKakFcGZOLimDk7RaBgKol-iIBYLSR1OTX5O9b7TrOydjX0PB8up-SEQcDuKIofvsZ5FW9QL1c3ahsl5MhGPqcm9gjH5IY1qV2c2FoDOyy9wBa9G_36ptPpnqWoPM41VE7FsULfnvlowXhE9HYczWWuXgr4nVlQX46nomlk0_RsMQGZqfH2iW3o0jsZQChM83bpt8YYYr_uOQctIyTa_s6O1HgIT0xJaP6u-NPrZT-hChfadAt5kDMsVJJQS-KcM4ItcIsI8LQfgFadj04LemnH0skw9gQCwzVSqqpsFpQYaRtuj17Tyyd7uF-lG2ILnLaLiIrnzMUCQHhSSpGgqwxnXKA0KnDGlgFkr2gIfyA9owJJOSJfi6YNBHm5uzeI73x5qVDtFsfZTAilXCpiNotwFHbdFpNQSvGA",
+   "photo": "https://ads-partners.coupang.com/image1/AT9ltj1NteZHSCs5ASEfF_dZiJm0zb-jQ1iOu4DJqE48hj4XTIPL9jtK9T5FrykQiKDHFluB7PSHWs43-iDTesiYXulzVuQcJ6dwUG8NgknH6zC99y0HBDXhanhCc9tbddoHZmuXdnOlKSE4CrJzrMMYWZtbV3iV5Zw7Hkgb4GRMr8h68-LGdC3U6xl16KD2lXv8dKE4aOV85ddd8I-dTPwQrsma0MYTlxtCNBWq75XgFTK5JSyKb_-BMCVaR4IjEK1qkX7-ZjZESaKC2KIvNmWU5G2hMwNxU2555J5_yOUVI3e_QG9gdDYzKt8Tzccvg2nfpYzZy1djugChdbrCeIU0gna8ZSF456rkKwL-nI_2dFy_dwygVQA1uqiJ9wbi2OfxU46Uj2k-kwdnyYf1mr2HepJATgDySp7gPBWWujlsDrmS202QJOJ8Bm4hRkjw2j7p-DOs9y-kMikALQat17GcnRx_KwQgKsEbYm8dL1agfaP81D6qubTxv_gYpfwnGM5oZbOqz57p_BEaJ0NLq4f9JCz0_xQCq13Stz5XnjgymFoL7Hro5bWDuiHv1l4htT4Oawi4r_Y5W-PXa7w9shuQ2QSYyxQHIALtow==",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
@@ -3814,17 +3814,20 @@
     [
      "2026-12-31",
      25670
+    ],
+    [
+     "2027-01-01",
+     27800
     ]
    ],
    "ico": "🧽",
    "bg": "#E4EEF2",
-   "photo": "https://ads-partners.coupang.com/image1/JdMFQP2Y826nNun7JbJH43V8dRm1C1xkK-ZTyQzcXWNDX_Y3-hEecvPXCPfIEiwOeo6MJpom2E1eQxGMEpSlxtFNCgK3Fcs8WpkunITkb0pmBTqwjuovpmN7axIUqgiW51CJ4psjfHkmI-6VWZ77L-2RXoQJGIKEovMnV88HT3pSfVPVAJ1VktgjiEZB8td4pa3LqBBpJUpocz6AZvxFl8Er92pkqelFpfTpxHm3iQdLReKEbzpINjtR5OCulzwOvY5eJcOMtjHgLq2b6gELjzb0VCbxZPa89N62eI8m2zT3jcsU7O9qbD3wPVcWTOqKpj-Hj2eOkC3IEYOMuEkokYjs3KT9YZ6WS_y7wPoFiQ-ysch4-TjcNUHCCcDWmxc9IAKeaj7kzhHTCOTR56MNRNk6my0DBv8AwAYAEQiN4Eg2f2vWRI4Ih_1XfFpiYJPOEfT9fKt28XP9mZUzo9X9ZXsok0MB1GEIvg3gZK7ju1QRfg7P_qGxMi7bK6fPYV9OQSyB4PaB8-VZebJ1usQQRGEMoJvl-TKuFI8tSeNH-ifxxssXnEdIPfussv3yTYb8zURLqWeVmH_SxLfZWA-oPaWHUGUcrp0jUFVLYQ5ZULs=",
+   "photo": "https://ads-partners.coupang.com/image1/r90SO34JHuoKozYNr4zjxXgbBdiPXYcoe0DyTCxTDLPQcHgqk-AOMADZSTuc9TJ35uw8HTa7Os4dQ-bKjskCVMmt47gOLUH45GkRM0eY4FkKdxTVsL92RaZEhie4OtJ78CuN108BfVcwjL4vDQGS_Ayv1rUduduW9kodF8Vrtcn-iJuxIr5WDMRf4R9C7bABJwE0202ZM_6_uyzSB95S1sWt-3PFxQU41XPaX7i89X4sx0D0JQjo2ODnDLFpGc3J4u3S30AWUfdOjoXRx6IylKS6ravaMbhIjJajnal1prU9xMhf7WIfwUTpTCQeCMi8KdoZE2sYqU9_tTzKvfr4-5XAdoKY8hECRqp4GqytWsmV0J3GdAq7nEN29cxMWGM5HSN-ylPzXMuFkFiAQ9aI6JBNAb7sVrwojr5lDVbfxa7xcGT78Xyqq-TmQ4Rsw03dsRFuCsLZ9wtlqAwHmBEPboUxPY9Z5SDpltbFb-nJwZVW-He5LNtTihjOTUfi0MBBBszOPHTO8rvd-DvFiH_Vd1z9krNGwuNcHVuC6jOf6UMVRnY6",
    "pick": 1,
    "real": 1,
    "cpid": "8202092412",
    "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/17e9707a839e3b35d84c86fbd094774d@2x.jpg",
-   "cpchk": "2027-01-01 10:32",
-   "cpmiss": 1
+   "cpchk": "2027-01-01 10:32"
   },
   {
    "id": "ecodootoilet1",
@@ -22485,8 +22488,8 @@
    "bg": "#F1EFEA",
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/b9807e6a8d85df94b7ccc27fc2bf97ff@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2026-12-31 06:58",
-   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
+   "cpmiss": 7,
    "oldhist": [
     {
      "name": "써모스 보온보냉 푸드컨테이너 JBT-500K",
@@ -22612,7 +22615,7 @@
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/8979b9f8ba763167de1cdf25f8db9b4e@2x.jpg",
    "added": "2026-12-14",
    "real": 1,
-   "cpchk": "2026-12-31 06:58",
+   "cpchk": "2027-01-01 20:57",
    "oldhist": [
     {
      "name": "써모스 일체형 콤팩트 보온 도시락세트",
@@ -22635,7 +22638,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 6,
+   "cpmiss": 7,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-24)"
   },
   {
@@ -23000,8 +23003,8 @@
    "photo": "https://image13.coupangcdn.com/image/affiliate/banner/bd4e0cd5e8023a6f10c6ee5d747c1d3e@2x.jpg",
    "added": "2026-12-15",
    "real": 1,
-   "cpmiss": 5,
-   "cpchk": "2026-12-31 06:58",
+   "cpmiss": 6,
+   "cpchk": "2027-01-01 20:57",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-20)"
   },
   {
@@ -23419,7 +23422,7 @@
    "bg": "#F3EEE6",
    "photo": "https://img1a.coupangcdn.com/image/affiliate/banner/1590ae3093fe25b07fba7718050c7457@2x.jpg",
    "added": "2026-12-15",
-   "cpchk": "2026-12-31 06:58",
+   "cpchk": "2027-01-01 20:57",
    "oldhist": [
     {
      "name": "오뚜 유기농 밀크 초콜릿",
@@ -23458,7 +23461,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4,
+   "cpmiss": 5,
    "real": 1
   },
   {
