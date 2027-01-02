@@ -16475,7 +16475,7 @@
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 22:20",
+   "cpchk": "2027-01-02 10:25",
    "oldhist": [
     {
      "name": "프로그 고운 아가베 천연펄프 수세미",
@@ -16514,7 +16514,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l2",
@@ -17192,7 +17192,7 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/vFGI0yw1lhAeMt6qvBR2jfE3sJbSFtaCk-fAIXWyj2gxHPrpneh31rGnJ4ZcyBEOwL7CiZjIfEL3Ni7IZo72ulh44-ruv5e0grFFEBdcqDm1ZLvWy39LeJwhZMSsu1zttFihXqFuExZhCxSs1mpMN5e58uNZbAVUmw19t94T_GqFRR4aj35rowUiFz8-yi9eTAsouBxz9ppPw-7oqSw1WeFIBn5jafs6ZueTXeZ9iiUGiilTkBPhTuE2uuumg9n68GdRW7Z5lzw7ff5ttbncXC-Fq-JzB-frSyDqaTInAti6zTVravu_SadKlKnrlh12uJzs5e5WRbJX1EyXZt_xc0vivyS23lLyJ0frGs7HYlgIiKm9kB626Flher9Cn1GbVUlIiDg1EeSM7F6akDHBS_wosdPwaDaVuroJaIF8_HZxVvymPaYGRp0QB1vXw3kRvPFARlsh3cfJz-HwQAxQQoYoSNO-y_aDJE1WOF6j1iDMtRl6RHiajT_rlKE35FGXOXH8i-P4koC5lDexWhGHMRdCpv0K5Tdu0-R8zoWEGK9K",
+   "photo": "https://ads-partners.coupang.com/image1/9fQtsfnedv5Js07N9Q_Ntdk7v4GAL76fFBPvTfU3aKM3gqtDD98VXGwsG7hWu_idp3CSppAO76ju338rA_RKMIWY2TuAcGtuaxPeQbx-gf2V02u8b3ixTgBkO6Jv8RPw5vUMHlq-Nr9CUiil_5CrJ7b-7xaIK8nc_AHZ3-hrvDn8DQ7MjF2Lxsjv7247PhxZsGyBLcAWLTuAXZgTlCV_Z0eMW0K6QM3-Pcp9bHKpl9zo-SZgrjuaUjMqbzvWiD92jlYp1uYU1MQCAK_Q2n44uCHCw2_YhL8Ynoh-8GNeoR49VnJpp4EEoWXV6h3oDdd2-J7RWeET6VW0SiRoiy7qyHJsalPI1lgEbIm1wIGJQnvngpJltrlxAZIr1Qqg4Vj_mu7zV_kXp5t73557KLJs8m-POMALSL27MXBbt94WnQhfgNYdRYb0SIk2-C-e3UouxJHf1BJzyVzktv3vn-EGhSJ5EjMT48YN8f4GwTzmzTH_RxUhWLTJcxXOBNhcDZfAlGllrcZZYiF8iOHBvMjHXqm5wRmGj1xFpm5Mi9z3ckhVeXhQJQxlYQ==",
    "real": 1,
    "rv": 1713,
    "pick": 1,
@@ -17477,7 +17477,7 @@
    "rv": 905,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 22:20",
+   "cpchk": "2027-01-02 10:25",
    "oldhist": [
     {
      "name": "클린인 그린 천연 수세미",
@@ -17516,7 +17516,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l15",
@@ -17565,7 +17565,7 @@
    "rv": 704,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 22:20",
+   "cpchk": "2027-01-02 10:25",
    "oldhist": [
     {
      "name": "천연 수세미 걸이 형 대용량 진짜 자연 루파 주방 설거지 스펀지 고리 다용도 세척용",
@@ -20925,7 +20925,7 @@
    "added": "2026-12-14",
    "real": 1,
    "ship": "로켓배송",
-   "cpchk": "2026-12-31 22:20",
+   "cpchk": "2027-01-02 10:25",
    "oldhist": [
     {
      "name": "하늘보리 유기농 차 음료",
@@ -20964,7 +20964,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "xcard2p",
@@ -23633,13 +23633,17 @@
     [
      "2026-12-31",
      6880
+    ],
+    [
+     "2027-01-02",
+     6880
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/vXBHYty3rTxOqTNHvU8alzubl08lUNA3sCpgO2Wik3rs8dH-SUAh1irZ8Duo-_X547oH87QmenF3KYRtFb0nMPDx1rWwZ37MMowcTDwHxmLqmEy7F7S7qyqsIYeEHvGK0qrHPEOUbowH25_EIsHaJeIwjV9eSb21txAmcyA6yH-n6HGAGLFXhJxue-Iu0Or6S7gEdTzo5IMaTWirMnwxncDCGnyetrD6Me9q8AxkZGo8W28PgCBOjTe_HH8x3gG8Jrfn6pGgvUr_C7mffvkkkoVXRUB2kZPEpJquv0Y8OCw5RPHA2J53ja5JGRW94kXzQLqaNzWAmXyLCfsSEOqg3X_mxivBcFXXh35pTHhQgw_L7tft7ZNqZQxY9QETj0BGnyLhLqVgc7WFBJhtrgXZuYHWYc7O9I7jfEk2MtCsnIl9qw0ySjGoA1mnQOFX7asqEk-DCogPrZ5kGOamnwYuBuxlom6YF635-Rwv4B1NynIaaSkfxoKc9FUu20RlmcklylRwLHdu8E-ClFy-mn8AJHopnZKnfKuK6rIiFQa2Wcxa",
+   "photo": "https://ads-partners.coupang.com/image1/wIco1x3bBEuAO8oGwMdtPqUoKbLWfML8bmjeNplWKnosQGfrkbTzxPQoK4WnBFgqSbfoDp_vq5tAVuTKyAvIp4s9NCz_A-ElVqa0jp1ldzukLXrm-qu_C6MaTrFSBr-8IZ4G-DFWOKOmjRdUtlWELytGs6SznO08JWRPazLBh5uc6O_XJYkyEuuU1j9q92GNwZGlWuw81d7BQzfB5POaH_OgTfxm5clywV8EwnS536SXLhOnAuUBBv0xN9FSQwEAbsxpG45tOubrNnLQWzXEjJ11FoB9jQly4fop27NZxsuwwGIMGM8JTcWQNJktNafFmEV1KY19Tzi1dWFsE-7RMnq142AJeoIApyuz9CpGEeHv0Al85iYiTi71MY33oA4d8bdlUxBUw6jb87eVooFGkvi_HDIBWcpVbps-GiZK4v3Qoi369Zlnisw4c4loP4lIwgK9OJyUoPnT3JJMxgH5v7e_KNIji5eD7NL2R2o7MyFVcOqziofzFp3sPWDsLbPd_j5FNdLZLwu5mHTlhAJnuXFdT-J_zYmtvcYy-DskihIqyCV19slZLA==",
    "added": "2026-12-15",
-   "cpchk": "2026-12-31 22:20",
+   "cpchk": "2027-01-02 10:25",
    "real": 1,
    "oldhist": [
     {
