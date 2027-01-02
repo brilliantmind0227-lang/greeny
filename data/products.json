@@ -9770,7 +9770,7 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpchk": "2027-01-01 12:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "민티드 프리미엄 고체치약 + 미니케이스",
@@ -9809,7 +9809,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "t4",
@@ -16668,7 +16668,7 @@
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2027-01-01 00:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "프로그 무흠집 아가베 천연펄프 수세미",
@@ -16707,7 +16707,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l4",
@@ -17043,13 +17043,13 @@
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/sBamuvrwoLdOIUUHsHWnoD3YCkQPpjuYvgBkiWq2nIZp2lELW7qD4zyNgWYtkjPxjAvmFi4ZBabuFpaeTyLA6nfm2YTXko3emPmuuozOHq1obF7ESVFlzvljntIVhZKeGaPygoiq--FwEw18VZL42K1dR9_ebJ7c0eefJU9Wtc1UowK_Tf_YwMtSBVxzqOwNhpqEJsBgZJPhHv5t9qGQCRw_Ai8BflIG9rCHD_8MTOBOmjrtR_Wjb2iCK0LD4OicQasQUClSaIzBmOMghTMqGh44mhYMIovAMwfz9K51GyeNueK7o4PJpDhquFONc1sTIiqkNaNTIX8D_rdo2lxc_2OLyLkD3fonz7AHYoL8eEDC2DpbaPNtG-eQDBqF3jzfXetD4yS1tUpZgZKK8m4zFIu1faMZLtzX77nKJH29z2gWRTrl_Oz2AIj_CnILmfzNpHno0JLwA775_RjqLCN1AQp_0m0hNWV1o7hriXzMbBUQDNwZ2rXGoTl7Kghoi5DH4XSpR3eIttOCT6m9lPYKyWiKYF3TNaxjUmkI8hNK3k8JzTBx6K6hvko=",
+   "photo": "https://ads-partners.coupang.com/image1/2ZNWT5gXGcIaFuNr2RPkcrOoRwgB7UHR1V8l0mgRS1hGS0fC-_9Dq3yD20QceiZWFIW0Ehgtf4aYYrRMWKCXakww9pd65zYTswAMMxkHj_rvcBSpyEu0I57h70bGD_ADg-6XOmyh0-smsO0DL0SdSoe2X8x6jkM48U2mqkprhATJAUhKsDfY17BlWCnTjxr7rh0QdvudSuU7L5rqbXnk5CGXFjZC0F6YK9DywbZHpEPKGX9pmBgsStwFejoQkrKkXe19L9Qy_unuHH4vRH5Qr8_9AwJrogR33pO_NkAqglft2EZ-hvCzIRrYLfoB3yjDyisnZnE56cbmqZld8T8Q04hvKKYz4ep1rZgnUSc186NJTAsHvgJCSxolizPLtZuzTuTkCuctsJl053juWzgQ9OB9L20o2tATlQM48rv8tGngWS9bbYkl8Zt4yBRC-QIN5rLtMrBjC7M9l3JDhIo8J7D1aKisp4g4v9A9oLrqExXNWnrAPRUmuNRi7gzLU5SFTFGg7xg-HZqoQZro_dEQvEUYCgdUIBoitK9dgFd4BaI_If7FaCmUeQ==",
    "real": 1,
    "rv": 2113,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
    "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/0d0315c2ff95d855187b9df0382e1285@2x.jpg",
-   "cpchk": "2027-01-01 00:08"
+   "cpchk": "2027-01-02 13:07"
   },
   {
    "id": "l8",
@@ -17964,11 +17964,15 @@
     [
      "2027-01-01",
      8500
+    ],
+    [
+     "2027-01-02",
+     8500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/seJAkYAmBzIs9uMbsSihDVJcCDkEBkSKu3rFeXvpIZOJsPeXJ0UX5yLIk6E3Yf8IUGZRaC1F_Osg4q22yKxiBTi90OBGQ42K5WQ5CD37t8lEpiInTNpcgK8Np8b5bjokXSF8qp1JNUcMTVCAa0LXJRS9CEw5cv_mr4YMN0ANRBJnQMNJ7byeO5xIL-9OofX8AR9G94oYXEefCSYTiekF4_cOBgL4NBcRIFmao9_GoWjTuEPB7D8d1I02as9yY0iDAoON5wA_qg6yZacW-2s33Pk-0qgJfspRs6w4mOsuKSjkfEgg-QsuWE1qsE-jDQXoD7W3LXvXQjy9GKjPj7nXKftlOJJgocDavDRpcpegF2fC3yqmvptF7N1_6deWw1-eMnCQ55T1YJ0aeo6PSVQbuEOUnPp9MYRaVxb7QYb8BYy2UcWPYwnQa73HG0tKpqj5Q2ztWpJppG_Bi_U3qiuA7sdnD3_yBiP8l_NxBHra3mJvLQ8Ch6vg9eIgXzfRh5SYoqeriZhhMCZgJr83nLY96R8pRunIb5FONuyc-d78ylxx7cO-sQEoZqR5CSBx6ilsmids6w==",
+   "photo": "https://ads-partners.coupang.com/image1/xdLNNc60Ih03C7o0xZH8RhQNJosKqbyMl5O49kYVkjBrqmJqvkzerhUaobBCx6-qIU3geQmdYeEj8Jn2W5YfLc2736-UtHwDi9w0V54uhlntlEUGqUAioP7T3a4RdwIY_CGuVQUvwngG3u5vIZPRrfclEb5MKK4CtCnIKtLQP2DXI0knsrY_KN8OMZvPE0GX--IdmkYXNKJM8i87uruSsP8NR8TRrf3JkQsS3ctSKYaqDrroQ0nz_JfyXuOgTqXWCO6aLdA5fKaiXQIZAjtNvTHrMBv7I4WsjswvStGpmAlr-65ypWW1sEvdiRfPyxS3-OG8QXfwTMucIAlWMQufktAQBOSEFHLom892RuyXL4LSrT8EIPLC13v5M4x7YHXwUV3zCNAO759no-ivVDXBmLmza0PQT43HFcxJmR9H5JrN57h9TcVW2t53f20QzYQEkU6uwUHwDhWf9awZLQi-A3P6shCVtLJXy0DgcXwqUyjP5NLkgASf3qPrVlfP62FTPWNTLFWjamvpRIRRaSCDDY74Vl2O5E29g1J3RoUM7_dlf7K_q_j2NBVN4o8q5J6M",
    "real": 1,
    "rv": 352,
    "pick": 1,
@@ -18023,7 +18027,7 @@
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2027-01-01 00:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "생활미소 강화 소창 행주 5p",
@@ -18062,7 +18066,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l22",
@@ -18157,7 +18161,7 @@
    "rv": 325,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2027-01-01 00:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "지구오필리아 주방 천연수세미 10개 (10~15cm)",
@@ -18196,7 +18200,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l25",
@@ -18245,7 +18249,7 @@
    "rv": 309,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2027-01-01 00:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "모던하우스 잘말라 위생적인 대나무사 수세미",
@@ -18284,7 +18288,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "g1",
@@ -20136,7 +20140,7 @@
    "rv": 537,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2027-01-01 00:08",
+   "cpchk": "2027-01-02 13:07",
    "oldhist": [
     {
      "name": "먼지 줄인 프린 대나무 화장지 (더마테스트 인증 3겹)",
@@ -20175,7 +20179,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "p22",
