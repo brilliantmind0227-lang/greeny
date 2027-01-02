@@ -443,8 +443,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2027-01-01 04:58",
-   "cpmiss": 4
+   "cpchk": "2027-01-02 18:00",
+   "cpmiss": 5
   },
   {
    "id": "banana",
@@ -1609,7 +1609,7 @@
    "cert": [
     "환경부 환경표지"
    ],
-   "cpchk": "2027-01-01 04:58",
+   "cpchk": "2027-01-02 18:00",
    "noprice": 1,
    "oldhist": [
     {
@@ -1653,7 +1653,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "lovemere",
@@ -19214,7 +19214,7 @@
    "rv": 5562,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2027-01-01 04:58",
+   "cpchk": "2027-01-02 18:00",
    "oldhist": [
     {
      "name": "브릭홈 프리미엄 3겹 무표백 대나무 화장지",
@@ -19253,7 +19253,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/3f55020b56e9b494a5afaa40245d8c04@2x.jpg"
+   "oldphoto": "https://image7.coupangcdn.com/image/affiliate/banner/3f55020b56e9b494a5afaa40245d8c04@2x.jpg",
+   "cpmiss": 1
   },
   {
    "id": "p7",
@@ -19317,17 +19318,21 @@
     [
      "2027-01-01",
      8990
+    ],
+    [
+     "2027-01-02",
+     8990
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/oK_xJXxxi4YXUO4joKajSkll7VAhi7ly8NurPn6dlaKuwlf0516_aIJPxWCGDJ7uTo53-B7nc_BNKEdtuQuXTKJNN0hwPP4aD6uGH6Dm-jjQYa0Eeuapk6Rn_wwv_23XUXf8NoqOURVt22iA8xbSc8ktRG6LOMOYQkr5CpR_g7PWD1oQKW60PZi7s_2PQgqsoYuDsAoDbAmBZqmcrq5cFvEWaULipVSsMpyeDevTosyU5kkwEPJ0TxZTgsBX064Q33WL7N64LY64UDTk1_uqjWcIH_9MIiUFtV4e0UZv23ACs5LJsnJTnn1e1eiOMnEeEcjVg1LYOlY8d_YFi6_lCwgLyB57HhuRWUWOahS45tFFVJduBGTh7Lb22Z77wV_1NlfIPxYTlqel2cVu0ioNoveR1yCmT0bt8L-MWyvtQCVrOreovutCllijcIwshxhffA-Jd5pjh-C5jCSMNsxBCPK2wsRTnFv3IpaMWf_seDJU_QlzfGZE5sLmnueq0VzrV9J6hmYXQQYTrSeg6fUeDs-Y8RNwsbESN9A=",
+   "photo": "https://ads-partners.coupang.com/image1/RG2oCx_iohO3gHdDRKoUG8MsIu8JL7t5V4RKcMb_G7rFdTUAqehVQN8KGoU3mKCvI9o7mZpapO8Eppjz9xbH5UnTwgKqJQ8u2d9NoLzedtLmwvYVYrxHohiG0rOeFDsTyuExydznEX3P5yl7IsxmN_V721SxcBl7KmMP-KJ7NY68V0ZMXsQp-JRuI11N8aBMW1q8KtYq1UuLCivL3mK188HrtNWpF4z-FFk2KwZTXZGNJxbgXktGDAKj8a_nio4k95CNkHq6pt83vX9U0Lt2pHsM6mYF8N8d8GhibsKxfIWreIhvZFaARZI8U357IytnNNHPAnI80drJQXWOeFbqSlJhFi8BnD72mH8WMYV8alLkAKxhHOibQlIIpqyXF4We_kblAdqrESBoYdyGWk3BEPbExG0Xkt6bZw-FE-PFQzRRLEIARP5Stdn67uZpVDeUFLWtN1YTxwR-Jark8bkqZjDMY2AThmmRCvlQ-qjwUp7I8RRReTQoV1pzP6j3teoO9LnmaQZkObRuNfKKfeNqtjOinr3VyNCfTobfaqPWvvEatAPqIPZO9g==",
    "real": 1,
    "rv": 4435,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
    "oldphoto": "https://image4.coupangcdn.com/image/affiliate/banner/73719a8cc9118d021692936555f2c8cc@2x.jpg",
-   "cpchk": "2027-01-01 04:58"
+   "cpchk": "2027-01-02 18:00"
   },
   {
    "id": "p8",
@@ -19407,12 +19412,12 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/dL_ppLO9IfFTSWwSdKKeHSGf8KHDtmknh5dge2nD1n7DTQTyri1vFda6XJhqvjc98LhbiCy2hmcVhqXVPiAhJCqMRNBp8KnYgwznpYZNPBb2sYvv0BPzhKqhrFXoGNAJ_TdA24YAeN8M-y4fVzF1neym5NWKlRCgzusvRp5qSUOQunF91XR8rZHLJ1WLXj8_AHx85LdQWLQukevqEAiqcy3T7EdwPdCXnPBGKtHzOMHMbub7TFu-UGgL7NZASjtNV4fqIdrEiyAHghsBd_6CN6JbiKaSv8QpTQ3ow7IGLBgmOyfpcQ2Y55QJ6DZjrEimEhpy1PjoN9STRCQubajwCn9yx-Xy0VUGzPk_lxcoKGiUQoDqb4AbSIz666D1WbAzffMbpw5u3afK2RG9J9AC9hW2c8PQOcd9IQfVzGO5LSnEsO-SeJfSzDsoMtC24ikAM_s_kip_gN0bFb9p04lW5DXHKhVtsWvRj57vFg8PWAUF4DA-iqj_EQ6uDWa1-WBLfs6d4_fGB6A4QR0N0dhPAR1iUg9JtiVnSrqPGMNCHmgL-zLg2dOxAvFzFtDCidYfzhPeEtv2Hvc5",
+   "photo": "https://ads-partners.coupang.com/image1/BQUGY1FbtZ4RPhAKBU_gtnkUrm05xHUee_wSvIRtHsmAmSlZJWS0TbeZXcXZV0fmNVENEF5UEm7Bh3Vrp7ybtdMFjqoeyR_n_cZrzAyY1HMNvNCzz3W32ZzJ3S1j8QW4aLChAa52uFn5Q9kHsKu9PhJrdvFpUSueL3u0JIAdLdsGZNfD_btSdzJpN8aOp7-3iPbvcSP7jcVEpBejfaHRv0zTo2ZxZOeN2poPA2GblQusuqP0QeMP1AbCxIaY0hvXhoCexc_jYSewvLxs5vHVXULzzV7szN7Kz4GvRauWm6Gjf4CPBwJV_8w4ltxh9nRNNBJH1gIalp70lSLqV-qccPrO4skCAAIJqvRtpfhQcqgqhJ4-o88DZRZ5CnKpDAw8iUhs7O5vCusvBli0MgLDMm23S-TAEXHGixGr1hAIBKHXUP_WBU7YtwP4LLB3nJWfESK58yzUI8jkRbw0mQrkiT-IeenLGER5ITPDmkmsydxfsqXTE_JZxCAYlDyqVEthRfnCNUhWPUePgVqqoK25VhkyTkwgno272gXXVN59t6L6hTbhKHWtxiRRuycTMVV6oSAQIocgQUlg",
    "real": 1,
    "rv": 3920,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2027-01-01 04:58",
+   "cpchk": "2027-01-02 18:00",
    "oldhist": [
     {
      "name": "가치생활 오가닉 대나무 천연펄프 3겹 고급롤화장지",
@@ -19737,7 +19742,7 @@
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/dTy_jBCyfB8hhrxUdWnwHJwaEN7YzY7PPs6runCm1Siq2XSAu0rYWTS5Gx7SMjzHGX1lKKgLg4LZOdZe6-BXjamsE1m7JLoYLhmnhYH7g1d4rXZ19U3Qb3XudAdwCazmcxq8HSJcSrtyYhtwMEaHFLMRCmSj-wiPCWj_iQwvCZP5WTYJkxQk7eT5vdBWewHsEu95gus9Iu4S9h6k3fCKTpNXOu7b-5fFKBXlANQH1Oy6z_0X6MGq0eBqorhYe7vR7A49uoluD2RKaoYwuTSQCr4Ctak9ZlwIlq-3r4_XQ-WcFY_BGkSx1dwV5aUxnyitczASjvM5mUHOunsKxTCr-ATss6XGoVE0idkj0u4S2hJTxry_Z77sxb0-HgulVvABsrui4LRetHVL19gzH77Rh6o6VHJMTsiYIlHwpqd5kcujH6CArzRLBnp3twuOhb_Q6pUBo3l0nu4ZIaZjMxQnsj3r2NmLlwmbK6nHpwLJe6ntDr2BJcdi5DDXIgH0-Je0VTS37tKfnTgaqSOuEcm52q0P2bXI26g6WlUxPDW9ChghUNNT2Xez3njnLSPgntn8Qg==",
+   "photo": "https://ads-partners.coupang.com/image1/stAo2XimvFdeT-l1slpqQI7bGdjGqqAglwOFd5AWRtPGJX_L1N8LaN830pRZhXsyO20ejlmIbWX4gkpzQptF5Kvd-T4ABB2aqpSGTM3EXupGBNsNQREK6hLiLRb7eWHQRKewR1HsiXo_4RK5EROtFJ9oFvwSqvScC1MZLXuOm0HCWjogCtzaz0gOgag3ywk0oEmjWu-EIN2PkGoMhkvBIJkgezmUQXKsa4p_fX8dcCltZ2wZjTizx2wIm5sdliWiH1e8bICoFHWKrfgY4JFDTlDFvMiyZ19BC_P85DuKAuoxQcd4u4zTRzwzgGGZf5uUfibwRU1BzLMZn86S4FTKYL75RrABXjMIv4vesUvgIM7U1K_83O55qdCY9e18_y4ABNlOptsQQOn_0OL9NpkwltAfNGAr3OLFXUqRwAtTni--vMem6hKr1CIarMLkw5JWUd4mGirezflO2JM_NTnjZ9zDt12QjqS41eKlS_O6zO4fZxCJyNlA49rDIReI97gy1IHLow95lSsjESaNT2y1sOR7841p2WjSOWcm0vcOF6Onu7svjFTY3NTNV5GRAokIITexHBfonpQ=",
    "real": 1,
    "rv": 1122,
    "pick": 1,
@@ -20003,16 +20008,20 @@
     [
      "2027-01-01",
      33630
+    ],
+    [
+     "2027-01-02",
+     33630
     ]
    ],
    "ico": "🧻",
    "bg": "#F1EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/tlYj9zJWTer7QbmCtqgFBBHtZXgCNXQNfXGo8v_ST5WY3HMWxhwTryCdTGSu3twAh2i4sS9gU_XqEaXCkdFZdQXqor9PACohFvfNPqfmF6_PoEJ3pxs7UHv9qs4OM5cviQKxfbe6n4KYSCCkDnBvplnnvWMm7ufk_60AbewP5ojNPyItLADGpvDDl4E35_2YwUCqkCPIJ62m-HScz1fjSdNMk4HhYs4TID9oXUr6O5E2MZVUOwbki3jZI3mAbgHtBJhPOTpzc9Gxx7LOKSmhjUeccXeWopHZnb9-0SQjW6D2zargPEbZIxD19wev3NNoOt1OBKy8Jg_zYkgtciehgQiEKvdgDT6I_l0FU2Xr3IWqP9cFVAemeaarm8w4WtKYPA9-recXDWx_85yRloIXl94rzrkHoe8Yw2R9QfOoC3LWwHwTaXydGyj1ECA5PnCaEhj79QUZX6COis4JY0u9x2CDIV1LJNSeFxha7JdNj2awTDY1GiL6XiiG48JIvkOORcfuB5eZyayI60fHP0aLpEuOjZPgn9MePEcHmZ_80B-3chxG0EObM7ihxIEU0kSoVbrgBOUnMQTMEA==",
+   "photo": "https://ads-partners.coupang.com/image1/VN7oKPdLs0k6GM90VKx6CbKofnMM5deJqycLN2TBrJ0d6lRXiXCHY-mj-IA2hEyzvOq0WaEspCeZwHAQUZTLP_viUjOyRWGiGUwC74bH5oJ0Cy3Q63Z0Y5hfgAGVEbJEYqLJwlP8sav3Qw--bIL7r37_X6UhryZU8oRmZlNyvRYDB1D5Jb2LvkvxQsvIrKQkLWhsbLfrAlZEv0A0iFsaTsyfWM-TkJK9MXH2nzPWWE1MmsEdZESZuVJ-Y5yaoSnuqMrSOlDCnOXlPC1EvoH3OAcW2PjklOcgH3MHNDfqg7X_JYa1z3TzJw3aXKocf1v89tEFDxU-q7FiumPlRCrdBQQ9reAbTkaSDsXKK_0dpmiBA-Ctju77HR3y4WzwdbeHwEBbt6FXe6Gb23TaILsCgllm19tCC1Ib-gEkACPSYC2Q5Erbs9Y-zLTuVCXgK6zAD8aas-rHZJPc_C2TpRSHb9kP-CLv_v7fUrHPepa6I5NERJ9uDBkBkroBVcoiwZ0Y8k4CMPttgJ9sWjSasHwkJsaijuAXDF_i-9-zmfPnNSGbgS0hbmsNYzw7OQHNicnSES-zIoj5ybF7vQ==",
    "real": 1,
    "rv": 715,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2027-01-01 04:07",
+   "cpchk": "2027-01-02 18:00",
    "oldphoto": "https://img4c.coupangcdn.com/image/affiliate/banner/a2277a5a838e22ea9016ccf16393a44a@2x.jpg"
   },
   {
@@ -20062,7 +20071,7 @@
    "rv": 657,
    "pick": 1,
    "pw": "나무 대신 빨리 자라는 대나무 펄프로 만든 화장지예요",
-   "cpchk": "2027-01-01 04:07",
+   "cpchk": "2027-01-02 18:00",
    "oldhist": [
     {
      "name": "Pampas 대나무 3겹 화장지",
@@ -20101,7 +20110,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "p20",
@@ -21355,7 +21364,7 @@
    "bg": "#F3E8DD",
    "photo": "https://img3a.coupangcdn.com/image/affiliate/banner/95ec7b3e32e60aac4253094e5f404c5f@2x.jpg",
    "added": "2026-12-14",
-   "cpchk": "2027-01-01 04:58",
+   "cpchk": "2027-01-02 18:00",
    "oldhist": [
     {
      "name": "스탠리 퀜처 H20 플로우스테이트 텀블러",
@@ -21394,7 +21403,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4,
+   "cpmiss": 5,
    "real": 1
   },
   {
@@ -23486,7 +23495,7 @@
    "bg": "#F3EEE6",
    "photo": "https://image14.coupangcdn.com/image/affiliate/banner/7c58f9ecc493d44deb6a245922df91b5@2x.jpg",
    "added": "2026-12-15",
-   "cpchk": "2027-01-01 04:58",
+   "cpchk": "2027-01-02 18:00",
    "oldhist": [
     {
      "name": "상하목장 유기농인증 우유",
@@ -23525,7 +23534,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4,
+   "cpmiss": 5,
    "real": 1
   },
   {
