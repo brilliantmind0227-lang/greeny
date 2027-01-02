@@ -8206,7 +8206,7 @@
     "USDA 유기농 원료",
     "Fair for Life 공정무역 원료"
    ],
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 00:51",
    "oldhist": [
     {
      "name": "닥터브로너스 오가닉 립밤",
@@ -8249,7 +8249,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "b2",
@@ -9627,7 +9627,7 @@
    "real": 1,
    "pick": 1,
    "src": "https://drbronner.com/about/our-customers/product-certifications",
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 00:51",
    "oldhist": [
     {
      "name": "닥터브로너스 캐스틸 솝 950ml+60ml+펌프 세트 12종 택1",
@@ -9670,7 +9670,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "b24",
@@ -9790,7 +9790,7 @@
    "pick": 1,
    "pw": "튜브 없이 한 알씩 쓰는 고체치약이고, 리필 파우치도 생분해 소재예요",
    "src": "https://the-edit.co.kr/67998",
-   "cpchk": "2027-01-02 13:07",
+   "cpchk": "2027-01-03 00:51",
    "oldhist": [
     {
      "name": "민티드 프리미엄 고체치약 + 미니케이스",
@@ -9829,7 +9829,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 5
+   "cpmiss": 6
   },
   {
    "id": "t4",
@@ -18448,7 +18448,7 @@
    "real": 1,
    "rv": 1754,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 00:51",
    "oldhist": [
     {
      "name": "휴대용 접이식 3초 장바구니",
@@ -18487,7 +18487,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "g3",
@@ -23073,7 +23073,7 @@
    "bg": "#F3EEE6",
    "photo": "https://img5a.coupangcdn.com/image/affiliate/banner/e4da87d3d7df802c19d897c8ffaffdc1@2x.jpg",
    "added": "2026-12-15",
-   "cpchk": "2027-01-02 00:06",
+   "cpchk": "2027-01-03 00:51",
    "oldhist": [
     {
      "name": "롯데웰푸드 빼빼로 초코",
@@ -23112,7 +23112,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4,
+   "cpmiss": 5,
    "real": 1
   },
   {
@@ -23235,13 +23235,17 @@
     [
      "2027-01-02",
      21900
+    ],
+    [
+     "2027-01-03",
+     21900
     ]
    ],
    "ico": "🛒",
    "bg": "#F3EEE6",
-   "photo": "https://ads-partners.coupang.com/image1/qBgO5Jr_R52C3KH3qLzHdd3V-pQbgPK-eVdpLa4ila4OnRIqgGVYZCpbDGyXhFIeRbO9V16OaUZ2fOZjYD5Fc-ArQ7ib3IAG_iE2ryXVJD0Ehnq4Bsww28XdOFnm9AohpKim1dAFCzkjgS8YgQEFyPeLyaY59TWkGLdAqxp3dNeCHSFup9kZxmVRkqJBGgN_O1f8KPhJP2I8tvXlUZbgRl1QZPvXm5ia84RK30SrGuC83tVJQt3vBO5B8ks9qvylyM-UjMLPGvowfNwPpRcrR8CmaWlAfr99irZLgeyanSMkrLZ2xPc5g1oe_hVyWsOoClyMbYHtzJYoggFroxK185uDeDE0TLaLPmvWRlHht6QcZ6sFEfSr8hb6amixinNDOQXmRy2eSsTFwu2VxZltfTTUVUI_p8C7u9uLRMdvu-OckjEWf0tPaljgPYQqqnh0kLOZu6X2nBFwZrhoJN4PgzhKWuC-2HA-i05BaqYrMuecTpMIJJ0G_cVDQFS2AdSi-FBVO7oL4BIoY5SUrm-nQsEzaWb9Fk9uD-OrvcPXTiqHfBfnO5wmobc=",
+   "photo": "https://ads-partners.coupang.com/image1/8sVxj7olXUmEFgzE8iI6ToHkwvwyqJn1iqOaxr8vxYpIdpyvOwVivcJSEvWjB9U2-umeyZyhXQWLMUM6qoE-0TpDqINUnpoI4La-Z1tpv0Y2OpGyTnvwN8iZ3wTK6EQn5otlh2lMTLSMXD5VIiPjDfRHspt-PwKkddHNjse5tKF0HY6j5WXEtJPC4wtaSYV54f5KtnQqxbT6ref0HzBd_m4KAs8aKheKkv7iI95UYJjF-J5OQAK4WDC_5jROo9r1RX3T5WnPz_IJ6L_oUkjJ-KvUPwQJ7opFeUcwUedE_lTxQE9GfMUXJDVwSRlD2XMzPixdChd6U0hGy3MnbUiMf6B5f1mF7ugT36WWZfZIqyTfFqKGw1guAPaUTN_coCw2qWbQ_v0swr3PbFE9OSTy1pSMsKFUKAt8KLh8vgf3Heg4xU0nMilbSE9IY19__0Pet-9XmZrMPN04SROOisG-foi6l35QIgFX4oirCrP1AuJC98JBjnPIQFrT1i14nbTdi32Ho8SeOzGPlH-wldjtCD_5OhE-qbYA2328AxA7t8j0",
    "added": "2026-12-15",
-   "cpchk": "2027-01-02 00:06",
+   "cpchk": "2027-01-03 00:51",
    "real": 1,
    "oldhist": [
     {
@@ -24696,8 +24700,8 @@
    "photo": "https://img1c.coupangcdn.com/image/affiliate/banner/a146569031c8d5638b50e2f2b3526e53@2x.jpg",
    "added": "2026-12-16",
    "noprice": 1,
-   "cpmiss": 4,
-   "cpchk": "2027-01-02 00:06",
+   "cpmiss": 5,
+   "cpchk": "2027-01-03 00:51",
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-22)"
   },
   {
