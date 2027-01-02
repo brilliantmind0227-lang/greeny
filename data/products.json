@@ -4405,8 +4405,8 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpchk": "2026-12-31 23:17",
-   "cpmiss": 5,
+   "cpchk": "2027-01-02 12:03",
+   "cpmiss": 6,
    "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-25)"
   },
   {
@@ -5777,8 +5777,9 @@
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
    "oldphoto": "https://img2a.coupangcdn.com/image/affiliate/banner/16b6f6a07095ce1439e46a4b491e6653@2x.jpg",
-   "cpchk": "2026-12-31 23:17",
-   "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-25)"
+   "cpchk": "2027-01-02 12:03",
+   "missnote": "쿠팡 검색 2번 못 찾음 (2026-12-25)",
+   "cpmiss": 1
   },
   {
    "id": "x47",
@@ -6397,12 +6398,16 @@
     [
      "2027-01-01",
      138210
+    ],
+    [
+     "2027-01-02",
+     144000
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
    "real": 1,
-   "photo": "https://ads-partners.coupang.com/image1/6jzrVsNHHYdjrFl86vZpnzmklJlWVL2nqh6fPK8GBASsz41_uylI6qGNuwSlNhKk289CHiehveY7Czxy9Cwp0fZ5eLKKVlX75vqFrE8FM3FjC2ugl0I4LRXnB50WN228GfOgcQFd-DJ6s4z-4GDWbJw2S4AKI8v1RpzNZkkPfIIArhvm_2MKckjaBwAJSWIJXhSAsjZnu7MfiLNqlnlW5ItlsL1wo7S55OtjdwipoXobcF1avlQQuOZqyYNVvSoMZ0Aon40NdMfFyy649GzB4hil1gzP8t9NhBd09k0wLcOiddR6aTuHb1dM25WnparQp9FNhheH8ONNSiTAlTI3wkgpUMhUYrG7piwWlgAnGL-yTXKNxcDoya3TVMh4f8MP6O-itEeC6nEfUddLoJz5WzUEriCiezmx6J5WP03y5VXdkNeLcLoVxFscIN_iASp2h7tKZH09BFFbhaJs3iK8yDmffGRek8z5CmIka5VM26Lm1e3mJnL_77an34U5-FVSFyTjgVTKBKjr1CNx7p22Y_bTkqFpXi_OsRd64gDLXjWGsLFUC7mJeZ81XQiX6_MNUSvviFu3GhVqPaREJLp8Qa_2ritVHA-bBaKMbiUATw3F5A2P-gs4GA==",
+   "photo": "https://ads-partners.coupang.com/image1/wQvw-5tyOnsmJWCvweSaO4yyD-k_ynpqcHO4UR14kowIXKAArmvFPd34cYc3DxI9R2elZEwNv1vSN8ggzYUEe6zeaInGNYzYjHSskQqRgYuSwOfNERq39IjZFJDhHIuwdH3SI0ccmSSZ_0YuQUXydKyRUW6NGTkma2b-L_Eb2fEQZBObUwZD7_R7DMn8LCH0C8Ynu3KD1zfT1GbRW5xTOoqx6xlxcbWMReCYKzMI-Qg88mQ31oY8zQH3FpQ2-oVnX2D1ZUMqr1rekwxAbbfcN7Cnw40cWj06moWsVL2JyT6jmNPIsOUaXw03NHC3ulGa765PwRNa68_dZBuIWhXnAQTz7RwVNL6fGSU0rxm-nx1l7tn5Cbp-F_Tv3AO0Mtr2O4D1zY2ipIMYLIP8oDvddueZ3RJmsEBTkt_nosP9PreXpurxghuHxTGEj3QML5aK9FnUTuzJDyGs4Ao6kR4YBfpmS5mHUYHbCkFU_TQgyUqVBSdtZTh6XBU6iigpSrm_elR-09khrl-fiD1zv8uIKR985p68JBuFCqfuYxf4XGSCNQ9abg==",
    "pick": 1,
    "pw": "99% 이상 자연유래 성분을 내세우는 프랑스 친환경 세제예요",
    "src": "https://m.oasis.co.kr/product/detail/19075",
@@ -10888,11 +10893,15 @@
     [
      "2026-12-26",
      30800
+    ],
+    [
+     "2027-01-02",
+     12300
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image13.coupangcdn.com/image/affiliate/banner/70508d981f94df463c7927d91fe74c76@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/-3PpuyP_KnYOewHW-_Sns7BR-wUDLskaaRCV1UQG8gnPjN2hyanw1Lhk8VX9xJ4fIoArhvJ8UJ8d_bQph3ZzR4mSwfNnh-D2dH9PCfKn6F8CH8oLi6gPjoVB99hppIL3oQF5x85iYCBYvrU-LJOenihTYqnP1DYVKIgaFtjtBkikjt16wqoT2mx8evXCNiSZVBJjpekdypCo37wxoMLpjgryT_bx3yiToQLOJZfUvg5c0e56Xgd8F8OwDqPTjdtqBWwjj3UbUwvgYazvBJspP--jH_qjIDjCPgoxcApOvIwo8m9Y6fVx5orpfqafWHEyoImoVQTqFOrgO9CzsUvOTEv3FdKq2fD0I_aGqKyck5kMy7quDQVGRlZFgqeCX5jr-eK4RRZNoTeGFP96rvPwm3QQHM1OlNj9grZ0ug5luNRFbuHwAsQCiyIzo5VHjBL1w2L2YRKJs_p-oLyCx1-LCy3Icrjm0UptJyYR37QDauKUaH5zMT49UN_eRKIErzxGhIDYMW0657vIjsK_Bgqlb_Lrpxo_4IVs1Zx1hDk8X8EfpPFH6Ys-UhsjWVGnUsTFC4o=",
    "real": 1,
    "rv": 38982,
    "top": {
@@ -10931,7 +10940,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "oldphoto": "https://image13.coupangcdn.com/image/affiliate/banner/70508d981f94df463c7927d91fe74c76@2x.jpg"
   },
   {
    "id": "rW9",
@@ -11345,7 +11354,7 @@
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://ads-partners.coupang.com/image1/P32kYRKa5_Q2cqvoPyarnkUgZdFcMYEVsnRRMXg_jqS7Wh3Mwy3__KbeB8os4WGYF6eFNHkoRG2hGnN8FKYE_PJzQN-VREddoqjHKMVh7biegi6w3qAKf4Hkf2W3E6xQC8T-y1k58KvVja3ayM-hnOMu6-GJ3Umey-cpACMHUeGSO4roulR7BH7GL_HX10BHkbsgyL-DOioaMp-sOvApcFHvBL6rBFS3j05Sl4ePF81d3i4_SdmxUjDqYtnydUWHyvaFJAgVvKvDjYR93B6I5l5mat0QVz5S-ABPX11EsH_VvNMLggdAQlTFYwlkjkrGjmu1SyoKPpk9Ag9n3E_2mlo2E-5oZyePSVpVkGB0hWvdw1zCmTTPIugBJnc-IJL4XoW9WYed5ZIh6iE4A5NDN_wAETSdnxgh20SVtEb1WK8vZDBh2vm7j4l8q9UKkDaxdmca0er6RKRr9grJkYWwlXzXur4Cpa94EFmteg289SNijuvlxpamJSD6rudpvrIY0SYq-Ksl58cAUKt4C4X6xNwx0OmmBl_9NUwkFxS1XUE8DO-egY2Np4XyghcnRPsNdqv_SgWd3dN7D-mcZVye501I22qdtnISYcWeXYLtL-4F2hObDnlfLgdTIn_6F54Y",
+   "photo": "https://ads-partners.coupang.com/image1/Y2Ro_u0O_RXdo2unY6rRRjV6BrHaXvs0cIsauvhEXC0Gai5ilkGeCoMR__Bpy2dbkGTnMazKkxI21Qk2KeN6xtZ9wKrVygYHuyB28am9Jq59oDSCDX7opRXBZ2CRowznAEVbb_Yj_JfojqQc1kovKkzhmh4lVAxPx-9nL7_hX8dgGm2cLP0Yl5ErfpGfTtt5qOL67sPgMuHrVDuprwxVjGoJZnB4GF_xflxlrXicipNSeNocD6dZVYJ1nfKKRfttKH6KzbdH5d0fCOBLj250KaozcJxEJOHsIFzBkpZU8bN5KQjFLk1mX0daEuXf_VrIN7FmzGxhffE5udbjHX0pebvEBtuBO1JDQwl0ZhSCU2R8CJVBxy6YEti457svdam77YjIGqnrFav6lj8mnxGwteTBXcPZC6r7VZmFUyOaFygUn3Z6C30B_RJ3INqwsWNQXQRHfDVQjhx10buOy1PeGqx5Wue6F623Zz1fl_5WKRQyQ6TYTtVV8xAmlOK9GqFKyhVNUfmxDSEGahTiMYmQJHewZVqWObRRC5qvEu_DiNmL9jAFOQbT642J2GDS",
    "real": 1,
    "rv": 36629,
    "top": {
@@ -12433,11 +12442,15 @@
     [
      "2026-12-26",
      16120
+    ],
+    [
+     "2027-01-02",
+     12890
     ]
    ],
    "ico": "🫧",
    "bg": "#EAF0F7",
-   "photo": "https://image5.coupangcdn.com/image/affiliate/banner/de80ec4b31a62db01509b50e9360af18@2x.jpg",
+   "photo": "https://ads-partners.coupang.com/image1/cGXGsBsfRtR7HYI_cJRY1-t63tHLggbBtxuVpOjUdSv5tfbcvdhyqZ4doQyoTh-3rnPaO_S2cD5pqrklKi3ScKFP6uGtvpnmmLVXwxwDzhybtRAB7_YMWGpOyS5PuE0pTXjDgjM1z5ceNersZ7b5TnCWEtG1xcOjeqRxOUxZPE2LejXo1Jql8daS0CdsrKLPwle68hIs6BcaV5OlKUcCGjJ_Xkx3J6g7LtQaWOZLzD9yYOELrn5RCtH4dbJHFLvuYCLwwh_k_3nr9jcm1S7g6YA0m2waOeRTLois2HYI6K-l3TLrmpIMuGP31xPwPC49e5Fp1EQJTz7_bWvLh7j2HDFtsXftcGotQ5hklzGeMLKU8iURWUhbZ3cKzJ41j_TaIUdRRnmKUiag8mG4jaa3eHWNjpscykPgin38om85X2ZSgfQdEJ0gdpVSqXVswG4GjVPOMeBTQ0f42aHDV-Znu4ZhAJkToIIhL-9m_owoCMJibuPJ7K-fxDfqIohBWyMAMsnlYgkKukDyrqcqbfTHE-V6xcObMDvB_NBhuA1xEy1xiQwMGqibO1W-2L4=",
    "real": 1,
    "rv": 179202,
    "top": {
@@ -12480,7 +12493,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 1
+   "oldphoto": "https://image5.coupangcdn.com/image/affiliate/banner/de80ec4b31a62db01509b50e9360af18@2x.jpg"
   },
   {
    "id": "rF14",
@@ -16563,7 +16576,7 @@
    "rv": 7509,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 23:17",
+   "cpchk": "2027-01-02 12:03",
    "oldhist": [
     {
      "name": "프로그 무흠집 아가베 천연펄프 수세미",
@@ -16602,7 +16615,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l3",
@@ -17653,7 +17666,7 @@
    "rv": 640,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 23:17",
+   "cpchk": "2027-01-02 12:03",
    "oldhist": [
     {
      "name": "이지앤 옥수수  수세미",
@@ -17692,7 +17705,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l17",
@@ -17741,7 +17754,7 @@
    "rv": 575,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 23:17",
+   "cpchk": "2027-01-02 12:03",
    "oldhist": [
     {
      "name": "클라체 친환경 천연 수세미",
@@ -17780,7 +17793,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l18",
@@ -17829,7 +17842,7 @@
    "rv": 575,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2026-12-31 23:17",
+   "cpchk": "2027-01-02 12:03",
    "oldhist": [
     {
      "name": "하이제이디 루파 천연 수세미 주방 제로웨이스트",
@@ -17868,7 +17881,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "l19",
