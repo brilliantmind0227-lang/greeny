@@ -17993,16 +17993,20 @@
     [
      "2027-01-02",
      8500
+    ],
+    [
+     "2027-01-03",
+     8500
     ]
    ],
    "ico": "🧽",
    "bg": "#E8F0EA",
-   "photo": "https://ads-partners.coupang.com/image1/xdLNNc60Ih03C7o0xZH8RhQNJosKqbyMl5O49kYVkjBrqmJqvkzerhUaobBCx6-qIU3geQmdYeEj8Jn2W5YfLc2736-UtHwDi9w0V54uhlntlEUGqUAioP7T3a4RdwIY_CGuVQUvwngG3u5vIZPRrfclEb5MKK4CtCnIKtLQP2DXI0knsrY_KN8OMZvPE0GX--IdmkYXNKJM8i87uruSsP8NR8TRrf3JkQsS3ctSKYaqDrroQ0nz_JfyXuOgTqXWCO6aLdA5fKaiXQIZAjtNvTHrMBv7I4WsjswvStGpmAlr-65ypWW1sEvdiRfPyxS3-OG8QXfwTMucIAlWMQufktAQBOSEFHLom892RuyXL4LSrT8EIPLC13v5M4x7YHXwUV3zCNAO759no-ivVDXBmLmza0PQT43HFcxJmR9H5JrN57h9TcVW2t53f20QzYQEkU6uwUHwDhWf9awZLQi-A3P6shCVtLJXy0DgcXwqUyjP5NLkgASf3qPrVlfP62FTPWNTLFWjamvpRIRRaSCDDY74Vl2O5E29g1J3RoUM7_dlf7K_q_j2NBVN4o8q5J6M",
+   "photo": "https://ads-partners.coupang.com/image1/LvBnvfqeykwOJksJLkq-lfPm3aJnvDPA7oifhd25qo8SsK1D3kKslHzWCe_imEBjMifEYMUc2vdLxZHmpHWPENKt32mwIb-CTH2CiUnIrhgjG42ahqnl1SG6aFBaaCpIpsILpGqie3K1gGEzzEXaOLiE48MQQjVJGbe_nN19cAnuTxGKUoKVNX2b3OqolM2E90SICmiMTxfTvpeyRy9nmxR_w1UBw72ibxIjqt4RTFTBXFoMks5sjQxdox7Sf4Q-DndF5v5UPHSfeZxh5GcFI1UQwcINGnQvZxYFTO1stE4vm9cY-2Yh25QK-OU9eifAS0OwEvB58KztWxuco9ng-kuVmgUlYHEt783O6wAbigCKUlzR_6yXpElYkEfgCLkdsJnsNv2-vXXZuKw3Q_rLbIzeGvEQYyy7WtFRY97cW329T-e-YtZ9nQGJHeri5CJ9WTzgSomAzRiTWT4RCfU9MvqfrIDRplB5uRRu1IDSllouPjAXACAiKvfr70bcmaYGYsCKtuUvfbBN-rY68e07QTBGJS1diseDkg59SdGcW_x4fYBkhCMNg3fCmP1U0OfHTfXp",
    "real": 1,
    "rv": 352,
    "pick": 1,
    "pw": "플라스틱 스펀지 대신 쓰는 천연·생분해 소재 수세미·행주예요",
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 01:55",
    "oldphoto": "https://image6.coupangcdn.com/image/affiliate/banner/ba975f94b0bf1787b8933809a00aaf59@2x.jpg"
   },
   {
@@ -18535,7 +18539,7 @@
    "real": 1,
    "rv": 621,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 01:55",
    "oldhist": [
     {
      "name": "벨리안 휴대용 접이식 장바구니 46 x 66 cm 2종 세트",
@@ -18574,7 +18578,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "g4",
@@ -18618,7 +18622,7 @@
    "real": 1,
    "rv": 338,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2027-01-01 14:18",
+   "cpchk": "2027-01-03 01:55",
    "oldhist": [
     {
      "name": "[개별OPP포장] 대용량 접이식 장바구니 대형 포켓형 휴대용 시장/마트 바구니 보조가방 쇼핑백 에코백",
@@ -18964,7 +18968,7 @@
    "rv": 1867,
    "pick": 1,
    "pw": "비닐봉투 대신 여러 번 쓰는 장바구니예요",
-   "cpchk": "2027-01-01 13:17",
+   "cpchk": "2027-01-03 01:55",
    "oldhist": [
     {
      "name": "노마드 리유저블 쇼퍼백 캠핑가방 52L",
@@ -19003,7 +19007,7 @@
      "note": "잘못 연결됐던 대표 상품 가격 (되돌림)"
     }
    ],
-   "cpmiss": 4
+   "cpmiss": 5
   },
   {
    "id": "p1",
